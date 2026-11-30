@@ -46,6 +46,8 @@ STAGES = {
     "2+": "Regional plan news: a grid operator's plan or portfolio is moving (stakeholder vote, board vote, new list).",
     "4-5": "Route case filed at the Texas PUC: route options and landowners are now public. A decision usually takes about 6 months.",
     "5-6": "Decision stage in the route case: the PUC is close to picking, or has picked, the final route.",
+    "cap": "Capacity opening up: a big plant, mill, refinery, data center or power plant is closing, idling or cancelled, so grid room at its substation may free up.",
+    "warn": "Capacity opening up: a large Texas site filed a WARN notice (closure or mass layoff), so its electricity use may drop or stop.",
 }
 
 
@@ -95,6 +97,9 @@ def explain(sig):
     utility = sig.get("utility") or "A utility"
     kv = _max_kv(title, sig.get("voltage_kv", ""))
 
+    # Capacity opening up: closures are judged on their own terms (their titles often say "distribution" or "replace").
+    if step in ("cap", "warn"):
+        return _capacity(sig, title, low, step)
     if any(word in low for word in NOT_NEW_CAPACITY):
         return None
     if 0 < kv < 138:
@@ -201,4 +206,29 @@ def explain(sig):
         out["importance"] = "High" if ("open house" in low or "765" in low) else "Medium"
     else:
         return None
+    return out
+
+
+CAP_BIG = re.compile(r"refin|steel|chemical|smelt|alumin|power plant|coal|gas plant|generat|\bmill\b|LNG|petro", re.I)
+
+
+def _capacity(sig, title, low, step):
+    """Closure news and WARN notices: where a big user or a power plant is leaving the grid."""
+    if step == "cap" and (any(word in low for word in NEWS_NOISE) or FOREIGN.search(title)):
+        return None
+    out = {"project": "", "where": "", "stage": STAGES[step], "kv": ""}
+    if step == "warn":
+        out["what_happened"] = "WARN notice: %s." % _short(title, 140)
+        out["why_k2"] = ("A large plant cutting jobs or closing uses less power. The substation and lines that fed it can "
+                         "have room for a new project, even when nothing new is planned there yet.")
+        out["next_step"] = ("Find the site's street address (company site, county appraisal record, local news), check "
+                            "whether the whole site is closing, and note the substation that serves it.")
+        out["importance"] = sig.get("priority") or "Medium"
+    else:
+        out["what_happened"] = "Closure news: %s" % _short(title, 140)
+        out["why_k2"] = ("When a big electricity user or a power plant shuts down, the grid room it used at its "
+                         "substation can open up for a new project, which may connect faster and with fewer upgrades.")
+        out["next_step"] = ("Read it. Find the site and the substation that serves it, and add it to the Capacity opening "
+                            "up tab if it is large (a refinery, mill, chemical plant, data center or power plant).")
+        out["importance"] = "High" if CAP_BIG.search(title) else "Medium"
     return out

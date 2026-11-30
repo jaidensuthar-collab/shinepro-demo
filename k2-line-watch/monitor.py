@@ -628,6 +628,158 @@ def news_signals(days, today):
     return signals
 
 
+# Capacity opening up (John, Nov 30, 2026): when a big electricity user or a power plant shuts down, the substation
+# and lines that fed it can have room for a new project. News about Texas closures, and new WARN notices.
+CLOSURE_QUERIES = [
+    'Texas plant closing',
+    'Texas refinery closing OR shutdown',
+    'Texas mill OR smelter closure',
+    'Texas factory closing layoffs',
+    'Texas "data center" canceled OR scrapped OR paused',
+    'Texas power plant retire OR retirement OR mothball',
+    'ERCOT "suspension of operations"',
+]
+CLOSE_RE = re.compile(r"\b(closing|closes|closed|closure|shut|shuts|shutting|shutdown|shuttered|idle[sd]?|idling|"
+                      r"retir\w*|mothball\w*|demoli\w*|halt\w*|cancel\w*|scrap\w*|wind(ing)? down|layoffs?|"
+                      r"lay(ing)? off|ceas\w*|paus\w*|suspension)\b", re.I)
+CLOSE_NOT = re.compile(r"close to|closing\b.{0,40}\bgap|closing in on|close the gap|closing arguments|closing date", re.I)
+SITE_WORDS = ("plant", "refinery", "mill", "smelter", "factory", "facility", "data center", "power station", "coal",
+              "steel", "chemical", "manufactur", "generat", "site")
+TX_WORDS = ("texas", "ercot", "houston", "dallas", "fort worth", "san antonio", "austin", "el paso", "corpus christi",
+            "beaumont", "port arthur", "baytown", "pasadena", "deer park", "freeport", "odessa", "midland", "amarillo",
+            "lubbock", "waco", "tyler", "longview", "abilene", "laredo", "brownsville", "texarkana", "sherman",
+            "temple", "victoria", "lufkin", "permian", "panhandle", "orange, tx", "texas city", "bryan", "killeen")
+
+
+def closure_news_signals(days, today):
+    """Texas plants, refineries, mills, data centers and power plants closing, idling or cancelled."""
+    signals = []
+    for query in CLOSURE_QUERIES:
+        url = ("https://news.google.com/rss/search?" +
+               urllib.parse.urlencode({"q": "%s when:%dd" % (query, days), "hl": "en-US", "gl": "US",
+                                       "ceid": "US:en"}))
+        for item in parse_news(fetch(url)):
+            title = item["title"]
+            low = title.lower()
+            if not (CLOSE_RE.search(title) and not CLOSE_NOT.search(title) and any(w in low for w in SITE_WORDS)
+                    and any(w in low for w in TX_WORDS)):
+                continue
+            signals.append(Signal(
+                id=short_id("news", re.sub(r"\s+-\s+[^-]+$", "", low)),
+                step="cap closure news",
+                source="News: %s" % (item["source"] or "Google News"),
+                utility="",
+                voltage_kv="",
+                title=title,
+                source_date=item["date"][:16],
+                url=item["link"],
+            ))
+        time.sleep(0.5)
+    return signals
+
+
+TWC_WARN_PAGE = "https://www.twc.texas.gov/data-reports/warn-notice"
+TWC_WARN_FILE = "https://www.twc.texas.gov/sites/default/files/oei/docs/warn-act-listings-%d-twc.xlsx"
+# Same rules as data/build_load_loss.py: large sites that use a lot of power, not contractors or offices.
+WARN_HEAVY = re.compile(
+    r"manufactur|\bmfg\b|\bplant\b|\bmills?\b|refin|steel|metal|chemical|plastic|foundry|semiconductor|wafer|\bfab\b|"
+    r"cement|paper|packag|glass|assembly|factory|processing|\bfoods?\b|poultry|beef|pork|meat|bakery|baking|brewing|"
+    r"bottling|data cent|smelt|alumin|\btire|forg(e|ing)|elastomer|nylon|LNG|petro|polymer|resin|textile|furniture|"
+    r"cold storage|\bice\b", re.I)
+WARN_NOT_LOAD = re.compile(
+    r"zachry|s&b plant|turner industries|\bABM\b|whole food|sunbelt|pharmaceutical|morning news|school bus|"
+    r"compass group|fresh & ready|plant services|staffing|nuclear power plant|power plant|university|hospital|"
+    r"rentals?\b|\bbank\b|insurance|office|corporate|\bservices?\b|education|church|\bmail\b|mission technologies", re.I)
+WARN_BIG = re.compile(r"refin|steel|chemical|\bmills?\b|smelt|alumin|glass|paper|data cent|semiconductor|wafer|LNG|petro", re.I)
+WARN_MIN_JOBS = 50
+
+
+def read_xlsx(data):
+    """First sheet of an .xlsx file as rows of cell values (standard library only)."""
+    import io
+    import zipfile
+    ns = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+    z = zipfile.ZipFile(io.BytesIO(data))
+    shared = []
+    if "xl/sharedStrings.xml" in z.namelist():
+        for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall("m:si", ns):
+            shared.append("".join(t.text or "" for t in si.iter("{%s}t" % ns["m"])))
+    sheet = sorted(n for n in z.namelist() if n.startswith("xl/worksheets/sheet"))[0]
+    rows = []
+    for row in ET.fromstring(z.read(sheet)).iter("{%s}row" % ns["m"]):
+        vals = {}
+        for c in row.findall("m:c", ns):
+            ref = re.match(r"([A-Z]+)", c.get("r", "A")).group(1)
+            col = 0
+            for ch in ref:
+                col = col * 26 + ord(ch) - 64
+            v = c.find("m:v", ns)
+            if c.get("t") == "inlineStr":
+                text = "".join(t.text or "" for t in c.iter("{%s}t" % ns["m"]))
+            elif v is None:
+                text = None
+            elif c.get("t") == "s":
+                text = shared[int(v.text)]
+            else:
+                text = v.text
+            vals[col - 1] = text
+        rows.append([vals.get(i) for i in range(max(vals) + 1)] if vals else [])
+    return rows
+
+
+def excel_date(v):
+    try:
+        return dt.date(1899, 12, 30) + dt.timedelta(days=int(float(v)))
+    except (TypeError, ValueError):
+        try:
+            return dt.date.fromisoformat(str(v)[:10])
+        except ValueError:
+            return None
+
+
+def warn_signals(days, today):
+    """New Texas WARN notices (closures and mass layoffs) at large plants, mills and refineries."""
+    since = today - dt.timedelta(days=days)
+    req = urllib.request.Request(TWC_WARN_FILE % today.year, headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            data = resp.read()
+    except (urllib.error.URLError, TimeoutError, ConnectionError) as err:
+        raise RuntimeError("could not fetch the TWC WARN list: %s" % err)
+    rows = read_xlsx(data)
+    head = [str(h or "").strip().upper() for h in rows[0]]
+    col = {h: i for i, h in enumerate(head)}
+    signals = []
+    for r in rows[1:]:
+        get = lambda k: r[col[k]] if k in col and col[k] < len(r) else None
+        site, city = (get("JOB_SITE_NAME") or "").strip(), (get("CITY_NAME") or "").strip().title()
+        notice = excel_date(get("NOTICE_DATE"))
+        try:
+            jobs = int(float(get("TOTAL_LAYOFF_NUMBER") or 0))
+        except ValueError:
+            jobs = 0
+        if not site or not notice or notice < since or jobs < WARN_MIN_JOBS:
+            continue
+        if not WARN_HEAVY.search(site) or WARN_NOT_LOAD.search(site):
+            continue
+        last = excel_date(get("LAYOFF_DATE"))
+        county = (get("COUNTY_NAME") or "").strip().title()
+        title = "%s, %s (%s County): %d jobs%s" % (site, city, county, jobs,
+                                                   ", last day %s" % last.isoformat() if last else "")
+        signals.append(Signal(
+            id="warn:" + hashlib.sha1(("%s|%s|%s" % (site.lower(), city.lower(), notice)).encode()).hexdigest()[:10],
+            step="warn WARN notice",
+            source="Texas Workforce Commission WARN notices",
+            utility="",
+            voltage_kv="",
+            title=title,
+            source_date=notice.isoformat(),
+            url=TWC_WARN_PAGE,
+            priority="High" if (jobs >= 150 or WARN_BIG.search(site)) else "Medium",
+        ))
+    return signals
+
+
 # Trade press feeds (third sweep, Nov 17, 2026): construction starts, energizations and contract awards
 # for named lines and substations anywhere in the U.S.
 TRADE_FEEDS = [
@@ -774,7 +926,7 @@ def run(args):
             pass
 
     signals, errors = [], []
-    sources = {"puct", "rpg", "spp", "util", "news", "dockets", "permits"} if args.only == "all" else {args.only}
+    sources = {"puct", "rpg", "spp", "util", "news", "dockets", "permits", "cap"} if args.only == "all" else {args.only}
     if "puct" in sources:
         try:
             signals += puct_signals(args.puct_days, today)
@@ -810,6 +962,15 @@ def run(args):
         trade, trade_errors = trade_feed_signals(max(args.news_days, 7), today)
         signals += trade
         errors += trade_errors
+    if "cap" in sources:
+        try:
+            signals += closure_news_signals(args.news_days, today)
+        except (RuntimeError, ET.ParseError) as err:
+            errors.append("Closure news: %s" % err)
+        try:
+            signals += warn_signals(max(args.news_days, 14), today)
+        except (RuntimeError, ET.ParseError, KeyError, IndexError, ValueError) as err:
+            errors.append("TWC WARN notices: %s" % err)
     if "permits" in sources:
         try:
             signals += corps_signals(today)
@@ -912,7 +1073,7 @@ def main(argv=None):
     p.add_argument("--all", action="store_true", help="keep signals the K2 filter would drop")
     p.add_argument("--db-dir", help="write new K2 signals as K2 Line Watch database files (one JSON each + writes.json)")
     p.add_argument("--baseline", action="store_true", help="mark everything as 'Known at start' (first run)")
-    p.add_argument("--only", choices=["all", "puct", "rpg", "spp", "util", "news", "dockets", "permits"], default="all")
+    p.add_argument("--only", choices=["all", "puct", "rpg", "spp", "util", "news", "dockets", "permits", "cap"], default="all")
     p.add_argument("--news-days", type=int, default=3, help="how many days of news to scan")
     p.add_argument("--watch-days", type=int, default=4,
                    help="how many days of filings to scan inside watched route cases")

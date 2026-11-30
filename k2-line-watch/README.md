@@ -108,6 +108,23 @@ first list are tagged new.
    project card along the ladder when a new signal clearly belongs to it.
 5. Answer any `research` documents with status `queued`, then mark them `answered`.
 
+Since Nov 30, 2026 the monitor also watches for **capacity opening up** (John's ask on the Nov 30 call): Texas
+closure news (plants, refineries, mills, data centers and power plants closing, idling or cancelled; ids `news:...`,
+step `cap`) and new Texas Workforce Commission WARN notices at large sites (ids `warn:...`). The full list of large
+sites with a WARN notice since 2023 is built by `data/build_load_loss.py` (weekly) and shown on the
+"Capacity opening up" tab next to the power plants going offline (`data/build_retirements.py`).
+
+### Morning alert email to John
+
+After the 7am run, read `'K2 Watch'!A:M` into a JSON file and run
+`python3 alert_email.py --rows sheet.json --state state/john-alert.json`. It prints `{}` when there is nothing new
+worth sending, else a subject, a plain-text body (High lines and plans, big closures, WARN notices at large sites,
+and a count of the smaller items) and the ids it covers. The recipient lives only in the scheduled task, never in
+this public repo. While `approved` is false in `state/john-alert.json`, make a Gmail draft and tell Jaiden; once
+Jaiden approves the format, set `approved` to true and send it. After sending (or drafting), run
+`python3 alert_email.py --state state/john-alert.json --mark <ids>` and commit the state file so the same item is
+never emailed twice.
+
 Signals the filter drops are not saved, so they are checked again on the next run. That is
 on purpose: a case that later gets a route map comes back in.
 

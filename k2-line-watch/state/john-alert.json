@@ -1,0 +1,5 @@
+{
+ "approved": false,
+ "note": "Morning Line Watch alert to John (Nov 30, 2026 call). approved=false: the scheduled run makes a Gmail draft and asks Jaiden; once Jaiden OKs the format, set approved=true and the run sends it.",
+ "sent_ids": []
+}
