@@ -76,6 +76,8 @@
    "tpit-93679 New BPUB substation: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-88049 24RPG004: Omicron Reliability Project : Loop in Cagnon to Howard into Omicron: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-93163 Diablo: Construct New Distribution Station: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-93224 Eastpoint: Construct New Distribution Station: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-90255F Jordan / Mont Belvieu Area Improvement Project: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-76788 Upgrade Victoria-Rayburn: stage 'in construction' is estimated (estimated: planned in-service date 2026-03 has passed and ERCOT has not marked it in service yet)",
    "tpit-80546B Upgrade the Hutto & Round Rock - Salado 138 kV Line: stage 'in construction' is estimated (estimated: planned in-service date 2026-05 has passed and ERCOT has not marked it in service yet)",
    "tpit-78367 Montfort Switch-Shankle Switch 138 kV Line: stage 'in construction' is estimated (estimated: planned in-service date 2026-05 has passed and ERCOT has not marked it in service yet)",
@@ -134,6 +136,9 @@
    "tpit-100155 Establish Mormino 345 kV Switch for customer POD: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-113229 Oncor_MNW_113229_Cashion_Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-104832 Oncor_MW_104832_CarolinaStorage_Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-75830A New 345kV Savannah (SAV) substation for generator interconnection to Cascade Solar (23INR0091).: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-100534 Misty Substation Addition: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-75830B New 345kV Savannah (SAV) substation for generator interconnection to Cascade Solar (23INR0091).: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-91553 RCEC_Union_Valley: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-90057 Volar: Construct New 138 kV Station: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-91986 Establish the Wofford/Berryville POI: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
@@ -153,12 +158,12 @@
    "spp-143518 Buffalo Flats 345kV Interconnection Expansion (DISIS-2017-002): built, but its source gives no finish date, so the 2023-11 start can't be checked",
    "spp-143453 Nashua - St. Joe 345kV GEN-2017-183 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-11 start can't be checked",
    "spp-143343 Stillwell - Clinton 161kV GEN-2017-108 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-11 start can't be checked",
-   "816 lines have no in-service date yet, so the 2031-11 end can't be checked for them (PJM 204, West 198, SPP 159, MISO 85, ERCOT (Texas) 78, Southeast 59, CAISO 16, NYISO 9, ISO-NE 7, WECC 1)"
+   "813 lines have no in-service date yet, so the 2031-11 end can't be checked for them (PJM 201, West 198, SPP 159, MISO 85, ERCOT (Texas) 78, Southeast 59, CAISO 16, NYISO 9, ISO-NE 7, WECC 1)"
   ]
  },
  {
   "check": "Substation points are in their state and in the county the source lists",
-  "checked": 4538,
+  "checked": 4540,
   "errors": [],
   "warnings": [
    "substation Kammer: point is 5 miles outside Marshall County, the county its source lists",
@@ -226,7 +231,7 @@
    "substation Triangle: point is 4 miles outside Midland County, the county its source lists",
    "substation Vealmoor: point is 6 miles outside Howard County, the county its source lists",
    "substation Yucca Drive: point is 10 miles outside Ector County, the county its source lists",
-   "937 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, spp-170054"
+   "936 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, spp-170054"
   ]
  },
  {
@@ -237,7 +242,7 @@
  },
  {
   "check": "Downloads match the page (CSV, GeoJSON, KML, new-only layers)",
-  "checked": 19580,
+  "checked": 19583,
   "errors": [],
   "warnings": []
  },
@@ -627,14 +632,12 @@
    "pjm-n8168.1 Hoytdale - McClelland 345 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2025-12 has passed and PJM has not marked it in service)",
    "pjm-n8168.11 Hoytdale 345 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2025-12 has passed and PJM has not marked it in service)",
    "pjm-n8188.1: 138 kV / 2025-12 / planned but PJM gives 138 kV / 2025-12 / in construction (changed on purpose: Line Watch research: KATCo filed a Letter of Notification on Oct 2, 2026 to construct the Brookville-Squab Hollow 138 kV Transmission Line Interconnection Proje)",
-   "pjm-n8188.1 Brookeville - Squab Hollow 138 kV: stage 'planned' is estimated (estimated: PJM's in-service date 2025-12 has passed and PJM has not marked it in service)",
    "pjm-n8203.1 Carson - Clubhouse 230 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-03 has passed and PJM has not marked it in service)",
    "pjm-n8203.2 Carson - Clubhouse 230 kV substation: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-03 has passed and PJM has not marked it in service)",
    "pjm-n8211.1 Albright - Cross School 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2025-08 has passed and PJM has not marked it in service)",
    "pjm-n8258.1 AE2 - 092 Switching 230 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-06 has passed and PJM has not marked it in service)",
    "pjm-n8317.2: 230 kV / 2026-03 / built but PJM gives 230 kV / 2025-12 / in construction (changed on purpose: Line Watch research: Dominion completed the three overhead 230 kV circuits Fentress - Harpers in June 2025 and CVOW delivered first power over them on March 23,)",
    "pjm-n8317.3: 230 kV / 2026-03 / built but PJM gives 230 kV / 2025-12 / in construction (changed on purpose: Line Watch research: Harpers Switching Station carried CVOW's first power to the grid on March 23, 2026; Dominion's Q3 2026 10-Q says onshore construction for f)",
-   "pjm-n8329.2 TSS 962 HOG RUN CREEK 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-10 has passed and PJM has not marked it in service)",
    "pjm-n8393 05BEATTY 138.0 kV - 05ZUBER 138.0 kV 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2024-12 has passed and PJM has not marked it in service)",
    "pjm-n8406.4 Stanton - Summit 230 kV substation: stage 'in construction' is estimated (estimated: PJM's in-service date 2023-12 has passed and PJM has not marked it in service)",
    "pjm-n8432.1 AE1 - 072 Switching 230 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-06 has passed and PJM has not marked it in service)",
@@ -681,7 +684,7 @@
    "pjm-s4060.1 Anguin - NBY 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2025-08 has passed and PJM has not marked it in service)",
    "pjm-s4063.1 Jug Street 345 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-07 has passed and PJM has not marked it in service)",
    "pjm-s4064.2 Badger - Fiesta 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-07 has passed and PJM has not marked it in service)",
-   "566 PJM lines have no end substation on public maps yet (they are in the tables, not on the map)"
+   "565 PJM lines have no end substation on public maps yet (they are in the tables, not on the map)"
   ]
  },
  {
