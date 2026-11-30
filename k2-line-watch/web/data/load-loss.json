@@ -1,0 +1,1536 @@
+{
+ "built": "2026-11-30",
+ "state": "TX",
+ "window": "notices since 2023-01-01",
+ "min_jobs": 50,
+ "groups": [
+  "closing soon",
+  "closed or cut back since 2023"
+ ],
+ "count": 32,
+ "scanned": 876,
+ "sources": [
+  {
+   "name": "Texas Workforce Commission WARN notices (2023 to 2026)",
+   "url": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "name": "Census 2024 Gazetteer places (city locations)",
+   "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html"
+  },
+  {
+   "name": "HIFLD Electric Substations (location and voltage)",
+   "url": "https://hifld-geoplatform.hub.arcgis.com/"
+  }
+ ],
+ "how": "A WARN notice gives the company, city and number of jobs, not the street address, and does not say whether the whole site is closing. Each site is placed at its city's center, and the three highest-voltage substations (69 kV and up) within 5 miles are listed as the likely ones. Treat every row as a lead: check the notice, the county appraisal record and local news before relying on it. Jobs are a rough stand-in for size; a refinery or steel mill uses far more power per job than a food plant.",
+ "sites": [
+  {
+   "id": "warn-m-m-manufacturing-garland",
+   "site": "M&M Manufacturing, Inc.",
+   "city": "Garland",
+   "county": "Dallas",
+   "jobs": 110,
+   "notice_date": "2026-11-17",
+   "first_notice": "2026-11-17",
+   "layoff_date": "2027-02-19",
+   "notices": 1,
+   "group": "closing soon",
+   "partial": false,
+   "lat": 32.9098,
+   "lon": -96.6303,
+   "substations": [
+    {
+     "name": "Mccree",
+     "kv": 345,
+     "miles_from_city": 3.2,
+     "hifld_id": "306303",
+     "lat": 32.8724,
+     "lon": -96.66343
+    },
+    {
+     "name": "Ben Davis",
+     "kv": 345,
+     "miles_from_city": 3.5,
+     "hifld_id": "310331",
+     "lat": 32.95777,
+     "lon": -96.61208
+    },
+    {
+     "name": "Centerville Sw",
+     "kv": 345,
+     "miles_from_city": 3.9,
+     "hifld_id": "309481",
+     "lat": 32.85751,
+     "lon": -96.65325
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2026)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-tyson-foods-amarillo",
+   "site": "Tyson Foods, Inc (Amarillo B-Shift Operations) Updated",
+   "city": "Amarillo",
+   "county": "Potter",
+   "jobs": 1761,
+   "notice_date": "2026-01-20",
+   "first_notice": "2025-11-26",
+   "layoff_date": "2026-02-24",
+   "notices": 2,
+   "group": "closed or cut back since 2023",
+   "partial": true,
+   "lat": 35.1981,
+   "lon": -101.8331,
+   "substations": [
+    {
+     "name": "Randall County",
+     "kv": 230,
+     "miles_from_city": 4.7,
+     "hifld_id": "301817",
+     "lat": 35.14869,
+     "lon": -101.77635
+    },
+    {
+     "name": "Pierce Substation",
+     "kv": 115,
+     "miles_from_city": 0.3,
+     "hifld_id": "305466",
+     "lat": 35.20186,
+     "lon": -101.83492
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 115,
+     "miles_from_city": 1.6,
+     "hifld_id": "305362",
+     "lat": 35.20158,
+     "lon": -101.80519
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2026)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-houston-refining-houston",
+   "site": "Houston Refining LP (2025)",
+   "city": "Houston",
+   "county": "Harris",
+   "jobs": 345,
+   "notice_date": "2025-02-25",
+   "first_notice": "2025-02-25",
+   "layoff_date": "2025-04-17",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 29.7857,
+   "lon": -95.3888,
+   "substations": [
+    {
+     "name": "White Oak",
+     "kv": 345,
+     "miles_from_city": 3.4,
+     "hifld_id": "304316",
+     "lat": 29.81518,
+     "lon": -95.43483
+    },
+    {
+     "name": "Crockett Reit",
+     "kv": 138,
+     "miles_from_city": 0.8,
+     "hifld_id": "304214",
+     "lat": 29.77682,
+     "lon": -95.37989
+    },
+    {
+     "name": "Franklin",
+     "kv": 138,
+     "miles_from_city": 1.9,
+     "hifld_id": "305090",
+     "lat": 29.7661,
+     "lon": -95.36777
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2025)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-owens-brockway-glass-container-waco",
+   "site": "Owens-Brockway Glass Container Inc.",
+   "city": "Waco",
+   "county": "Mclennan",
+   "jobs": 300,
+   "notice_date": "2023-09-21",
+   "first_notice": "2023-01-31",
+   "layoff_date": "2023-10-16",
+   "notices": 2,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 31.558,
+   "lon": -97.1898,
+   "substations": [
+    {
+     "name": "Waco Northwest Substation",
+     "kv": 345,
+     "miles_from_city": 1.3,
+     "hifld_id": "309394",
+     "lat": 31.5439,
+     "lon": -97.20508
+    },
+    {
+     "name": "Waco North Substation",
+     "kv": 138,
+     "miles_from_city": 1.5,
+     "hifld_id": "301218",
+     "lat": 31.57744,
+     "lon": -97.17928
+    },
+    {
+     "name": "Waco Sanger Avenue Substation",
+     "kv": 138,
+     "miles_from_city": 2.5,
+     "hifld_id": "310143",
+     "lat": 31.52248,
+     "lon": -97.19695
+    }
+   ],
+   "line_watch": [
+    {
+     "station": "Peppervine Switch",
+     "miles": 0.8,
+     "lines": [
+      "txr-ercot-rtp2025-2025-nc12"
+     ],
+     "queued_projects": 1,
+     "queued_mw": 43.4
+    }
+   ],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-tyson-foods-fort-worth",
+   "site": "Tyson Foods (Fort Worth Distribution Center)",
+   "city": "Fort Worth",
+   "county": "Tarrant",
+   "jobs": 275,
+   "notice_date": "2025-06-18",
+   "first_notice": "2025-06-18",
+   "layoff_date": "2025-08-15",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.782,
+   "lon": -97.3486,
+   "substations": [
+    {
+     "name": "Unnamed substation",
+     "kv": 345,
+     "miles_from_city": 2.9,
+     "hifld_id": "300728",
+     "lat": 32.81352,
+     "lon": -97.38274
+    },
+    {
+     "name": "North Main Substation",
+     "kv": 138,
+     "miles_from_city": 1.4,
+     "hifld_id": "300496",
+     "lat": 32.76365,
+     "lon": -97.33662
+    },
+    {
+     "name": "North Main Substation",
+     "kv": 138,
+     "miles_from_city": 1.5,
+     "hifld_id": "300264",
+     "lat": 32.76274,
+     "lon": -97.33514
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2025)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-ashley-furniture-industries-mesquite",
+   "site": "Ashley Furniture Industries (Mesquite)",
+   "city": "Mesquite",
+   "county": "Dallas",
+   "jobs": 266,
+   "notice_date": "2026-03-05",
+   "first_notice": "2026-03-05",
+   "layoff_date": "2026-05-07",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.7595,
+   "lon": -96.5842,
+   "substations": [
+    {
+     "name": "Mesquite",
+     "kv": 138,
+     "miles_from_city": 0.5,
+     "hifld_id": "309395",
+     "lat": 32.76006,
+     "lon": -96.57546
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 1.2,
+     "hifld_id": "302669",
+     "lat": 32.74374,
+     "lon": -96.5773
+    },
+    {
+     "name": "East Mesquite",
+     "kv": 138,
+     "miles_from_city": 1.3,
+     "hifld_id": "301621",
+     "lat": 32.77529,
+     "lon": -96.57249
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2026)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-invista-nylon-chemicals-americas-orange",
+   "site": "INVISTA (Orange) Nylon Chemicals Americas, LLC",
+   "city": "Orange",
+   "county": "Orange",
+   "jobs": 239,
+   "notice_date": "2024-08-12",
+   "first_notice": "2023-10-06",
+   "layoff_date": "2024-09-16",
+   "notices": 2,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 30.1235,
+   "lon": -93.7545,
+   "substations": [
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 2.1,
+     "hifld_id": "310866",
+     "lat": 30.10108,
+     "lon": -93.77794
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 2.7,
+     "hifld_id": "308125",
+     "lat": 30.11112,
+     "lon": -93.79733
+    },
+    {
+     "name": "Orange Bulk",
+     "kv": 138,
+     "miles_from_city": 2.9,
+     "hifld_id": "310263",
+     "lat": 30.09521,
+     "lon": -93.79044
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-flagstone-foods-el-paso",
+   "site": "Flagstone Foods, LLC (El Paso Plant)",
+   "city": "El Paso",
+   "county": "El Paso",
+   "jobs": 225,
+   "notice_date": "2025-10-22",
+   "first_notice": "2025-10-22",
+   "layoff_date": "2025-12-19",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 31.8478,
+   "lon": -106.4311,
+   "substations": [
+    {
+     "name": "Unnamed substation",
+     "kv": 115,
+     "miles_from_city": 1.2,
+     "hifld_id": "304667",
+     "lat": 31.86083,
+     "lon": -106.44538
+    },
+    {
+     "name": "Leo",
+     "kv": 115,
+     "miles_from_city": 1.3,
+     "hifld_id": "306322",
+     "lat": 31.86117,
+     "lon": -106.44618
+    },
+    {
+     "name": "Butterfield",
+     "kv": 115,
+     "miles_from_city": 2.5,
+     "hifld_id": "309266",
+     "lat": 31.81924,
+     "lon": -106.40391
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2025)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-ardagh-glass-packaging-houston",
+   "site": "Ardagh Glass Packaging, Inc.",
+   "city": "Houston",
+   "county": "Harris",
+   "jobs": 220,
+   "notice_date": "2024-06-24",
+   "first_notice": "2024-06-24",
+   "layoff_date": "2024-07-01",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 29.7857,
+   "lon": -95.3888,
+   "substations": [
+    {
+     "name": "White Oak",
+     "kv": 345,
+     "miles_from_city": 3.4,
+     "hifld_id": "304316",
+     "lat": 29.81518,
+     "lon": -95.43483
+    },
+    {
+     "name": "Crockett Reit",
+     "kv": 138,
+     "miles_from_city": 0.8,
+     "hifld_id": "304214",
+     "lat": 29.77682,
+     "lon": -95.37989
+    },
+    {
+     "name": "Franklin",
+     "kv": 138,
+     "miles_from_city": 1.9,
+     "hifld_id": "305090",
+     "lat": 29.7661,
+     "lon": -95.36777
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-shearer-s-foods-lubbock",
+   "site": "Shearer's Foods LLC",
+   "city": "Lubbock",
+   "county": "Lubbock",
+   "jobs": 176,
+   "notice_date": "2024-02-02",
+   "first_notice": "2024-02-02",
+   "layoff_date": "2024-03-31",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 33.5619,
+   "lon": -101.8889,
+   "substations": [
+    {
+     "name": "McDonald Substation",
+     "kv": 230,
+     "miles_from_city": 4.3,
+     "hifld_id": "300063",
+     "lat": 33.58575,
+     "lon": -101.95795
+    },
+    {
+     "name": "Carlisle Interchange",
+     "kv": 230,
+     "miles_from_city": 4.9,
+     "hifld_id": "304924",
+     "lat": 33.5917,
+     "lon": -101.96646
+    },
+    {
+     "name": "Wheelock Substation",
+     "kv": 115,
+     "miles_from_city": 0.7,
+     "hifld_id": "304923",
+     "lat": 33.55525,
+     "lon": -101.87875
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-nucor-steel-longview",
+   "site": "Nucor Steel (Longview)",
+   "city": "Longview",
+   "county": "Gregg",
+   "jobs": 173,
+   "notice_date": "2023-06-14",
+   "first_notice": "2023-06-14",
+   "layoff_date": "2023-08-18",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.5202,
+   "lon": -94.7611,
+   "substations": [
+    {
+     "name": "Lake Lamond Substation",
+     "kv": 138,
+     "miles_from_city": 1.1,
+     "hifld_id": "303141",
+     "lat": 32.50666,
+     "lon": -94.77003
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 1.6,
+     "hifld_id": "308414",
+     "lat": 32.50253,
+     "lon": -94.74425
+    },
+    {
+     "name": "Longview Substation",
+     "kv": 138,
+     "miles_from_city": 2.6,
+     "hifld_id": "308829",
+     "lat": 32.49242,
+     "lon": -94.72991
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-interceramic-manufacturing-facility-garland",
+   "site": "Interceramic Manufacturing Facility",
+   "city": "Garland",
+   "county": "Dallas",
+   "jobs": 161,
+   "notice_date": "2023-02-28",
+   "first_notice": "2023-02-28",
+   "layoff_date": "2023-02-22",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.9098,
+   "lon": -96.6303,
+   "substations": [
+    {
+     "name": "Mccree",
+     "kv": 345,
+     "miles_from_city": 3.2,
+     "hifld_id": "306303",
+     "lat": 32.8724,
+     "lon": -96.66343
+    },
+    {
+     "name": "Ben Davis",
+     "kv": 345,
+     "miles_from_city": 3.5,
+     "hifld_id": "310331",
+     "lat": 32.95777,
+     "lon": -96.61208
+    },
+    {
+     "name": "Centerville Sw",
+     "kv": 345,
+     "miles_from_city": 3.9,
+     "hifld_id": "309481",
+     "lat": 32.85751,
+     "lon": -96.65325
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-eddy-foods-yoakum",
+   "site": "Eddy Foods",
+   "city": "Yoakum",
+   "county": "Dewitt",
+   "jobs": 140,
+   "notice_date": "2023-02-02",
+   "first_notice": "2023-02-02",
+   "layoff_date": "2023-02-15",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 29.2932,
+   "lon": -97.147,
+   "substations": [
+    {
+     "name": "Yoakum Gaetner Road Substation",
+     "kv": 69,
+     "miles_from_city": 1.1,
+     "hifld_id": "303063",
+     "lat": 29.27976,
+     "lon": -97.15662
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-attala-steele-industries-hillsboro",
+   "site": "Attala Steele Industries (Hilsboro Plant)",
+   "city": "Hillsboro",
+   "county": "Hill",
+   "jobs": 126,
+   "notice_date": "2023-06-01",
+   "first_notice": "2023-06-01",
+   "layoff_date": "2023-05-26",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.0078,
+   "lon": -97.1157,
+   "substations": [
+    {
+     "name": "Hillsboro",
+     "kv": 138,
+     "miles_from_city": 1.3,
+     "hifld_id": "310524",
+     "lat": 32.0148,
+     "lon": -97.13695
+    }
+   ],
+   "line_watch": [
+    {
+     "station": "Hillsboro Switch",
+     "miles": 1.3,
+     "lines": [
+      "tpit-110004"
+     ],
+     "queued_projects": 1,
+     "queued_mw": 70.8
+    },
+    {
+     "station": "Bullock 345 kV Switchyard",
+     "miles": 1.7,
+     "lines": [
+      "txr-lst-bullock-aquilla-345"
+     ],
+     "queued_projects": 1,
+     "queued_mw": 1400.0
+    },
+    {
+     "station": "Ash Creek Switch",
+     "miles": 1.7,
+     "lines": [
+      "tpit-110004"
+     ],
+     "queued_projects": 3,
+     "queued_mw": 261.9
+    },
+    {
+     "station": "Revolution Switch",
+     "miles": 1.7,
+     "lines": [
+      "tpit-110010"
+     ],
+     "queued_projects": 2,
+     "queued_mw": 164.1
+    }
+   ],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-lion-elastomers-orange-orange",
+   "site": "Lion Elastomers Orange, LLC (Orange Plant)",
+   "city": "Orange",
+   "county": "Orange",
+   "jobs": 113,
+   "notice_date": "2025-10-08",
+   "first_notice": "2025-10-08",
+   "layoff_date": "2025-12-08",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 30.1235,
+   "lon": -93.7545,
+   "substations": [
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 2.1,
+     "hifld_id": "310866",
+     "lat": 30.10108,
+     "lon": -93.77794
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 2.7,
+     "hifld_id": "308125",
+     "lat": 30.11112,
+     "lon": -93.79733
+    },
+    {
+     "name": "Orange Bulk",
+     "kv": 138,
+     "miles_from_city": 2.9,
+     "hifld_id": "310263",
+     "lat": 30.09521,
+     "lon": -93.79044
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2025)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-bob-evans-foods-sulphur-springs",
+   "site": "Bob Evans Foods (Sulphur Springs)",
+   "city": "Sulphur Springs",
+   "county": "Hopkins",
+   "jobs": 94,
+   "notice_date": "2023-07-14",
+   "first_notice": "2023-07-14",
+   "layoff_date": "2023-09-08",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 33.1431,
+   "lon": -95.6147,
+   "substations": [
+    {
+     "name": "Sulphur Springs Switching",
+     "kv": 345,
+     "miles_from_city": 4.0,
+     "hifld_id": "309426",
+     "lat": 33.08574,
+     "lon": -95.6165
+    },
+    {
+     "name": "Sulphur Springs",
+     "kv": 69,
+     "miles_from_city": 0.8,
+     "hifld_id": "307609",
+     "lat": 33.13194,
+     "lon": -95.6135
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 69,
+     "miles_from_city": 4.3,
+     "hifld_id": "307521",
+     "lat": 33.09496,
+     "lon": -95.5688
+    }
+   ],
+   "line_watch": [
+    {
+     "station": "Sandy Ranch",
+     "miles": 2.9,
+     "lines": [
+      "tpit-90353"
+     ],
+     "queued_projects": 3,
+     "queued_mw": 351.2
+    },
+    {
+     "station": "Stouts Creek",
+     "miles": 2.9,
+     "lines": [
+      "tpit-87285"
+     ],
+     "queued_projects": 1,
+     "queued_mw": 150.6
+    },
+    {
+     "station": "Sulphur Springs Switch",
+     "miles": 4.0,
+     "lines": [
+      "txr-ercot-rtp2025-2025-e02"
+     ],
+     "queued_projects": 4,
+     "queued_mw": 767.4
+    }
+   ],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-international-paper-san-antonio-san-antonio",
+   "site": "International Paper Company San Antonio",
+   "city": "San Antonio",
+   "county": "Bexar",
+   "jobs": 89,
+   "notice_date": "2024-10-10",
+   "first_notice": "2024-10-10",
+   "layoff_date": "2024-11-18",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 29.4628,
+   "lon": -98.5246,
+   "substations": [
+    {
+     "name": "Los Angeles Heights",
+     "kv": 138,
+     "miles_from_city": 0.3,
+     "hifld_id": "310132",
+     "lat": 29.46682,
+     "lon": -98.52643
+    },
+    {
+     "name": "Five Points",
+     "kv": 138,
+     "miles_from_city": 2.1,
+     "hifld_id": "306787",
+     "lat": 29.43726,
+     "lon": -98.50672
+    },
+    {
+     "name": "Buckeye",
+     "kv": 138,
+     "miles_from_city": 2.1,
+     "hifld_id": "306649",
+     "lat": 29.49368,
+     "lon": -98.52459
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-fortrex-tyler",
+   "site": "Fortrex (John Soules Foods, Inc.)",
+   "city": "Tyler",
+   "county": "Smith",
+   "jobs": 85,
+   "notice_date": "2026-06-12",
+   "first_notice": "2026-06-12",
+   "layoff_date": "2026-06-26",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.3173,
+   "lon": -95.3059,
+   "substations": [
+    {
+     "name": "Tyler Substation",
+     "kv": 345,
+     "miles_from_city": 3.5,
+     "hifld_id": "306553",
+     "lat": 32.27986,
+     "lon": -95.34644
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 345,
+     "miles_from_city": 3.9,
+     "hifld_id": "300127",
+     "lat": 32.27751,
+     "lon": -95.25772
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 69,
+     "miles_from_city": 2.9,
+     "hifld_id": "308769",
+     "lat": 32.34689,
+     "lon": -95.34116
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2026)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-central-garden-pet-athens",
+   "site": "Central Garden & Pet (Manufacturing)",
+   "city": "Athens",
+   "county": "Henderson",
+   "jobs": 80,
+   "notice_date": "2023-05-22",
+   "first_notice": "2023-05-22",
+   "layoff_date": "2023-06-27",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.2026,
+   "lon": -95.8308,
+   "substations": [
+    {
+     "name": "Unnamed substation",
+     "kv": 69,
+     "miles_from_city": 1.9,
+     "hifld_id": "310840",
+     "lat": 32.23019,
+     "lon": -95.8372
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 69,
+     "miles_from_city": 1.9,
+     "hifld_id": "305245",
+     "lat": 32.2303,
+     "lon": -95.83655
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 69,
+     "miles_from_city": 2.0,
+     "hifld_id": "301280",
+     "lat": 32.23079,
+     "lon": -95.8368
+    }
+   ],
+   "line_watch": [
+    {
+     "station": "Foggle Switch",
+     "miles": 1.8,
+     "lines": [
+      "tpit-99608"
+     ],
+     "queued_projects": 1,
+     "queued_mw": 224.6
+    }
+   ],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-pure-hothouse-foods-san-antonio",
+   "site": "Pure Hothouse Foods LLC",
+   "city": "San Antonio",
+   "county": "Bexar",
+   "jobs": 80,
+   "notice_date": "2025-10-30",
+   "first_notice": "2025-10-30",
+   "layoff_date": "2025-12-31",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 29.4628,
+   "lon": -98.5246,
+   "substations": [
+    {
+     "name": "Los Angeles Heights",
+     "kv": 138,
+     "miles_from_city": 0.3,
+     "hifld_id": "310132",
+     "lat": 29.46682,
+     "lon": -98.52643
+    },
+    {
+     "name": "Five Points",
+     "kv": 138,
+     "miles_from_city": 2.1,
+     "hifld_id": "306787",
+     "lat": 29.43726,
+     "lon": -98.50672
+    },
+    {
+     "name": "Buckeye",
+     "kv": 138,
+     "miles_from_city": 2.1,
+     "hifld_id": "306649",
+     "lat": 29.49368,
+     "lon": -98.52459
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2025)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-kaiser-aluminum-sherman-sherman",
+   "site": "Kaiser Aluminum - Sherman",
+   "city": "Sherman",
+   "county": "Grayson",
+   "jobs": 75,
+   "notice_date": "2024-06-04",
+   "first_notice": "2024-06-04",
+   "layoff_date": "2024-07-11",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 33.6286,
+   "lon": -96.6267,
+   "substations": [
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 0.9,
+     "hifld_id": "310326",
+     "lat": 33.61598,
+     "lon": -96.62526
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 1.0,
+     "hifld_id": "306688",
+     "lat": 33.61462,
+     "lon": -96.62643
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 3.1,
+     "hifld_id": "300366",
+     "lat": 33.67268,
+     "lon": -96.61475
+    }
+   ],
+   "line_watch": [
+    {
+     "station": "Haggerty Switch",
+     "miles": 2.9,
+     "lines": [
+      "txr-oncor-haggerty-ti-138",
+      "txr-ercot-rtp2025-2025-nnc02"
+     ],
+     "queued_projects": 2,
+     "queued_mw": 671.3
+    },
+    {
+     "station": "Progress Park Switch",
+     "miles": 2.9,
+     "lines": [
+      "tpit-109805"
+     ],
+     "queued_projects": 1,
+     "queued_mw": 570.0
+    }
+   ],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-m-m-manufacturing-houston",
+   "site": "M & M Manufacturing, Inc.",
+   "city": "Houston",
+   "county": "Harris",
+   "jobs": 75,
+   "notice_date": "2025-10-13",
+   "first_notice": "2025-10-13",
+   "layoff_date": "2025-12-15",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 29.7857,
+   "lon": -95.3888,
+   "substations": [
+    {
+     "name": "White Oak",
+     "kv": 345,
+     "miles_from_city": 3.4,
+     "hifld_id": "304316",
+     "lat": 29.81518,
+     "lon": -95.43483
+    },
+    {
+     "name": "Crockett Reit",
+     "kv": 138,
+     "miles_from_city": 0.8,
+     "hifld_id": "304214",
+     "lat": 29.77682,
+     "lon": -95.37989
+    },
+    {
+     "name": "Franklin",
+     "kv": 138,
+     "miles_from_city": 1.9,
+     "hifld_id": "305090",
+     "lat": 29.7661,
+     "lon": -95.36777
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2025)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-power-plug-houston",
+   "site": "Power Plug Inc. (Houston Manufacturing Company)",
+   "city": "Houston",
+   "county": "Harris",
+   "jobs": 74,
+   "notice_date": "2026-01-23",
+   "first_notice": "2026-01-23",
+   "layoff_date": "2026-01-23",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 29.7857,
+   "lon": -95.3888,
+   "substations": [
+    {
+     "name": "White Oak",
+     "kv": 345,
+     "miles_from_city": 3.4,
+     "hifld_id": "304316",
+     "lat": 29.81518,
+     "lon": -95.43483
+    },
+    {
+     "name": "Crockett Reit",
+     "kv": 138,
+     "miles_from_city": 0.8,
+     "hifld_id": "304214",
+     "lat": 29.77682,
+     "lon": -95.37989
+    },
+    {
+     "name": "Franklin",
+     "kv": 138,
+     "miles_from_city": 1.9,
+     "hifld_id": "305090",
+     "lat": 29.7661,
+     "lon": -95.36777
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2026)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-fresenius-usa-manufacturing-coppell",
+   "site": "Fresenius USA Manufacturing",
+   "city": "Coppell",
+   "county": "Dallas",
+   "jobs": 67,
+   "notice_date": "2026-01-28",
+   "first_notice": "2026-01-28",
+   "layoff_date": "2026-04-10",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.9633,
+   "lon": -96.9906,
+   "substations": [
+    {
+     "name": "Coppell Switching Station",
+     "kv": 345,
+     "miles_from_city": 1.4,
+     "hifld_id": "306507",
+     "lat": 32.94908,
+     "lon": -97.00785
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 345,
+     "miles_from_city": 2.6,
+     "hifld_id": "301639",
+     "lat": 32.92864,
+     "lon": -96.97121
+    },
+    {
+     "name": "Northwest Carrollton",
+     "kv": 345,
+     "miles_from_city": 3.4,
+     "hifld_id": "306801",
+     "lat": 32.98446,
+     "lon": -96.9385
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2026)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-international-paper-edinburg",
+   "site": "International Paper Company(N. 26th)",
+   "city": "Edinburg",
+   "county": "Hidalgo",
+   "jobs": 66,
+   "notice_date": "2025-07-10",
+   "first_notice": "2025-05-14",
+   "layoff_date": "2025-09-01",
+   "notices": 5,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 26.3183,
+   "lon": -98.1534,
+   "substations": [
+    {
+     "name": "North Edinburg",
+     "kv": 345,
+     "miles_from_city": 2.8,
+     "hifld_id": "300136",
+     "lat": 26.3436,
+     "lon": -98.18914
+    },
+    {
+     "name": "Azteca Substation",
+     "kv": 138,
+     "miles_from_city": 0.6,
+     "hifld_id": "306136",
+     "lat": 26.32277,
+     "lon": -98.16189
+    },
+    {
+     "name": "Merret",
+     "kv": 138,
+     "miles_from_city": 3.7,
+     "hifld_id": "310446",
+     "lat": 26.27069,
+     "lon": -98.17911
+    }
+   ],
+   "line_watch": [
+    {
+     "station": "North Edinburg",
+     "miles": 2.8,
+     "lines": [
+      "tpit-64856",
+      "tpit-68968",
+      "txr-aep-rgv-north-edinburg-ciruela-345",
+      "tpit-50878",
+      "tpit-68960",
+      "txr-ercot-ginr-monte-alto-2",
+      "tpit-104151"
+     ],
+     "queued_projects": 3,
+     "queued_mw": 473.8
+    }
+   ],
+   "source": "TWC WARN notice (2025)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-cti-foods-bean-saginaw",
+   "site": "CTI Foods Bean, LLC",
+   "city": "Saginaw",
+   "county": "Tarrant",
+   "jobs": 66,
+   "notice_date": "2026-08-27",
+   "first_notice": "2026-08-27",
+   "layoff_date": "2026-11-09",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.8656,
+   "lon": -97.3652,
+   "substations": [
+    {
+     "name": "Hicks",
+     "kv": 345,
+     "miles_from_city": 2.9,
+     "hifld_id": "305844",
+     "lat": 32.90466,
+     "lon": -97.38393
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 345,
+     "miles_from_city": 3.7,
+     "hifld_id": "300728",
+     "lat": 32.81352,
+     "lon": -97.38274
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 2.0,
+     "hifld_id": "305187",
+     "lat": 32.84079,
+     "lon": -97.38261
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2026)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-packaging-of-america-woodway",
+   "site": "Packaging Corporation of America (Woodway)",
+   "city": "Woodway",
+   "county": "Mclennan",
+   "jobs": 65,
+   "notice_date": "2023-02-07",
+   "first_notice": "2023-02-07",
+   "layoff_date": "2023-03-28",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 31.4983,
+   "lon": -97.2308,
+   "substations": [
+    {
+     "name": "Waco Northwest Substation",
+     "kv": 345,
+     "miles_from_city": 3.5,
+     "hifld_id": "309394",
+     "lat": 31.5439,
+     "lon": -97.20508
+    },
+    {
+     "name": "Waco Woodway Substation",
+     "kv": 138,
+     "miles_from_city": 1.1,
+     "hifld_id": "310068",
+     "lat": 31.5122,
+     "lon": -97.22216
+    },
+    {
+     "name": "Waco Atco Substation",
+     "kv": 138,
+     "miles_from_city": 1.5,
+     "hifld_id": "306241",
+     "lat": 31.48529,
+     "lon": -97.25082
+    }
+   ],
+   "line_watch": [
+    {
+     "station": "Peppervine Switch",
+     "miles": 4.1,
+     "lines": [
+      "txr-ercot-rtp2025-2025-nc12"
+     ],
+     "queued_projects": 1,
+     "queued_mw": 43.4
+    }
+   ],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-country-pure-foods-houston",
+   "site": "Country Pure Foods",
+   "city": "Houston",
+   "county": "Harris",
+   "jobs": 60,
+   "notice_date": "2025-03-12",
+   "first_notice": "2025-03-12",
+   "layoff_date": "2025-05-09",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 29.7857,
+   "lon": -95.3888,
+   "substations": [
+    {
+     "name": "White Oak",
+     "kv": 345,
+     "miles_from_city": 3.4,
+     "hifld_id": "304316",
+     "lat": 29.81518,
+     "lon": -95.43483
+    },
+    {
+     "name": "Crockett Reit",
+     "kv": 138,
+     "miles_from_city": 0.8,
+     "hifld_id": "304214",
+     "lat": 29.77682,
+     "lon": -95.37989
+    },
+    {
+     "name": "Franklin",
+     "kv": 138,
+     "miles_from_city": 1.9,
+     "hifld_id": "305090",
+     "lat": 29.7661,
+     "lon": -95.36777
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2025)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-apogee-architectural-metals-mesquite",
+   "site": "Apogee Architectural Metals",
+   "city": "Mesquite",
+   "county": "Dallas",
+   "jobs": 58,
+   "notice_date": "2025-11-05",
+   "first_notice": "2025-11-05",
+   "layoff_date": "2026-01-03",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.7595,
+   "lon": -96.5842,
+   "substations": [
+    {
+     "name": "Mesquite",
+     "kv": 138,
+     "miles_from_city": 0.5,
+     "hifld_id": "309395",
+     "lat": 32.76006,
+     "lon": -96.57546
+    },
+    {
+     "name": "Unnamed substation",
+     "kv": 138,
+     "miles_from_city": 1.2,
+     "hifld_id": "302669",
+     "lat": 32.74374,
+     "lon": -96.5773
+    },
+    {
+     "name": "East Mesquite",
+     "kv": 138,
+     "miles_from_city": 1.3,
+     "hifld_id": "301621",
+     "lat": 32.77529,
+     "lon": -96.57249
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2025)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-international-paper-carrollton",
+   "site": "International Paper- (Carrollton)",
+   "city": "Carrollton",
+   "county": "Dallas",
+   "jobs": 58,
+   "notice_date": "2026-07-16",
+   "first_notice": "2026-07-16",
+   "layoff_date": "2026-09-14",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.9894,
+   "lon": -96.8999,
+   "substations": [
+    {
+     "name": "Carrollton Frankford",
+     "kv": 345,
+     "miles_from_city": 1.9,
+     "hifld_id": "308720",
+     "lat": 32.99865,
+     "lon": -96.93052
+    },
+    {
+     "name": "Northwest Carrollton",
+     "kv": 345,
+     "miles_from_city": 2.3,
+     "hifld_id": "306801",
+     "lat": 32.98446,
+     "lon": -96.9385
+    },
+    {
+     "name": "Carrollton-Josey Lane",
+     "kv": 138,
+     "miles_from_city": 1.0,
+     "hifld_id": "306666",
+     "lat": 32.97744,
+     "lon": -96.88905
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2026)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-amcor-rigid-packaging-usa-fort-worth",
+   "site": "Amcor Rigid Packaging USA, LLC",
+   "city": "Fort Worth",
+   "county": "Tarrant",
+   "jobs": 56,
+   "notice_date": "2026-05-01",
+   "first_notice": "2026-05-01",
+   "layoff_date": "2026-07-02",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 32.782,
+   "lon": -97.3486,
+   "substations": [
+    {
+     "name": "Unnamed substation",
+     "kv": 345,
+     "miles_from_city": 2.9,
+     "hifld_id": "300728",
+     "lat": 32.81352,
+     "lon": -97.38274
+    },
+    {
+     "name": "North Main Substation",
+     "kv": 138,
+     "miles_from_city": 1.4,
+     "hifld_id": "300496",
+     "lat": 32.76365,
+     "lon": -97.33662
+    },
+    {
+     "name": "North Main Substation",
+     "kv": 138,
+     "miles_from_city": 1.5,
+     "hifld_id": "300264",
+     "lat": 32.76274,
+     "lon": -97.33514
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2026)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  },
+  {
+   "id": "warn-longwood-elastomers-brenham",
+   "site": "Longwood Elastomers",
+   "city": "Brenham",
+   "county": "Washington",
+   "jobs": 52,
+   "notice_date": "2024-01-24",
+   "first_notice": "2024-01-24",
+   "layoff_date": "2024-04-01",
+   "notices": 1,
+   "group": "closed or cut back since 2023",
+   "partial": false,
+   "lat": 30.1582,
+   "lon": -96.3956,
+   "substations": [
+    {
+     "name": "Salem Substation",
+     "kv": 345,
+     "miles_from_city": 3.7,
+     "hifld_id": "308399",
+     "lat": 30.11118,
+     "lon": -96.42546
+    },
+    {
+     "name": "Brenham Substation",
+     "kv": 138,
+     "miles_from_city": 0.5,
+     "hifld_id": "306712",
+     "lat": 30.15061,
+     "lon": -96.39454
+    },
+    {
+     "name": "Guy Burks Substation",
+     "kv": 138,
+     "miles_from_city": 1.8,
+     "hifld_id": "302231",
+     "lat": 30.14813,
+     "lon": -96.42288
+    }
+   ],
+   "line_watch": [],
+   "source": "TWC WARN notice (2024)",
+   "link": "https://www.twc.texas.gov/data-reports/warn-notice"
+  }
+ ]
+}

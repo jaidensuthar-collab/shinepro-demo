@@ -89,6 +89,14 @@ k2-texas-developers.csv
 k2-irp-pilot.csv
   IRP pilot: one row per utility (load growth, data-center load, new generation,
   retirements, transmission, active procurement, plan link). Not map data.
+k2-texas-retirements.csv / k2-texas-retirements.geojson
+  Capacity opening up, power plants going offline: every Texas plant of 10 MW or more retired
+  since 2023, retiring in the next 5 years, or paused, with the substation it connects to.
+k2-texas-load-loss.csv / k2-texas-load-loss.geojson
+  Capacity opening up, big users leaving: large Texas plants, mills, refineries and food
+  processors with a WARN notice (closure or mass layoff) since 2023. Points are the city
+  center, not the site; the three highest-voltage substations within 5 miles are listed.
+  Leads to check, not confirmed closures.
 routes/<docket>.geojson
   Route option links for active PUC cases, one file per docket, from the utilities' public
   ArcGIS services and the KMZ files in PUC filings. Each link has the filed routes that use it
