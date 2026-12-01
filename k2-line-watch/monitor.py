@@ -643,6 +643,8 @@ CLOSE_RE = re.compile(r"\b(closing|closes|closed|closure|shut|shuts|shutting|shu
                       r"retir\w*|mothball\w*|demoli\w*|halt\w*|cancel\w*|scrap\w*|wind(ing)? down|layoffs?|"
                       r"lay(ing)? off|ceas\w*|paus\w*|suspension)\b", re.I)
 CLOSE_NOT = re.compile(r"close to|closing\b.{0,40}\bgap|closing in on|close the gap|closing arguments|closing date", re.I)
+FOREIGN_RE = re.compile(r"\b(german[y]?|europe(an)?|uk|britain|british|canada|canadian|mexic(o|an)|china|chinese|"
+                        r"japan(ese)?|india|australia(n)?)\b", re.I)
 SITE_WORDS = ("plant", "refinery", "mill", "smelter", "factory", "facility", "data center", "power station", "coal",
               "steel", "chemical", "manufactur", "generat", "site")
 TX_WORDS = ("texas", "ercot", "houston", "dallas", "fort worth", "san antonio", "austin", "el paso", "corpus christi",
@@ -660,7 +662,10 @@ def closure_news_signals(days, today):
                                        "ceid": "US:en"}))
         for item in parse_news(fetch(url)):
             title = item["title"]
-            low = title.lower()
+            # Match on the headline only: a Texas paper's name (" - The Lufkin Daily News") is not a Texas site.
+            low = title.rpartition(" - ")[0].lower() or title.lower()
+            if FOREIGN_RE.search(low):
+                continue
             if not (CLOSE_RE.search(title) and not CLOSE_NOT.search(title) and any(w in low for w in SITE_WORDS)
                     and any(w in low for w in TX_WORDS)):
                 continue
