@@ -31,13 +31,17 @@ def words_by_page(pdf):
 
 def parse_page(words):
     hdr = {}
+    top = [w for w in words if w[4] == "Company" and w[1] < 150]
+    if not top:
+        return []
+    yc = top[0][1]
     for x0, y0, x1, y1, w in words:
-        if y0 < 100 and w in ("Updates", "Company", "Address", "City", "State", "Zip", "Employees") and w not in hdr:
+        if abs(y0 - yc) < 12 and w in ("Updates", "Company", "Address", "City", "State", "Zip", "Employees") and w not in hdr:
             hdr[w] = (x0, x1)
     if len(hdr) < 7:
         return []
     cx = {k: (a + b) / 2 for k, (a, b) in hdr.items()}
-    body = [w for w in words if w[1] > hdr["Company"][1] + 8 and not w[4].startswith("Updated")]
+    body = [w for w in words if w[1] > yc + 10 and not w[4].startswith("Updated")]
     anchors = [w for w in body if w[0] < hdr["Updates"][0] - 15 and DATE.match(w[4])]
     if not anchors:
         return []

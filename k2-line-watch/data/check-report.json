@@ -1,18 +1,19 @@
 [
  {
   "check": "Lines match ERCOT's report (voltage, in-service date, stage)",
-  "checked": 978,
+  "checked": 988,
   "errors": [],
   "warnings": [
    "tpit-67329 San Miguel to Cruce 345 kV lines: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-104898 Deaf Smith - Theory 345 kV Double-Circuit and Wallaby - AJ Swope 345 kV Line Cut-In: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-75255A San Antonio South Reliability RPG Project: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-92734 Construct Mascho - Border - Drill Hole 345 kV DCKT Line: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-87017 Riverton - Sand Lake 138 kV Line Conversion 345 kV and Riverton - Sand Lake 138 kV Line: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-99016 Drill Hole - El Capitan (fka Culberson) 345 kV double-circuit line: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-87021 Construct Drill Hole \u2013 Riverton 345 kV Double-Circuit: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-66101 Del Sol to Frontera: Build New 345 kV Double Circuit Line: stage 'in construction' is estimated (estimated: planned in-service date 2026-10 has passed and ERCOT has not marked it in service yet)",
    "tpit-92274 Whitebaker 345kV - Part of Upgrade L13 2024 Permian Basin Study: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
-   "tpit-64858 La Palma Expansion: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-64858 La Palma Expansion: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and ERCOT has not marked it in service yet)",
    "tpit-71187 Reiter - Tesoro 345 kV Double-Circuit Line: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-111798 Establish Wingate 345 kV Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-87010 Establish Drill Hole 345/138 kV Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
@@ -32,7 +33,7 @@
    "tpit-99006 Establish El Capitan 345/138 kV Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-110819 Add Quantum 345 kV Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-99622 Establish Pin Oak 345 kV Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
-   "tpit-99791A Additional Facility Ratings Methodology Phase 2 (FRM2) Substation Upgrades.: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-99791A Additional Facility Ratings Methodology Phase 2 (FRM2) Substation Upgrades.: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and ERCOT has not marked it in service yet)",
    "tpit-71182 Reiter 345/138 kV Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-89988 McGee 345 kV Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-99150 Establish Wags 345 kV Switch: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
@@ -60,7 +61,7 @@
    "tpit-85008 Add Rio Medina - Legend Falls Tline: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-6777 Establish Division Sub Cedar Hill - Liggett 138 kV Line: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-87677 Rebuild the Fryers Creek - Temple 138 kV Line: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
-   "tpit-81590 Rio Medina substation: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-81590 Rio Medina substation: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and ERCOT has not marked it in service yet)",
    "tpit-99284 Ranger Camp Switch - Barber Lake Switch 138 kV Line (East Circuit, 2nd Circuit): stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-87675 Rebuild the Bell County - Fryers Creek 138 kV Line: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-45397 Lion: 138 kV Station & Transmission Line: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
@@ -77,6 +78,7 @@
    "tpit-88049 24RPG004: Omicron Reliability Project : Loop in Cagnon to Howard into Omicron: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-93163 Diablo: Construct New Distribution Station: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-93224 Eastpoint: Construct New Distribution Station: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
+   "tpit-70282 New 138kV Brushy Creek Substation: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-90255F Jordan / Mont Belvieu Area Improvement Project: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-76788 Upgrade Victoria-Rayburn: stage 'in construction' is estimated (estimated: planned in-service date 2026-03 has passed and ERCOT has not marked it in service yet)",
    "tpit-80546B Upgrade the Hutto & Round Rock - Salado 138 kV Line: stage 'in construction' is estimated (estimated: planned in-service date 2026-05 has passed and ERCOT has not marked it in service yet)",
@@ -88,6 +90,10 @@
    "tpit-81305B Expanse - Vealmoor 138 kV Line Rebuild: stage 'in construction' is estimated (estimated: planned in-service date 2026-09 has passed and ERCOT has not marked it in service yet)",
    "tpit-45511 Laredo to Del Mar: 138 kV Line Rebuild: stage 'in construction' is estimated (estimated: planned in-service date 2026-10 has passed and ERCOT has not marked it in service yet)",
    "tpit-78490D Jeanetta Auto Upgrades: stage 'in construction' is estimated (estimated: planned in-service date 2026-10 has passed and ERCOT has not marked it in service yet)",
+   "tpit-99608 Establish Foggle Switch - North Athens Switch 138 kV Line: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and ERCOT has not marked it in service yet)",
+   "tpit-69253 Cangrejo to Dacosta: Rebuild 138 kV Line: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and ERCOT has not marked it in service yet)",
+   "tpit-61396 Hamilton Road to Maxwell: Rebuild 138 kV Line: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and ERCOT has not marked it in service yet)",
+   "tpit-103431 Rebuild/reconductor portions of DEWALT to MULA Ckt.02A as a Hardening upgrade.: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and ERCOT has not marked it in service yet)",
    "tpit-100333 Ghost Town: Add new 345 kV Station: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-98610 Riley: Expand 345 kV Station: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-73496 Nelson Sharpe: Construct New 345 kV Terminal: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
@@ -125,6 +131,7 @@
    "tpit-87346 Upgrade Ckt 25 Jeanetta to Westwood to increase thermal limits: ERCOT gives an actual in-service date (2026-07) but its status still says 'Planned'; counted as built",
    "tpit-109841 Red Creek: Expand 345 kV Station: stage 'in construction' is estimated (estimated: planned in-service date 2026-06 has passed and ERCOT has not marked it in service yet)",
    "tpit-90006 Oklaunion: Construct New 345 kV Terminal: stage 'in construction' is estimated (estimated: planned in-service date 2026-10 has passed and ERCOT has not marked it in service yet)",
+   "tpit-81576 Tesla: Construct New 345 kV Terminal: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and ERCOT has not marked it in service yet)",
    "tpit-78468A Pradera (PRD) CEHE-Owned 345kV Substation for Austin Bayou Solar (25INR0102): stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-86933 Paladio: Construct New 345 kV Station: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
    "tpit-91774 Janka: Construct New 345 kV Station: stage 'approved' is estimated (estimated: planned to be in service within 18 months, so its route and site should be settled)",
@@ -149,21 +156,21 @@
   ]
  },
  {
-  "check": "Time window (2023-11 built to 2031-11 due) and stage names",
-  "checked": 4953,
+  "check": "Time window (2023-12 built to 2031-12 due) and stage names",
+  "checked": 4978,
   "errors": [],
   "warnings": [
-   "spp-143452 Nashua - St. Joe 345kV New Interconnection Substation (DISIS-2017-002): built, but its source gives no finish date, so the 2023-11 start can't be checked",
-   "spp-143400 Johnson County 345kV Interconnection Expansion (DISIS-2017-002): built, but its source gives no finish date, so the 2023-11 start can't be checked",
-   "spp-143518 Buffalo Flats 345kV Interconnection Expansion (DISIS-2017-002): built, but its source gives no finish date, so the 2023-11 start can't be checked",
-   "spp-143453 Nashua - St. Joe 345kV GEN-2017-183 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-11 start can't be checked",
-   "spp-143343 Stillwell - Clinton 161kV GEN-2017-108 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-11 start can't be checked",
-   "813 lines have no in-service date yet, so the 2031-11 end can't be checked for them (PJM 201, West 198, SPP 159, MISO 85, ERCOT (Texas) 78, Southeast 59, CAISO 16, NYISO 9, ISO-NE 7, WECC 1)"
+   "spp-143452 Nashua - St. Joe 345kV New Interconnection Substation (DISIS-2017-002): built, but its source gives no finish date, so the 2023-12 start can't be checked",
+   "spp-143400 Johnson County 345kV Interconnection Expansion (DISIS-2017-002): built, but its source gives no finish date, so the 2023-12 start can't be checked",
+   "spp-143518 Buffalo Flats 345kV Interconnection Expansion (DISIS-2017-002): built, but its source gives no finish date, so the 2023-12 start can't be checked",
+   "spp-143453 Nashua - St. Joe 345kV GEN-2017-183 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-12 start can't be checked",
+   "spp-143343 Stillwell - Clinton 161kV GEN-2017-108 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-12 start can't be checked",
+   "812 lines have no in-service date yet, so the 2031-12 end can't be checked for them (PJM 200, West 198, SPP 159, MISO 85, ERCOT (Texas) 78, Southeast 59, CAISO 16, NYISO 9, ISO-NE 7, WECC 1)"
   ]
  },
  {
   "check": "Substation points are in their state and in the county the source lists",
-  "checked": 4540,
+  "checked": 4547,
   "errors": [],
   "warnings": [
    "substation Kammer: point is 5 miles outside Marshall County, the county its source lists",
@@ -231,18 +238,18 @@
    "substation Triangle: point is 4 miles outside Midland County, the county its source lists",
    "substation Vealmoor: point is 6 miles outside Howard County, the county its source lists",
    "substation Yucca Drive: point is 10 miles outside Ector County, the county its source lists",
-   "936 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, spp-170054"
+   "945 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, spp-170054"
   ]
  },
  {
   "check": "Substation status agrees between lines and substations",
-  "checked": 6073,
+  "checked": 6079,
   "errors": [],
   "warnings": []
  },
  {
   "check": "Downloads match the page (CSV, GeoJSON, KML, new-only layers)",
-  "checked": 19583,
+  "checked": 19637,
   "errors": [],
   "warnings": []
  },
@@ -254,10 +261,13 @@
  },
  {
   "check": "SPP lines match SPP's project list (voltage, in-service date, stage)",
-  "checked": 227,
+  "checked": 230,
   "errors": [],
   "warnings": [
    "spp-71964 Monolith 345/115 kV Transformer #1: stage 'in construction' is estimated (estimated: planned in-service date 2025-12 has passed and SPP has not marked it complete)",
+   "spp-144233 Finstad 345/115 kV Ckt 1 Transformer: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and SPP has not marked it complete)",
+   "spp-144235 Finstad 345/115 kV Ckt 2 Transformer: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and SPP has not marked it complete)",
+   "spp-144238 Tande 345 kV Terminal Equipment: stage 'in construction' is estimated (estimated: planned in-service date 2026-11 has passed and SPP has not marked it complete)",
    "spp-157879 Anadarko - Gracemont 138 kV Ckt 3 New Line: stage 'approved' is estimated (estimated: SPP notice to construct issued (Delay - Mitigation) and due within 18 months, so its route and site should be settled)",
    "spp-157897 Anadarko - Gracemont 138kV Ckt 2 New Line: stage 'approved' is estimated (estimated: SPP notice to construct issued (Delay - Mitigation) and due within 18 months, so its route and site should be settled)",
    "spp-72020 Calumet - Cana 138 kV Ckt 1 Voltage Conversion: stage 'in construction' is estimated (estimated: planned in-service date 2026-06 has passed and SPP has not marked it complete)",
@@ -272,6 +282,8 @@
    "spp-143336 Tekamah - Raun 161kV GEN-2017-105 Interconnection (Non-Shared NU) (OPPD): stage 'in construction' is estimated (estimated: planned in-service date 2026-10 has passed and SPP has not marked it complete)",
    "spp-143395 Deaf Smith - Plant X 230kV GEN-2017-146 Interconnection (TOIF): stage 'in construction' is estimated (estimated: planned in-service date 2026-08 has passed and SPP has not marked it complete)",
    "substation Dunham (TX): marked new, but OpenStreetMap Oncor Dunham Substation is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
+   "substation HILLJE/JULIA (TX): marked new, but HIFLD HILLJE is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
+   "substation HILLJE/WOLF (TX): marked new, but HIFLD HILLJE is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Jordan/King (TX): marked new, but OpenStreetMap King Substation is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Lamesa (TX): marked new, but HIFLD unnamed substation is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Pin Oak 345 kV Switch (TX): marked new, but OpenStreetMap Big Brown Station is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
@@ -284,7 +296,7 @@
  },
  {
   "check": "MISO lines match their sources (Entergy Texas report, MISO MTEP25 Appendix A, Tranche 1 dashboard, researched utility and state filings)",
-  "checked": 541,
+  "checked": 538,
   "errors": [],
   "warnings": [
    "etr-brad-park Brad Park 230 kV switching station (cut-in of Rhodair - Garden 230 kV): stage 'built' is estimated (estimated: Entergy's planned finish (2025-08) is more than 6 months past. Entergy's report: construction Aug 2024 to Aug)",
@@ -479,7 +491,6 @@
    "misor-eml-deerfield-230-sub Deerfield 230 kV new substation: Deerfield has no public location yet",
    "misor-eml-cockrum-230-sub Cockrum 230 kV new substation: Cockrum has no public location yet",
    "misor-eml-panther-burn-230-sw Panther Burn 230 kV switching station (Gerald Andrus - Tinnin cut-in, J1458): Panther Burn has no public location yet",
-   "misor-eml-j866-230-sw J866 interconnection 230 kV switching substation: J866 230 kV switching substation has no public location yet",
    "misor-p3-ar-aecc-sheridan-north-500 Sheridan North 500 kV transmission substation and tie to Entergy Sheridan 500 kV switching station (800 MW load): Sheridan North (AECC) has no public location yet",
    "misor-in-aes-northwest-maloney-138 Maloney 138 kV lines (AES Indiana Northwest Expansion): Maloney has no public location yet",
    "misor-sheco-oakhurst-138 Oakhurst 138 kV line (to Point Blank/Staley or Entergy Goree - Rivtrin / Rivtrin - Gulf Trinity) (SHECO): Point Blank or Staley substation, or Entergy Goree-Rivtrin / Rivtrin-Gulf Trinity 138 kV line (route-dependent) has no public location yet",
@@ -578,11 +589,12 @@
  },
  {
   "check": "PJM lines match PJM's project data (voltage, in-service date, stage)",
-  "checked": 1335,
+  "checked": 1345,
   "errors": [],
   "warnings": [
    "pjm-b3683: 138 kV / 2028-06 / planned but PJM gives 138 kV / 2028-06 / approved (changed on purpose: Line Watch research: Messick Road-Ridgeley 138 kV rebuild: WV PSC staff found no WV certificate needed, but the Maryland CPCN (PSC Case 9818, filed Oct 3, 2025))",
    "pjm-b3692 Elmont - Chickahominy 500 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-06 has passed and PJM has not marked it in service)",
+   "pjm-b3718.13 Sterling Park - Dranesville 230 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-11 has passed and PJM has not marked it in service)",
    "pjm-b3772: 138 kV / 2029-06 / planned but PJM gives 138 kV / 2029-06 / approved (changed on purpose: Line Watch research: Potomac Edison's Messick Road-Morgan 138 kV rebuild (27.3 mi, 16.4 in MD) is pending CPCN review in MD PSC Case 9876 (filed May 1, 2026), w)",
    "pjm-b3780.5: 230 kV / 2028-12 / approved but PJM gives 230 kV / 2028-12 / planned (changed on purpose: Line Watch research: The Maryland PSC issued its final order granting BGE's Brandon Shores Retirement Mitigation Project CPCN (Case 9748), which covers the Soll)",
    "pjm-b3780.7: 230 kV / 2028-12 / approved but PJM gives 230 kV / 2028-12 / planned (changed on purpose: Line Watch research: The Maryland PSC issued its final order granting BGE's Brandon Shores Retirement Mitigation Project CPCN (Case 9748), which covers the Soll)",
@@ -590,17 +602,15 @@
    "pjm-b3800.104: 500 kV / 2030-06 / planned but PJM gives 500 kV / 2030-06 / approved (changed on purpose: Line Watch research: Gore-Doubs-Goose Creek West Virginia (Jefferson County, 15.4 mi) portion: only a notice of intent is on file at the WV PSC; Potomac Edison )",
    "pjm-b3800.105: 500 kV / 2030-12 / planned but PJM gives 500 kV / 2030-06 / approved (changed on purpose: Line Watch research: This is part of Potomac Edison's Gore-Doubs-Goose Creek project; the Virginia CPCN application was filed with the SCC Oct 30, 2026 (PUR-202)",
    "pjm-b3800.120: 500 kV / 2030-09 / approved but PJM gives 500 kV / 2030-09 / planned (changed on purpose: Line Watch research: Dominion's Loudoun County supplemental filing for the Aspen Substation (LEGI-2024-0038) states the SCC approved the Aspen Substation projec)",
-   "pjm-b3800.122: left out on purpose, a newer public source puts it in service 2031-12, past the window",
-   "pjm-b3800.124: left out on purpose, a newer public source puts it in service 2031-12, past the window",
-   "pjm-b3800.125: left out on purpose, a newer public source puts it in service 2031-12, past the window",
-   "pjm-b3800.126: left out on purpose, a newer public source puts it in service 2031-12, past the window",
-   "pjm-b3800.127: left out on purpose, a newer public source puts it in service 2031-12, past the window",
+   "pjm-b3800.122: 500 kV / 2031-12 / planned but PJM gives 500 kV / 2030-06 / approved (changed on purpose: Line Watch research: Potomac Edison's Maryland Doubs-Goose Creek corridor work (rebuilt Doubs-Goose Creek 500 kV, new Doubs-Aspen 500 kV with 230 kV underbuild))",
+   "pjm-b3800.124: 500 kV / 2031-12 / planned but PJM gives 500 kV / 2030-06 / planned (changed on purpose: Line Watch research: Potomac Edison's Gore-Doubs-Goose Creek CPCN application (Case 9870) gives Maryland construction from May 2028 with an in-service date of D)",
+   "pjm-b3800.125: 500 kV / 2031-12 / planned but PJM gives 500 kV / 2030-06 / approved (changed on purpose: Line Watch research: Potomac Edison's Maryland Doubs-Goose Creek corridor work (rebuilt Doubs-Goose Creek 500 kV, new Doubs-Aspen 500 kV with 230 kV underbuild))",
+   "pjm-b3800.126: 500 kV / 2031-12 / planned but PJM gives 500 kV / 2030-06 / approved (changed on purpose: Line Watch research: Potomac Edison's Maryland Doubs-Goose Creek corridor work (rebuilt Doubs-Goose Creek 500 kV, new Doubs-Aspen 500 kV with 230 kV underbuild))",
+   "pjm-b3800.127: 500 kV / 2031-12 / planned but PJM gives 500 kV / 2030-06 / approved (changed on purpose: Line Watch research: Potomac Edison's Maryland Doubs-Goose Creek corridor work (rebuilt Doubs-Goose Creek 500 kV, new Doubs-Aspen 500 kV with 230 kV underbuild))",
    "pjm-b3800.13: 230 kV / 2028-06 / planned but PJM gives 230 kV / 2028-06 / approved (changed on purpose: Line Watch research: b3800.13/.15 are Potomac Edison's Maryland section of Carroll-Hunterstown 230 kV; its CPCN (MD PSC Case 9803, filed July 18, 2025) is still)",
    "pjm-b3800.15: 230 kV / 2028-06 / planned but PJM gives 230 kV / 2028-06 / in construction (changed on purpose: Line Watch research: b3800.13/.15 are Potomac Edison's Maryland section of Carroll-Hunterstown 230 kV; its CPCN (MD PSC Case 9803, filed July 18, 2025) is still)",
-   "pjm-b3800.200: 500 kV / 2028-06 / approved but PJM gives 500 kV / 2028-06 / planned (changed on purpose: Line Watch research: Dominion's NOVA project page says the SCC approved the Aspen-Golden 500/230 kV project on Feb 5, 2025 and the Supreme Court of Virginia aff)",
    "pjm-b3800.210: 230 kV / 2029-06 / approved but PJM gives 230 kV / 2029-06 / planned (changed on purpose: Line Watch research: The 230 kV Golden-Mars line was approved in PUR-2025-00056 (Final Order June 29, 2026); note the Prentice Loop replaced the Lockridge Loop )",
    "pjm-b3800.211: 230 kV / 2029-06 / approved but PJM gives 230 kV / 2029-06 / planned (changed on purpose: Line Watch research: The 230 kV Golden-Mars line was approved in PUR-2025-00056 (Final Order June 29, 2026); note the Prentice Loop replaced the Lockridge Loop )",
-   "pjm-b3800.212: 500 kV / 2028-06 / approved but PJM gives 500 kV / 2028-06 / planned (changed on purpose: Line Watch research: SCC CPCN for 500 kV and 230 kV Golden-Mars lines granted Apr 9, 2026; Final Order June 29, 2026 approved Route 3A (PUR-2025-00056; appeal t)",
    "pjm-b3800.243: 500 kV / 2030-12 / planned but PJM gives 500 kV / 2030-12 / approved (changed on purpose: Line Watch research: Pepco's Doubs-Aspen 500 kV / Dickerson H 23111 rebuild work (Dickerson H to MD/VA line, Montgomery County) is in MD PSC CPCN Case 9883, fil)",
    "pjm-b3800.244: 500 kV / 2030-12 / planned but PJM gives 500 kV / 2030-12 / approved (changed on purpose: Line Watch research: Pepco's Doubs-Aspen 500 kV / Dickerson H 23111 rebuild work (Dickerson H to MD/VA line, Montgomery County) is in MD PSC CPCN Case 9883, fil)",
    "pjm-b3800.300: 230 kV / 2028-06 / planned but PJM gives 230 kV / 2028-06 / approved (changed on purpose: Line Watch research: Charlottesville-Gordonsville 230 kV rebuild (Lines #2054/#2135 via Hollymeade Junction) application filed Apr 23, 2026 (PUR-2026-00050) and)",
@@ -645,6 +655,7 @@
    "pjm-n8444.1 AF1 - 114 Switching 230 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-09 has passed and PJM has not marked it in service)",
    "pjm-n8444.3 Northern Neck - Dahlgren 230 kV substation: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-09 has passed and PJM has not marked it in service)",
    "pjm-n8760.0 Hartford City 345 kV substation: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-09 has passed and PJM has not marked it in service)",
+   "pjm-n8800.0 Monticello 345 kV substation: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-11 has passed and PJM has not marked it in service)",
    "pjm-s1687.5 Ramey - Bellefonte - Grangson 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2023-12 has passed and PJM has not marked it in service)",
    "pjm-s1827 Fawn 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2024-06 has passed and PJM has not marked it in service)",
    "pjm-s1907.2 South Lebanon 230 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2025-12 has passed and PJM has not marked it in service)",
@@ -677,6 +688,7 @@
    "pjm-s3898.6: 345 kV / 2030-01 / approved but PJM gives 345 kV / 2030-01 / planned (changed on purpose: Line Watch research: OPSB Finding & Order approving AES Ohio's Fayette to Clinton 345 kV application issued 2026-08-20 (25-0871-EL-BLN).)",
    "pjm-s3964.1 Traynor 230 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-09 has passed and PJM has not marked it in service)",
    "pjm-s3978.1 Shelocta 230 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-05 has passed and PJM has not marked it in service)",
+   "pjm-s3990.1 Matta 230 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-11 has passed and PJM has not marked it in service)",
    "pjm-s4021.2 Hannibal - Bitdeer 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-09 has passed and PJM has not marked it in service)",
    "pjm-s4031.1: 230 kV / 2029 / planned but PJM gives 230 kV / 2030-12 / planned (changed on purpose: Line Watch research: Dominion's BECO-to-Firehouse page says the new lines are expected in service by early 2029 (application PUR-2026-00062 filed May 8, 2026).)",
    "pjm-s4058.1 Bitdeer - Hannibal 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-06 has passed and PJM has not marked it in service)",
@@ -684,12 +696,12 @@
    "pjm-s4060.1 Anguin - NBY 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2025-08 has passed and PJM has not marked it in service)",
    "pjm-s4063.1 Jug Street 345 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-07 has passed and PJM has not marked it in service)",
    "pjm-s4064.2 Badger - Fiesta 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-07 has passed and PJM has not marked it in service)",
-   "565 PJM lines have no end substation on public maps yet (they are in the tables, not on the map)"
+   "572 PJM lines have no end substation on public maps yet (they are in the tables, not on the map)"
   ]
  },
  {
   "check": "Texas and SPP sweep: researched lines have sources; corrections to official lists are deliberate",
-  "checked": 1877,
+  "checked": 1892,
   "errors": [],
   "warnings": [
    "tpit-102815 SandLake - North McCamey Transmission Line Addition: stage 'built' but ERCOT says 'Under Construction' (changed on purpose: Line Watch research: LCRA (July 2026) says the North McCamey-Sand Lake 345 kV line is complete and energized, and Oncor's Q2 2026 release says it placed its por)",
@@ -714,6 +726,8 @@
    "spp-170997 Sand Dunes 345 kV New Substation: in service 2029-12 here, blank in SPP's list (changed on purpose: Line Watch research: Listed with no date; SPP Q4 2026 QPT owner-indicated ISD for Sand Dunes 345 kV substation is 2029-12.)",
    "spp-171051 Hobbs - Kiowa 345 kV Line Tap: in service 2029-12 here, blank in SPP's list (changed on purpose: Line Watch research: Listed with no date; SPP Q4 2026 QPT owner-indicated ISD for Hobbs-Kiowa 345 kV line tap is 2029-12.)",
    "spp-171052 Lea National 345 kV New Substation: in service 2029-12 here, blank in SPP's list (changed on purpose: Line Watch research: Listed with no date; SPP Q4 2026 QPT owner-indicated ISD for Lea National 345 kV substation is 2029-12.)",
+   "spp-170877 Patent Gate - Pioneer 345 kV Line Tap: in service 2031-12 here, blank in SPP's list (changed on purpose: Line Watch research: 2025 ITP NTC table: Patentgate - Pioneer 345 kV Line Tap (Marley) need date 1/1/2028, projected in service 5/18/2029. Listed with no date; )",
+   "spp-170878 Marley 345 kV New Substation: in service 2031-12 here, blank in SPP's list (changed on purpose: Line Watch research: Marley 345 kV new substation is part of the same 2025 ITP project (NTC 220961), projected in service 5/18/2029. Listed with no date; SPP Q4)",
    "spp-170941 Weyco - Valliant 138 kV Ckt 2 New Line: in service 2029-05 here, blank in SPP's list (changed on purpose: Line Watch research: SPP QPT 3Q 2026 owner ISD for Weyco - Valliant 138 kV Ckt 2 is 2029-05.)",
    "spp-157475 Pine & Peoria Tap - 46th Street Tap 138 kV Ckt 1 Rebuild: in service 2027-01 here, 2026-05 in SPP's list (changed on purpose: Line Watch research: SPP QPT 3Q 2026 shows Pine & Peoria Tap - 46th Street Tap 138 kV rebuild delayed (Delay - Mitigation) with owner ISD 2027-01.)",
    "spp-159365 Sub 1209 - Sub 1250 161 kV Ckt 2 Rebuild: in service 2027-06 here, 2027-08 in SPP's list (changed on purpose: Line Watch research: SPP Q4 2026 QPT owner ISD for Sub 1209-Sub 1250 161 kV Ckt 2 rebuild is 2027-06-01.)",
@@ -734,6 +748,7 @@
    "spp-171392 Smoky Hills - Summit 230 kV Ckt 1 Rebuild (2) (EKC): in service 2029-12 here, blank in SPP's list (changed on purpose: Line Watch research: Listed with no date; SPP Q4 2026 QPT owner-indicated ISD for Smoky Hills-Summit 230 kV rebuild is 2029-12.)",
    "spp-171412 Craig - Lenexa 161 kV Ckt 2 Rebuild (2): in service 2029-12 here, blank in SPP's list (changed on purpose: Line Watch research: Listed with no date; SPP Q4 2026 QPT owner-indicated ISD for Craig-Lenexa 161 kV Ckt 2 rebuild is 2029-12.)",
    "spp-122614 Reno - Summit 345kV GEN-2016-111 Interconnection (TOIF) (WERE): in service 2029-12 here, 2028-12 in SPP's list (changed on purpose: Line Watch research: SPP Q4 2026 QPT owner ISD for Reno-Summit 345 kV GEN-2016-111 is 2029-12-31.)",
+   "spp-171230 Roanridge - North Congress 161 kV Ckt 1 Rebuild: in service 2031-12 here, blank in SPP's list (changed on purpose: Line Watch research: Listed with no date; SPP Q4 2026 QPT owner-indicated ISD for Roanridge-North Congress 161 kV rebuild (beyond 2031-11 window) is 2031-12.)",
    "spp-132964 Altoona - Parson 138 kV GEN-2017-022 Interconnection (TOIF) (EKC): in service 2026-04 here, 2026-07 in SPP's list (changed on purpose: Line Watch research: SPP Q4 2026 QPT shows Altoona-Parson 138 kV (GEN-2017-022 TOIF) Complete on 2026-04-03, not 2026-07.)",
    "etr-southline-jacinto: 138 kV / 2027-12 but the source says 138 kV /  (changed on purpose: Line Watch research: Entergy LTP status report (Oct 2026) gives 23-ETI-011 Southline to Jacinto 138 kV New Line a current projected ISD of 12/31/2027 (PUC appro)",
    "etr-war-eagle: 138 kV / 2029-04 but the source says 138 kV /  (changed on purpose: Line Watch research: MISO approved Forest-War Eagle-Porter 138 kV in MTEP25 (Dec 2025) and ETI filed its CCN application (Docket 60130, Aug 2026, pending), so i)",
@@ -764,7 +779,7 @@
  },
  {
   "check": "U.S. only (every line and substation is in a U.S. state)",
-  "checked": 11026,
+  "checked": 11057,
   "errors": [],
   "warnings": [
    "pjms-pjm-east-marl-500-pa-portion MidAtlantic Resiliency Link 500 kV - Pennsylvania portions (502 Junction - WV border, Greene/Fayette): ends at the national border; only the U.S. part is listed",

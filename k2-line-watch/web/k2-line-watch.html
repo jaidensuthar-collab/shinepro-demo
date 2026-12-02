@@ -1844,8 +1844,8 @@ How to answer: plain English for someone new to the grid; short; lead with the a
     LL.d = d;
     $("llregion").innerHTML = `<option value="">All regions (${nfmt(d.count)} sites)</option>` + Object.entries(d.regions || {}).filter(([, v]) => v.sites)
       .map(([k, v]) => `<option value="${esc(k)}">${esc(v.title)} (${nfmt(v.sites)})</option>`).join("");
-    const have = new Set(d.states), missing = "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split(" ").filter((s) => !have.has(s));
-    $("llstates").textContent = `States covered: ${d.states.join(", ")}.` + (missing.length ? ` Not yet: ${missing.join(", ")} (their sites block automated downloads or post only scanned PDFs).` : "");
+    const nc = Object.entries(d.not_covered || {});
+    $("llstates").textContent = `States covered (${d.states.length}): ${d.states.join(", ")}.` + (nc.length ? ` Not covered: ${nc.map(([k, v]) => `${k} (${v})`).join("; ")}.` : "");
     renderLL();
   }).catch(() => {});
   $("llregion").addEventListener("change", (e) => { LL.region = e.target.value; LL.shown = {}; renderLL(); });

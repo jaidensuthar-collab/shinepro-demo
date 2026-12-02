@@ -29,6 +29,7 @@ data/sources/twc-warn-YYYY.xlsx, then python3 data/build_load_loss.py. The weekl
 """
 import csv
 import datetime as dt
+import difflib
 import glob
 import json
 import math
@@ -99,7 +100,7 @@ NOT_LOAD = re.compile(
     r"compass group|fresh & ready|plant services|staffing|nuclear power plant|power plant|university|hospital|"
     r"rentals?\b|\bbank\b|insurance|office|corporate|\bservices?\b|education|church|\bmail\b|mission technologies|"
     r"headquarters|\bhq\b|call center|restaurant|\bstores?\b|retail|grocery|supermarket|pharmacy|casino|hotel|"
-    r"remote|telework|statewide|various locations", re.I)
+    r"remote|telework|statewide|various locations|randstad|adecco|aerotek|manpower|kelly services|labor ready", re.I)
 # Words that point to only part of a site going (a shift or line), so the load may only drop, not disappear.
 PARTIAL = re.compile(r"shift|line\b|department|division", re.I)
 
@@ -164,6 +165,17 @@ def read_twc():
                          "source": "TWC WARN notice (%s)" % os.path.basename(path)[9:13], "link": TWC_PAGE})
     return rows
 
+
+# States with no list on the page, and why (shown on the page). Checked Dec 2, 2026.
+NOT_COVERED = {
+    "MO": "site answers with an anti-bot challenge", "OK": "list is a web app that needs session tokens",
+    "OH": "site answers 'not found' to automated requests", "MA": "site refuses automated requests (403)",
+    "TN": "site refuses automated requests (403) most of the time", "CO": "site refuses automated requests (403)",
+    "NM": "site rejects automated requests", "NV": "site refuses automated requests (403)",
+    "GA": "list loads only through a request with a page token", "MS": "quarterly PDFs too irregular to read reliably",
+    "AR": "notices are confidential under Arkansas law", "NH": "no published list (on request only)",
+    "WY": "no published list", "FL": "held: waiting on a decision about the agency's separate listing app",
+}
 
 # States whose file is kept but left out of the list until Jaiden decides. FL: floridajobs.org answers 403 to our
 # agent, but the agency's own WARN listing app on a separate address (reactwarn.floridajobs.org) answers normally.
@@ -258,7 +270,20 @@ def main():
                 for f in ("site", "notice_date", "layoff_date", "source", "link", "kind"):
                     cur[f] = r[f] or cur[f]
             cur["jobs"] = max(cur["jobs"] or 0, r["jobs"] or 0) or None
-    sites = [r for r in keep.values() if (r["jobs"] or 0) >= MIN_JOBS or (r["jobs"] is None and r["kind"] == "closure")]
+    # The same company and place spelled two ways ("Dreyer's" / "Dryer's"): merge into the one with the newer notice.
+    by_place, merged = defaultdict(list), []
+    for r in sorted(keep.values(), key=lambda r: r["notice_date"], reverse=True):
+        place = (r["state"], norm(r["city"]) or norm(r["county"]))
+        ck = company_key(r["site"])
+        twin = next((m for m in by_place[place] if difflib.SequenceMatcher(None, ck, company_key(m["site"])).ratio() >= 0.9), None)
+        if twin:
+            twin["notices"] += r["notices"]
+            twin["first_notice"] = min(twin["first_notice"], r["first_notice"])
+            twin["jobs"] = max(twin["jobs"] or 0, r["jobs"] or 0) or None
+            continue
+        by_place[place].append(r)
+        merged.append(r)
+    sites = [r for r in merged if (r["jobs"] or 0) >= MIN_JOBS or (r["jobs"] is None and r["kind"] == "closure")]
 
     def sub_name(s):
         name = s.get("name") or ""
@@ -315,7 +340,8 @@ def main():
     order = ["closing soon", "closed or cut back since 2023"]
     out.sort(key=lambda r: (order.index(r["group"]), -(r["jobs"] or 0)))
     covered = sorted({"TX"} | {s["state"] for s in sources})
-    doc = {"built": TODAY.isoformat(), "states": covered, "window": "notices since %s" % SINCE.isoformat(),
+    doc = {"built": TODAY.isoformat(), "states": covered,
+           "not_covered": {k: v for k, v in sorted(NOT_COVERED.items()) if k not in covered}, "window": "notices since %s" % SINCE.isoformat(),
            "min_jobs": MIN_JOBS, "groups": order, "count": len(out), "scanned": len(raw),
            "regions": {k: {"title": t, "sites": sum(k in r["regions"] for r in out)} for k, (t, _) in REGIONS.items()},
            "sources": [{"state": "TX", "name": "Texas Workforce Commission WARN notices (2023 to %d)" % TODAY.year,

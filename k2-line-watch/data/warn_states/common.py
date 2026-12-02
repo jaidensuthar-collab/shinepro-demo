@@ -51,14 +51,22 @@ def get(url, data=None, headers=None, timeout=90, pause=1.0):
     if isinstance(data, dict):
         data = urllib.parse.urlencode(data).encode()
     req = urllib.request.Request(url, data=data, headers=h)
-    try:
-        body = urllib.request.urlopen(req, timeout=timeout).read()
-    except urllib.error.HTTPError as e:
-        if e.code in (401, 403, 429):
-            raise Blocked("%s answered %d" % (url, e.code))
-        raise
-    finally:
-        _last[0] = time.time()
+    for attempt in (1, 2):
+        try:
+            body = urllib.request.urlopen(req, timeout=timeout).read()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403, 429):
+                raise Blocked("%s answered %d" % (url, e.code))
+            raise
+        except (ConnectionResetError, urllib.error.URLError) as e:
+            # one retry for a dropped connection only (never for a refusal above)
+            reason = getattr(e, "reason", e)
+            if attempt == 2 or not isinstance(reason, (ConnectionResetError, ConnectionAbortedError, TimeoutError)):
+                raise
+            time.sleep(5)
+        finally:
+            _last[0] = time.time()
     head = body[:6000].lower()
     # Markers only challenge pages carry, anywhere in the head; and generic words only on a short page (a real
     # listing that happens to say "access denied" somewhere is long).
@@ -145,6 +153,8 @@ def date(v):
             if not m or m.group(1).lower()[:3] not in _MONTHS:
                 return ""
             mo, d, y = _MONTHS[m.group(1).lower()[:3]], int(m.group(2)), int(m.group(3))
+    if not 1990 <= y <= 2100:    # typos such as "0202"
+        return ""
     try:
         return dt.date(y, mo, d).isoformat()
     except ValueError:

@@ -4,8 +4,20 @@
 "page": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
 "fetched": "2026-12-02",
 "since": "2023-01-01",
-"count": 63,
+"count": 156,
 "notices": [
+{
+"site": "Specialized Bicycle Components",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 7,
+"notice_date": "2023-01-11",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8475"
+},
 {
 "site": "Greenbrier Companies",
 "city": "Lake Oswego",
@@ -67,6 +79,42 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8521"
 },
 {
+"site": "Security Industry Specialists, Inc",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 150,
+"notice_date": "2023-03-17",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8533"
+},
+{
+"site": "Aspiration Partners, Inc",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 12,
+"notice_date": "2023-03-24",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8534"
+},
+{
+"site": "David's Bridal, Corporate Office",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 5,
+"notice_date": "2023-04-14",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8543"
+},
+{
 "site": "Cascades Tissue Group - Scappoose Converting",
 "city": "Scappoose",
 "county": "Columbia",
@@ -101,6 +149,18 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8556"
+},
+{
+"site": "Aspiration Partners",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 3,
+"notice_date": "2023-05-24",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8563"
 },
 {
 "site": "Aimbridge Employee Service Corp AKA Valley River Inn",
@@ -139,6 +199,18 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8577"
 },
 {
+"site": "Bitwise Industries, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 1,
+"notice_date": "2023-06-14",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8578"
+},
+{
 "site": "PBS West, LLC",
 "city": "Corvallis",
 "county": "Benton",
@@ -149,6 +221,54 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8583"
+},
+{
+"site": "Rise Services, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": null,
+"notice_date": "2023-07-18",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8592"
+},
+{
+"site": "KeHE Distributors, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 101,
+"notice_date": "2023-07-31",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8596"
+},
+{
+"site": "Tree Top, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 74,
+"notice_date": "2023-08-01",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8603"
+},
+{
+"site": "Yellow Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 87,
+"notice_date": "2023-08-01",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8598"
 },
 {
 "site": "Cascades Tissue Group - St Helens Paper Mill",
@@ -163,6 +283,18 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8606"
 },
 {
+"site": "Centerra",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 52,
+"notice_date": "2023-08-11",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8609"
+},
+{
 "site": "BOISE CASCADE ELGIN PLYWOOD MILL",
 "city": "ELGIN",
 "county": "Union",
@@ -173,6 +305,18 @@
 "kind": "",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8612"
+},
+{
+"site": "Wells Fargo Bank N.A.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 305,
+"notice_date": "2023-08-22",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8617"
 },
 {
 "site": "American Nursery Services, Inc.",
@@ -187,6 +331,54 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8627"
 },
 {
+"site": "Divvy Homes, Inc",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 94,
+"notice_date": "2023-09-08",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8622"
+},
+{
+"site": "Target Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 40,
+"notice_date": "2023-09-28",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8634"
+},
+{
+"site": "Target Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 56,
+"notice_date": "2023-09-28",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8633"
+},
+{
+"site": "Target Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 62,
+"notice_date": "2023-09-28",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8632"
+},
+{
 "site": "Grace",
 "city": "Albany",
 "county": "Linn",
@@ -197,6 +389,18 @@
 "kind": "closure",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8637"
+},
+{
+"site": "Rite Aid",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 136,
+"notice_date": "2023-10-18",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8647"
 },
 {
 "site": "Peace Health",
@@ -211,6 +415,66 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8648"
 },
 {
+"site": "Cygnus Home Service, LLC dba Yelloh",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 32,
+"notice_date": "2023-10-25",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8652"
+},
+{
+"site": "Matheson Flight Extenders",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 62,
+"notice_date": "2023-12-01",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8671"
+},
+{
+"site": "Lost Boys Interactive, LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 125,
+"notice_date": "2024-01-12",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8708"
+},
+{
+"site": "Block, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 46,
+"notice_date": "2024-01-30",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8725"
+},
+{
+"site": "Penske Logistics LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 78,
+"notice_date": "2024-01-31",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8723"
+},
+{
 "site": "Interfor U.S. Inc",
 "city": "Philomath",
 "county": "",
@@ -221,6 +485,18 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8742"
+},
+{
+"site": "UPS",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 350,
+"notice_date": "2024-02-21",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8747"
 },
 {
 "site": "Wieden + Kennedy",
@@ -271,6 +547,54 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8771"
 },
 {
+"site": "Bionano Genomics, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 76,
+"notice_date": "2024-03-25",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8773"
+},
+{
+"site": "Osso VR, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 67,
+"notice_date": "2024-03-28",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8776"
+},
+{
+"site": "Volta Charging Industries, LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 171,
+"notice_date": "2024-04-01",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8781"
+},
+{
+"site": "Block, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 20,
+"notice_date": "2024-04-02",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8782"
+},
+{
 "site": "NIKE, Inc.",
 "city": "Beaverton",
 "county": "",
@@ -281,6 +605,18 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8794"
+},
+{
+"site": "Plexus Corp.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 75,
+"notice_date": "2024-04-23",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8800"
 },
 {
 "site": "Multnomah University",
@@ -319,6 +655,18 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8847"
 },
 {
+"site": "LexisNexis Risk Solutions",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 37,
+"notice_date": "2024-05-29",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8850"
+},
+{
 "site": "OHSU",
 "city": "Portland",
 "county": "",
@@ -355,6 +703,18 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8880"
 },
 {
+"site": "Wells Fargo Bank N.A.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 151,
+"notice_date": "2024-07-23",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8892"
+},
+{
 "site": "Willamette Falls Paper Company",
 "city": "West Linn",
 "county": "Clackamas",
@@ -365,6 +725,30 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8911"
+},
+{
+"site": "Lost Boys Interactive, LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 139,
+"notice_date": "2024-09-09",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8937"
+},
+{
+"site": "Salesforce, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 150,
+"notice_date": "2024-09-26",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8956"
 },
 {
 "site": "Cornerstone Building Brands",
@@ -379,6 +763,18 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8977"
 },
 {
+"site": "Intel Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 1300,
+"notice_date": "2024-10-15",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8978"
+},
+{
 "site": "True Value Company, L.L.C.",
 "city": "Springfield",
 "county": "",
@@ -389,6 +785,18 @@
 "kind": "closure",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9017"
+},
+{
+"site": "Overhead Door Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 49,
+"notice_date": "2024-10-17",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/8985"
 },
 {
 "site": "DENNIS Uniform",
@@ -415,6 +823,42 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9016"
 },
 {
+"site": "Principal Service Solutions, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 205,
+"notice_date": "2024-11-05",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9025"
+},
+{
+"site": "Advance Stores Company, Inc., General Parts Distribution LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 185,
+"notice_date": "2024-11-14",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9029"
+},
+{
+"site": "The Boeing Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 50,
+"notice_date": "2024-11-15",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9034"
+},
+{
 "site": "Cabinet Door Service",
 "city": "Salem",
 "county": "",
@@ -425,6 +869,42 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9050"
+},
+{
+"site": "Wells Fargo Bank N.A.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 500,
+"notice_date": "2024-12-04",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9049"
+},
+{
+"site": "Wells Fargo Bank N.A.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 221,
+"notice_date": "2024-12-04",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9048"
+},
+{
+"site": "Natural Fiber Welding, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 91,
+"notice_date": "2024-12-10",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9056"
 },
 {
 "site": "Safeway Albertsons - Portland Division",
@@ -439,6 +919,42 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9057"
 },
 {
+"site": "Vimo, Inc. dba GetInsured",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 430,
+"notice_date": "2024-12-20",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9068"
+},
+{
+"site": "Macy's Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 56,
+"notice_date": "2025-01-09",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9082"
+},
+{
+"site": "Sherwood Food Distibutors, LLC, Harvest Meat Company, Inc, Western Boxed Meat Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 96,
+"notice_date": "2025-02-18",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9131"
+},
+{
 "site": "Safeway Albertsons - Portland Division",
 "city": "Clackamas",
 "county": "",
@@ -449,6 +965,102 @@
 "kind": "closure",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9204"
+},
+{
+"site": "Adobe, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 47,
+"notice_date": "2025-03-27",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9179"
+},
+{
+"site": "UPS",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 244,
+"notice_date": "2025-03-28",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9178"
+},
+{
+"site": "Smurfit Westrock Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 72,
+"notice_date": "2025-04-09",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9198"
+},
+{
+"site": "US Cellular Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 105,
+"notice_date": "2025-04-09",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9199"
+},
+{
+"site": "Navajo Manufacturing Co., Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 11,
+"notice_date": "2025-04-16",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9206"
+},
+{
+"site": "Lignetics",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 11,
+"notice_date": "2025-04-21",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9207"
+},
+{
+"site": "SambaNova Systems",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 16,
+"notice_date": "2025-04-22",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9210"
+},
+{
+"site": "Jeld-Wen",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 128,
+"notice_date": "2025-05-01",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9218"
 },
 {
 "site": "Safeway Albertsons - Portland Division",
@@ -487,6 +1099,54 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9257"
 },
 {
+"site": "Management and Training Corporation, Tongue Point Job Corps Center",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 168,
+"notice_date": "2025-06-04",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9259"
+},
+{
+"site": "Career Systems Development Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 12,
+"notice_date": "2025-06-09",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9268"
+},
+{
+"site": "Career Systems Development Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 77,
+"notice_date": "2025-06-09",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9267"
+},
+{
+"site": "Owens Corning",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 184,
+"notice_date": "2025-06-24",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9273"
+},
+{
 "site": "Rogue Valley Transportation District",
 "city": "Medford",
 "county": "",
@@ -497,6 +1157,30 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9286"
+},
+{
+"site": "Woodgrain Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 62,
+"notice_date": "2025-07-01",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9285"
+},
+{
+"site": "Intel Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 2509,
+"notice_date": "2025-07-07",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9293"
 },
 {
 "site": "Outside Van, LLC",
@@ -535,6 +1219,42 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9299"
 },
 {
+"site": "Owens-Brockway Glass Container Inc",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 90,
+"notice_date": "2025-07-29",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9306"
+},
+{
+"site": "Block, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 23,
+"notice_date": "2025-08-12",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9322"
+},
+{
+"site": "Zeco Systems, Inc. dba Shell EV Charging Solutions Americas",
+"city": "",
+"county": "",
+"address": "",
+"jobs": null,
+"notice_date": "2025-08-18",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9324"
+},
+{
 "site": "BESS Remain Co.",
 "city": "Tualatin",
 "county": "",
@@ -545,6 +1265,42 @@
 "kind": "closure",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9328"
+},
+{
+"site": "Stefanini, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 69,
+"notice_date": "2025-09-15",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9344"
+},
+{
+"site": "AGC Biologics",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 1,
+"notice_date": "2025-09-16",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9345"
+},
+{
+"site": "Edwards Vacuum LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 128,
+"notice_date": "2025-09-16",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9346"
 },
 {
 "site": "Pacific Source",
@@ -571,6 +1327,42 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9350"
 },
 {
+"site": "Wells Fargo and Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 50,
+"notice_date": "2025-09-30",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9354"
+},
+{
+"site": "Simply IOA, LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 1,
+"notice_date": "2025-10-07",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9363"
+},
+{
+"site": "Bags, A Metropolis Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 157,
+"notice_date": "2025-10-13",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9357"
+},
+{
 "site": "Pacific Source",
 "city": "Springfield",
 "county": "",
@@ -583,6 +1375,78 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9377"
 },
 {
+"site": "Wells Fargo and Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 34,
+"notice_date": "2025-10-28",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9376"
+},
+{
+"site": "Wells Fargo and Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 147,
+"notice_date": "2025-10-28",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9375"
+},
+{
+"site": "Wells Fargo and Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 265,
+"notice_date": "2025-10-28",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9374"
+},
+{
+"site": "Intel Corporation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 669,
+"notice_date": "2025-11-13",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9389"
+},
+{
+"site": "Nordstrom",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 1,
+"notice_date": "2025-11-19",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9392"
+},
+{
+"site": "Nordstrom",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 37,
+"notice_date": "2025-12-01",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9402"
+},
+{
 "site": "Vibra Specialty Hospital of Portland",
 "city": "Portland",
 "county": "",
@@ -593,6 +1457,18 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9401"
+},
+{
+"site": "Wells Fargo and Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 3,
+"notice_date": "2025-12-09",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9408"
 },
 {
 "site": "Solgen Power, LLC dba Purelight Power",
@@ -619,6 +1495,18 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9415"
 },
 {
+"site": "JeniusBank",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 1,
+"notice_date": "2026-01-08",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9420"
+},
+{
 "site": "Three Pirates, LLC dba Point Blank Distributing",
 "city": "Portland",
 "county": "",
@@ -631,6 +1519,18 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9429"
 },
 {
+"site": "Single Source Security, LLC dba Protos Security",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 71,
+"notice_date": "2026-02-02",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9434"
+},
+{
 "site": "Roseburg Forest Products",
 "city": "Springfield",
 "county": "Douglas",
@@ -641,6 +1541,30 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9436"
+},
+{
+"site": "Lowe's",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 3,
+"notice_date": "2026-02-17",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9446"
+},
+{
+"site": "Horizon Air",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 78,
+"notice_date": "2026-03-26",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9465"
 },
 {
 "site": "Sunstone Way",
@@ -667,6 +1591,54 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9470"
 },
 {
+"site": "Nelson Global Products, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 65,
+"notice_date": "2026-04-06",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9474"
+},
+{
+"site": "Milestone Technologies, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 66,
+"notice_date": "2026-04-29",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9495"
+},
+{
+"site": "Augusta Sportswear, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 83,
+"notice_date": "2026-05-13",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9507"
+},
+{
+"site": "Republic National Distributing Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 160,
+"notice_date": "2026-05-19",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9509"
+},
+{
 "site": "Safeway Albertsons - Portland Division",
 "city": "Clackamas",
 "county": "",
@@ -689,6 +1661,30 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9517"
+},
+{
+"site": "Adventist Health Systems/West",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 13,
+"notice_date": "2026-06-24",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9532"
+},
+{
+"site": "Conduent Commercial Solutions, LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 17,
+"notice_date": "2026-06-29",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9534"
 },
 {
 "site": "Daimler Truck North America, LLC",
@@ -727,6 +1723,78 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9550"
 },
 {
+"site": "Impact Outsourcing Solutions, LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 62,
+"notice_date": "2026-08-05",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9553"
+},
+{
+"site": "JeniusBank",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 106,
+"notice_date": "2026-08-10",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9556"
+},
+{
+"site": "Amentum",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 74,
+"notice_date": "2026-08-25",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9588"
+},
+{
+"site": "Watterson Environmental Group, LLC Subsidiary J.R. Johnson, LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 55,
+"notice_date": "2026-08-31",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9590"
+},
+{
+"site": "Schneider Electric",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 87,
+"notice_date": "2026-09-01",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9591"
+},
+{
+"site": "Kenco Logistics Services, LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 80,
+"notice_date": "2026-09-23",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9612"
+},
+{
 "site": "Rainforest Routes, LLC",
 "city": "Tualitin",
 "county": "",
@@ -751,6 +1819,30 @@
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9646"
 },
 {
+"site": "Northpointe Bank",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 1,
+"notice_date": "2026-10-29",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9649"
+},
+{
+"site": "Endeavors, Inc.",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 3,
+"notice_date": "2026-10-30",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9650"
+},
+{
 "site": "Morrison Child and Family Services",
 "city": "Portland",
 "county": "",
@@ -761,6 +1853,30 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9651"
+},
+{
+"site": "Nile Calaroga, LLC",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 80,
+"notice_date": "2026-11-30",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9667"
+},
+{
+"site": "Keystone RV Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 353,
+"notice_date": "2026-12-01",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9668"
 }
 ]
 }

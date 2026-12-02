@@ -1,0 +1,106 @@
+{
+"state": "AK",
+"source": "Alaska Department of Labor and Workforce Development WARN notices",
+"page": "https://jobs.alaska.gov/RR/WARN_notices.htm",
+"fetched": "2026-12-02",
+"since": "2023-01-01",
+"count": 8,
+"notices": [
+{
+"site": "David's Bridal",
+"city": "Anchorage",
+"county": "",
+"address": "",
+"jobs": null,
+"notice_date": "2023-04-14",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://jobs.alaska.gov/RR/notices/Davids_Bridal_WARN_Gov_Entity_LR_4-14-23.pdf"
+},
+{
+"site": "Technica LLC",
+"city": "Fort Wainwright and Joint Base Elmendorf-Richardson (JBER)",
+"county": "",
+"address": "",
+"jobs": 101,
+"notice_date": "2023-07-05",
+"layoff_date": "2023-09-06",
+"kind": "",
+"industry": "",
+"url": "https://jobs.alaska.gov/RR/notices/Technica_LLC_WARN_notice_07-05-2023.pdf"
+},
+{
+"site": "Centerra",
+"city": "Anchorage, Juneau, and Fairbanks",
+"county": "",
+"address": "",
+"jobs": 27,
+"notice_date": "2023-08-10",
+"layoff_date": "2023-09-30",
+"kind": "",
+"industry": "",
+"url": "https://jobs.alaska.gov/RR/notices/Centerra_WARN_Notice_8-10-2023.pdf"
+},
+{
+"site": "American Nursery Services, Inc.",
+"city": "Anchorage",
+"county": "",
+"address": "",
+"jobs": null,
+"notice_date": "2023-09-05",
+"layoff_date": "2023-12-31",
+"kind": "closure",
+"industry": "",
+"url": "https://jobs.alaska.gov/RR/notices/American_Nursery_Services_Inc-_Letter.pdf"
+},
+{
+"site": "Natural Fiber Welding, Inc.",
+"city": "Anchorage",
+"county": "",
+"address": "",
+"jobs": 1,
+"notice_date": "2024-12-10",
+"layoff_date": "2025-02-08",
+"kind": "layoff",
+"industry": "",
+"url": "https://jobs.alaska.gov/RR/notices/Natural_Fiber_Welding_Inc_WARN_Notice_Dec2024_.pdf"
+},
+{
+"site": "Vigor Alaska, LLC",
+"city": "Ketchikan",
+"county": "",
+"address": "",
+"jobs": 72,
+"notice_date": "2025-05-07",
+"layoff_date": "2025-07-07",
+"kind": "closure",
+"industry": "",
+"url": "https://jobs.alaska.gov/RR/notices/Vigor_Alaska_LLC_-_WARN_Government_Letter_-_Alaska_Rapid_Response_-_May_7_2025.pdf"
+},
+{
+"site": "Chugach Training & Educational Solutions, LLC (CTESL)",
+"city": "Palmer",
+"county": "",
+"address": "",
+"jobs": 110,
+"notice_date": "2025-06-02",
+"layoff_date": "2025-06-30",
+"kind": "",
+"industry": "",
+"url": "https://jobs.alaska.gov/RR/notices/Job_Corps_WARN_-_Alaska_SDWU_-_June_2025.pdf"
+},
+{
+"site": "RNDC Shared Services LLC",
+"city": "Juneau",
+"county": "",
+"address": "",
+"jobs": 160,
+"notice_date": "2026-07-06",
+"layoff_date": "2026-09-04",
+"kind": "",
+"industry": "",
+"url": "https://jobs.alaska.gov/RR/WARN_notices.htm"
+}
+]
+}
