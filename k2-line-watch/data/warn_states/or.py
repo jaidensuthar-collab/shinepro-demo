@@ -3,7 +3,8 @@ type, count, employer, city, link to the notice file). The list is newest first,
 2023. The listing has no county column, so the reader asks the same listing once per county (the site's own County
 filter, a plain GET) and tags the notices it returns. The Excel download sits behind an anti-forgery form post
 (session cookie + token), which this project does not replay, so layoff dates and addresses are not available.
-Notices whose city names another state (remote workers reported to Oregon) are dropped."""
+Notices whose city names another state (an out-of-state employer address for Oregon workers) keep the row but leave
+city blank."""
 import re
 import urllib.error
 
@@ -68,7 +69,7 @@ def fetch():
     out = []
     for track, nd, typ, n, employer, city, url in listing:
         if re.search(r",\s*(?!OR\b)[A-Z]{2}\s*$", city):
-            continue   # another state's site
+            city = ""   # employer address in another state
         city = re.sub(r",\s*OR\s*$", "", city)
         out.append(row(employer, nd, city=city, county=county.get(track, ""), jobs_=n, kind=kind_of(typ),
                        industry="", url=url))

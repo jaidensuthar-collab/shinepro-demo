@@ -2,8 +2,9 @@
 newest first, 25 per page) gives employer, city, ZIP, workforce area and notice date; the worker count and street
 address are only on each notice's detail page, so this reads one detail page per notice (about 230 requests for
 2023 onward). County comes from the workforce area when that area is a single county ("City of Phoenix" is in
-Maricopa); multi-county areas leave it blank. Notices whose ZIP/address is outside Arizona (remote workers reported to
-Arizona) are dropped."""
+Maricopa); multi-county areas leave it blank. About a quarter of notices give only an out-of-state employer address
+(headquarters of a company with Arizona workers); those keep the Arizona workforce-area county but leave city and
+address blank so they are not mapped to the other state."""
 import datetime as dt
 import re
 import urllib.parse
@@ -57,7 +58,7 @@ def fetch():
         addr = " ".join(d.get("address", "").split())
         if (zipc and zipc != "00000" and not zipc.startswith(("85", "86"))) or (
                 re.search(r",\s*([A-Z][a-z]+(?: [A-Z][a-z]+)?)\s+\d{5}", addr) and "Arizona" not in addr):
-            continue   # site outside Arizona
+            city = addr = ""   # employer address outside Arizona
         out.append(row(d.get("company name") or employer, d.get("notice date") or nd,
                        city="" if city.lower() == "multiple" else city, county=county_of(area), address=addr,
                        jobs_=d.get("number of employees affected"), url=url))

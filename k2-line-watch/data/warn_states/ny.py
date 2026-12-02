@@ -170,7 +170,7 @@ def fetch():
     cached = {}
     try:
         for r in json.load(open(CACHE)).get("notices", []):
-            if r.get("url", "").startswith("https://dol.ny.gov/warn-"):
+            if r.get("url", "").startswith("https://dol.ny.gov/warn-") and r["url"] != PAGE:
                 cached.setdefault(r["url"], []).append(r)
     except (OSError, ValueError):
         pass
