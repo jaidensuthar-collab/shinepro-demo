@@ -3,12 +3,19 @@
  "note": "Morning Line Watch alert to John (Nov 30, 2026 call). approved=false: the scheduled run makes a Gmail draft and asks Jaiden; once Jaiden OKs the format, set approved=true and the run sends it.",
  "sent_ids": [
   "news:2de6fcf47f",
+  "news:7517b123bb",
+  "news:7740659e73",
   "news:807053cb90",
   "news:80d2ddb18d",
   "news:a895a51254",
   "news:c3618a1d0b",
   "news:e98b70653d",
+  "puct:60540",
+  "usace:NAO-2024-03018-RDR",
+  "usace:NAO-2026-02176-RRS",
+  "util:581ba2ba6e",
+  "util:bef6a6ceaa",
   "warn:3388d8aa1b"
  ],
- "last_sent": "2026-12-01"
+ "last_sent": "2026-12-02"
 }
