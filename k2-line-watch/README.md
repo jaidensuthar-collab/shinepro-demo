@@ -114,6 +114,14 @@ step `cap`) and new Texas Workforce Commission WARN notices at large sites (ids 
 sites with a WARN notice since 2023 is built by `data/build_load_loss.py` (weekly) and shown on the
 "Capacity opening up" tab next to the power plants going offline (`data/build_retirements.py`).
 
+Since Dec 2, 2026 "big users leaving" covers every region, not just Texas. `data/fetch_warn.py` downloads each
+state's WARN notices from the state agency's own site into `data/sources/warn/<st>.json`, with one small reader
+per state in `data/warn_states/<st>.py` (contract and rules in `data/warn_states/common.py`: User-Agent
+`K2-Line-Watch/1.0`, official sources only, and a state that blocks automated downloads is skipped, never worked
+around; a blocked or failed state keeps its last file). Texas is still read from the TWC xlsx files. Each site gets
+the market of the nearest Line Watch substation within 30 miles (else its state's main market), so the page's
+region menu and the per-region exports (`exports/k2-<region>-load-loss.*`) match the lines list.
+
 ### Morning alert email to John
 
 After the 7am run, read `'K2 Watch'!A:M` into a JSON file and run

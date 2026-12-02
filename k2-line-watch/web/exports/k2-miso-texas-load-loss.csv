@@ -1,0 +1,3 @@
+group,state,market,site,city,county,jobs,notice_date,layoff_date,closure,partial,located_by,substation_1,substation_1_kv,substation_1_miles,substation_2,substation_3,line_watch_nearby,lat,lon,source,link
+closed or cut back since 2023,TX,MISO,"INVISTA (Orange) Nylon Chemicals Americas, LLC",Orange,Orange,239,2024-08-12,2024-09-16,,,city,Unnamed substation,138,2.1,Unnamed substation,Orange Bulk,,30.1235,-93.7545,TWC WARN notice (2024),https://www.twc.texas.gov/data-reports/warn-notice
+closed or cut back since 2023,TX,MISO,"Lion Elastomers Orange, LLC (Orange Plant)",Orange,Orange,113,2025-10-08,2025-12-08,,,city,Unnamed substation,138,2.1,Unnamed substation,Orange Bulk,,30.1235,-93.7545,TWC WARN notice (2025),https://www.twc.texas.gov/data-reports/warn-notice

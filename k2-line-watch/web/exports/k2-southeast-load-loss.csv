@@ -1,0 +1,3 @@
+group,state,market,site,city,county,jobs,notice_date,layoff_date,closure,partial,located_by,substation_1,substation_1_kv,substation_1_miles,substation_2,substation_3,line_watch_nearby,lat,lon,source,link
+closed or cut back since 2023,IN,Southeast,Tyson Foods,Corydon,,368,2023-08-07,2024-03-01,yes,,city,Corydon,69,0.6,Unnamed substation,Unnamed substation,,38.2129,-86.1256,IN WARN notice,https://www.in.gov/dA/1221ab34e1/Tyson_Food_WARN.pdf?language_id=1
+closed or cut back since 2023,IN,Southeast,Tyson Foods Revised (2/19/24)/td&gt;,Corydon,,168,2024-02-19,2024-08-10,yes,,city,Corydon,69,0.6,Unnamed substation,Unnamed substation,,38.2129,-86.1256,IN WARN notice,https://www.in.gov/dA/e60f56b5b2/Tyson_Foods_Amended_with_Attachment_A_WARN.pdf?language_id=1

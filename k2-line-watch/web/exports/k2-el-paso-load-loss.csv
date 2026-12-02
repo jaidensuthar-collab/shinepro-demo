@@ -1,0 +1,2 @@
+group,state,market,site,city,county,jobs,notice_date,layoff_date,closure,partial,located_by,substation_1,substation_1_kv,substation_1_miles,substation_2,substation_3,line_watch_nearby,lat,lon,source,link
+closed or cut back since 2023,TX,WECC,"Flagstone Foods, LLC (El Paso Plant)",El Paso,El Paso,225,2025-10-22,2025-12-19,,,city,Unnamed substation,115,1.2,Leo,Butterfield,,31.8478,-106.4311,TWC WARN notice (2025),https://www.twc.texas.gov/data-reports/warn-notice
