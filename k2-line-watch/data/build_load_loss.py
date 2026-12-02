@@ -165,11 +165,18 @@ def read_twc():
     return rows
 
 
+# States whose file is kept but left out of the list until Jaiden decides. FL: floridajobs.org answers 403 to our
+# agent, but the agency's own WARN listing app on a separate address (reactwarn.floridajobs.org) answers normally.
+HOLD = {"FL"}
+
+
 def read_states():
     rows, sources = [], []
     for path in sorted(glob.glob(os.path.join(SRC, "warn", "*.json"))):
         d = json.load(open(path))
         st = d["state"]
+        if st in HOLD:
+            continue
         sources.append({"state": st, "name": d["source"], "url": d["page"], "fetched": d["fetched"], "count": d["count"]})
         for n in d["notices"]:
             rows.append({"state": st, "site": n["site"], "city": n.get("city") or "", "county": n.get("county") or "",

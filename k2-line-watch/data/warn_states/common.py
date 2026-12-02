@@ -97,7 +97,7 @@ def pdftext(data):
 def text(html):
     """Strip tags and collapse whitespace."""
     html = re.sub(r"(?is)<(script|style).*?</\1>", " ", html if isinstance(html, str) else html.decode("utf-8", "ignore"))
-    html = re.sub(r"(?i)<br\s*/?>|</(p|div|tr|li|td|th)>", "\n", html)
+    html = re.sub(r"(?i)<br\s*/?>|</br>|</(p|div|tr|li|td|th)>", "\n", html)
     s = re.sub(r"<[^>]+>", " ", html)
     s = html_lib.unescape(s).replace("\xa0", " ")
     return "\n".join(" ".join(l.split()) for l in s.split("\n") if l.strip())
@@ -132,7 +132,7 @@ def date(v):
     if isinstance(v, (int, float)) and 20000 < v < 80000:   # Excel serial
         return (dt.date(1899, 12, 30) + dt.timedelta(days=int(v))).isoformat()
     s = str(v).strip()
-    m = re.search(r"(\d{4})-(\d{1,2})-(\d{1,2})", s)
+    m = re.search(r"(\d{4})[-/](\d{1,2})[-/](\d{1,2})", s)
     if m:
         y, mo, d = map(int, m.groups())
     else:
