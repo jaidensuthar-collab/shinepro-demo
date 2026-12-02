@@ -5,6 +5,7 @@ filter, a plain GET) and tags the notices it returns. The Excel download sits be
 (session cookie + token), which this project does not replay, so layoff dates and addresses are not available.
 Notices whose city names another state (remote workers reported to Oregon) are dropped."""
 import re
+import urllib.error
 
 from .common import get, row, text, SINCE, date
 
@@ -59,8 +60,11 @@ def fetch():
     listing = walk()
     county = {}
     for c in COUNTIES:
-        for r in walk("&County=" + c.replace(" ", "+")):
-            county.setdefault(r[0], c)
+        try:
+            for r in walk("&County=" + c.replace(" ", "+")):
+                county.setdefault(r[0], c)
+        except urllib.error.URLError:   # county is a nice-to-have; a dropped connection leaves it blank
+            continue
     out = []
     for track, nd, typ, n, employer, city, url in listing:
         if re.search(r",\s*(?!OR\b)[A-Z]{2}\s*$", city):

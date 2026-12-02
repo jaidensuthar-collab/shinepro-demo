@@ -13,7 +13,8 @@ LIST = "https://reactwarn.floridajobs.org/WarnList/Records?year=%d&page=%d"
 
 
 def _cells(tr):
-    return re.findall(r"(?is)<td[^>]*>(.*?)</td>", tr)
+    # the listing writes line breaks as </br>, which common.text() does not split on
+    return [re.sub(r"(?i)</?br\s*/?>", "\n", c) for c in re.findall(r"(?is)<td[^>]*>(.*?)</td>", tr)]
 
 
 def fetch():
@@ -36,7 +37,7 @@ def fetch():
                 rest = [l for l in text(re.sub(r"(?is)<b>.*?</b>", "", c[0])).split("\n") if l.strip()]
                 city, address = "", ""
                 if rest:
-                    m = re.match(r"(.*?),\s*FL\b", rest[-1], re.I)
+                    m = re.match(r"(.*?),\s*(?:FL|Florida)\b", rest[-1], re.I)
                     city = m.group(1).title() if m else ""
                     address = ", ".join(rest[:-1]) if m else ", ".join(rest)
                 out.append(row(site, text(c[1]), city=city, address=address, jobs_=text(c[3]),
