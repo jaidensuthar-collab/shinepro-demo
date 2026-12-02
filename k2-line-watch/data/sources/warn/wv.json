@@ -4,7 +4,7 @@
 "page": "https://workforcewv.org/job-seeker/layoffs-downsizing/warn-listing/",
 "fetched": "2026-12-02",
 "since": "2023-01-01",
-"count": 54,
+"count": 52,
 "notices": [
 {
 "site": "HealthHelp Nurse Triage 24",
@@ -87,18 +87,6 @@
 "notice_date": "2023-05-22",
 "layoff_date": "2023-05-28",
 "kind": "layoff",
-"industry": "",
-"url": "https://workforcewv.org/wp-content/uploads/2025/01/WV-WARN-Notices-1-1-22-to-1-3-25.pdf"
-},
-{
-"site": "Carter Roag Coal Company",
-"city": "Mill Creek",
-"county": "Randolph",
-"address": "14272 Adolph Rd, Mill Creek, WV 26280",
-"jobs": 271,
-"notice_date": "2023-06-19",
-"layoff_date": "2023-07-12",
-"kind": "closure",
 "industry": "",
 "url": "https://workforcewv.org/wp-content/uploads/2025/01/WV-WARN-Notices-1-1-22-to-1-3-25.pdf"
 },
@@ -367,7 +355,7 @@
 "url": "https://workforcewv.org/wp-content/uploads/2025/06/Itmann-Mining-Company-WARN-6-2-25.pdf"
 },
 {
-"site": "Management &amp; Training Corporations",
+"site": "Management & Training Corporations",
 "city": "",
 "county": "",
 "address": "",
@@ -535,18 +523,6 @@
 "url": "https://workforcewv.org/wp-content/uploads/2026/02/Greenbrier-Minerals-WARN-2-13-26.pdf"
 },
 {
-"site": "Mettiki",
-"city": "",
-"county": "",
-"address": "",
-"jobs": 199,
-"notice_date": "2026-04-01",
-"layoff_date": "",
-"kind": "",
-"industry": "",
-"url": "https://workforcewv.org/wp-content/uploads/2026/04/Mettiki_Supplemental_WARN_State_Notice_04_1_2026.pdf"
-},
-{
 "site": "Greenbrier Minerals",
 "city": "",
 "county": "",
@@ -571,7 +547,7 @@
 "url": "https://workforcewv.org/wp-content/uploads/2026/06/JeniusBank-WARN-6-4-26.pdf"
 },
 {
-"site": "&# ; West Virginia Conduent",
+"site": "West Virginia Conduent",
 "city": "",
 "county": "",
 "address": "",
@@ -583,7 +559,7 @@
 "url": "https://workforcewv.org/wp-content/uploads/2026/07/WARN-Notice-State-West-Virginia-Conduent.pdf"
 },
 {
-"site": "&# ; Felman Productions",
+"site": "Felman Productions",
 "city": "",
 "county": "",
 "address": "",
