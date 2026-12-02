@@ -1,0 +1,130 @@
+{
+"state": "DE",
+"source": "Delaware Department of Labor WARN notices (Delaware JobLink)",
+"page": "https://joblink.delaware.gov/search/warn_lookups/new",
+"fetched": "2026-12-02",
+"since": "2023-01-01",
+"count": 10,
+"notices": [
+{
+"site": "ILC Dover",
+"city": "Frederica",
+"county": "",
+"address": "1 Moonwalker Rd, Frederica, Delaware 19946",
+"jobs": 41,
+"notice_date": "2023-04-26",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/106"
+},
+{
+"site": "Centurion of Delaware, LLC",
+"city": "Dover",
+"county": "",
+"address": "841 Silver Lake Blvd., Suite 205, Dover, Delaware 19904",
+"jobs": 572,
+"notice_date": "2023-05-09",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/107"
+},
+{
+"site": "Harrington Logistics, LLC",
+"city": "Harrington",
+"county": "",
+"address": "111 Reese Ave, Harrington, Delaware 19952",
+"jobs": 151,
+"notice_date": "2025-03-31",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/108"
+},
+{
+"site": "Quality Built LLC",
+"city": "Fort Lauderdale",
+"county": "",
+"address": "633 S. Andrews Ave, Fort Lauderdale, Florida 33301",
+"jobs": 2,
+"notice_date": "2025-07-07",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/109"
+},
+{
+"site": "Atlas Hospitality Group, LLC",
+"city": "Baltimore",
+"county": "",
+"address": "1429 Aliceanna Street, Baltimore, Maryland 21231",
+"jobs": 67,
+"notice_date": "2026-04-30",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/110"
+},
+{
+"site": "Conduent",
+"city": "Florham Park",
+"county": "",
+"address": "Sarah Amoriell, 100 Campus Dr., Florham Park, New Jersey 07932",
+"jobs": 1,
+"notice_date": "2026-06-29",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/111"
+},
+{
+"site": "JeniusBank",
+"city": "New York",
+"county": "",
+"address": "277 Park Ave, New York, New York 10172",
+"jobs": 106,
+"notice_date": "2026-08-10",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/112"
+},
+{
+"site": "Fortrex",
+"city": "Dunwoody",
+"county": "",
+"address": "1050 Crown Pointe Pkwy, Dunwoody, Georgia 30338",
+"jobs": 145,
+"notice_date": "2026-10-06",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/113"
+},
+{
+"site": "Endeavors",
+"city": "San Antonio",
+"county": "",
+"address": "6363 De Zavala Road, San Antonio, Texas 78249",
+"jobs": 3,
+"notice_date": "2026-10-29",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/114"
+},
+{
+"site": "AstraZeneca",
+"city": "Wilmington",
+"county": "",
+"address": "1800 Concord Pike, Wilmington, Delaware 19850",
+"jobs": 626,
+"notice_date": "2026-11-12",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://joblink.delaware.gov/search/warn_lookups/115"
+}
+]
+}

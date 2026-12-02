@@ -63,8 +63,8 @@ def fetch():
         try:
             for r in walk("&County=" + c.replace(" ", "+")):
                 county.setdefault(r[0], c)
-        except urllib.error.URLError:   # county is a nice-to-have; a dropped connection leaves it blank
-            continue
+        except urllib.error.URLError:   # county is a nice-to-have: on a dropped connection stop asking, leave it blank
+            break
     out = []
     for track, nd, typ, n, employer, city, url in listing:
         if re.search(r",\s*(?!OR\b)[A-Z]{2}\s*$", city):

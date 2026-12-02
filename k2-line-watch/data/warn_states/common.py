@@ -25,6 +25,7 @@ Rules every reader follows (the project's standing rules, not optional):
     Tableau/ArcGIS export the agency itself publishes).
 """
 import datetime as dt
+import html as html_lib
 import re
 import time
 import urllib.error
@@ -58,11 +59,39 @@ def get(url, data=None, headers=None, timeout=90, pause=1.0):
         raise
     finally:
         _last[0] = time.time()
-    head = body[:4000].lower()
-    if (b"captcha" in head or b"cf-chl" in head or b"are you a robot" in head or b"access denied" in head
-            or b"request rejected" in head):
-        raise Blocked("%s returned a bot-check page" % url)
+    head = body[:6000].lower()
+    # Markers only challenge pages carry, anywhere in the head; and generic words only on a short page (a real
+    # listing that happens to say "access denied" somewhere is long).
+    for marker in (b"_incapsula_resource", b"incapsula incident", b"cf-chl", b"challenge-platform", b"g-recaptcha",
+                   b"h-captcha", b"are you a robot", b"request rejected", b"perimeterx", b"px-captcha"):
+        if marker in head:
+            raise Blocked("%s returned a bot-check page (%s)" % (url, marker.decode()))
+    if len(body) < 15000:
+        for marker in (b"captcha", b"access denied", b"verify you are human", b"enable javascript and cookies"):
+            if marker in head:
+                raise Blocked("%s returned a short page saying '%s'" % (url, marker.decode()))
     return body
+
+
+def get_or_none(url, **kw):
+    """Like get(), but a 404 (a year archive that doesn't exist yet) gives None instead of an error."""
+    try:
+        return get(url, **kw)
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+
+
+def pdftext(data):
+    """Text of a PDF (bytes) with its columns kept in place, via pdftotext -layout."""
+    import subprocess
+    import tempfile
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+        f.write(data)
+        f.flush()
+        return subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, check=True).stdout.decode(
+            "utf-8", "ignore")
 
 
 def text(html):
@@ -70,10 +99,7 @@ def text(html):
     html = re.sub(r"(?is)<(script|style).*?</\1>", " ", html if isinstance(html, str) else html.decode("utf-8", "ignore"))
     html = re.sub(r"(?i)<br\s*/?>|</(p|div|tr|li|td|th)>", "\n", html)
     s = re.sub(r"<[^>]+>", " ", html)
-    s = re.sub(r"&nbsp;|&#160;", " ", s)
-    s = re.sub(r"&amp;", "&", s)
-    s = re.sub(r"&#39;|&rsquo;|&#8217;", "'", s)
-    s = re.sub(r"&quot;", '"', s)
+    s = html_lib.unescape(s).replace("\xa0", " ")
     return "\n".join(" ".join(l.split()) for l in s.split("\n") if l.strip())
 
 

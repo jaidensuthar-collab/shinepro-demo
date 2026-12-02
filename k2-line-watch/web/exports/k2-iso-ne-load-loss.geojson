@@ -1,1 +1,1 @@
-{"type": "FeatureCollection", "features": []}
+{"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [-72.80195, 44.91001]}, "properties": {"site": "Franklin Foods", "group": "closed or cut back since 2023", "state": "VT", "market": "ISO-NE", "jobs": 99, "city": "Enosburg Falls", "county": "", "notice_date": "2026-05-28", "layoff_date": "", "substation": null, "kv": null, "location": "city center"}}]}

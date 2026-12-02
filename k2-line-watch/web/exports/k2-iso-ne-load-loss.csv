@@ -1,1 +1,4 @@
 group,state,market,site,city,county,jobs,notice_date,layoff_date,closure,partial,located_by,substation_1,substation_1_kv,substation_1_miles,substation_2,substation_3,line_watch_nearby,lat,lon,source,link
+closed or cut back since 2023,ME,ISO-NE,Pride Manufacturing -gathr Outdoors,Burnham,,115,2026-01-13,,,,not placed,,,,,,,,,ME WARN notice,https://joblink.maine.gov/search/warn_lookups/651
+closed or cut back since 2023,VT,ISO-NE,Franklin Foods,Enosburg Falls,,99,2026-05-28,,,,city,,,,,,,44.91001,-72.80195,VT WARN notice,https://www.vermontjoblink.com/search/warn_lookups/361
+closed or cut back since 2023,VT,ISO-NE,Vermont Information Processing,Colchester,,66,2026-10-20,,,,not placed,,,,,,,,,VT WARN notice,https://www.vermontjoblink.com/search/warn_lookups/366
