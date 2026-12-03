@@ -1,6 +1,6 @@
 {
- "approved": false,
- "note": "Morning Line Watch alert to John (Nov 30, 2026 call). approved=false: the scheduled run makes a Gmail draft and asks Jaiden; once Jaiden OKs the format, set approved=true and the run sends it.",
+ "approved": true,
+ "note": "Morning Line Watch alert to John (Nov 30, 2026 call). approved=true since Dec 3, 2026: Jaiden said to auto-send, so the 7am run sends it to John directly when there is something new.",
  "sent_ids": [
   "news:2de6fcf47f",
   "news:7517b123bb",
