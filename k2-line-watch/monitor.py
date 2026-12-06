@@ -643,7 +643,8 @@ CLOSE_RE = re.compile(r"\b(closing|closes|closed|closure|shut|shuts|shutting|shu
                       r"retir\w*|mothball\w*|demoli\w*|halt\w*|cancel\w*|scrap\w*|wind(ing)? down|layoffs?|"
                       r"lay(ing)? off|ceas\w*|paus\w*|suspension)\b", re.I)
 CLOSE_NOT = re.compile(r"close to|closing\b.{0,40}\bgap|closing in on|close the gap|closing arguments|closing date|"
-                       r"\bclos(es|ed|ing)\b.{0,40}\b(deal|purchase|acquisition|sale|merger|financing|transaction)", re.I)
+                       r"\bclos(es|ed|ing)\b.{0,40}\b(deal|purchase|acquisition|sale|merger|financing|transaction)|"
+                       r"\b(deal|purchase|acquisition|sale|merger|financing|transaction)s?\b.{0,40}\bclos(es|ed|ing)\b", re.I)
 FOREIGN_RE = re.compile(r"\b(german[y]?|europe(an)?|uk|britain|british|canada|canadian|mexic(o|an)|china|chinese|"
                         r"japan(ese)?|india|australia(n)?)\b", re.I)
 SITE_WORDS = ("plant", "refinery", "mill", "smelter", "factory", "facility", "data center", "power station", "coal",

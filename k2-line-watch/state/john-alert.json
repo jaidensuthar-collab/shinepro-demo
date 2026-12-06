@@ -4,8 +4,10 @@
  "sent_ids": [
   "news:1172e8fb10",
   "news:22a65ba69c",
+  "news:2c512f270f",
   "news:2de6fcf47f",
   "news:39ea391992",
+  "news:54f7d0e04c",
   "news:7517b123bb",
   "news:7740659e73",
   "news:807053cb90",
@@ -18,6 +20,7 @@
   "news:cb1aadc886",
   "news:cfb5429e96",
   "news:d4a8d7935d",
+  "news:e46e808285",
   "news:e98b70653d",
   "puct:60289:24",
   "puct:60540",
@@ -28,5 +31,5 @@
   "util:bef6a6ceaa",
   "warn:3388d8aa1b"
  ],
- "last_sent": "2026-12-05"
+ "last_sent": "2026-12-06"
 }
