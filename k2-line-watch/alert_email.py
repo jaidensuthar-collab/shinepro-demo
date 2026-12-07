@@ -1,4 +1,4 @@
-"""Build the morning Line Watch alert email to John (John asked for it on the Nov 30, 2026 call).
+"""Build the morning Line Watch alert email to John and Richard (John asked for it on the Nov 30, 2026 call; Richard added Dec 7).
 
 Input: rows of the 'K2 Watch' sheet (A:M, as a JSON list of lists, header row optional) and the state file
 state/john-alert.json, which lists the signal IDs already emailed. Output (stdout, JSON): {} when there is nothing new
@@ -67,7 +67,7 @@ def build(rows, state, today):
     n = len(lines) + len(capacity)
     day = "%s %d" % (today.strftime("%b"), today.day)
     item = lambda w, u: "- %s%s" % (short(w), ("\n  " + link(u)) if link(u) else "")
-    parts = ["Hi John,", "", "Here is what Line Watch found since the last update."]
+    parts = ["Hi John and Richard,", "", "Here is what Line Watch found since the last update."]
     if lines:
         parts += ["", "New lines and plans"] + [item(w, u) for w, u in lines]
     if capacity:
