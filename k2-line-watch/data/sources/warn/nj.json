@@ -2,9 +2,9 @@
 "state": "NJ",
 "source": "New Jersey Department of Labor WARN notices",
 "page": "https://www.nj.gov/labor/employer-services/warn/",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 128,
+"count": 129,
 "notices": [
 {
 "site": "Amazon",
@@ -1538,6 +1538,18 @@
 "jobs": 84,
 "notice_date": "2026-11-01",
 "layoff_date": "2027-02-16",
+"kind": "",
+"industry": "",
+"url": "https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx"
+},
+{
+"site": "Securitas Security Services",
+"city": "Parsippany",
+"county": "",
+"address": "",
+"jobs": 106,
+"notice_date": "2026-12-01",
+"layoff_date": "2027-03-31",
 "kind": "",
 "industry": "",
 "url": "https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx"

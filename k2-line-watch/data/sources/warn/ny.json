@@ -2,7 +2,7 @@
 "state": "NY",
 "source": "New York State Department of Labor WARN dashboard and WARN notice archive",
 "page": "https://dol.ny.gov/warn-dashboard",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
 "count": 1528,
 "notices": [

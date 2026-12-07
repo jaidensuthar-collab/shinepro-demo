@@ -2,9 +2,9 @@
 "state": "NC",
 "source": "North Carolina Department of Commerce WARN reports",
 "page": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 343,
+"count": 344,
 "notices": [
 {
 "site": "Monitronics International Inc. dba Brinks Home",
@@ -16,7 +16,7 @@
 "layoff_date": "2023-03-05",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Collins Aerospace",
@@ -28,7 +28,7 @@
 "layoff_date": "2023-09-08",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Collins Aerospace",
@@ -40,7 +40,7 @@
 "layoff_date": "2023-09-08",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Milliken",
@@ -52,7 +52,7 @@
 "layoff_date": "2023-05-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Medicago USA Inc",
@@ -64,7 +64,7 @@
 "layoff_date": "2023-06-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Gannett",
@@ -76,7 +76,7 @@
 "layoff_date": "2023-07-07",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "DFA Dairy Brands Fluid LLC",
@@ -88,7 +88,7 @@
 "layoff_date": "2023-04-21",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Peer Street Inc",
@@ -100,7 +100,7 @@
 "layoff_date": "2023-04-16",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Critical Ideas Inc dba Chipper Cash",
@@ -112,7 +112,7 @@
 "layoff_date": "2023-02-17",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "RUME Medical Group",
@@ -124,7 +124,7 @@
 "layoff_date": "2023-02-26",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Coats America Inc",
@@ -136,7 +136,7 @@
 "layoff_date": "2023-08-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "ImmunityBio Inc",
@@ -148,7 +148,7 @@
 "layoff_date": "2023-02-27",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Precor Manufacturing LLC",
@@ -160,7 +160,7 @@
 "layoff_date": "2023-10-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Hunter Douglas Window Designs LLC",
@@ -172,7 +172,7 @@
 "layoff_date": "2023-08-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Krispy Kreme Doughnut Corporation",
@@ -184,7 +184,7 @@
 "layoff_date": "2023-05-11",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Cornell Dubilier Electronics",
@@ -196,7 +196,7 @@
 "layoff_date": "2024-03-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Collins Aerospace",
@@ -208,7 +208,7 @@
 "layoff_date": "2023-08-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Collins Aerospace",
@@ -220,7 +220,7 @@
 "layoff_date": "2023-08-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Transdev Services Inc",
@@ -232,7 +232,7 @@
 "layoff_date": "2023-04-22",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Pactiv Evergreen Inc. Canton Paper Mill",
@@ -244,7 +244,7 @@
 "layoff_date": "2025-03-09",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Pactiv Evergreen Inc. Canton Paper Mill",
@@ -256,7 +256,7 @@
 "layoff_date": "2025-03-09",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "FreightWorks LLC",
@@ -268,7 +268,7 @@
 "layoff_date": "2023-03-13",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Keter US Inc",
@@ -280,7 +280,7 @@
 "layoff_date": "2023-06-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -292,7 +292,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -304,7 +304,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -316,7 +316,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -328,7 +328,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -340,7 +340,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -352,7 +352,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -364,7 +364,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -376,7 +376,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -388,7 +388,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "David's Bridal LLC",
@@ -400,7 +400,7 @@
 "layoff_date": "2023-07-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Uptown Airport Group LLC",
@@ -412,7 +412,7 @@
 "layoff_date": "2023-06-17",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Enzyvant Therapeutics, Inc.",
@@ -424,7 +424,7 @@
 "layoff_date": "2023-10-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "FXI Inc",
@@ -436,7 +436,7 @@
 "layoff_date": "2023-06-20",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "MV Transportation Inc",
@@ -448,7 +448,7 @@
 "layoff_date": "2023-06-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Shutterfly LLC",
@@ -460,7 +460,7 @@
 "layoff_date": "2023-12-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "CHEP Services LLC",
@@ -472,7 +472,7 @@
 "layoff_date": "2023-07-29",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Vertex Aerospace LLC",
@@ -484,7 +484,7 @@
 "layoff_date": "2023-09-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Durham City Transit Company",
@@ -496,7 +496,7 @@
 "layoff_date": "2023-06-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Sagent Pharmaceuticals",
@@ -508,7 +508,7 @@
 "layoff_date": "2023-08-11",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Bitwise Industries Inc",
@@ -520,7 +520,7 @@
 "layoff_date": "2023-06-14",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "PLI Holdings Inc",
@@ -532,7 +532,7 @@
 "layoff_date": "2023-06-06",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "PLI Holdings Inc",
@@ -544,7 +544,7 @@
 "layoff_date": "2023-06-06",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Diversified Maintenance",
@@ -556,7 +556,7 @@
 "layoff_date": "2023-06-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "IGM Resins USA Inc",
@@ -568,7 +568,7 @@
 "layoff_date": "2024-01-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Ardagh Glass Inc",
@@ -580,7 +580,7 @@
 "layoff_date": "2023-07-17",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Snyder's Lance Inc.",
@@ -592,7 +592,7 @@
 "layoff_date": "2023-09-07",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "PBS West LLC",
@@ -604,7 +604,7 @@
 "layoff_date": "2023-09-06",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Campbell Soup Company",
@@ -616,7 +616,7 @@
 "layoff_date": "2023-12-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "UNC Health Care System",
@@ -628,7 +628,7 @@
 "layoff_date": "2023-09-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Yellow Corporation",
@@ -640,7 +640,7 @@
 "layoff_date": "2023-07-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Yellow Corporation",
@@ -652,7 +652,7 @@
 "layoff_date": "2023-07-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Yellow Corporation",
@@ -664,7 +664,7 @@
 "layoff_date": "2023-07-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Yellow Corporation",
@@ -676,7 +676,7 @@
 "layoff_date": "2023-07-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Yellow Corporation",
@@ -688,7 +688,7 @@
 "layoff_date": "2023-07-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Yellow Corporation",
@@ -700,7 +700,7 @@
 "layoff_date": "2023-07-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Yellow Corporation",
@@ -712,7 +712,7 @@
 "layoff_date": "2023-07-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Yellow Corporation",
@@ -724,7 +724,7 @@
 "layoff_date": "2023-07-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Yellow Corporation",
@@ -736,7 +736,7 @@
 "layoff_date": "2023-07-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Intuitive Surgical, Inc.",
@@ -748,7 +748,7 @@
 "layoff_date": "2023-12-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Rural Health Clinic",
@@ -760,7 +760,7 @@
 "layoff_date": "2023-10-05",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Williamston Clinic Corporation",
@@ -772,7 +772,7 @@
 "layoff_date": "2023-10-05",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Williamston Clinic Corporation",
@@ -784,7 +784,7 @@
 "layoff_date": "2023-10-05",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Williamston Clinic Corporation",
@@ -796,7 +796,7 @@
 "layoff_date": "2023-10-05",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Williamston Clinic Corporation",
@@ -808,7 +808,7 @@
 "layoff_date": "2023-10-05",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Williamston Clinic Corporation",
@@ -820,7 +820,7 @@
 "layoff_date": "2023-10-05",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Williamston Hospital Corporation",
@@ -832,7 +832,7 @@
 "layoff_date": "2023-10-05",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Klaussner Furniture Industries Inc",
@@ -844,7 +844,7 @@
 "layoff_date": "2023-08-21",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Klaussner Furniture Industries Inc",
@@ -856,7 +856,7 @@
 "layoff_date": "2023-08-21",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Klaussner Furniture Industries Inc",
@@ -868,7 +868,7 @@
 "layoff_date": "2023-08-21",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Klaussner Furniture Industries Inc",
@@ -880,7 +880,7 @@
 "layoff_date": "2023-08-21",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Klaussner Furniture Industries Inc",
@@ -892,7 +892,7 @@
 "layoff_date": "2023-08-21",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Klaussner Furniture Industries Inc",
@@ -904,7 +904,7 @@
 "layoff_date": "2023-08-21",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Klaussner Furniture Industries Inc",
@@ -916,7 +916,7 @@
 "layoff_date": "2023-08-21",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Liberty Healthcare Corporation of North Carolina",
@@ -928,7 +928,7 @@
 "layoff_date": "2023-10-16",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Marker 3 Consulting LLC",
@@ -940,7 +940,7 @@
 "layoff_date": "2023-11-21",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "The Mitchell Gold Co. d/b/a Mitchell Gold + Bob Williams",
@@ -952,7 +952,7 @@
 "layoff_date": "2023-08-26",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "The Mitchell Gold Co. d/b/a Mitchell Gold + Bob Williams",
@@ -964,7 +964,7 @@
 "layoff_date": "2023-08-26",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "The Mitchell Gold Co. d/b/a Mitchell Gold + Bob Williams",
@@ -976,7 +976,7 @@
 "layoff_date": "2023-08-26",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Divvy Homes Inc.",
@@ -988,7 +988,7 @@
 "layoff_date": "2023-11-07",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Sage Therapeutics Inc",
@@ -1000,7 +1000,7 @@
 "layoff_date": "2023-09-08",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Kayser-Roth Corporation",
@@ -1012,7 +1012,7 @@
 "layoff_date": "2023-12-22",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "First Savings Bank",
@@ -1024,7 +1024,7 @@
 "layoff_date": "2023-11-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Epic Games Inc",
@@ -1036,7 +1036,7 @@
 "layoff_date": "2023-12-01",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Epic Games Inc",
@@ -1048,7 +1048,7 @@
 "layoff_date": "2023-12-01",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Coats American, Inc.",
@@ -1060,7 +1060,7 @@
 "layoff_date": "2023-11-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Smithfield Packaged Meats Corp.",
@@ -1072,7 +1072,7 @@
 "layoff_date": "2023-12-08",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Gildan Yarn's",
@@ -1084,7 +1084,7 @@
 "layoff_date": "2023-12-08",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "AgBiome, Inc.",
@@ -1096,7 +1096,7 @@
 "layoff_date": "2023-12-15",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Hood Container",
@@ -1108,7 +1108,7 @@
 "layoff_date": "2023-12-19",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Cygnus Home Service LLC dba Yelloh",
@@ -1120,7 +1120,7 @@
 "layoff_date": "2024-01-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Cygnus Home Service LLC dba Yelloh",
@@ -1132,7 +1132,7 @@
 "layoff_date": "2024-01-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "National Distribution Centers LLC",
@@ -1144,7 +1144,7 @@
 "layoff_date": "2023-12-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Printpack, Inc.",
@@ -1156,7 +1156,7 @@
 "layoff_date": "2023-12-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Dansons Inc.",
@@ -1168,7 +1168,7 @@
 "layoff_date": "2024-04-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "National Spinning Co. Inc",
@@ -1180,7 +1180,7 @@
 "layoff_date": "2024-01-15",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "FSC Edge Corp.",
@@ -1192,7 +1192,7 @@
 "layoff_date": "2023-12-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "CPP Global LLC",
@@ -1204,7 +1204,7 @@
 "layoff_date": "2024-04-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "GATE Precast",
@@ -1216,7 +1216,7 @@
 "layoff_date": "2024-07-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "LSG Sky Chefs",
@@ -1228,7 +1228,7 @@
 "layoff_date": "2024-01-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Amentum",
@@ -1240,7 +1240,7 @@
 "layoff_date": "2024-02-03",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "HMSHost",
@@ -1252,7 +1252,7 @@
 "layoff_date": "2024-03-17",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2023/open"
 },
 {
 "site": "Team Manufacturing East West LLC",
@@ -2212,7 +2212,7 @@
 "layoff_date": "2025-12-15",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Eaton",
@@ -2224,7 +2224,7 @@
 "layoff_date": "2025-08-29",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Press Glass, Inc.",
@@ -2236,7 +2236,7 @@
 "layoff_date": "2025-03-14",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "PVH Corp.",
@@ -2248,7 +2248,7 @@
 "layoff_date": "2025-12-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Olon Industries Inc. (US)",
@@ -2260,7 +2260,7 @@
 "layoff_date": "2025-05-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Air General, Inc.",
@@ -2272,7 +2272,7 @@
 "layoff_date": "2025-03-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Kayser-Roth Corporation",
@@ -2284,7 +2284,7 @@
 "layoff_date": "2025-04-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Charles River Laboratories, Inc.",
@@ -2296,7 +2296,7 @@
 "layoff_date": "2025-10-24",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "General Shale",
@@ -2308,7 +2308,7 @@
 "layoff_date": "2025-04-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Richloom Weaving, LLC",
@@ -2320,7 +2320,7 @@
 "layoff_date": "2025-04-04",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Unifi Manufacturing, Inc.",
@@ -2332,7 +2332,7 @@
 "layoff_date": "2025-06-14",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Walmart",
@@ -2344,7 +2344,7 @@
 "layoff_date": "2025-06-13",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Darling Ingredients, Inc.",
@@ -2356,7 +2356,7 @@
 "layoff_date": "2025-04-11",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Behavioral Health Link",
@@ -2368,7 +2368,7 @@
 "layoff_date": "2025-03-25",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "TIMKEN",
@@ -2380,7 +2380,7 @@
 "layoff_date": "2025-12-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "UPS",
@@ -2392,7 +2392,7 @@
 "layoff_date": "2025-05-02",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "American Institutes of Research (AIR)",
@@ -2404,7 +2404,7 @@
 "layoff_date": "2026-01-05",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Sodexo, Inc and Affiliates",
@@ -2416,7 +2416,7 @@
 "layoff_date": "2025-06-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "BH Security LLC d/b/a Brinks Home",
@@ -2428,7 +2428,7 @@
 "layoff_date": "2025-06-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Panera, LLC",
@@ -2440,7 +2440,7 @@
 "layoff_date": "2025-05-21",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "International Business Machines Corporation (IBM)",
@@ -2452,7 +2452,7 @@
 "layoff_date": "2025-05-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "RTI International",
@@ -2464,7 +2464,7 @@
 "layoff_date": "2025-05-01",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Family Health International dba FHI 360",
@@ -2476,7 +2476,7 @@
 "layoff_date": "2025-05-16",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Patrick Yarn Mill, Inc.",
@@ -2488,7 +2488,7 @@
 "layoff_date": "2025-12-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "FCR, LLC",
@@ -2500,7 +2500,7 @@
 "layoff_date": "2025-06-30",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Transaxle, LLC",
@@ -2512,7 +2512,7 @@
 "layoff_date": "2025-07-29",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Transaxle, LLC",
@@ -2524,7 +2524,7 @@
 "layoff_date": "2025-07-29",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Alpek Polyester USA, LLC",
@@ -2536,7 +2536,7 @@
 "layoff_date": "2025-07-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Alpek Polyester USA, LLC",
@@ -2548,7 +2548,7 @@
 "layoff_date": "2025-07-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Health Alliance Medical Plans",
@@ -2560,7 +2560,7 @@
 "layoff_date": "2025-07-08",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Nordstrom",
@@ -2572,7 +2572,7 @@
 "layoff_date": "2026-02-21",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Wolfspeed, Inc.",
@@ -2584,7 +2584,7 @@
 "layoff_date": "2025-08-09",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Wells Fargo",
@@ -2596,7 +2596,7 @@
 "layoff_date": "2025-11-14",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Federal Express Corporation",
@@ -2608,7 +2608,7 @@
 "layoff_date": "2025-09-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Fellers LLC",
@@ -2620,7 +2620,7 @@
 "layoff_date": "2025-09-12",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Daimler Truck North America LLC",
@@ -2632,7 +2632,7 @@
 "layoff_date": "2025-09-09",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Daimler Truck North America LLC",
@@ -2644,7 +2644,7 @@
 "layoff_date": "2025-09-09",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Sarepta Therapeutics, Inc.",
@@ -2656,7 +2656,7 @@
 "layoff_date": "2025-07-18",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "KIRA Services and KIRA Training Services",
@@ -2668,7 +2668,7 @@
 "layoff_date": "2025-08-11",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "KIRA Services and KIRA Training Services",
@@ -2680,7 +2680,7 @@
 "layoff_date": "2025-08-11",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Howard Miller",
@@ -2692,7 +2692,7 @@
 "layoff_date": "2025-11-02",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Howard Miller",
@@ -2704,7 +2704,7 @@
 "layoff_date": "2025-11-02",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "N&S Locating Services dba S&N",
@@ -2716,7 +2716,7 @@
 "layoff_date": "2025-09-08",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Zeco Systems, Inc.",
@@ -2728,7 +2728,7 @@
 "layoff_date": "2025-12-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "McIntosh Box & Pallet Co.",
@@ -2740,7 +2740,7 @@
 "layoff_date": "2025-10-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Essendant",
@@ -2752,7 +2752,7 @@
 "layoff_date": "2025-11-07",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "CRC ED Treatment LLC",
@@ -2764,7 +2764,7 @@
 "layoff_date": "2025-11-08",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Blue Ridge Power, LLC",
@@ -2776,7 +2776,7 @@
 "layoff_date": "2025-11-18",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Blue Ridge Power, LLC",
@@ -2788,7 +2788,7 @@
 "layoff_date": "2025-11-18",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Solero Technologies Shelby, LLC",
@@ -2800,7 +2800,7 @@
 "layoff_date": "2026-03-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "CNC Logistics, Inc.",
@@ -2812,7 +2812,7 @@
 "layoff_date": "2025-09-26",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Mativ Conwed, LLC",
@@ -2824,7 +2824,7 @@
 "layoff_date": "2025-12-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Safeway Logistics LLC",
@@ -2836,7 +2836,7 @@
 "layoff_date": "2025-11-22",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Packaging Corporation of America (PCA)",
@@ -2848,7 +2848,7 @@
 "layoff_date": "2025-12-19",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "SimplyIOA, LLC",
@@ -2860,7 +2860,7 @@
 "layoff_date": "2025-12-02",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Southern Veneer Specialty Products",
@@ -2872,7 +2872,7 @@
 "layoff_date": "2025-12-05",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Royal Appliance Mfg. Co. dba TTI Floor Care North America",
@@ -2884,7 +2884,7 @@
 "layoff_date": "2026-06-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "wicks & whiskers llc",
@@ -2896,7 +2896,7 @@
 "layoff_date": "2025-10-01",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Baker & Taylor, LLC",
@@ -2908,7 +2908,7 @@
 "layoff_date": "2026-01-23",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -2920,7 +2920,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -2932,7 +2932,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -2944,7 +2944,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -2956,7 +2956,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -2968,7 +2968,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -2980,7 +2980,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -2992,7 +2992,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -3004,7 +3004,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -3016,7 +3016,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -3028,7 +3028,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -3040,7 +3040,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "East Coast Migrant Head Start Project (ECMHSP)",
@@ -3052,7 +3052,7 @@
 "layoff_date": "2025-11-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Mannington Mills, Inc.",
@@ -3064,7 +3064,7 @@
 "layoff_date": "2025-12-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Daniel RP Management, LLC",
@@ -3076,7 +3076,7 @@
 "layoff_date": "2025-12-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Bags",
@@ -3088,7 +3088,7 @@
 "layoff_date": "2025-11-01",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Pine Gate Renewables, LLC",
@@ -3100,7 +3100,7 @@
 "layoff_date": "2026-01-19",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Ryder",
@@ -3112,7 +3112,7 @@
 "layoff_date": "2026-01-30",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "10 Roads Express, LLC",
@@ -3124,7 +3124,7 @@
 "layoff_date": "2026-02-28",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Precision Concepts International, LLC",
@@ -3136,7 +3136,7 @@
 "layoff_date": "2026-02-01",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Qualicaps, Inc.",
@@ -3148,7 +3148,7 @@
 "layoff_date": "2027-03-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "I Squared Logistics, LLC",
@@ -3160,7 +3160,7 @@
 "layoff_date": "2025-12-15",
 "kind": "layoff",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Railcrew Xpress (RCX)",
@@ -3172,7 +3172,7 @@
 "layoff_date": "2026-02-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Railcrew Xpress (RCX)",
@@ -3184,7 +3184,7 @@
 "layoff_date": "2026-02-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Railcrew Xpress (RCX)",
@@ -3196,7 +3196,7 @@
 "layoff_date": "2026-02-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Railcrew Xpress (RCX)",
@@ -3208,7 +3208,7 @@
 "layoff_date": "2026-02-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Railcrew Xpress (RCX)",
@@ -3220,7 +3220,7 @@
 "layoff_date": "2026-02-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Railcrew Xpress (RCX)",
@@ -3232,7 +3232,7 @@
 "layoff_date": "2026-02-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Railcrew Xpress (RCX)",
@@ -3244,7 +3244,7 @@
 "layoff_date": "2026-02-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Railcrew Xpress (RCX)",
@@ -3256,7 +3256,7 @@
 "layoff_date": "2026-02-27",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Kroehler Furniture Co.",
@@ -3268,7 +3268,7 @@
 "layoff_date": "2025-12-31",
 "kind": "closure",
 "industry": "",
-"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
+"url": "https://www.commerce.nc.gov/index%2ephp/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-listings-2025/open"
 },
 {
 "site": "Avelo Airlines, Inc.",
@@ -4119,6 +4119,18 @@
 "notice_date": "2026-11-10",
 "layoff_date": "2028-03-31",
 "kind": "closure",
+"industry": "",
+"url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-summary-list-2026"
+},
+{
+"site": "Heron Therapeutics, Inc.",
+"city": "Cary",
+"county": "Wake",
+"address": "25 Fenton Main Street",
+"jobs": 60,
+"notice_date": "2026-12-01",
+"layoff_date": "2027-01-30",
+"kind": "layoff",
 "industry": "",
 "url": "https://www.commerce.nc.gov/data-tools-reports/labor-market-data-tools/workforce-warn-reports/report-workforce-warn-summary-list-2026"
 }

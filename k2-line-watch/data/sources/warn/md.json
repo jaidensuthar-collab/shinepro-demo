@@ -2,9 +2,9 @@
 "state": "MD",
 "source": "Maryland Department of Labor WARN notices",
 "page": "https://labor.maryland.gov/employment/warn.shtml",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 424,
+"count": 425,
 "notices": [
 {
 "site": "Macy's",
@@ -4321,7 +4321,7 @@
 "address": "2410 Zion Road & 818 Brown Street Salisbury, MD 21801",
 "jobs": 134,
 "notice_date": "2026-05-04",
-"layoff_date": "2026-07-03",
+"layoff_date": "2026-12-18",
 "kind": "closure",
 "industry": "NAICS 325412",
 "url": "https://labor.maryland.gov/employment/warn.shtml"
@@ -5092,6 +5092,18 @@
 "layoff_date": "2026-12-20",
 "kind": "layoff",
 "industry": "NAICS 561320",
+"url": "https://labor.maryland.gov/employment/warn.shtml"
+},
+{
+"site": "Enterprise Community Partners, Inc.",
+"city": "Baltimore",
+"county": "Baltimore City",
+"address": "20 Hollins Street, Suite 202 Baltimore, MD 21201",
+"jobs": 292,
+"notice_date": "2026-12-03",
+"layoff_date": "2027-02-01",
+"kind": "layoff",
+"industry": "NAICS 813319",
 "url": "https://labor.maryland.gov/employment/warn.shtml"
 }
 ]

@@ -2,9 +2,9 @@
 "state": "KS",
 "source": "Kansas Department of Commerce WARN notices (KANSASWORKS)",
 "page": "https://www.kansasworks.com/search/warn_lookups/new",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 57,
+"count": 58,
 "notices": [
 {
 "site": "AGI Suretrack LLC (AGI)",
@@ -689,6 +689,18 @@
 "kind": "",
 "industry": "",
 "url": "https://www.kansasworks.com/search/warn_lookups/2316"
+},
+{
+"site": "Revelyst",
+"city": "Olathe",
+"county": "",
+"address": "22101 W. 167th Street",
+"jobs": 73,
+"notice_date": "2026-12-01",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://www.kansasworks.com/search/warn_lookups/2318"
 }
 ]
 }

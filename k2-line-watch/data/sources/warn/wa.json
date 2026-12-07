@@ -2,9 +2,9 @@
 "state": "WA",
 "source": "Washington Employment Security Department WARN database",
 "page": "https://esd.wa.gov/employer-requirements/layoffs-and-employee-notifications/worker-adjustment-and-retraining-notification-warn-layoff-and-closure-database",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 403,
+"count": 405,
 "notices": [
 {
 "site": "Brinker International Payroll Co LP, Maggiano's Little Italy Restaurant",
@@ -4839,6 +4839,30 @@
 "notice_date": "2026-11-27",
 "layoff_date": "2027-01-31",
 "kind": "closure",
+"industry": "",
+"url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
+},
+{
+"site": "Milgard Windows and Doors",
+"city": "Fife",
+"county": "",
+"address": "",
+"jobs": 131,
+"notice_date": "2026-12-02",
+"layoff_date": "2027-02-12",
+"kind": "layoff",
+"industry": "",
+"url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
+},
+{
+"site": "SSP America",
+"city": "Seattle",
+"county": "",
+"address": "",
+"jobs": 70,
+"notice_date": "2026-12-02",
+"layoff_date": "2027-01-31",
+"kind": "layoff",
 "industry": "",
 "url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
 }

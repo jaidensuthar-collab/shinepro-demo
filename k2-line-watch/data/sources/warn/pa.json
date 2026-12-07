@@ -2,9 +2,9 @@
 "state": "PA",
 "source": "Pennsylvania Department of Labor & Industry WARN notices",
 "page": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 320,
+"count": 321,
 "notices": [
 {
 "site": "Ascent Tubular Products",
@@ -3842,6 +3842,18 @@
 "jobs": 34,
 "notice_date": "2026-11-01",
 "layoff_date": "2027-01-18",
+"kind": "closure",
+"industry": "",
+"url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices"
+},
+{
+"site": "ITG Cigars, Inc",
+"city": "McAdoo",
+"county": "Schuylkill",
+"address": "1000 Tresckow Road, McAdoo, PA 18237",
+"jobs": 53,
+"notice_date": "2026-12-01",
+"layoff_date": "2027-02-01",
 "kind": "closure",
 "industry": "",
 "url": "https://www.pa.gov/agencies/dli/programs-services/workforce-development-home/warn-requirements/warn-notices"

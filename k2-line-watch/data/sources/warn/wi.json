@@ -2,7 +2,7 @@
 "state": "WI",
 "source": "Wisconsin Department of Workforce Development layoff (WARN) notices",
 "page": "https://dwd.wisconsin.gov/dislocatedworker/warn/",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
 "count": 329,
 "notices": [
@@ -661,7 +661,7 @@
 "address": "",
 "jobs": 48,
 "notice_date": "2023-05-01",
-"layoff_date": "0203-06-30",
+"layoff_date": "",
 "kind": "closure",
 "industry": "Institutional Furniture Mfg",
 "url": "https://dwd.wisconsin.gov/sites/default/files/2026-02/2023050102.pdf"

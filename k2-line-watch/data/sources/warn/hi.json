@@ -2,9 +2,9 @@
 "state": "HI",
 "source": "Hawaii Department of Labor and Industrial Relations WARN notices",
 "page": "https://labor.hawaii.gov/wdd/warn-notices/",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 119,
+"count": 120,
 "notices": [
 {
 "site": "Far East Hoken Group Inc.",
@@ -1433,6 +1433,18 @@
 "kind": "closure",
 "industry": "",
 "url": "https://labor.hawaii.gov/wdd/warn-notices/warn-notice-over-easy-llc-dba-easy-que-restaurant-restaurant-closure/"
+},
+{
+"site": "Standard Sheetmetal & Mechanical, Inc. Business Closure",
+"city": "",
+"county": "",
+"address": "",
+"jobs": null,
+"notice_date": "2026-12-03",
+"layoff_date": "",
+"kind": "closure",
+"industry": "",
+"url": "https://labor.hawaii.gov/wdd/warn-notices/warn-notice-standard-sheetmetal-mechanical-inc-business-closure/"
 }
 ]
 }

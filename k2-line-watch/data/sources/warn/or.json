@@ -2,9 +2,9 @@
 "state": "OR",
 "source": "Oregon HECC Rapid Response WARN listings",
 "page": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 156,
+"count": 157,
 "notices": [
 {
 "site": "Specialized Bicycle Components",
@@ -1877,6 +1877,18 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9668"
+},
+{
+"site": "The Kroger Company",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 4,
+"notice_date": "2026-12-03",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9673"
 }
 ]
 }

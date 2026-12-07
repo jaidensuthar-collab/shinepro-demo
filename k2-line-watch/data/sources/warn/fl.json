@@ -2,9 +2,9 @@
 "state": "FL",
 "source": "FloridaCommerce WARN notices (Reemployment and Emergency Assistance Coordination Team)",
 "page": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 987,
+"count": 988,
 "notices": [
 {
 "site": "Brinks Home",
@@ -9412,7 +9412,7 @@
 "layoff_date": "2026-04-05",
 "kind": "",
 "industry": "Accommodation and Food Services",
-"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=2"
+"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=3"
 },
 {
 "site": "Bahama Breeze",
@@ -10660,7 +10660,7 @@
 "layoff_date": "2026-06-09",
 "kind": "",
 "industry": "Health Care and Social Assistance",
-"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=1"
+"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=2"
 },
 {
 "site": "Sanitas Medical Centers",
@@ -11848,6 +11848,18 @@
 "layoff_date": "2027-01-31",
 "kind": "",
 "industry": "Arts, Entertainment, and Recreation",
+"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=1"
+},
+{
+"site": "Pella\u2019s CWS-SF LLC",
+"city": "Medley",
+"county": "",
+"address": "8501 NW 90th Street",
+"jobs": 75,
+"notice_date": "2026-12-04",
+"layoff_date": "2026-12-03",
+"kind": "",
+"industry": "Manufacturing",
 "url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=1"
 }
 ]

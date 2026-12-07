@@ -2,7 +2,7 @@
 "state": "IN",
 "source": "Indiana Department of Workforce Development WARN notices",
 "page": "https://www.in.gov/dwd/warn-notices/current-warn-notices/",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
 "count": 149,
 "notices": [
@@ -43,7 +43,7 @@
 "url": "https://www.in.gov/dA/69ebd4817f/Railcrew-Xpress-WARN.pdf?language_id=1"
 },
 {
-"site": "Children's Factory, LLC",
+"site": "Children\u2019s Factory, LLC",
 "city": "Angola",
 "county": "",
 "address": "",
@@ -703,7 +703,7 @@
 "url": "https://www.in.gov/dA/60bbf2502a/BorgWarner_Amended_WARN_01042024.pdf?language_id=1"
 },
 {
-"site": "Tyson Foods Revised (2/19/24)/td&gt;",
+"site": "Tyson Foods Revised (2/19/24)/td>",
 "city": "Corydon",
 "county": "",
 "address": "",

@@ -2,9 +2,9 @@
 "state": "IA",
 "source": "Iowa Workforce Development WARN Log",
 "page": "https://workforce.iowa.gov/employers/resources/warn",
-"fetched": "2026-12-02",
+"fetched": "2026-12-07",
 "since": "2023-01-01",
-"count": 372,
+"count": 374,
 "notices": [
 {
 "site": "Grit Delivers LLC",
@@ -4462,12 +4462,36 @@
 "site": "OMG MIDWEST INC d/b/a Des Moines Asphalt Paving",
 "city": "Johnston",
 "county": "Polk",
-"address": "9119 Northpark Drive,",
+"address": "9119 Northpark Drive",
 "jobs": 3,
 "notice_date": "2026-11-30",
 "layoff_date": "2026-12-31",
 "kind": "layoff",
 "industry": "Construction",
+"url": "https://workforce.iowa.gov/media/1190/download?inline"
+},
+{
+"site": "Ideal Energy, LLC",
+"city": "Fairfield",
+"county": "Jefferson",
+"address": "605 W. Stone Avenue",
+"jobs": 34,
+"notice_date": "2026-12-02",
+"layoff_date": "2026-12-03",
+"kind": "layoff",
+"industry": "Utilities",
+"url": "https://workforce.iowa.gov/media/1190/download?inline"
+},
+{
+"site": "Andrson Regional Manufacturing, Inc",
+"city": "Dubuque",
+"county": "Dubuque",
+"address": "2045 Kerper Blvd",
+"jobs": 53,
+"notice_date": "2026-12-03",
+"layoff_date": "2027-01-30",
+"kind": "layoff",
+"industry": "Manufacturing",
 "url": "https://workforce.iowa.gov/media/1190/download?inline"
 }
 ]
