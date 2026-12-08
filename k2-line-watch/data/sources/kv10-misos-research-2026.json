@@ -1,0 +1,1162 @@
+{
+ "source": "Line Watch under-115 kV sweep, MISO South (Dec 8, 2026): Entergy Long Term Transmission Plan status reports Q4 2023 - Q3 2026 (OASIS), MISO MTEP22 A-3 / MTEP23 / MTEP24 Appendix A and B and the Jan 2025 MTEP in-service list (copies downloaded earlier in this session), Entergy Texas PUC construction reports, Cleco LPSC siting report, APSC 2023-2026 utility docket styles, MS PSC monthly docket lists, LUS project pages and engineer report, Cooperative Energy annual report",
+ "checked": "2026-12-08",
+ "swept": [
+  "Entergy Long Term Transmission Plan Status Reports, all rows read for <115 kV: Q4 2023, Q1 2024, Q3 2024, Q4 2024, Q1 2025, Q3 2025, Q4 2025, Q1 2026, Q2 2026, Q3 2026 (Q2 2025 file 404): https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf",
+  "Entergy OASIS report index: http://www.oasis.oati.com/EES/EESdocs/Construction_Plan.htm",
+  "MISO MTEP25 Appendix A facilities (South rows <115 kV, all already loaded): /home/user/shinepro-demo/k2-line-watch/data/sources/miso-mtep25-appendix-a.xlsx",
+  "MISO MTEP22 Appendix A (project and facility sheets, South <115 kV): https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx",
+  "MISO MTEP22 Appendix A-3 previously approved not in service (South <115 kV): https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+  "MISO MTEP23 Appendix A (projects and facilities, South <115 kV): https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+  "MISO MTEP24 Board Appendix A PDF and June 2024 draft data pull incl. Appendix B (South <115 kV): https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf ; https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+  "MISO MTEP In-Service Project List 1/15/2025 (South <115 kV, since Dec 2023): https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx",
+  "Entergy Texas PUC transmission construction progress reports Jan 2024, Dec 2024, June 2025, July 2025 (69 kV rows): https://interchange.puc.texas.gov/Documents/56006_21_1360207.PDF ; https://interchange.puc.texas.gov/Documents/56006_389_1449910.PDF ; https://interchange.puc.texas.gov/Documents/57477_185_1508482.PDF ; https://interchange.puc.texas.gov/Documents/57477_207_1520283.PDF",
+  "LPSC X-34970 Cleco Power Construction Plan Project Status Report (Jan 28, 2026): https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=TCkJkJwIIL4%3D",
+  "APSC docket styles for all 2023-2026 '-U' dockets (136) screened; transmission dockets 23-036-U, 23-086-U, 24-006-U opened: https://apps.apsc.arkansas.gov/olsv2/docket_search.asp",
+  "MS PSC monthly utility/consent dockets (Feb 2024, June 2024, July 2025, Sept 2025, Oct 2026) for Cooperative Energy CPCN titles: https://www.psc.ms.gov/sites/default/files/2025-09/9-2025-CONSENT-DOCKET.pdf",
+  "Cooperative Energy 2025 Annual Report: https://cooperativeenergy.com/wp-content/uploads/2026/06/2025-Annual-Report.pdf",
+  "LUS project pages and 2026 Consulting Engineer Report: https://lus.org/projects/northeast-transmission-line/ ; https://lus.org/projects/moss-street-substation/ ; https://www.lus.org/wp-content/uploads/2026/05/2025-CER-Final-Report.pdf",
+  "Web searches for AR/LA/MS co-op 69 kV projects, RUS notices, Higden status (search results only used as leads)"
+ ],
+ "blocked": [
+  "www.misoenergy.org / cdn.misoenergy.org: not fetched (Cloudflare, per instructions); MTEP26 SPM decks and draft Appendix A not read. Older MTEP files used were copies downloaded earlier in this session.",
+  "https://ctsportal.psc.ms.gov/portal/PSC/DocketDetails?docketId=23839: AWS WAF challenge (HTTP 202); MS PSC filings not opened, so Cooperative Energy CPCN voltages and orders were not read.",
+  "https://www.psc.ms.gov/exec-sec/dockets: HTTP 403 (individual monthly docket PDFs did load).",
+  "https://www.oasis.oati.com/ees/eesdocs/: direct curl fails TLS verification (server chains to OATI's private WebCARES root CA); reports were read through the Parallel web_fetch tool instead.",
+  "SLEMCO, DEMCO, Washington-St. Tammany, BECi and 1803 Electric Cooperative: no public project lists found; 1803's 14 MTEP26 projects are only in the blocked MISO decks."
+ ],
+ "left_out": {
+  "kv10-misos-harelson-jones-creek": "Harelson - Jones Creek Tap 69 kV upgrade (MTEP 50357): already loaded from MTEP25; Entergy's Oct 2026 report shows it in service 7/15/2026.",
+  "kv10-misos-amelia-poly": "Amelia - Poly 69 kV upgrade (MTEP 50352): already loaded.",
+  "kv10-misos-smepa-mtep25": "Cooperative Energy Lake - Decatur and Newton - Decatur rebuilds (MS PSC 2026-UA-51), Ovett GOAB - Ovett DP (MS PSC 2025-UA-81), Benndale - Benndale GT, Colonial Collins - Colonial Kola: already loaded from MTEP25.",
+  "kv10-misos-hull-sour-lake": "Hull - Sour Lake 69 kV rebuild (Entergy Texas, 27.57 mi): 99% complete in PUC reports from Jan 2024 through July 2025 with no finish/energized date; Entergy page says completed. No in-service date, likely before the window.",
+  "kv10-misos-serpent-tupper": "Serpent - Tupper 69 kV upgrade (MTEP 25435): MTEP24 describes it as a Tupper 69 kV bus upgrade only (station work).",
+  "kv10-misos-switch-projects": "Station-only 69 kV work: Drusilla - Jefferson switches (21816), Port Hudson - Jackson switches (23938, in service 2/4/2026), Tiger bus (23940), Lake Arthur switch (19957), Dupont Beaumont - Nitro station upgrades (50358), Kolbs/PCI/Mossville breakers, Winshire capacitors, Stowell/Neches/Coly autotransformers.",
+  "kv10-misos-gulfrich-bypass": "Gulfrich 69 kV Bypass (Entergy Texas, MTEP27 51606, ISD 6/1/2031): scope not described (station bypass vs. line); no ends.",
+  "kv10-misos-out-of-window": "Entergy Front - Orange 69 kV upgrades (2036), Richardson 230-69 kV auto and Addis 69 kV loop (Appendix B, 2035): after Dec 2031.",
+  "kv10-misos-cancelled": "Cancelled per Entergy reports: Fort Worth - Kolbs 69 kV rebuild (18255), Ford - Lake 69 kV, Solac - Oak Park 69 kV, Henning - Line 13A Tap 69 kV, Zachary - Zachary REA 69 kV, Carencro - Champagne 69 kV rebuild, Stumpy 230-69 kV station.",
+  "kv10-misos-before-window": "Energized before Dec 2023: Maxie delivery point loop (12222, 2023-06), Commerce - Ringier relocation (25094, 2023-11-08), L72 Basin - Agricola (2023-09), L71 Benndale - Basin (2023-03), Oak Grove DP (2023-07), Partain - Heber Springs North (2022-10), Entergy Mud Lake - Big Lake 230/69 kV (Aug 2023).",
+  "kv10-misos-carroll-sibley": "Carroll Electric 69 kV line (built to 161 kV) in Benton County, APSC 24-006-U, ISD Q4 2025: northwest Arkansas is in the SPP footprint, not MISO South; pass to the SPP sweep.",
+  "kv10-misos-jdec-230": "Jeff Davis Electric's 69/138 kV coastal system is being replaced by a 230 kV loop (115 kV+, already covered).",
+  "kv10-misos-ce-no-voltage": "Cooperative Energy items with no voltage in an accessible source: Line 90 Sharon Tap and Line 519 East Greenwood Tap rebuilds (2025 annual report), Olive Field Loop Reliability Project (MS PSC 2023-UA-131), Firetower Road (2024-UA-01); Utica Loop and Lake Walthall are 115 kV; East Dixie is 161 kV.",
+  "kv10-misos-lus-future": "LUS Ridge, Milton and Milton/LaNeuville substations and transmission lines (five-year CIP in 2026 engineer report): no voltage, ends or dates.",
+  "kv10-misos-1803-mandeville": "1803/WST plan to convert Mandeville and Lacombe stations to 69 kV and extend a 69 kV line from new East Mandeville 230/69 kV (MTEP26 51070), and a 69 kV radial line from Farmerville: seen only in search excerpts of MISO files (misoenergy.org not opened).",
+  "kv10-misos-cleco": "Cleco 2026 Transmission Siting Report (LPSC X-34970) lists only 138/230 kV projects; Cleco owns only 29 miles of 69 kV."
+ },
+ "projects": [
+  {
+   "key": "kv10-misos-east-broad-ford",
+   "name": "East Broad - Ford 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "East Broad",
+     "state": "LA",
+     "county": "Calcasieu",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ford",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "Entergy status report (Oct 2023 report, project 15-EGL-011) shows the reconductor in service 12/8/2023; MISO's in-service list (Jan 2025) also shows MTEP 7950 in service 2023-12-08.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_Oct_Nov_Dec_2023_Final.pdf",
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "7950"
+  },
+  {
+   "key": "kv10-misos-coly-demco-coly",
+   "name": "Coly - DEMCO Coly 69 kV Line Upgrade (circuits 1 and 2)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Coly",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    },
+    {
+     "name": "DEMCO Coly",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-04",
+   "stage": "built",
+   "stage_basis": "Entergy status report (Q1 2024, project 19-ELB-006) lists the through-path upgrade of both Coly - DEMCO Coly 69 kV circuits as in service, actual ISD 4/10/2024.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_Jan_Feb_March_2024_Final.pdf",
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "15603"
+  },
+  {
+   "key": "kv10-misos-alligator-bayou-fort-worth",
+   "name": "Alligator Bayou - Fort Worth 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Entergy Texas",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Alligator Bayou",
+     "state": "TX",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Fort Worth",
+     "state": "TX",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3,
+   "in_service": "2024-11",
+   "stage": "built",
+   "stage_basis": "Entergy status report (Q4 2024, 20-ETI-013) and MISO's in-service list give actual ISD 11/17/2024; Entergy Texas's July 2025 PUC construction report shows the 3-mile rebuild 100% complete with construction finished 6/13/2025.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_October_November_December_2024.pdf",
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx",
+    "https://interchange.puc.texas.gov/Documents/57477_207_1520283.PDF"
+   ],
+   "mtep_id": "18251"
+  },
+  {
+   "key": "kv10-misos-blount-devil-swamp",
+   "name": "Blount - Devil Swamp 69 kV New Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Blount",
+     "state": "LA",
+     "county": "East Baton Rouge",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Devil Swamp",
+     "state": "LA",
+     "county": "East Baton Rouge",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2.8,
+   "miles_upgraded": 0,
+   "in_service": "2026-04",
+   "stage": "built",
+   "stage_basis": "Entergy status report (Q1 2026, 23-ELB-003) lists the new line in service, actual ISD 4/2/2026; MTEP23 Appendix A describes a new 2.8-mile line between the existing stations.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_January_February_March_2026_Final.pdf",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23939"
+  },
+  {
+   "key": "kv10-misos-jennings-lawtag",
+   "name": "Jennings - Lawtag 69 kV Lines L-13/L-19 and L-14 Reconductor (SWLA69IP Phase 4)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Jennings",
+     "state": "LA",
+     "county": "Jefferson Davis",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lawtag",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-05",
+   "stage": "built",
+   "stage_basis": "Entergy status report (Q2 2026, 17-ELC-010) lists the reconductor of both Jennings - Lawtag 69 kV lines in service, actual ISD 5/12/2026.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2026_Final.pdf",
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "9781"
+  },
+  {
+   "key": "kv10-misos-mossville-lockmoor",
+   "name": "Mossville - Lockmoor 69 kV Line Rebuild/Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Mossville",
+     "state": "LA",
+     "county": "Calcasieu",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lockmoor",
+     "state": "LA",
+     "county": "Calcasieu",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.1,
+   "in_service": "2026-06",
+   "stage": "built",
+   "stage_basis": "Entergy status report (Q2 2026, 18-ELC-002) lists the rebuild in service, actual ISD 6/3/2026; MTEP22 A-3 gives about 2.10 miles.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2026_Final.pdf",
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "13902"
+  },
+  {
+   "key": "kv10-misos-holiday-elks-interconnection",
+   "name": "Holiday - Lafayette 69 kV Line Re-termination into Elks (new Holiday - Elks connection)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "LA",
+   "utility": "Entergy Louisiana / Lafayette Utilities System",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Holiday",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Elks",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Year only: LUS's 2026 consulting engineer report says LUS completed the Elks-Holiday 69 kV transmission interconnection in FY2025. Entergy (23-ELF-002-1, MTEP 23881) re-terminates the Holiday - Lafayette line into LUS Elks and removes the unused Lafayette section; it was in construction in the Q1 2025 status report.",
+   "docket": "",
+   "sources": [
+    "https://www.lus.org/wp-content/uploads/2026/05/2025-CER-Final-Report.pdf",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_January_February_March_2025.pdf",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23881"
+  },
+  {
+   "key": "kv10-misos-holiday-elks-rebuild",
+   "name": "Holiday - Elks 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Holiday",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Elks",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "Entergy status report dated Oct 1, 2026 (23-ELF-002-2): stage 5-Construction, delayed by DOTD outage constraints, projected ISD 12/31/2026.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23881"
+  },
+  {
+   "key": "kv10-misos-barnett-oil-mill",
+   "name": "Barnett Oil Mill - Cleco Guidry-South Park Tap 69 kV New Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Barnett Oil Mill",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    },
+    {
+     "name": "New tap on Cleco Guidry - South Park 69 kV line",
+     "state": "LA",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; no county stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-06",
+   "stage": "in construction",
+   "stage_basis": "MTEP23 Appendix A (23882): build a new 69 kV line from Barnett Oil Mill to a new 3-way GOAB tap on Cleco's Guidry - South Park 69 kV line and remove old L-658. Last seen in Entergy's Q1 2025 status report at 5-Construction with ISD 6/1/2025; no in-service date found.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_January_February_March_2025.pdf",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23882"
+  },
+  {
+   "key": "kv10-misos-dixie-baker-baker",
+   "name": "Dixie Baker - Baker 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Dixie Baker",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    },
+    {
+     "name": "Baker",
+     "state": "LA",
+     "county": "East Baton Rouge",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "approved",
+   "stage_basis": "MTEP23 Appendix A (9764). Entergy status report dated Oct 1, 2026 (16-EGL-005): 3-Project Definition, projected ISD 12/1/2026.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "9764"
+  },
+  {
+   "key": "kv10-misos-dixie-baker-zachary",
+   "name": "Dixie Baker - Zachary 69 kV Line Upgrade",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Dixie Baker",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    },
+    {
+     "name": "Zachary",
+     "state": "LA",
+     "county": "East Baton Rouge",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.3,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "MTEP23 Appendix A (12084), about 3.3 miles to 143 MVA. Entergy status report dated Oct 1, 2026 (17-ELB-003): 3-Project Definition, projected ISD 12/1/2027.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "12084"
+  },
+  {
+   "key": "kv10-misos-holiday-billeaud",
+   "name": "Holiday - Billeaud 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Holiday",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Billeaud",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "Entergy status report dated Oct 1, 2026 (23-ELF-009): Target Appendix A in MTEP26 (50942), 1-Business Case Justification, projected ISD 12/15/2030.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf"
+   ],
+   "mtep_id": "50942"
+  },
+  {
+   "key": "kv10-misos-commerce-ringier",
+   "name": "Commerce - Ringier 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "City Water and Light (Jonesboro)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Commerce",
+     "state": "AR",
+     "county": "Craighead",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ringier",
+     "state": "AR",
+     "county": "Craighead",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-07",
+   "stage": "built",
+   "stage_basis": "MTEP24 Appendix A project 25544; MISO's in-service list (Jan 15, 2025) shows it M4 - in service with ISD 2024-07-01.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx",
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf"
+   ],
+   "mtep_id": "25544"
+  },
+  {
+   "key": "kv10-misos-pearson-higden",
+   "name": "Pearson - Higden 69 kV New Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "AR",
+   "utility": "Arkansas Electric Cooperative Corporation",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Pearson",
+     "state": "AR",
+     "county": "Cleburne",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Higden",
+     "state": "AR",
+     "county": "Cleburne",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 10.4,
+   "miles_upgraded": 0,
+   "in_service": "2025-05",
+   "stage": "approved",
+   "stage_basis": "APSC Order No. 5 (Dec 1, 2023) granted AECC a CECPN for a new 10.4-mile line built to 161 kV standards but operated at 69 kV, from Pearson to a new Higden 69/13.2 kV substation serving First Electric; the application gave an in-service date on or before May 1, 2025. No completion filing found in the docket.",
+   "docket": "23-036-U",
+   "sources": [
+    "https://apps.apsc.arkansas.gov/pdf/23/23-036-U_1_1.pdf",
+    "https://apps.apsc.arkansas.gov/olsv2/docket_search_results.asp?CaseNumber=23-036-U"
+   ]
+  },
+  {
+   "key": "kv10-misos-l73-rocky-creek-agricola",
+   "name": "Rocky Creek - Agricola 69 kV Line 73 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Rocky Creek",
+     "state": "MS",
+     "county": "George",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Agricola",
+     "state": "MS",
+     "county": "George",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.2,
+   "in_service": "2024-11",
+   "stage": "built",
+   "stage_basis": "MTEP18 project 13882 (rebuild 8.2 mi at 161 kV insulation, operated at 69 kV); MISO's in-service list (Jan 15, 2025) shows it in service 2024-11-01.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx",
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "13882"
+  },
+  {
+   "key": "kv10-misos-l37c-wiggins-stillmore",
+   "name": "Wiggins GOAB - Stillmore 69 kV Line 37C Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Wiggins GOAB",
+     "state": "MS",
+     "county": "Stone",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Stillmore",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.22,
+   "in_service": "2023-12",
+   "stage": "approved",
+   "stage_basis": "MTEP22 Appendix A-3 (approved in MTEP18, status Planned, expected ISD 2023-12-01). Not on MISO's Jan 2025 in-service list; no later status found.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "13885"
+  },
+  {
+   "key": "kv10-misos-l33b-rocky-creek-sawmill",
+   "name": "Rocky Creek - Sawmill Road 69 kV Line 33B Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Rocky Creek",
+     "state": "MS",
+     "county": "George",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sawmill Road",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.54,
+   "in_service": "2024-01",
+   "stage": "approved",
+   "stage_basis": "MTEP22 Appendix A-3 (approved in MTEP18, Planned, expected ISD 2024-01-01; rebuild at 161 kV insulation). Not on MISO's Jan 2025 in-service list; no later status found.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "13896"
+  },
+  {
+   "key": "kv10-misos-l33d-sawmill-se-greene",
+   "name": "Sawmill Road - SE Greene 69 kV Line 33D Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Sawmill Road",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    },
+    {
+     "name": "SE Greene",
+     "state": "MS",
+     "county": "Greene",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.39,
+   "in_service": "2024-03",
+   "stage": "approved",
+   "stage_basis": "MTEP22 Appendix A-3 (approved in MTEP18, Planned, expected ISD 2024-03-01). Not on MISO's Jan 2025 in-service list; no later status found.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "13897"
+  },
+  {
+   "key": "kv10-misos-l34-lucedale-rocky-creek",
+   "name": "Lucedale - Rocky Creek 69 kV Line 34 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Lucedale",
+     "state": "MS",
+     "county": "George",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rocky Creek",
+     "state": "MS",
+     "county": "George",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.97,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "MTEP24 Board-approved Appendix A project 25417 (complete rebuild of L34, 7.97 mi), expected ISD 12/1/2025. No completion date found.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25417"
+  },
+  {
+   "key": "kv10-misos-l35-lucedale-benndale",
+   "name": "Lucedale - Benndale 69 kV Line 35 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Lucedale",
+     "state": "MS",
+     "county": "George",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Benndale",
+     "state": "MS",
+     "county": "George",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.37,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "MTEP24 Board-approved Appendix A project 25459 (complete rebuild of L35, 11.37 mi), expected ISD 12/1/2025. No completion date found.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25459"
+  },
+  {
+   "key": "kv10-misos-state-line-dp",
+   "name": "State Line Delivery Point 69 kV Tap Line (from L32 State Line - Leakesville)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "L32 State Line - Leakesville tap (new GOAB)",
+     "state": "MS",
+     "county": "Greene",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "State Line delivery point (Singing River)",
+     "state": "MS",
+     "county": "Greene",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "MTEP24 Board-approved Appendix A project 25540: tap L32 with a 69 kV GOAB and build a new line to the delivery point, ISD 12/1/2025. MS PSC docket 2024-UA-43 (filed 4/30/2024) is the CPCN petition for the new line in Greene County.",
+   "docket": "2024-UA-43",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.psc.ms.gov/sites/default/files/2024-05/6-2024-UTILITY-DOCKET.pdf"
+   ],
+   "mtep_id": "25540"
+  },
+  {
+   "key": "kv10-misos-north-lucedale-dp",
+   "name": "North Lucedale Delivery Point 69 kV Line 34C (2.6 mi radial)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "L34 Lucedale - Rocky Creek tap (new GOAB)",
+     "state": "MS",
+     "county": "George",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Lucedale delivery point",
+     "state": "MS",
+     "county": "George",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2.6,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "MTEP24 Board-approved Appendix A project 25489: tap L34 with a 69 kV GOAB and build a new 2.6-mile radial line, ISD 12/1/2027. CPCN petition MS PSC 2025-UA-66 filed 7/21/2025 (George County, Line-34C).",
+   "docket": "2025-UA-66",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.psc.ms.gov/sites/default/files/2025-09/9-2025-CONSENT-DOCKET.pdf"
+   ],
+   "mtep_id": "25489"
+  },
+  {
+   "key": "kv10-misos-south-lucedale-dp",
+   "name": "Lucedale Switching Station - South Lucedale Delivery Point 69 kV Line (2.7 mi radial)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Lucedale 69 kV Switching Station",
+     "state": "MS",
+     "county": "George",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South Lucedale delivery point",
+     "state": "MS",
+     "county": "George",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2.7,
+   "miles_upgraded": 0,
+   "in_service": "2028-03",
+   "stage": "approved",
+   "stage_basis": "MTEP24 Board-approved Appendix A project 25520: a new 2.7-mile radial line from the new Lucedale 69 kV switching station (MTEP 25416) to the delivery point, ISD 3/1/2028.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25520"
+  },
+  {
+   "key": "kv10-misos-w-hattiesburg-n-hattiesburg-loop",
+   "name": "West Hattiesburg - North Hattiesburg 69 kV Loop Line (Line 126)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "West Hattiesburg delivery point",
+     "state": "MS",
+     "county": "Lamar",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Hattiesburg (new 69 kV GOAB)",
+     "state": "MS",
+     "county": "Forrest",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 5,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "planned",
+   "stage_basis": "MTEP24 Appendix B project 25493 (about 5 miles of new line, ISD 12/31/2025). CPCN petition MS PSC 2025-UA-67 filed 7/21/2025 (West Hattiesburg Loop Project Line-126, Lamar and Forrest counties).",
+   "docket": "2025-UA-67",
+   "sources": [
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.psc.ms.gov/sites/default/files/2025-09/9-2025-CONSENT-DOCKET.pdf"
+   ],
+   "mtep_id": "25493"
+  },
+  {
+   "key": "kv10-misos-l94-rawls-springs-n-hattiesburg",
+   "name": "Rawls Springs - North Hattiesburg 69 kV Line 94 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Rawls Springs",
+     "state": "MS",
+     "county": "Forrest",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Hattiesburg",
+     "state": "MS",
+     "county": "Forrest",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-06",
+   "stage": "planned",
+   "stage_basis": "MTEP24 Appendix B project 25494 (complete rebuild of Line 94), expected ISD 6/1/2026.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25494"
+  },
+  {
+   "key": "kv10-misos-l97-west-hattiesburg",
+   "name": "West Hattiesburg Switching Station - West Hattiesburg 69 kV Line 97 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "West Hattiesburg SS",
+     "state": "MS",
+     "county": "Lamar",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Hattiesburg",
+     "state": "MS",
+     "county": "Lamar",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "MTEP24 Appendix B project 25495 (complete rebuild of Line 97), expected ISD 12/1/2026.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25495"
+  },
+  {
+   "key": "kv10-misos-l6-newton-missionary",
+   "name": "Newton - Missionary 69 kV Line 6 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Newton",
+     "state": "MS",
+     "county": "Newton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Missionary",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 16.4,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "MTEP24 Appendix B project 25490 (complete rebuild of Line 6, 16.4 mi), expected ISD 12/1/2027.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25490"
+  },
+  {
+   "key": "kv10-misos-l62c-morton-donald-road",
+   "name": "Morton - Donald Road GOAB 69 kV Line 62C Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Morton",
+     "state": "MS",
+     "county": "Scott",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Donald Road GOAB",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.8,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "MTEP24 Appendix B project 25491 (complete rebuild of Line 62C, 0.8 mi), expected ISD 12/1/2027.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25491"
+  },
+  {
+   "key": "kv10-misos-l62a-polkville-donald-road",
+   "name": "Polkville - Donald Road GOAB 69 kV Line 62A Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Cooperative Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Polkville",
+     "state": "MS",
+     "county": "Smith",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Donald Road GOAB",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; no county stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 10.6,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "MTEP24 Appendix B project 25492 (complete rebuild of Line 62A, 10.6 mi), expected ISD 12/1/2028.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25492"
+  },
+  {
+   "key": "kv10-misos-moss-street-peck",
+   "name": "Moss Street (Northeast) - Peck 69 kV New Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "LA",
+   "utility": "Lafayette Utilities System",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Moss Street (Northeast)",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Peck",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-03",
+   "stage": "approved",
+   "stage_basis": "MTEP Appendix A project 8821 (A in MTEP16, 'Northeast to Peck' 69 kV line). LUS's Northeast Transmission Line page says the line serves the new Moss Street 69/13.8 kV substation, which LUS expects to finish in March 2027; LUS's 2026 engineer report lists the Moss - Gill/Peck line in design and procurement.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://lus.org/projects/northeast-transmission-line/",
+    "https://lus.org/projects/moss-street-substation/",
+    "https://www.lus.org/wp-content/uploads/2026/05/2025-CER-Final-Report.pdf"
+   ],
+   "mtep_id": "8821"
+  },
+  {
+   "key": "kv10-misos-moss-street-pont-des-mouton",
+   "name": "Moss Street - Pont Des Mouton 69 kV New Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "LA",
+   "utility": "Lafayette Utilities System",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Moss Street",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pont Des Mouton",
+     "state": "LA",
+     "county": "Lafayette",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "LUS's 2026 consulting engineer report lists Moss - Pont Des Mouton transmission line design and procurement and says the Moss project includes a new substation and two new transmission lines; Moss Street is a 69/13.8 kV substation (LUS project page). No in-service date given.",
+   "docket": "",
+   "sources": [
+    "https://www.lus.org/wp-content/uploads/2026/05/2025-CER-Final-Report.pdf",
+    "https://lus.org/projects/moss-street-substation/"
+   ]
+  }
+ ]
+}

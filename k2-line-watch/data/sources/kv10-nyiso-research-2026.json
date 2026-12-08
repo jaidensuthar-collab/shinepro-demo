@@ -1,0 +1,1920 @@
+{
+ "source": "Line Watch under-115 kV sweep, New York (Dec 8, 2026): NYISO 2026 Gold Book Table VII, local transmission plans of Central Hudson, National Grid, PSEG LI/LIPA, O&R, Con Edison and NYSEG/RG&E, NYSEG/RG&E and National Grid capital investment plans, CLCPA status reports, PSC Article VII order 24-T-0113, utility project pages",
+ "checked": "2026-12-08",
+ "swept": [
+  "NYISO 2026 Gold Book Table VII Proposed Transmission Facilities (all rows re-read for <115 kV): https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+  "Central Hudson Local Transmission Plan, April 2026 (all firm/non-firm tables): https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+  "National Grid 2025 Local Transmission Plan (Oct 30, 2025), all area tables: https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+  "National Grid Incremental LTP 2026 (Aug 20, 2026): https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+  "National Grid 2026 NY Capital Investment Plan, Chapter 3 Sub-Transmission (Jan 2026): http://jointutilitiesofny.org/sites/default/files/2026%20Capital%20Investment%20Plan%20Redacted%20vf%20(003).pdf",
+  "National Grid CIP Quarterly Report FY26 Q2, sub-transmission project detail: https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF035849A-0000-C034-93C6-E56CC917B2BD%7D&DocTitle=FY26%20Q2%20CIP%20Quarterly%20Report",
+  "National Grid Rotterdam - Schoharie 18/4 Part 102 report (Dec 2025): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B50EC139B-0000-CE35-BD8A-0D219D4FA256%7D&DocTitle=Rotterdam%20-%20Schoharie%20Part%20102%20Report",
+  "PSEG Long Island / LIPA 2025 LTP (Dec 3, 2025): https://www.nyiso.com/documents/20142/56616218/PSEG-LI-2025-LTP.pdf",
+  "LIPA 2026 LTP Solutions (Dec 8, 2026): https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e",
+  "LIPA 2026 LTP Needs (Nov 5, 2026): https://www.nyiso.com/documents/20142/59567501/05_2026-LIPA_LTP_Needs_Presentation_Final.pdf/a28fc80a-d6ac-4f91-45fe-657fd536701a",
+  "LIPA Board annual report on T&D construction: https://www.lipower.org/wp-content/uploads/2025/12/5.3-Consideration-of-Approval-of-the-Annual-Report-on-the-Board-Policy-on-TD-Construction-with-ERM-Update-on-Associated-Risk.pdf",
+  "PSEG LI Bridge to Buell page and June 2026 summer readiness release: https://www.psegliny.com/reliability/bridgetobuell",
+  "Southampton - Deerfield project site and PSC Case 24-T-0113 order: https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B807DF399-0000-CF48-BBA4-1A41C7176D36%7D",
+  "O&R 2023 LTP (NYISO copy): https://www.nyiso.com/documents/20142/40899576/02d-O&R-LTP-NOV2023.pdf/054a2d95-198e-5031-e3f5-7421279e7f81",
+  "O&R 2026 LTP Solutions (Dec 8, 2026) and Needs (Oct 19, 2026): https://www.nyiso.com/documents/20142/59889497/04_ORU%202026%20LTP%20Solutions.pdf/8e44cd21-80a2-b67a-8168-60421be117b4",
+  "O&R CLCPA Phase 1 status report (Dec 2025): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB064809B-0000-C453-A70A-E2941FF1DF0B%7D&DocTitle=OR%20Phase%201%20Status%20Report%20December%202025",
+  "O&R Q1/Q2 RY2 capex reports (2026) and rate case 24-E-0060 joint proposal / staff testimony: https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30AA01A0-0000-C92F-9F77-E7064E5C6014%7D&DocTitle=Q2%20RY2%20Elec-Gas%20Capex%20OM%20Reports",
+  "O&R Woodbury - Highland Falls project page, US Army West Point NHPA packet (Feb 2026), NY DOS coastal consistency (2026): https://www.oru.com/en/our-energy-future/our-energy-projects/woodbury-to-highland-falls-transmission",
+  "O&R Long-Range Transmission Plan 2022-2031 (2021; no newer line detail): https://edge-e-dcxprod-web-bechbkdqagefb9ge.a03.azurefd.net/-/media/files/oru/documents/business-partners/transmission-planning/long-tem-transmission-plan.pdf?rev=b99c82b7e76b44fb8033f40aaf9bc4d6",
+  "Con Edison 2025 LTP (no sub-115 kV line projects): https://www.nyiso.com/documents/20142/55462035/03b_CECONY_2025_LTP.pdf",
+  "NYSEG/RG&E 2023 LTP (NYISO copy) and 2025 LTP excerpts (115 kV+ only): https://www.nyiso.com/documents/20142/40899576/02c-2023-NYSEG-RGE-LTP.pdf/e842bd4a-922e-7431-e662-fca2647f3d82",
+  "NYSEG/RG&E Five-Year Capital Investment Plan 2026-2030 (Apr 1, 2026), project sheets searched for 34.5/46 kV line work: https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D",
+  "NYSEG/RG&E Capital Investment Plan Annual Variance Report 2025 (Apr 2026): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90BF4A9D-0000-C92C-B076-BA23E922BBE9%7D",
+  "NYSEG/RG&E Proactive Planning status report Q4 2025: https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B501F5C9B-0000-C62B-9707-47E4333AA7CC%7D&DocTitle=NYSEG-RGE%20Quarterly%20Proactive%20Planning%20Status%20Report%20Q4",
+  "NYSEG/RG&E Urgent Upgrade Projects petition (Nov 2024): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BD0586A93-0000-C68A-9C46-31CE3784468F%7D",
+  "NYSEG/RG&E CLCPA Phase 2 status report (June 2026): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+  "NYSEG Line 542/565 and Line 546 fact sheets: https://www.nyseg.com/documents/d/nyseg/phase-ii-500-series-lines-542-565-fact-sheet-pdf",
+  "NYSEG Reliability Projects page (all county listings) and linked TLD 510/521/526, Van Etten 570, Circuit 590 pages: https://www.nyseg.com/ourcompany/reliableservice/reliability-projects",
+  "NY DPS Active Article VII Cases table (Sept 2025): https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf",
+  "NYPA transmission plan link (returned an HTML page, not the PDF; NYPA has no sub-115 kV lines in the Gold Book): https://nypa.gov/-/media/nypa/documents/document-library/transmission/nypa-transmission-plan.pdf"
+ ],
+ "blocked": [
+  "https://nypa.gov/-/media/nypa/documents/document-library/transmission/nypa-transmission-plan.pdf: returned a small HTML page instead of the PDF; not read",
+  "http://www.oneontasouthnyseg.com/index.htm: 301 redirect / Cloudflare page via fetch service; NYSEG Oneonta South project not read",
+  "https://upstateupgrade.nationalgrid.com/: Cloudflare challenge reported by the 115 kV sweep; not retried (Mohawk Valley CGPP page seen only as a search excerpt)",
+  "https://documents.dps.ny.gov/public/MatterManagement/CaseMaster.aspx: case filing lists load by script; individual documents found by search instead"
+ ],
+ "left_out": {
+  "kv10-nyiso-ngrid-mortimer-golah-109": "Mortimer - Golah 109 69 kV rebuild: converted to 115 kV (Case 25-T-0235), already covered at 115 kV",
+  "kv10-nyiso-lipa-brookhaven-riverhead": "Brookhaven - Riverhead 69 kV circuit conversion to 138 kV (2031-2033): converted to 138 kV, covered by 138 kV+ list",
+  "kv10-nyiso-chge-kerhonkson-conversion": "Sturgeon Pool - High Falls - Kerhonkson 69-to-115 kV conversion: converted to 115 kV, already covered",
+  "kv10-nyiso-lipa-canal-deerfield": "Canal - Deerfield 69 kV reconfiguration (June 2027): paralleling two existing circuits, no rebuild/reconductor/new line described",
+  "kv10-nyiso-lipa-port-washington-great-neck": "Port Washington - Great Neck 69-484 re-energize (June 2027): return of an existing circuit to service, no construction described",
+  "kv10-nyiso-lipa-post-2031": "Far Rockaway - Woodmere 69-259 (2032), Valley Stream - Prospect 33-334 (2032), Moriches - South Manor 69-855 (2033), Newbridge - Meadowbrook 69-466 (2035), Lindenhurst - Sterling, Berry St - S Farmingdale, Babylon - W Babylon, Babylon - Brightwaters, Pilgrim - Brentwood 660/768 upgrades and Pilgrim - Indian Head new 69 kV (2035): outside window",
+  "kv10-nyiso-lipa-amagansett-ct-taps": "Amagansett - Navy Road / Hither Hills CT tap adjustments (2034): relay/CT setting changes and outside window",
+  "kv10-nyiso-or-lines-12-13-131": "O&R 69 kV Lines 12 & 13/131 upgrade: moved to 2035 in Dec 2025 CLCPA report (outside window)",
+  "kv10-nyiso-or-western-34kv": "O&R Western Division 34.5 kV to 69 kV upgrade program: no named line ends beyond Line 18 (listed)",
+  "kv10-nyiso-nyseg-line-539": "NYSEG 34.5 kV Line 539 Marshall - Marsh Hill partial rebuild: cancelled per June 2026 CLCPA Phase 2 report",
+  "kv10-nyiso-nyseg-line-880": "NYSEG 46 kV Line 880 Rainbow Falls - Cabot rebuild: Phase 1/2 South energized Aug 2023 (before window); Phase 2 North (5.75 mi) shows ISD H2 2028 in the Apr 2026 capital plan but a NYSEG news release says it was electrified after starting July 2025; conflicting dates, left out pending confirmation",
+  "kv10-nyiso-nyseg-line-805": "NYSEG 46 kV Line 805 (22 mi, Brewster division) full rebuild, ISD H2 2031: line terminal substations not named in the source",
+  "kv10-nyiso-nyseg-tld-lines": "NYSEG TLD Lines 510, 521, 526 (34.5 kV, 2026-27): pole/crossarm repairs at listed locations, not a rebuild",
+  "kv10-nyiso-nyseg-centerport": "NYSEG Centerport new 34.5 kV line Hamilton - Centerport (2024 urgent petition): 2026 plan reduced scope to a new substation at the existing Centerport tap, no new line",
+  "kv10-nyiso-nyseg-arkport-cas": "NYSEG CAS Hornell Arkport ~7 mi new 34.5 kV line to Webbs Crossing (H2 2031): far end not named",
+  "kv10-nyiso-nyseg-afton": "NYSEG Afton new 34.5 kV circuit: breaker/substation work only",
+  "kv10-nyiso-rge-trp-uprates": "RG&E TRP Lines 737, 739, 764 and Circuits 762, 567/680, 769, 766 uprates: line ends not named, no dates",
+  "kv10-nyiso-rge-line-813": "RG&E new Line 813 (Webster): mentioned only as an alternative; ends not given",
+  "kv10-nyiso-ngrid-subt-refurb": "National Grid sub-T refurbs (Varick - Bristol Hill 202, Gasport - Telegraph 312, Theresa - S Philadelphia 21, Warrensburg - Ft Gage 8, Balmat - Fowler 27, McIntyre - Hammond 24, Carthage - Taylorville 21/22/26, Lyndonville - Medina 301, Bristol Hill - Phoenix 23, Cortland 20/23, Deerfield - Whitesboro 26): structure replacement scope and/or no in-service date",
+  "kv10-nyiso-ngrid-sherman-ashville-863": "National Grid Sherman - Ashville 863 reconductor 3.6 mi: in construction (FY26 Q2) but no in-service date stated",
+  "kv10-nyiso-ngrid-mvtu-cgpp": "National Grid Mohawk Valley Transmission Upgrade (69/115 kV, CGPP): completion May 2034, outside window",
+  "kv10-nyiso-ngrid-spier-queensbury": "National Grid Spier - Queensbury 5/17 rebuild (3.5 mi, 11/2029): voltage not stated in sources read",
+  "kv10-nyiso-chge-clinton-ave-tap": "Central Hudson Clinton Ave 69 kV tap retirement: retirement, not a new or upgraded line",
+  "kv10-nyiso-coned": "Con Edison: 2025 LTP lists only 138/345 kV projects and 27 kV area substations"
+ },
+ "projects": [
+  {
+   "key": "kv10-nyiso-chge-saugerties-north-catskill",
+   "name": "Saugerties - North Catskill 69 kV Line Rebuild (built to 115 kV design, operated at 69 kV)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Saugerties",
+     "state": "NY",
+     "county": "Ulster",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Catskill",
+     "state": "NY",
+     "county": "Greene",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12.5,
+   "in_service": "2026-03",
+   "stage": "built",
+   "stage_basis": "Central Hudson LTP (Apr 2026): 'Rebuild 69 kV Saugerties - North Catskill for 115 kV and operate at 69 kV', Article VII approved, Completed March 2026; 2026 Gold Book Table VII lists 12.5 mi, operating 69 kV / design 115 kV, In-Service 2025. Left out of the 115 kV sweep because it runs at 69 kV.",
+   "docket": "17-T-0816",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-chge-honk-falls-neversink",
+   "name": "Honk Falls - East Delaware - West Delaware - Neversink 69 kV HG Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Honk Falls",
+     "state": "NY",
+     "county": "Ulster",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Delaware",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "West Delaware",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Neversink",
+     "state": "NY",
+     "county": "Sullivan",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 16.1,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "Central Hudson LTP (Apr 2026) firm project 'Rebuild 69 kV HG Line from Honk Falls to Neversink' with 556 ACSS, In Design, Part 102 required, Ulster/Sullivan, in-service June 2029 (earlier 2028). Gold Book 2026 Table VII lists three sections (13.5 + 0.6 + 2.0 mi), S 2028.",
+   "docket": "",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-chge-north-catskill-coxsackie",
+   "name": "North Catskill - Coxsackie 69 kV Line Rebuild (built for 115 kV, operated at 69 kV)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "North Catskill",
+     "state": "NY",
+     "county": "Greene",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Coxsackie",
+     "state": "NY",
+     "county": "Greene",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.6,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "Central Hudson LTP (Apr 2026) CLCPA firm project: rebuild 69 kV North Catskill to Coxsackie for 115 kV and operate at 69 kV with 1033 ACSS, In Design, Part 102 required, June 2029; Gold Book 2026 Table VII: 8.6 mi, operating 69 / design 115 kV, S 2029.",
+   "docket": "",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-chge-pleasant-valley-rhinebeck",
+   "name": "Pleasant Valley - East Park - Staatsburg - Rhinebeck 69 kV Line Rebuild (built for 115 kV, operated at 69 kV)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Pleasant Valley",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Park",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Staatsburg",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rhinebeck",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 20.7,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "Central Hudson LTP (Apr 2026) non-firm project: rebuild 69 kV Pleasant Valley - East Park - Staatsburg - Rhinebeck for 115 kV and operate at 69 kV, In Design, Article VII/VIII required, December 2031; Gold Book 2026 Table VII sections 8.4 + 4.5 + 7.8 mi, W 2031.",
+   "docket": "",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-ngrid-rotterdam-schoharie-18-4",
+   "name": "Rotterdam - Schoharie Line 18 / Schenectady International - Rotterdam Line 4 69 kV Rebuild and Relocation",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Rotterdam",
+     "state": "NY",
+     "county": "Schenectady",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Schoharie",
+     "state": "NY",
+     "county": "Schoharie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Schenectady International",
+     "state": "NY",
+     "county": "Schenectady",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.93,
+   "in_service": "2027-03",
+   "stage": "planned",
+   "stage_basis": "National Grid 2025 LTP: Schoharie-Schenectady International-Rotterdam 18/4 Rebuild (~1 mi outside Rotterdam), Firm, Planned, 03/2027. Gold Book 2026: 0.93 mi double circuit, operating 69 kV / design 115 kV, S 2027. Part 102 report (Dec 2025) relocates ~8,200 ft of Line 18 and ~5,200 ft of Line 4 onto new routes built at 115 kV; Gold Book shows it operating at 69 kV, so it was left out of the 115 kV sweep.",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B50EC139B-0000-CE35-BD8A-0D219D4FA256%7D&DocTitle=Rotterdam%20-%20Schoharie%20Part%20102%20Report"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-ngrid-gloversville-marshville-6",
+   "name": "Gloversville - Marshville 69 kV Line 6 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Gloversville",
+     "state": "NY",
+     "county": "Fulton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Marshville",
+     "state": "NY",
+     "county": "Montgomery",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 21.6,
+   "in_service": "2028-03",
+   "stage": "planned",
+   "stage_basis": "National Grid Incremental LTP (Aug 20, 2026): Gloversville - Marshville #6 rebuild approximately 20 miles of 69 kV, Firm, Planned, 03/2028 (was Non-Firm 12/2030 in the Oct 2025 LTP). Gold Book 2026: 21.62 mi, 69 kV, W 2030. NG 2026 Capital Investment Plan describes rebuilding about 8 mi to 115 kV standards; operating voltage stays 69 kV.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "http://jointutilitiesofny.org/sites/default/files/2026%20Capital%20Investment%20Plan%20Redacted%20vf%20(003).pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-ngrid-phillips-barker-301",
+   "name": "Phillips - Barker 301 34.5 kV Line Reconductor and Structure Replacement",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Phillips",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Barker",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.08,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "National Grid 2026 NY Capital Investment Plan (Jan 2026), MVD system capacity: Phillips-Barker 301-34.5kV (C046465) replace 200 wood pole structures and reconductor 7.08 circuit miles with 336.4 kcmil; spending FY27-FY31. No in-service date stated.",
+   "docket": "",
+   "sources": [
+    "http://jointutilitiesofny.org/sites/default/files/2026%20Capital%20Investment%20Plan%20Redacted%20vf%20(003).pdf"
+   ],
+   "caiso_id": "C046465"
+  },
+  {
+   "key": "kv10-nyiso-ngrid-phillips-telegraph-304",
+   "name": "Phillips - Telegraph 304 34.5 kV Line Reconductor and Structure Replacement",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Phillips",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Telegraph",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.98,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "National Grid 2026 NY Capital Investment Plan: Phillips-Telegraph 304-34.5kV (C046466) 217 structure replacements and 1.98 miles of reconductoring; spending FY29-FY31. No in-service date stated.",
+   "docket": "",
+   "sources": [
+    "http://jointutilitiesofny.org/sites/default/files/2026%20Capital%20Investment%20Plan%20Redacted%20vf%20(003).pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF035849A-0000-C034-93C6-E56CC917B2BD%7D&DocTitle=FY26%20Q2%20CIP%20Quarterly%20Report"
+   ],
+   "caiso_id": "C046466"
+  },
+  {
+   "key": "kv10-nyiso-ngrid-bagdad-dake-hill-815",
+   "name": "Bagdad - Dake Hill 815 34.5 kV Line Refurbishment and Reconductor",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Bagdad",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Dake Hill",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "National Grid 2026 NY Capital Investment Plan: Bagdad-Dake Hill 815-34.5kV Refurbishment (C050292) replace 118 structures and reconductor about 8 miles of #1 copper; spending FY27-FY30; design stage in the FY26 Q2 CIP report. No in-service date stated.",
+   "docket": "",
+   "sources": [
+    "http://jointutilitiesofny.org/sites/default/files/2026%20Capital%20Investment%20Plan%20Redacted%20vf%20(003).pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF035849A-0000-C034-93C6-E56CC917B2BD%7D&DocTitle=FY26%20Q2%20CIP%20Quarterly%20Report"
+   ],
+   "caiso_id": "C050292"
+  },
+  {
+   "key": "kv10-nyiso-ngrid-warrensburg-chestertown-6",
+   "name": "Warrensburg - Chestertown 6 34.5 kV Line Reconductor (overhead and underground sections)",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Warrensburg",
+     "state": "NY",
+     "county": "Warren",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Chestertown",
+     "state": "NY",
+     "county": "Warren",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "National Grid 2026 NY Capital Investment Plan: Warrensburg-Chestertown 6 Reconductor OH (C093770), about 1 mile of 4/0 AL, and Reconductor UG (C093771), a limiting underground section of the 14-mile 34.5 kV line that feeds Chestertown, Riparius, Pottersville and Schroon Lake; spending through FY31. No in-service date stated. County from the Warrensburg/Chestertown station names (Warren County).",
+   "docket": "",
+   "sources": [
+    "http://jointutilitiesofny.org/sites/default/files/2026%20Capital%20Investment%20Plan%20Redacted%20vf%20(003).pdf"
+   ],
+   "caiso_id": "C093770"
+  },
+  {
+   "key": "kv10-nyiso-ngrid-rock-city-falls-west-milton",
+   "name": "Rock City Falls - West Milton 34.5 kV New Line (W. Milton Tap)",
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Rock City Falls",
+     "state": "NY",
+     "county": "Saratoga",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Milton",
+     "state": "NY",
+     "county": "Saratoga",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "National Grid 2026 NY Capital Investment Plan: W. Milton Tap 34.5kV New Line (CD00898), build a new 34.5 kV circuit between Rock City Falls and West Milton and retire the Ballston - Randall Rd 9 circuit; spending FY27-FY28; Final Engineering in the FY26 Q2 CIP report. No in-service date or length stated.",
+   "docket": "",
+   "sources": [
+    "http://jointutilitiesofny.org/sites/default/files/2026%20Capital%20Investment%20Plan%20Redacted%20vf%20(003).pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF035849A-0000-C034-93C6-E56CC917B2BD%7D&DocTitle=FY26%20Q2%20CIP%20Quarterly%20Report"
+   ],
+   "caiso_id": "CD00898"
+  },
+  {
+   "key": "kv10-nyiso-lipa-lake-success-belmont",
+   "name": "Lake Success - Belmont 69 kV New Underground Circuit",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Lake Success",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Belmont",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 3.3,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Gold Book 2026 Table VII: new 69 kV line Lake Success - Belmont (4.25 mi, 2500 kcmil XLPE UG) with Belmont 33-to-69 kV conversion, In-Service 2025 (year only). LIPA T&D construction report: about 3.3 miles of underground cable; PSEG LI June 2026 release lists it among summer 2026 improvements.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyiso.com/documents/20142/56616218/PSEG-LI-2025-LTP.pdf",
+    "https://www.lipower.org/wp-content/uploads/2025/12/5.3-Consideration-of-Approval-of-the-Annual-Report-on-the-Board-Policy-on-TD-Construction-with-ERM-Update-on-Associated-Risk.pdf",
+    "https://www.psegliny.com/en/Newsroom/2025/060526-SummerReliability"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-belmont-whiteside",
+   "name": "Belmont - Whiteside 69 kV New Underground Circuit",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Belmont",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Whiteside",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 2.0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Gold Book 2026 Table VII: new 69 kV line Belmont - Whiteside (1.75 mi UG) for the Belmont 69 kV conversion, In-Service 2025 (year only). LIPA T&D construction report: about 2.0 miles of underground cable.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyiso.com/documents/20142/56616218/PSEG-LI-2025-LTP.pdf",
+    "https://www.lipower.org/wp-content/uploads/2025/12/5.3-Consideration-of-Approval-of-the-Annual-Report-on-the-Board-Policy-on-TD-Construction-with-ERM-Update-on-Associated-Risk.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-bridgehampton-buell",
+   "name": "Bridgehampton - Buell 69 kV New Underground Circuit",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Bridgehampton",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Buell",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 7.6,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Gold Book 2026 Table VII: new 69 kV circuit Bridgehampton - Buell, In-Service 2025 (year only); LIPA T&D construction report: new 7.6-mile underground connection placed in service in 2025; PSEG LI project page: construction began January 2025, completion December 2025.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.lipower.org/wp-content/uploads/2025/12/5.3-Consideration-of-Approval-of-the-Annual-Report-on-the-Board-Policy-on-TD-Construction-with-ERM-Update-on-Associated-Risk.pdf",
+    "https://www.psegliny.com/reliability/bridgetobuell",
+    "https://www.psegliny.com/en/Newsroom/2025/060526-SummerReliability"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-southampton-deerfield",
+   "name": "Southampton - Deerfield 69 kV New Underground Circuit (138 kV construction)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Southampton",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Deerfield",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 4.5,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "in construction",
+   "stage_basis": "PSC Case 24-T-0113 order (Oct 17, 2025) adopted the joint proposal for a 4.5-mile 138 kV underground line to be operated initially at 69 kV; project site posts weekly construction updates from Jan 2026; LIPA 2026 LTP Solutions: Firm, June 2027.",
+   "docket": "24-T-0113",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B807DF399-0000-CF48-BBA4-1A41C7176D36%7D",
+    "https://southampton2deerfield.com/",
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-bayport-macarthur",
+   "name": "Bayport - MacArthur 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Bayport",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "MacArthur",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.11,
+   "in_service": "2028-06",
+   "stage": "planned",
+   "stage_basis": "Gold Book 2026 Table VII (LIPA): Bayport - MacArthur 3.7-mi 69 kV line, reconductor 2.11 miles of 477 kcmil ACSR with larger conductor, S 2028 (season only).",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-valley-stream-malverne-lakeview",
+   "name": "Valley Stream - Malverne / Lakeview 69 kV Circuits 69-267/264 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Valley Stream",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Malverne",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lakeview",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions (Dec 8, 2026): total rebuild of the circuits from Valley Stream to Malverne and Valley Stream to Lakeview (69-267/264), Non-Firm, New Project, June 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-west-hempstead-malverne-lakeview",
+   "name": "West Hempstead - Malverne / Lakeview 69 kV Circuits 69-353/352 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "West Hempstead",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Malverne",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lakeview",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: total rebuild of circuits Malverne - West Hempstead and West Hempstead - Lakeview (69-353/352), Non-Firm, June 2027 (replaces the 2025 LTP's June 2033 Malverne - West Hempstead upgrade; Gold Book 2026 lists 2.16 mi, S 2033).",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e",
+    "https://www.nyiso.com/documents/20142/56616218/PSEG-LI-2025-LTP.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-floral-park-garden-city-park",
+   "name": "Floral Park - Garden City Park 33 kV Circuit 33-318 Rebuild",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Floral Park",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Garden City Park",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: total rebuild of the circuit from Floral Park to Garden City Park (33-318; LIPA's 33/34.5 kV sub-transmission), Non-Firm, New Project, June 2030.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-elmont-whiteside",
+   "name": "Elmont - Whiteside 33 kV Circuit 33-319 Rebuild",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Elmont",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Whiteside",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: total rebuild of the circuit between Elmont and Whiteside (33-319), Asset Health, Non-Firm, June 2030.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-hewlett-broadway",
+   "name": "Hewlett - Broadway 33 kV Circuit 33-233 Rebuild",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Hewlett",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Broadway",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: total rebuild of the circuit between Hewlett and Broadway (33-233), Non-Firm, New Project, June 2031.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-stewart-manor-lake-success",
+   "name": "Stewart Manor - Lake Success 69 kV Circuits 69-365/366 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Stewart Manor",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lake Success",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: total rebuild of the circuit between Stewart Manor and Lake Success (69-365/366), Asset Health, Non-Firm, June 2031.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-lake-success-new-hyde-park",
+   "name": "Lake Success - New Hyde Park 69 kV Circuit 69-366 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Lake Success",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "New Hyde Park",
+     "state": "NY",
+     "county": "Nassau",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: total rebuild of the circuit between Lake Success and New Hyde Park (69-366), Asset Health, Non-Firm, June 2031.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-ruland-pinelawn",
+   "name": "Ruland Road - Pinelawn 69 kV Circuit 69-755 Upgrade",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Ruland Road",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county from LIPA Babylon load pocket"
+    },
+    {
+     "name": "Pinelawn",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county from LIPA Babylon load pocket"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.6,
+   "in_service": "2031-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: upgrade the existing 69 kV circuit between Ruland Road and Pinelawn (69-755), Non-Firm, June 2031 (was June 2030). Gold Book 2026: rebuild existing 3.6-mi underground 69 kV circuit, S 2030.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-ocean-beach-fire-island-pines",
+   "name": "Ocean Beach - Fire Island Pines 23 kV New Circuit",
+   "kv": 23,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Ocean Beach",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Fire Island Pines",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 5.9,
+   "miles_upgraded": 0,
+   "in_service": "2031-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: install a new 23 kV circuit between Ocean Beach and Fire Island Pines substations, Non-Firm, June 2031; Gold Book 2026: 5.9 mi, 1500 kcmil cable, S 2031.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-port-jefferson-terryville",
+   "name": "Port Jefferson - Terryville 69 kV Circuits 69-876/875 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Port Jefferson",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Terryville",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: total rebuild of the circuits between Port Jefferson and Terryville (69-876/875), Non-Firm, New Project, June 2031.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-southold-orient",
+   "name": "Southold - Orient 23 kV Circuit 23-859 Rebuild",
+   "kv": 23,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Southold",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Orient",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: rebuild of the circuit between Southold and Orient Point (23-859), Asset Health, Non-Firm, New Project, June 2030.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-lipa-suffolk-air-quogue",
+   "name": "Suffolk Air - Quogue 69 kV Circuit 69-953 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "PSEG Long Island (LIPA)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Suffolk Air",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county from LIPA East of Holbrook area"
+    },
+    {
+     "name": "Quogue",
+     "state": "NY",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "LIPA 2026 LTP Solutions: rebuild of the circuit between Suffolk Air and Quogue (69-953), Asset Health, Non-Firm, New Project, June 2030.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/05_2026-LIPA_LTP_Solutions_Presentation_Final.pdf/49e5a806-f4a3-91b6-2c53-111054fc826e"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-or-harriman-west-point",
+   "name": "Harriman/Woodbury - Highland Falls - West Point 34.5 kV to 69 kV Rebuild (Lines 841/851/853)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Orange & Rockland Utilities",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Harriman",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dean",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Point 2 (Delafield)",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wilson Gate",
+     "state": "NY",
+     "county": "Orange",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2.5,
+   "miles_upgraded": 9.5,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "Rebuild three 34.5 kV lines (841/851/853) as two single-circuit 69 kV lines (about 12-13 mi: 9.5 mi existing ROW plus 2.5 mi new ROW) to West Point 2 and a new Wilson Gate substation, retiring Highland Falls substation (Army NHPA packet Feb 2026; NY DOS coastal consistency 2026). O&R rate case staff testimony (May 2024) gave an in-service date of June 2027; capex spending continues in 2026. Federal review was still under way in 2026.",
+   "docket": "",
+   "sources": [
+    "https://www.oru.com/en/our-energy-future/our-energy-projects/woodbury-to-highland-falls-transmission",
+    "https://home.army.mil/westpoint/5017/7004/4909/Adverse_Effect_Packet_20260202.pdf",
+    "https://dos.ny.gov/system/files/documents/2026/10/f-2026-0448_1.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B60E6AB8F-0000-CDE4-B7A8-0A278A13EFA4%7D",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30AA01A0-0000-C92F-9F77-E7064E5C6014%7D&DocTitle=Q2%20RY2%20Elec-Gas%20Capex%20OM%20Reports",
+    "https://www.nyiso.com/documents/20142/40899576/02d-O&R-LTP-NOV2023.pdf/054a2d95-198e-5031-e3f5-7421279e7f81"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-or-line-96-monroe-blooming-grove",
+   "name": "Monroe - Blooming Grove 69 kV Line 96 Double-Circuit Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Orange & Rockland Utilities",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Monroe",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Blooming Grove",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "O&R Jan 2024 release: rebuild the existing 69 kV line between Monroe and Blooming Grove substations as a double-circuit line on the existing ROW; O&R 2023 LTP: Line 96 Rebuild, Dec 2027, Design. O&R Q2 2026 capex report shows Line 96 Double Circuit Rebuild and a new second-circuit terminal at Monroe under way in 2026.",
+   "docket": "",
+   "sources": [
+    "https://www.oru.com/en/about-us/media-center/news/2024/01-26/orange-and-rockland-utilities-clean-energy-goals-investments",
+    "https://www.nyiso.com/documents/20142/40899576/02d-O&R-LTP-NOV2023.pdf/054a2d95-198e-5031-e3f5-7421279e7f81",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30AA01A0-0000-C92F-9F77-E7064E5C6014%7D&DocTitle=Q2%20RY2%20Elec-Gas%20Capex%20OM%20Reports"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-or-line-18-rio-port-jervis",
+   "name": "Rio - Port Jervis Line 18 34.5 kV to 69 kV Conversion and Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Orange & Rockland Utilities",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Rio",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Port Jervis",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.25,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "DPS staff testimony (Case 24-E-0060, May 2024): Line 18 runs from Rio to Port Jervis substations, about 6.25 mi, to be reconductored and raised from 34.5 kV to 69 kV. O&R CLCPA Phase 1 status report (Dec 2025): Upgrade Line 18 to 69 kV, in-service 2029 (year only), contractor continuing design.",
+   "docket": "24-E-0060",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BE0E1AB8F-0000-C0E3-8B3C-11368E9E57A2%7D&DocTitle=Staff%20Electric%20Infrastructure%20and%20Operations%20Direct%20Testimony",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB064809B-0000-C453-A70A-E2941FF1DF0B%7D&DocTitle=OR%20Phase%201%20Status%20Report%20December%202025",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30AA01A0-0000-C92F-9F77-E7064E5C6014%7D&DocTitle=Q2%20RY2%20Elec-Gas%20Capex%20OM%20Reports"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-or-washington-heights-bullville",
+   "name": "Washington Heights - Bullville 69 kV New Overhead Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "Orange & Rockland Utilities",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Washington Heights",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bullville",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "O&R rate plan joint proposal (Case 24-E-0060) and 2026 capex reports list 'OH 69 kV TL from Washington Heights to Bullville' with a 'Washington Heights Second 69kV Transmission Terminal'; spending planned 2025-2027. No in-service date or length stated (the related New Bullville substation is listed for 2030).",
+   "docket": "24-E-0060",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={0043B495-0000-C413-BF18-0E262AD26F75}",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30AA01A0-0000-C92F-9F77-E7064E5C6014%7D&DocTitle=Q2%20RY2%20Elec-Gas%20Capex%20OM%20Reports",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB064809B-0000-C453-A70A-E2941FF1DF0B%7D&DocTitle=OR%20Phase%201%20Status%20Report%20December%202025"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-or-state-school-road-loop",
+   "name": "Line 991 (Sugarloaf - Hunt) 69 kV Loop-in to New State School Road Substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "Orange & Rockland Utilities",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "State School Road",
+     "state": "NY",
+     "county": "Orange",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sugarloaf",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hunt",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "O&R 2026 LTP Solutions (Dec 8, 2026): construct a new 69 kV State School Road substation on Line 991 between Sugarloaf and Hunt substations (five-breaker ring bus), Firm, in-service 06/01/2027; capex reports carry a separate 'Transmission to State School Road Sub' item.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/04_ORU%202026%20LTP%20Solutions.pdf/8e44cd21-80a2-b67a-8168-60421be117b4",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30AA01A0-0000-C92F-9F77-E7064E5C6014%7D&DocTitle=Q2%20RY2%20Elec-Gas%20Capex%20OM%20Reports"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-or-forest-avenue-loop",
+   "name": "Line 312 (Monroe - Harriman) 69 kV Loop-in to New Forest Avenue Substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "Orange & Rockland Utilities",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Forest Avenue",
+     "state": "NY",
+     "county": "Orange",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Monroe",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Harriman",
+     "state": "NY",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "O&R 2026 LTP Solutions: construct a new 69 kV Forest Avenue substation on Line 312 between Monroe and Harriman (four-breaker in-and-out configuration), Firm, 06/01/2027; capex reports list 'Forest Avenue OH Transmission'. Dec 2025 CLCPA report: construction expected to begin Q2 2026.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/59889497/04_ORU%202026%20LTP%20Solutions.pdf/8e44cd21-80a2-b67a-8168-60421be117b4",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30AA01A0-0000-C92F-9F77-E7064E5C6014%7D&DocTitle=Q2%20RY2%20Elec-Gas%20Capex%20OM%20Reports",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB064809B-0000-C453-A70A-E2941FF1DF0B%7D&DocTitle=OR%20Phase%201%20Status%20Report%20December%202025"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-line-542-wayland-atlanta",
+   "name": "Wayland - Atlanta 34.5 kV Line 542 Rebuild",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Wayland",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Atlanta",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "NYSEG fact sheet: rebuild of the ~6-mile 34.5 kV Line 542 from Wayland to Atlanta, construction Q4 2026, in service Q4 2027. A CLCPA Phase 2 project approved by the PSC in Case 20-E-0197; June 2026 Phase 2 status report: ISD 2027, major materials arriving.",
+   "docket": "20-E-0197",
+   "sources": [
+    "https://www.nyseg.com/documents/d/nyseg/phase-ii-500-series-lines-542-565-fact-sheet-pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-line-565-meyer-wayland",
+   "name": "Meyer - Wayland 34.5 kV Line 565 Rebuild",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Meyer",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Wayland",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "NYSEG fact sheet: Line 565 (~8 mi, 1.4 mi double circuit with Line 534) between Meyer and Wayland substations to be rebuilt; construction Q4 2026, in service Q4 2027. CLCPA Phase 2 (Case 20-E-0197); June 2026 status report: ISD 2027, 70% design.",
+   "docket": "20-E-0197",
+   "sources": [
+    "https://www.nyseg.com/documents/d/nyseg/phase-ii-500-series-lines-542-565-fact-sheet-pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-line-546-marsh-hill-troupsburg",
+   "name": "Marsh Hill - Jasper - Troupsburg 34.5 kV Line 546 Rebuild",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Marsh Hill",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Jasper",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Troupsburg",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "NYSEG fact sheet: rebuild three sections of 34.5 kV Line 546 (Marsh Hill - Jasper tap ~4 mi, Jasper tap - Troupsburg ~4 mi, Troupsburg - Pole 55 ~3 mi); construction Q3 2026, in service Q4 2027. CLCPA Phase 2 (Case 20-E-0197); June 2026 status report: ISD 2027.",
+   "docket": "20-E-0197",
+   "sources": [
+    "https://www.nyseg.com/documents/d/nyseg/phase-ii-500-series-lines-fact-sheet-546-pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-circuit-590-south-perry-warsaw",
+   "name": "South Perry - Silver Springs - Warsaw 34.5 kV Circuit 590 Rebuild",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "South Perry",
+     "state": "NY",
+     "county": "Wyoming",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Silver Springs",
+     "state": "NY",
+     "county": "Wyoming",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Warsaw",
+     "state": "NY",
+     "county": "Wyoming",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12.7,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG/RG&E 5-Year Capital Investment Plan (Apr 1, 2026): Circuit 590 Rebuild, 12.7-mi 34.5 kV line from South Perry to Silver Springs and on to Warsaw, IP2 partial approval, in service H2 2031. The older NYSEG project page gave construction Q1 2023 - Q3 2025; the 2026 plan supersedes it.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D",
+    "https://www.nyseg.com/ourcompany/reliableservice/reliability%20projects/circuit%20590%20rebuild"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-line-890-raquette-blue-mountain",
+   "name": "Raquette Lake - Blue Mountain Lake 46 kV Line 890 Rebuild",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Raquette Lake",
+     "state": "NY",
+     "county": "Hamilton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Blue Mountain Lake",
+     "state": "NY",
+     "county": "Hamilton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13.1,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG/RG&E Capital Investment Plan (Apr 2026): Line 890 Rebuild, 13.1 miles of 46 kV from Raquette Lake to Blue Mountain Lake substations along NY Route 28 (0.6-mi bridge section done); IP4, in service H2 2028; APA/DEC/USACE permits required.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-line-455-chenango-bridge-bevier",
+   "name": "Chenango Bridge - Nowlan Road - Bevier Street 34.5 kV Line 455 Reconductor",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Chenango Bridge",
+     "state": "NY",
+     "county": "Broome",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Nowlan Road",
+     "state": "NY",
+     "county": "Broome",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bevier Street",
+     "state": "NY",
+     "county": "Broome",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.6,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG/RG&E Capital Investment Plan (Apr 2026): 34.5 kV Line 455 Upgrades (Binghamton division): reconductor Chenango Bridge to Nowlan to Bevier (4.6 mi) with selected structure replacements, ISD 2030 (year only); pre-conceptual.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-kents-falls-34kv",
+   "name": "Kents Falls - Schluter Sites 34.5 kV New Circuit (Kents Falls Upgrade)",
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Kents Falls",
+     "state": "NY",
+     "county": "Clinton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Schluter customer sites near I-87 Exit 36 / Plattsburgh International Airport",
+     "state": "NY",
+     "county": "Clinton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 8.8,
+   "miles_upgraded": 6.1,
+   "in_service": "2029-06",
+   "stage": "approved",
+   "stage_basis": "NYSEG Capital Investment Plan (Apr 2026), Proactive Planning - Kents Falls: new 115/34.5 kV transformer at Kents Falls and a new ~8.8-mile 34.5 kV circuit to two new Schluter locations, ISD H1 2029. Proactive Planning report (Dec 2025): PSC-approved urgent project, cost raised to rebuild ~6.1 mi of existing 46 kV sub-transmission line to carry the new circuit as underbuild.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B501F5C9B-0000-C62B-9707-47E4333AA7CC%7D&DocTitle=NYSEG-RGE%20Quarterly%20Proactive%20Planning%20Status%20Report%20Q4"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-erwin-jct-presho",
+   "name": "Erwin Junction - Presho 34.5 kV Line Upgrade",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Erwin Junction",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Presho",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NYSEG Transmission Reinforcement Program (Capital Investment Plan Apr 2026, IP1 Originate): Elmira LAS - upgrade approximately 3 miles of 34.5 kV line between Erwin Junction and Presho substations with terminal upgrades at Presho. No in-service date.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-hilldale-west-woodbourne",
+   "name": "Hilldale - West Woodbourne 34.5 kV Line Upgrade",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Hilldale",
+     "state": "NY",
+     "county": "Sullivan",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Woodbourne",
+     "state": "NY",
+     "county": "Sullivan",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.5,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NYSEG Transmission Reinforcement Program (Capital Investment Plan Apr 2026, IP1 Originate): Liberty LAS - upgrade 34.5 kV line between Hilldale and W. Woodbourne (4.5 miles). No in-service date.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-ferndale-liberty",
+   "name": "Ferndale - Liberty 34.5 kV Line Upgrade",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Ferndale",
+     "state": "NY",
+     "county": "Sullivan",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Liberty",
+     "state": "NY",
+     "county": "Sullivan",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.5,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NYSEG Transmission Reinforcement Program (Capital Investment Plan Apr 2026, IP1 Originate): Liberty LAS - upgrade 34.5 kV line between Ferndale and Liberty (3.5 miles). No in-service date.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-nyseg-van-etten-erin-tie",
+   "name": "Van Etten - Erin 34.5 kV Tie Line / Rebuild (Van Etten 570 - Ridge Rd 501)",
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Van Etten",
+     "state": "NY",
+     "county": "Chemung",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Erin",
+     "state": "NY",
+     "county": "Chemung",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.4,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NYSEG project page: Van Etten 570 Resiliency Upgrades and Tie Line, an approximately 8.4-mile 34.5 kV tie line / line rebuild between the Van Etten 570 circuit and the Ridge Rd 501 circuit (Erin), along NY-224 and NY-223. No dates given.",
+   "docket": "",
+   "sources": [
+    "https://www.nyseg.com/web/nyseg/w/van-etten-570-resiliency-upgrades-and-tie-line",
+    "https://www.nyseg.com/ourcompany/reliableservice/reliability-projects"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-rge-line-812-station-424-73",
+   "name": "Station 424 - Station 73 34.5 kV New Line 812 (Webster)",
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 424",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Station 73",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "planned",
+   "stage_basis": "NYSEG/RG&E Capital Investment Plan (Apr 2026): New TL 812, a new 34.5 kV line between Station 424 and Station 73 along Klem Road and the Xerox campus (Webster Area Solution), with 12 kV underbuild; construction Jan - Jun 2028, ISD H2 2028.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-rge-line-798-station-42-49",
+   "name": "Station 42 - Station 49 34.5 kV Line 798 Underground Uprate",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 42",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Station 49",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.5,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "NYSEG/RG&E Capital Investment Plan (Apr 2026): Line 798 Uprate, add a parallel cable set / reconductor about 4.5 miles of 34.5 kV underground cable from Station 42 to Station 49; construction Mar - Jun 2027.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-rge-line-799-station-42-49",
+   "name": "Station 42 - Station 49 34.5 kV Line 799 Underground Uprate",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 42",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Station 49",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.5,
+   "in_service": "2027-10",
+   "stage": "planned",
+   "stage_basis": "NYSEG/RG&E Capital Investment Plan (Apr 2026): Line 799 Uprate, reconductor about 4.5 miles of 34.5 kV underground circuit from Station 42 to Station 49; construction Jul - Oct 2027.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-rge-line-778-station-42-43",
+   "name": "Station 42 - Station 43 34.5 kV Line 778 Underground Uprate",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 42",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Station 43",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-07",
+   "stage": "planned",
+   "stage_basis": "NYSEG/RG&E Capital Investment Plan (Apr 2026): Line 778 Uprate - Station 42 to 43, replace underground cables with 750 kcmil to reach 45 MVA summer normal; construction planned Mar - Jul 2026, ISD H2 2026. Completion not confirmed in sources read.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  },
+  {
+   "key": "kv10-nyiso-rge-station-56-115",
+   "name": "Station 56 - Station 115 34.5 kV New Circuit",
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 56",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Station 115",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 7.4,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "RG&E Transmission Reinforcement Program (Capital Investment Plan Apr 2026, IP1 Originate): Station 115 - new 34.5 kV circuit (7.4 miles) between Station 56 and Station 115 with terminal upgrades. No in-service date. County from RG&E Rochester service area.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
+   ]
+  }
+ ]
+}

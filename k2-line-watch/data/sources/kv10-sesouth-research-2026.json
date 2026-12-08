@@ -1,0 +1,1080 @@
+{
+ "source": "Line Watch under-115 kV sweep, Southeast (Dec 8, 2026): SERTP 2023-2026 regional plans (Southern/PowerSouth sections), FRCC RLRP 2024-2026 Form 13, Florida TYSPs 2024-2026 (Lakeland, DEF, FMPA/KUA/FPUA/Ocala, TECO, JEA, OUC, GRU, Seminole, Tallahassee, FPL), TECO rate-case MFRs, Duke Energy Florida and Tampa Electric project pages, FPSC need docket, Mississippi PSC CPCN dockets (Cooperative Energy), USDA RUS EA, GTC/MEAG/co-op reports and local news",
+ "checked": "2026-12-08",
+ "swept": [
+  "SERTP 2026 Regional Transmission Plan (Southern BAA incl. GPC/GTC/MEAG/APC/MPC and PowerSouth), re-read for <115 kV rows; only 46 kV items are the Baxley-Alma 46-to-115 kV conversion and Pell City 46 kV retirements: https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+  "SERTP 2026 Preliminary Expansion Plan (Non-CEII): https://www.southeasternrtp.com/docs/general/2026/2026_SERTP_Preliminary_Expansion_Plan_Report_(Non-CEII).pdf",
+  "SERTP 2023, 2024, 2025 Regional Transmission Plans (sub-115 kV rows in my states are 46-to-115 kV conversions only): https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+  "Georgia ITS 2025 Ten-Year Plan (no 46/69 kV line rows; 46 kV mentions are retirements/conversions): https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
+  "FRCC 2024, 2025, 2026 Regional Load & Resource Plans, Form 13 proposed transmission lines (69 kV rows: LAK and DEF): https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2026/FRCC_RLRP.pdf",
+  "Lakeland Electric 2024-2026 TYSPs (narrative and Schedule 10): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
+  "Duke Energy Florida 2024-2026 TYSPs (Schedule 10; only 69 kV item is Rattler Solar): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2026/DEF-revised.pdf",
+  "FMPA 2024-2026 TYSPs, Appendix II Table II-1 (KUA, FPUA, Ocala, Keys, Beaches 69 kV+ projects): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf",
+  "TECO 2024-2026 TYSPs (Schedule 10 has no 69 kV lines): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf",
+  "JEA, OUC, GRU, Seminole Electric, City of Tallahassee, FPL 2024-2026 TYSPs (no sub-115 kV line projects listed; FPL 34.5 kV items are collector buses): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/JEA.pdf",
+  "TECO 2024 rate case MFR Schedule F-8 (Docket 20240026-EI), 69 kV line construction projects: https://www.tampaelectric.com/495932/siteassets/files/rates/2024/03_mfrs/32_mfr-schedule-f-vol-iii-f3-through-f9.pdf",
+  "TECO 2021 rate case MFR Schedule F-8 (Docket 20210034-EI): https://www.psc.state.fl.us/library/filings/2021/03336-2021/03336-2021.pdf",
+  "Tampa Electric power line project pages (Boyette Rd-CR 672, Marion St-Hookers Point, Cass Street): https://www.tampaelectric.com/company/ourpowersystem/projects/marionsttohookerspoint/",
+  "Duke Energy Florida transmission project pages (Eustis-Dona Vista, Eustis-Eustis South, DeLand Industrial, DeLand West-Dona Vista, Mondon Hill), via search index: https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/eustis-transmission-line",
+  "FPSC Docket 20250078-EI need petition and PSC release (DeLand West-Dona Vista, incl. 69 kV rebuild): https://floridapsc.com/news-links/12277",
+  "Mississippi PSC CPCN dockets for Cooperative Energy 69 kV lines (2023-UA-10, 2023-UA-147, 2024-UA-43, 2025-UA-46, 2025-UA-81, 2026-UA-51) and MPC 2026-UA-26, via search index: https://ctsportal.psc.ms.gov/portal/PSC/DocketDetails?docketId=24149",
+  "Cooperative Energy 2024 and 2025 annual reports: http://cooperativeenergy.com/wp-content/uploads/2026/06/2025-Annual-Report.pdf",
+  "Singing River Electric Nov 2026 newsletter: http://singingriver.com/wp-content/uploads/2026/11/SRE_NOV_2026-web.pdf",
+  "USDA RUS EA East Moultrie - Hwy 37 230 kV (GTC), via search index: https://www.rd.usda.gov/media/file/download/usda-rd-east-moultrie-hwy37-ea-02262026.pdf",
+  "USDA RUS Lowman Energy Center Unit 3 EA (PowerSouth; 230/115 kV only): https://www.rd.usda.gov/media/file/download/usda-rd-ea-powersouth-lowman-01312026.pdf",
+  "Georgia Transmission 2024 and 2025 annual reports (46/69 kV mileage only, no project names): https://www.gatransmission.com/wp-content/uploads/2026/03/2025-Georgia-Transmission-Annual-Report.pdf",
+  "GTC Whitepath 46 kV fact sheet and Times-Courier / Amicalola EMC coverage: http://www.gatransmission.com/wp-content/uploads/2020/09/whitepath-fact-sheet.pdf",
+  "MEAG Power 2025 Annual Report: https://www.meagpower.org/wp-content/uploads/2026/06/MEAG-Power-2025-Annual-Report-Final.pdf",
+  "Georgia Power transmission projects list (all 115 kV+): https://www.georgiapower.com/about/grid-reliability/grid-improvements/grid-projects/transmission-projects.html",
+  "Escambia River EC news (PowerSouth 46-to-115 kV conversions): https://www.erec.com/news-releases/upgrading-power-infrastructure",
+  "Mississippi Power news center (Bayou Casotte substation rebuild; no sub-115 kV lines): https://www.mississippipower.com/community/news-center/2025/mississippi-power-completes-rebuild-of-bayou-casotte-substation.html",
+  "City of Jacksonville FY27 budget handout (JEA 69 kV items are structure replacement): http://apps2.coj.net/City_Council_Public_Notices_Repository/2026%20Meeting%204%20Handout%20-%20Final.pdf"
+ ],
+ "blocked": [
+  "https://ctsportal.psc.ms.gov/portal/PSC/DocketDetails?docketId=24149: HTTP 202 with empty body to scripted request (bot challenge); MS PSC documents read only through search-index excerpts, not fetched directly",
+  "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects: HTTP 403 to scripted requests in earlier sweeps; DEF pages read only through search-index excerpts",
+  "https://www.tampaelectric.com/company/ourpowersystem/projects/powerlines: HTTP 404 (moved); project pages read through search index"
+ ],
+ "left_out": {
+  "kv10-sesouth-coop-energy-line4b-line5": "Cooperative Energy Line 4B (Lake GOAB - New Decatur GOAB) and Line 5 (Newton - Decatur) 69 kV rebuilds, Scott/Newton Co. MS (Docket 2026-UA-51): CPCN granted 10/06/2026 but no in-service date stated in sources read (approved stage without a date)",
+  "kv10-sesouth-coop-energy-ovett": "Cooperative Energy L125 Ovett GOAB - Ovett Substation 69 kV, 0.2 mi, Jones Co. MS (Docket 2025-UA-81): CPCN granted 10/16/2025, construction to start within 12 months; no in-service date stated",
+  "kv10-sesouth-coop-energy-line37d": "Cooperative Energy Line 37D Wiggins 69 kV (7.2 mi at 161 kV construction), Stone Co. MS (Docket 2023-UA-10): filed Jan 2023; no order date or in-service date seen; may predate Dec 2023",
+  "kv10-sesouth-coop-energy-east-dixie": "Cooperative Energy East Dixie lines (Docket 2023-UA-147): 161 kV, above range",
+  "kv10-sesouth-coop-energy-jayess": "Cooperative Energy Jayess Area Reliability Improvement (Docket 2023-UA-20): 115 kV, above range",
+  "kv10-sesouth-coop-energy-lake-walthall": "Cooperative Energy / Magnolia EPA Lake Walthall delivery point (Docket 2025-UA-46): voltage and line details not seen in sources read",
+  "kv10-sesouth-soco-baxley-alma": "Georgia Power Baxley - Alma 46 kV system conversion (SERTP 2029): rebuilt to 230 kV specs and operated at 115 kV; converted to 115 kV, already covered",
+  "kv10-sesouth-soco-pell-city-46": "Alabama Power Pell City area 46 kV retirements (SERTP 2032): retirement only, and after window",
+  "kv10-sesouth-erec-46-115": "PowerSouth/Escambia River EC Chumuckla, Wallace, Allentown 46-to-115 kV conversions: converted to 115 kV",
+  "kv10-sesouth-gtc-roopville": "GTC Roopville 46 kV rebuild to 230 kV: converted to 230 kV",
+  "kv10-sesouth-gtc-moultrie-46-115": "GTC East Moultrie EA '10 mi of 46 kV replaced with 115 kV' (other than the Moultrie - Buddy Snipes underbuild): becomes 115 kV",
+  "kv10-sesouth-kua-van-meter": "KUA Van Meter substation in-and-out on line 04-0710, 69 kV (FMPA 2026 TYSP, 04/2027): terminals of line 04-0710 not stated, so the loop-in has only one named end",
+  "kv10-sesouth-kua-urd": "KUA OH-to-URD conversion (1,700 ft) of lines 04-2127/04-2123 and FDOT pole relocation: segment undergrounding/relocation, no line between two places",
+  "kv10-sesouth-fpua-2034": "FPUA Lawnwood - Garden City and Savannah - King 69 kV reconductors: est. in-service 12/2034, after window",
+  "kv10-sesouth-teco-gannon-millpoint": "TECO Gannon - Millpoint 69 kV rebuild (circuit 66067, 2022 test-year project): likely in service before Dec 2023; no date in window seen",
+  "kv10-sesouth-teco-boyette-cr672": "TECO Boyette Road (Fishhawk Blvd) - CR 672 Substation new line (~10 mi, construction 2024): voltage not stated on the project page; may be the 'CR672 to circuit 66031' 69 kV item but not confirmed",
+  "kv10-sesouth-teco-spp-69": "TECO Storm Protection Plan 69 kV 'Transmission Asset Upgrades' by circuit number (2026): pole hardening program, no named ends",
+  "kv10-sesouth-def-mondon-hill-69": "DEF Brooksville West - Mondon Hill - Bushnell East: existing 69 kV circuits rebuilt onto shared structures for the new 230 kV line; 69 kV circuit terminals not stated",
+  "kv10-sesouth-jea-680-ug": "JEA 69 kV circuit 680 underground cable replacement (~1,200 ft from Dillon substation, bid Oct 2026): short cable replacement; far end not stated",
+  "kv10-sesouth-jea-691-693": "JEA 69 kV circuit 691-693 structure replacement (FY27 budget): structure replacement program",
+  "kv10-sesouth-fairhope-46": "City of Fairhope AL 46 kV transmission line 2025 modifications (pole replacement and relocation): no named line between two places",
+  "kv10-sesouth-fpl-34kv": "FPL TYSP 34.5 kV items: solar/BESS collector bus work inside plants",
+  "kv10-sesouth-meag-aultman-bonaire": "MEAG Aultman Road - Bonaire line replacement (2025): voltage not stated (likely 115 kV)"
+ },
+ "projects": [
+  {
+   "key": "kv10-sesouth-lak-hamilton-dranefield",
+   "name": "Hamilton - Dranefield 69 kV Line (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Lakeland Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Hamilton",
+     "state": "FL",
+     "county": "Polk",
+     "new": true,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    },
+    {
+     "name": "Dranefield",
+     "state": "FL",
+     "county": "Polk",
+     "new": false,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    }
+   ],
+   "miles_new": 5.5,
+   "miles_upgraded": 0,
+   "in_service": "2025-06",
+   "stage": "built",
+   "stage_basis": "Lakeland 2026 TYSP (Apr 2026): new 69/12.47 kV Hamilton substation served by the Hamilton-Dranefield 69 kV line was energized in June 2025; 2024 TYSP Schedule 10 gives 5.5 mi, 69 kV, $5.6M; FRCC 2025 Form 13 listed it for 5/2025.",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2024/Lakeland%20Electric.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2025/FRCC_RLRP.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-lak-mrep-tenoroc",
+   "name": "MREP - Tenoroc 69 kV Line (new, McIntosh reciprocating engine plant tie)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Lakeland Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "MREP (McIntosh Reciprocating Energy Project)",
+     "state": "FL",
+     "county": "Polk",
+     "new": true,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    },
+    {
+     "name": "Tenoroc",
+     "state": "FL",
+     "county": "Polk",
+     "new": false,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    }
+   ],
+   "miles_new": 0.66,
+   "miles_upgraded": 0,
+   "in_service": "2025-01",
+   "stage": "built",
+   "stage_basis": "Lakeland 2025 and 2026 TYSPs: MREP plant linked to the grid via a new MREP-Tenoroc 69 kV line that became operational in January 2025; 2024 TYSP Schedule 10 gives 0.66 mi.",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2025/Lakeland%20Electric.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2024/Lakeland%20Electric.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2024/FRCC_RLRP.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-lak-east-opal-fuels",
+   "name": "East - Opal Fuels 69 kV Line Extension (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Lakeland Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "East",
+     "state": "FL",
+     "county": "Polk",
+     "new": false,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    },
+    {
+     "name": "Opal Fuels",
+     "state": "FL",
+     "county": "Polk",
+     "new": true,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-09",
+   "stage": "built",
+   "stage_basis": "Lakeland 2026 TYSP: the East to Ridge 69 kV line was extended to serve the new Opal Fuels 69/4.16 kV substation; the East to Opal Fuels 69 kV line and substation were energized in September 2024. Length not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-lak-hamilton-jd-page",
+   "name": "Hamilton - JD Page (TEC) 69 kV Tie Line (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Lakeland Electric / Tampa Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Hamilton",
+     "state": "FL",
+     "county": "Polk",
+     "new": false,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    },
+    {
+     "name": "JD Page (TEC)",
+     "state": "FL",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "Lakeland 2026 TYSP: Hamilton substation is planned to have an additional 69 kV line to TEC's JD Page substation, expected in service summer 2027; FRCC 2026 Form 13 lists LAK-TEC Hamilton - JD Page 69 kV, 06/2027 (length shown as 0).",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2026/FRCC_RLRP.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-lak-sutton-varrea",
+   "name": "Sutton - Varrea (TEC) 69 kV Tie Line (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Lakeland Electric / Tampa Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Sutton",
+     "state": "FL",
+     "county": "Polk",
+     "new": true,
+     "location_basis": "no coordinates; Lakeland TYSP says a new substation is built with this tie (assumed Sutton); county from Lakeland service area"
+    },
+    {
+     "name": "Varrea (TEC)",
+     "state": "FL",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "planned",
+   "stage_basis": "Lakeland 2026 TYSP: LE plans a new 69 kV interconnection with TEC, with construction of a new substation; the tie line will run from TEC's Varrea substation to LE's Sutton substation, in service by summer 2028. FRCC 2026 Form 13: LAK-TEC Sutton - Varrea 69 kV, 06/2028.",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2026/FRCC_RLRP.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-lak-indian-lake-galloway",
+   "name": "Indian Lake - Galloway 69 kV Line (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Lakeland Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Indian Lake",
+     "state": "FL",
+     "county": "Polk",
+     "new": true,
+     "location_basis": "no coordinates; new substation on West Socrum Loop Road per Lakeland TYSP; Polk County"
+    },
+    {
+     "name": "Galloway",
+     "state": "FL",
+     "county": "Polk",
+     "new": false,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "Lakeland 2026 TYSP: new Indian Lake 69/12.47 kV substation (West Socrum Loop Road) to be served by the proposed Indian Lake-Galloway 69 kV line, in service by winter 2029; FRCC 2026 Form 13: 12/2029.",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2026/FRCC_RLRP.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-lak-edge-solar-tap",
+   "name": "Edge Solar - Bridgewater-Orangedale 69 kV Tap (new generator tie)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Lakeland Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Edge Solar",
+     "state": "FL",
+     "county": "Polk",
+     "new": true,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    },
+    {
+     "name": "Bridgewater - Orangedale 69 kV line (tap)",
+     "state": "FL",
+     "county": "Polk",
+     "new": false,
+     "location_basis": "no coordinates; county from Lakeland Electric service area (Polk County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "Lakeland 2026 TYSP: Edge Solar (74.8 MW, 2027) will interconnect with LE's 69 kV system via a tap on the existing Bridgewater-Orangedale 69 kV line. Year only (2027).",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-def-rattler-nobleton",
+   "name": "Rattler Solar - Nobleton Switching Station 69 kV Line (new generator tie)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Duke Energy Florida",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Rattler",
+     "state": "FL",
+     "county": "Hernando",
+     "new": true,
+     "location_basis": "no coordinates; Rattler Solar is in Hernando County per DEF TYSP"
+    },
+    {
+     "name": "Nobleton Switching Station",
+     "state": "FL",
+     "county": "Hernando",
+     "new": true,
+     "location_basis": "no coordinates; new 4-position ring bus on DEF Brooksville-Inverness 69 kV line near Nobleton Tap per DEF TYSP Schedule 10"
+    }
+   ],
+   "miles_new": 1,
+   "miles_upgraded": 0,
+   "in_service": "2025-11",
+   "stage": "built",
+   "stage_basis": "FRCC 2025 Form 13: DEF Rattler Substation - Nobleton Switching Station 69 kV, 1 mi, 1/2026; DEF 2025 TYSP Schedule 10: new ring-bus switching station on the Brooksville-Inverness 69 kV line near Nobleton Tap, 0.5 mi, construction 10/2025 (narrative: ~2-mile gen-tie). DEF 2026 TYSP and FRCC 2026 list Rattler in service 11/2025 (plant date used).",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2025/FRCC_RLRP.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2025/Duke%20Energy%20Florida.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2026/DEF-revised.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2026/FRCC_RLRP.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-def-eustis-dona-vista",
+   "name": "Dona Vista - Eustis 69 kV Line Rebuild and Partial Reroute",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Duke Energy Florida",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Dona Vista",
+     "state": "FL",
+     "county": "Lake",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Eustis",
+     "state": "FL",
+     "county": "Lake",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 1.4,
+   "miles_upgraded": 0.8,
+   "in_service": "2025-06",
+   "stage": "built",
+   "stage_basis": "Duke Energy project page (update Oct 2025): rebuilt and partially rerouted the 2.2-mile 69 kV line from Dona Vista to Eustis (0.8 mi in existing easement, 1.4 mi on new route); construction completed summer 2025 (season only; June used), cleanup into early 2026.",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/eustis-transmission-line"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-def-eustis-eustis-south",
+   "name": "Eustis - Eustis South 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Duke Energy Florida",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Eustis",
+     "state": "FL",
+     "county": "Lake",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Eustis South",
+     "state": "FL",
+     "county": "Lake",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.04,
+   "in_service": "2025-06",
+   "stage": "in construction",
+   "stage_basis": "Duke Energy project page: upgrade and rebuild the existing 2.04-mile Eustis - Eustis South 69 kV line in the existing corridor; line construction fall-winter 2024, completion summer 2025 (season only). Completion not confirmed in sources read.",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/eustis-to-eustis-south"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-def-deland-industrial",
+   "name": "DeLand Industrial - DeLand 69 kV Double-Circuit Line (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Duke Energy Florida",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "DeLand Industrial",
+     "state": "FL",
+     "county": "Volusia",
+     "new": true,
+     "location_basis": "no coordinates; new substation near International Speedway Blvd and N Spring Garden Ave, DeLand (Volusia County)"
+    },
+    {
+     "name": "DeLand",
+     "state": "FL",
+     "county": "Volusia",
+     "new": false,
+     "location_basis": "no coordinates; existing substation near N Spring Garden Ave and Martin St, DeLand"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "Duke Energy project page (Apr 2026): route selected along N Spring Garden Ave (SR 15A); new double-circuit 69 kV line from new DeLand Industrial substation to DeLand substation; construction 2028-2031, completion 2031-2032 (year only; 2031 used).",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/Our-Company/Grid-Infrastructure/DeLand-Industrial"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-def-deland-west-dona-vista-69",
+   "name": "DeLand West - Dona Vista 69 kV Line Rebuild (with new 230 kV line)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Duke Energy Florida",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "DeLand West",
+     "state": "FL",
+     "county": "Volusia",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dona Vista",
+     "state": "FL",
+     "county": "Lake",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-01",
+   "stage": "approved",
+   "stage_basis": "FPSC determined need (Jul 22, 2025, Docket 20250078-EI) for the 26.5-mile DeLand West - Dona Vista 230 kV line; DEF will rebuild the existing 69 kV line along the same route at the same time (69 kV not under TLSA). In service Jan 2030. The 69 kV line's exact terminals and length are not stated; corridor ends used.",
+   "docket": "20250078-EI",
+   "sources": [
+    "https://floridapsc.com/news-links/12277",
+    "https://www.floridapsc.com/pscfiles/library/filings/2025/04335-2025/04335-2025.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-teco-cr672-wimauma-solar",
+   "name": "CR 672 - Wimauma Solar 69 kV Circuit (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Tampa Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "CR 672",
+     "state": "FL",
+     "county": "Hillsborough",
+     "new": false,
+     "location_basis": "no coordinates; Hillsborough County (TECO project area)"
+    },
+    {
+     "name": "Wimauma Solar",
+     "state": "FL",
+     "county": "Hillsborough",
+     "new": false,
+     "location_basis": "no coordinates; Hillsborough County (TECO project area)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "planned",
+   "stage_basis": "TECO rate case MFR Schedule F-8 (Docket 20240026-EI, Apr 2024), 2025 projects: new 69 kV transmission circuits from the existing CR672 substation to circuit 66031 and to Wimauma Solar. Year only (2025 test year); completion not confirmed.",
+   "docket": "20240026-EI",
+   "sources": [
+    "https://www.tampaelectric.com/495932/siteassets/files/rates/2024/03_mfrs/32_mfr-schedule-f-vol-iii-f3-through-f9.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-teco-cr672-66031",
+   "name": "CR 672 - Circuit 66031 69 kV Circuit (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Tampa Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "CR 672",
+     "state": "FL",
+     "county": "Hillsborough",
+     "new": false,
+     "location_basis": "no coordinates; Hillsborough County (TECO project area)"
+    },
+    {
+     "name": "TECO 69 kV circuit 66031 (connection point)",
+     "state": "FL",
+     "county": "Hillsborough",
+     "new": false,
+     "location_basis": "no coordinates; Hillsborough County (TECO project area)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "planned",
+   "stage_basis": "TECO rate case MFR Schedule F-8 (Docket 20240026-EI, Apr 2024) lists '69 kV Line Construction: CR672 to Circuit 66031' among 2025 South Hillsborough projects. Year only; the far-end station of circuit 66031 is not named.",
+   "docket": "20240026-EI",
+   "sources": [
+    "https://www.tampaelectric.com/495932/siteassets/files/rates/2024/03_mfrs/32_mfr-schedule-f-vol-iii-f3-through-f9.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-teco-varrea-tap",
+   "name": "Varrea Substation 69 kV Tap from Circuit 66426 (Whitehurst - Wilderness) (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Tampa Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Varrea",
+     "state": "FL",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Circuit 66426 tap (Whitehurst - Wilderness)",
+     "state": "FL",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "planned",
+   "stage_basis": "TECO rate case MFR Schedule F-8 (Docket 20240026-EI, Apr 2024), 2025 projects: new Varrea 69/13 kV substation requires new 69 kV construction from a tap on existing circuit 66426 (Whitehurst to Wilderness). Year only; Lakeland 2026 TYSP refers to TEC's Varrea substation as the end of a 2028 tie.",
+   "docket": "20240026-EI",
+   "sources": [
+    "https://www.tampaelectric.com/495932/siteassets/files/rates/2024/03_mfrs/32_mfr-schedule-f-vol-iii-f3-through-f9.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-teco-marion-hookers-point",
+   "name": "Marion Street - Hookers Point 69 kV Line Rebuild (circuit 660175)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Tampa Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Marion Street",
+     "state": "FL",
+     "county": "Hillsborough",
+     "new": false,
+     "location_basis": "no coordinates; substation at 1502 N. Marion St., Tampa"
+    },
+    {
+     "name": "Hookers Point",
+     "state": "FL",
+     "county": "Hillsborough",
+     "new": false,
+     "location_basis": "no coordinates; substation at 1900 E. Hemlock Ave., Tampa"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2024-06",
+   "stage": "in construction",
+   "stage_basis": "TECO project page: upgrade about 4 miles of existing line between Marion and Hookers Point substations; construction from Oct 2023, complete by summer 2024 (season only). 2021 MFR (Docket 20210034-EI) identifies it as the 69 kV circuit 660175 rebuild. Completion not confirmed in sources read.",
+   "docket": "20210034-EI",
+   "sources": [
+    "https://www.tampaelectric.com/company/ourpowersystem/projects/marionsttohookerspoint/",
+    "https://www.psc.state.fl.us/library/filings/2021/03336-2021/03336-2021.pdf"
+   ],
+   "caiso_id": "660175"
+  },
+  {
+   "key": "kv10-sesouth-teco-cass-washington",
+   "name": "Cass Street - Washington Street 69 kV Underground Line (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "FL",
+   "utility": "Tampa Electric",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Cass Street",
+     "state": "FL",
+     "county": "Hillsborough",
+     "new": true,
+     "location_basis": "no coordinates; new substation on Cass Street near Nebraska Ave, downtown Tampa"
+    },
+    {
+     "name": "Washington Street",
+     "state": "FL",
+     "county": "Hillsborough",
+     "new": false,
+     "location_basis": "no coordinates; Hillsborough County (TECO project area)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-01",
+   "stage": "in construction",
+   "stage_basis": "TECO project page: new Cass Street substation with a new underground line west on Cass St and south on Jefferson St to the existing Washington Street substation (plus a short overhead line east); construction began May 2024, completion expected Jan 2027. 2021 MFR describes the Cass Street project as including underground 69 kV construction.",
+   "docket": "",
+   "sources": [
+    "https://www.tampaelectric.com/company/ourpowersystem/projects/cassstreetsubstation/",
+    "https://www.psc.state.fl.us/library/filings/2021/03336-2021/03336-2021.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-kua-marydia-hord",
+   "name": "Marydia - Hord 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Kissimmee Utility Authority",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Marydia",
+     "state": "FL",
+     "county": "Osceola",
+     "new": false,
+     "location_basis": "no coordinates; Kissimmee Utility Authority service area (Osceola County)"
+    },
+    {
+     "name": "Hord",
+     "state": "FL",
+     "county": "Osceola",
+     "new": false,
+     "location_basis": "no coordinates; Kissimmee Utility Authority service area (Osceola County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "FMPA 2026 TYSP Table II-1 (ARP participant transmission additions, 69 kV and above): KUA 'Reconductor (UPGRADE) Marydia to Hord', 173 MVA, 69 kV, est. in-service 12/2027 (2025 TYSP: 12/2026).",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2025/FMPA%20Municipal%20Power.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-kua-bvl-carl-wall",
+   "name": "Buenaventura Lakes - Carl Wall 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Kissimmee Utility Authority",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Buenaventura Lakes",
+     "state": "FL",
+     "county": "Osceola",
+     "new": false,
+     "location_basis": "no coordinates; Kissimmee Utility Authority service area (Osceola County)"
+    },
+    {
+     "name": "Carl Wall",
+     "state": "FL",
+     "county": "Osceola",
+     "new": false,
+     "location_basis": "no coordinates; Kissimmee Utility Authority service area (Osceola County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "FMPA 2026 TYSP Table II-1 (ARP participant transmission additions, 69 kV and above): KUA 'Reconductor (UPGRADE) Buenaventura Lakes to Carl Wall', 173 MVA, 69 kV, est. in-service 12/2027 (2025 TYSP: 12/2026).",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2025/FMPA%20Municipal%20Power.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-kua-airport-lake-cecile",
+   "name": "Airport - Lake Cecile 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Kissimmee Utility Authority",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Airport",
+     "state": "FL",
+     "county": "Osceola",
+     "new": false,
+     "location_basis": "no coordinates; Kissimmee Utility Authority service area (Osceola County)"
+    },
+    {
+     "name": "Lake Cecile",
+     "state": "FL",
+     "county": "Osceola",
+     "new": false,
+     "location_basis": "no coordinates; Kissimmee Utility Authority service area (Osceola County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "FMPA 2026 TYSP Table II-1 (ARP participant transmission additions, 69 kV and above): KUA 'Reconductor (UPGRADE) Airport to Lake Cecile', 173 MVA, 69 kV, est. in-service 12/2028 (2025 TYSP: 12/2028).",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2025/FMPA%20Municipal%20Power.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-kua-lake-bryan-lake-cecile",
+   "name": "Lake Bryan - Lake Cecile 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Kissimmee Utility Authority",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lake Bryan (DEF)",
+     "state": "FL",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; Lake Bryan is a DEF substation per FMPA TYSP; county not stated"
+    },
+    {
+     "name": "Lake Cecile",
+     "state": "FL",
+     "county": "Osceola",
+     "new": false,
+     "location_basis": "no coordinates; Kissimmee Utility Authority service area (Osceola County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "FMPA 2026 TYSP Table II-1 (ARP participant transmission additions, 69 kV and above): KUA 'Reconductor (UPGRADE) Lake Bryan to Lake Cecile', 173 MVA, 69 kV, est. in-service 12/2028 (2025 TYSP: 12/2028).",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2025/FMPA%20Municipal%20Power.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-kua-domingo-toro-hansel",
+   "name": "Domingo Toro - Hansel 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Kissimmee Utility Authority",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Domingo Toro",
+     "state": "FL",
+     "county": "Osceola",
+     "new": false,
+     "location_basis": "no coordinates; Kissimmee Utility Authority service area (Osceola County)"
+    },
+    {
+     "name": "Hansel",
+     "state": "FL",
+     "county": "Osceola",
+     "new": false,
+     "location_basis": "no coordinates; Kissimmee Utility Authority service area (Osceola County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "FMPA 2026 TYSP Table II-1 (ARP participant transmission additions, 69 kV and above): KUA 'Reconductor (UPGRADE) Domingo Toro to Hansel', 173 MVA, 69 kV, est. in-service 12/2031 (2025 TYSP: 12/2031).",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2025/FMPA%20Municipal%20Power.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-fpua-hartman-savannah",
+   "name": "Hartman - Savannah 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Fort Pierce Utilities Authority",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Hartman",
+     "state": "FL",
+     "county": "St. Lucie",
+     "new": false,
+     "location_basis": "no coordinates; Fort Pierce Utilities Authority service area (St. Lucie County)"
+    },
+    {
+     "name": "Savannah",
+     "state": "FL",
+     "county": "St. Lucie",
+     "new": false,
+     "location_basis": "no coordinates; Fort Pierce Utilities Authority service area (St. Lucie County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "FMPA 2026 TYSP Table II-1: FPUA 'Reconductor (Upgrade) Hartman to Savannah Transmission Line', 125 MVA, 69 kV, est. in-service 12/2030.",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-fpua-hartman-lawnwood",
+   "name": "Hartman - Lawnwood 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Fort Pierce Utilities Authority",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Hartman",
+     "state": "FL",
+     "county": "St. Lucie",
+     "new": false,
+     "location_basis": "no coordinates; Fort Pierce Utilities Authority service area (St. Lucie County)"
+    },
+    {
+     "name": "Lawnwood",
+     "state": "FL",
+     "county": "St. Lucie",
+     "new": false,
+     "location_basis": "no coordinates; Fort Pierce Utilities Authority service area (St. Lucie County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "FMPA 2026 TYSP Table II-1: FPUA 'Reconductor (Upgrade) Hartman to Lawnwood Transmission Line', 125 MVA, 69 kV, est. in-service 12/2030.",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-ocala-dearmin-white",
+   "name": "Dearmin - White 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "FL",
+   "utility": "Ocala Electric Utility",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Dearmin",
+     "state": "FL",
+     "county": "Marion",
+     "new": false,
+     "location_basis": "no coordinates; Ocala Electric Utility service area (Marion County)"
+    },
+    {
+     "name": "White",
+     "state": "FL",
+     "county": "Marion",
+     "new": false,
+     "location_basis": "no coordinates; Ocala Electric Utility service area (Marion County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "FMPA 2024, 2025 and 2026 TYSPs Table II-1: Ocala Electric Utility 'Reconductor Dearmin to White Transmission Line', 69 kV, est. in-service 06/2029.",
+   "docket": "",
+   "sources": [
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2025/FMPA%20Municipal%20Power.pdf",
+    "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2024/FMPA%20Municipal%20Power.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-gtc-whitepath",
+   "name": "Ellijay #2 - Whitepath 46 kV Sub-Transmission Line (new)",
+   "kv": 46,
+   "project_type": "new line",
+   "state": "GA",
+   "utility": "Georgia Transmission Corp. (Amicalola EMC)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Ellijay #2",
+     "state": "GA",
+     "county": "Gilmer",
+     "new": false,
+     "location_basis": "no coordinates; existing substation near Old Hwy 5, Ellijay (Gilmer County)"
+    },
+    {
+     "name": "Whitepath",
+     "state": "GA",
+     "county": "Gilmer",
+     "new": true,
+     "location_basis": "no coordinates; new 46/25 kV substation near Lucius Road above Cherry Log (Gilmer County)"
+    }
+   ],
+   "miles_new": 10,
+   "miles_upgraded": 0,
+   "in_service": "2025-06",
+   "stage": "in construction",
+   "stage_basis": "Times-Courier (Dec 2024): poles being set for the ~10-mile Whitepath 46 kV sub-transmission line along Hwy 515 from East Ellijay to a new substation near Lucius Road, completion expected mid-2025; Amicalola EMC newsletter (Mar 2025) also says mid-2025. GTC fact sheet: ~10 mi from near Ellijay #2 to new Whitepath 46/25 kV substation. Energization not confirmed in sources read.",
+   "docket": "",
+   "sources": [
+    "https://www.timescourier.com/local-newsletter/transmission-line-project-has-mid-2025-completion-date",
+    "https://www.timescourier.com/local-newsletter/how-will-35m-highway-515-project-be-paid",
+    "https://www.amicalolaemc.com/about-us/newsletter/2025/3%20March%202025.pdf",
+    "http://www.gatransmission.com/wp-content/uploads/2020/09/whitepath-fact-sheet.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-gtc-moultrie-buddy-snipes",
+   "name": "Moultrie - Buddy Snipes 46 kV Line Rebuild (underbuilt on East Moultrie - Hwy 37 230 kV)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "GA",
+   "utility": "Georgia Transmission Corp.",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Moultrie",
+     "state": "GA",
+     "county": "Colquitt",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Buddy Snipes",
+     "state": "GA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; EA covers Colquitt and Mitchell counties; this end's county not stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.52,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "USDA RUS EA (Feb 2026) for GTC's East Moultrie - Hwy 37 230 kV project: remove and replace 3.52 mi of the existing Moultrie - Buddy Snipes 46 kV line, underbuilt on the new 230 kV line (built to 115 kV, operated at 46 kV). SERTP 2026 plan lists the 230 kV line for 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.rd.usda.gov/media/file/download/usda-rd-east-moultrie-hwy37-ea-02262026.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-meag-lloyd-shoals-monticello",
+   "name": "Lloyd Shoals - Monticello 69 kV Line Upgrade",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "GA",
+   "utility": "MEAG Power",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lloyd Shoals",
+     "state": "GA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Monticello",
+     "state": "GA",
+     "county": "Jasper",
+     "new": false,
+     "location_basis": "no coordinates; City of Monticello (Jasper County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "MEAG Power 2025 Annual Report (Jun 2026): among projects completed in 2025 was an upgrade of the Lloyd Shoals - Monticello 69 kV line dating to 1968. Year only.",
+   "docket": "",
+   "sources": [
+    "https://www.meagpower.org/wp-content/uploads/2026/06/MEAG-Power-2025-Annual-Report-Final.pdf"
+   ]
+  },
+  {
+   "key": "kv10-sesouth-coop-energy-state-line",
+   "name": "L32B State Line GOAB - State Line Substation 69 kV Line (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy (Singing River Electric)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "State Line GOAB (on Line 32, State Line Switching Station - Leaksville GOAB)",
+     "state": "MS",
+     "county": "Greene",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "State Line",
+     "state": "MS",
+     "county": "Greene",
+     "new": true,
+     "location_basis": "no coordinates; new 69/24.94 kV substation N of Martin Luther King Dr, State Line (Greene County)"
+    }
+   ],
+   "miles_new": 0.2,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "MS PSC Docket 2024-UA-43: CPCN granted June 2024 for ~0.2 mi of 69 kV line from a new GOAB on Line 32 to Singing River Electric's new State Line substation; Singing River Electric newsletter (Nov 2026): State Line substation under construction, to be online by end of 2026.",
+   "docket": "2024-UA-43",
+   "sources": [
+    "https://ctsportal.psc.ms.gov/portal/ViewFile?fileId=3%2FMs%2BzGV6Xg%3D",
+    "https://ctsportal.psc.ms.gov/portal/PSC/DocketDetails?docketId=23839",
+    "http://singingriver.com/wp-content/uploads/2026/11/SRE_NOV_2026-web.pdf"
+   ]
+  }
+ ]
+}

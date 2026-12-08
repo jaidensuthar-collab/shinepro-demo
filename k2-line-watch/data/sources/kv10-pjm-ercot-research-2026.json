@@ -1,0 +1,1215 @@
+{
+ "source": "Line Watch 10-114 kV sweep, PJM and ERCOT (Dec 8, 2026): PUCT 16 TAC 25.83 construction progress reports (Project 57477, 2025) and PUCT CCN docket searches; PJM transmission construction status XML; OPSB case lists; PA PUC summer readiness reports; utility/co-op project pages",
+ "checked": "2026-12-08",
+ "swept": [
+  "PUCT Project 57477 (2025 25.83 monthly construction progress reports) - all ~25 filings listed, sub-115 kV rows parsed from: AEP Texas Central/North, Oncor, LCRA TSC, CenterPoint, TNMP, Brazos, Rayburn, Lyntegar, Garland, Denton, TMPA, PEC, GVEC, SHECO, URECC, Sharyland, STEC: https://interchange.puc.texas.gov/search/filings/?ControlNumber=57477",
+  "PUCT interchange docket searches by description (69 kV, 69-kV, transmission line, certificate of convenience) and dockets 53090, 55563, 59851, 60509: https://interchange.puc.texas.gov/search/dockets/",
+  "PJM transmission construction status (all upgrades, XML), grepped for named sub-115 kV lines and candidate names: https://www.pjm.com/planning/project-construction",
+  "OPSB BLN/BNR case lists 2022-2026 (open, closed, archived): https://opsb.ohio.gov/cases",
+  "PA PUC 2025 and 2026 summer readiness reports (FirstEnergy PA, PPL, PECO, Duquesne, UGI, Citizens, Wellsboro): https://www.puc.pa.gov/",
+  "FirstEnergy newsroom (PA 34.5 kV work): https://www.firstenergycorp.com/newsroom/",
+  "SMECO transmission upgrade page: https://www.smeco.coop/transmission-upgrade/",
+  "AES Ohio New Knoxville fact sheet: https://www.aes-ohio.com/sites/aesohio/files/2025-10/AES-Ohio-New-Knoxville-Fact-Sheet.pdf",
+  "Web searches: ODEC, Allegheny Electric Co-op, Buckeye, Hoosier, EKPC, PA/OH/VA co-op 69 kV, ComEd 34 kV, BGE/Pepco 69 kV, municipal utilities (Dover, Danville)"
+ ],
+ "blocked": [],
+ "left_out": {
+  "kv10-pjm-aes-ohio-botkins-st-marys": "AES Ohio Botkins - St. Marys 69 kV with New Knoxville tap (spring 2029): already loaded",
+  "kv10-pjm-pepco-downtown-resupply": "Pepco Downtown Resupply/Champlain 34/69 kV feeder replacements: no named line ends or dates found",
+  "kv10-pjm-already-in-pjm": "ODEC Oak Hall-Tasley, Kellam-Cheriton; EKPC Three Link-Sand Gap; AEP Kincaid-Whitewater, Bancroft-Milton, Newcomerstown-Cambridge; AMPT Bremer-Weston, s3734; JCP&L b3130.x; MAIT s1900; ATSI s3496.1; PECO s1850.2: already in PJM data/loaded list",
+  "kv10-pjm-state-siting": "OPSB (>=100 kV), PA PUC siting (>100 kV), MD CPCN (>69 kV), VA SCC (138 kV+): no sub-115 kV line cases found; Licking RE 26-0972 is 138 kV",
+  "kv10-ercot-aeptc-edroy-mathis": "Edroy - Mathis 69 kV rebuild 13.81 mi: completed 11/30/2023 (before window)",
+  "kv10-ercot-cnp-wallisville-clinton": "CenterPoint Wallisville - Clinton: energized 6/2023 (before window)",
+  "kv10-ercot-cnp-conversions": "CenterPoint HO Clarke - Dunlavy 40Z and Clinton approach spans Ckt 12A: conversion to 138 kV",
+  "kv10-ercot-stec-hondo-creek-pearson": "STEC Hondo Creek - Pearson (Docket 55563): upgraded to 138 kV",
+  "kv10-ercot-swepco-mt-pleasant-petty": "SWEPCO Mt Pleasant - Petty (Docket 60328): SPP, not ERCOT",
+  "kv10-ercot-tpit-duplicates": "TPIT duplicates: AEP Katemcy, Munday/Albany-Throckmorton, Belknap, Roby-Rotan, Mason, Eldorado-Sonora, Burma-Sterling City, Matador-Turkey, Ballinger-Eden, Sonora-Rocksprings; Oncor Taylor-Holland, Temple-Minerva, Old Lake-Ringgold, Graham, Calmont; CNP Hyde Park-Downtown; Brazos Navarro Mills; dockets 53441, 60400",
+  "kv10-ercot-maintenance": "Oncor 25.101(c)(3) maintenance, storm and TxDOT relocations; Athens-Jacksonville and South Marlin Tap-Lott pole/crossarm replacements; TNMP Clemons pole replacement",
+  "kv10-ercot-no-date": "LCRA Doss-Headwaters T508 69 kV overhaul (74%, no finish date); TNMP Olsen-Valley Mills, Ranger-Thurber No.4, Leonard-Blue Ridge No.3, Graham-Bryson, Monarch cut-in, Blue Ridge cut-in (in/pre-construction, no finish date)",
+  "kv10-ercot-small-terminal-work": "AEP Mathis STEC POI structures (0.07 mi), Oncor Marlin Switch reterminations, Trinidad-Palestine POI structure, Temple reconfiguration: station-driven terminal work"
+ },
+ "projects": [
+  {
+   "key": "kv10-ercot-aeptc-coleto-creek-rosata-tap",
+   "name": "Coleto Creek - Rosata Tap 69 kV rebuild (138 kV standards)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP Texas Central",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Coleto Creek",
+     "state": "TX",
+     "county": "Goliad",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Rosata Tap",
+     "state": "TX",
+     "county": "Goliad",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 15.44,
+   "in_service": "2024-05",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: rebuild and reconductor to 138 kV standards, continues to operate at 69 kV; energized 5/14/2024, 99% complete. 25.101(c)(5)(B).",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_176_1508073.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-aeptc-rosata-tap-str-31-8",
+   "name": "Rosata Tap - Structure 31/8 69 kV rebuild (138 kV standards)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP Texas Central",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Rosata Tap",
+     "state": "TX",
+     "county": "Goliad",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Structure 31/8",
+     "state": "TX",
+     "county": "Karnes",
+     "new": false,
+     "location_basis": "line structure; county from source (Goliad, Karnes)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 15.34,
+   "in_service": "2025-05",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: rebuild and reconductor to 138 kV standards, operated at 69 kV; energized 5/14/2025.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_176_1508073.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-aeptc-pt-comfort-carancahua",
+   "name": "Point Comfort - Carancahua 69 kV partial rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP Texas Central",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Point Comfort",
+     "state": "TX",
+     "county": "Calhoun",
+     "new": false,
+     "location_basis": "no coordinates; county from town location"
+    },
+    {
+     "name": "Carancahua",
+     "state": "TX",
+     "county": "Jackson",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.76,
+   "in_service": "2024-05",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: 0.76-mi segment rebuilt/reconductored, energized 12/8/2023; further 1.00-mi segment rebuilt and relocated, energized 5/14/2024 (date of last segment used).",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_176_1508073.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-aeptc-beeville-sinton-poesta",
+   "name": "Beeville - Sinton 69 kV loop into new Poesta substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "AEP Texas Central",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Poesta",
+     "state": "TX",
+     "county": "Bee",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Beeville - Sinton 69 kV line",
+     "state": "TX",
+     "county": "Bee",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.1,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: terminate Beeville-Sinton 69 kV line into new Poesta 138/69 kV substation, 0.1 mi; energized 12/11/2023.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_176_1508073.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-aeptc-mathis-edroy-cut-in",
+   "name": "Mathis - Edroy 69 kV cut-in to new Mathis substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "AEP Texas Central",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Mathis",
+     "state": "TX",
+     "county": "San Patricio",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Edroy",
+     "state": "TX",
+     "county": "San Patricio",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.25,
+   "miles_upgraded": 0,
+   "in_service": "2024-07",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: terminate Mathis-Edroy 69 kV line into new Mathis 69 kV substation, 0.25 mi; energized 7/17/2024.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_176_1508073.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-aeptn-matador-muleta",
+   "name": "Matador - Muleta 69 kV rebuild (138 kV standards)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP Texas North",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Matador",
+     "state": "TX",
+     "county": "Motley",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Muleta",
+     "state": "TX",
+     "county": "Motley",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.02,
+   "in_service": "2025-12",
+   "stage": "in construction",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: rebuild and reconductor to 138 kV standards, to operate at 69 kV; projected completion 12/5/2025, no energization date in the report read.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_177_1508082.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-aeptn-winecup-cut-in",
+   "name": "North Angelo - Grape Creek 69 kV cut-in to new Winecup substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "AEP Texas North",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Winecup",
+     "state": "TX",
+     "county": "Tom Green",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "North Angelo",
+     "state": "TX",
+     "county": "Tom Green",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Grape Creek",
+     "state": "TX",
+     "county": "Tom Green",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.01,
+   "miles_upgraded": 0,
+   "in_service": "2024-04",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: terminate North Angelo-Grape Creek 69 kV line into new Winecup substation; energized 4/29/2024.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_177_1508082.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-milford-exxon-tap-hillsboro",
+   "name": "Italy - Hillsboro Switch 69 kV rebuild: Milford Exxon Tap - Hillsboro section",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Milford Exxon Tap",
+     "state": "TX",
+     "county": "Ellis",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Hillsboro Switch",
+     "state": "TX",
+     "county": "Hill",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 14.4,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: rebuild Milford Exxon Tap - Hillsboro section, 14.4 mi; energized 12/15/2023, 100%.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-italy-milford-exxon-tap",
+   "name": "Italy - Hillsboro Switch 69 kV rebuild: Italy - Milford Exxon Tap section",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Italy",
+     "state": "TX",
+     "county": "Ellis",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Milford Exxon Tap",
+     "state": "TX",
+     "county": "Ellis",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2026-05",
+   "stage": "in construction",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: rebuild Italy Sub - Milford Exxon Tap section, 5 mi; projected completion 5/15/2026, not yet energized at the report date.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-bob-pogue-seaton-2nd-circuit",
+   "name": "Bob Pogue - Seaton 69 kV second circuit",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Bob Pogue",
+     "state": "TX",
+     "county": "Bell",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Seaton",
+     "state": "TX",
+     "county": "Bell",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 3.8,
+   "miles_upgraded": 0,
+   "in_service": "2025-05",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: add second circuit to re-terminate Temple Sw - Minerva 69 kV line to Fryer's Creek Switch, 3.8 mi; energized 5/29/2025.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-castleman-cut-in",
+   "name": "Waco West - Temple 69 kV cut-in to new Castleman (South Hewitt) substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Castleman",
+     "state": "TX",
+     "county": "McLennan",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Waco West",
+     "state": "TX",
+     "county": "McLennan",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Temple",
+     "state": "TX",
+     "county": "Bell",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.2,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: cut-in energized 12/14/2023.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-mcfall-switch-cut-in",
+   "name": "Temple Switch - Minerva Switch 69 kV cut-in to new McFall Switch",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "McFall Switch",
+     "state": "TX",
+     "county": "Milam",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Temple Switch",
+     "state": "TX",
+     "county": "Bell",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Minerva Switch",
+     "state": "TX",
+     "county": "Milam",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.1,
+   "miles_upgraded": 0,
+   "in_service": "2024-06",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: cut-in energized 6/1/2024.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-cathey-creek-loop",
+   "name": "Temple Switch - Taylor Switch 69 kV loop into new Cathey Creek substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Cathey Creek",
+     "state": "TX",
+     "county": "Bell",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Temple Switch",
+     "state": "TX",
+     "county": "Bell",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Taylor Switch",
+     "state": "TX",
+     "county": "Williamson",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.07,
+   "miles_upgraded": 0,
+   "in_service": "2024-11",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: loop-in energized 11/1/2024.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-ranger-camp-retermination",
+   "name": "Colorado City / Big Spring - Morgan Creek 69 kV lines retermination into new Ranger Camp Switch",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Ranger Camp Switch",
+     "state": "TX",
+     "county": "Mitchell",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Colorado City",
+     "state": "TX",
+     "county": "Mitchell",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Big Spring Switch",
+     "state": "TX",
+     "county": "Howard",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.77,
+   "miles_upgraded": 0,
+   "in_service": "2025-05",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: Colorado City-Morgan Creek (0.57 mi) and Big Spring-Morgan Creek (0.20 mi) reterminated into new Ranger Camp Switch; energized 5/1/2025.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-holly-springs-cut-in",
+   "name": "Creslenn Ranch Switch - Palestine 69 kV cut-in to new Holly Springs substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Holly Springs",
+     "state": "TX",
+     "county": "Anderson",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Creslenn Ranch Switch",
+     "state": "TX",
+     "county": "Anderson",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Palestine",
+     "state": "TX",
+     "county": "Anderson",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.2,
+   "miles_upgraded": 0,
+   "in_service": "2025-05",
+   "stage": "in construction",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: 99% complete, projected 5/15/2025, no energization date in the report read (likely built since).",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-ellison-springs-poi",
+   "name": "Leon Switch - Dublin 69 kV line: Ellison Springs point of interconnection",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Ellison Springs POI",
+     "state": "TX",
+     "county": "Comanche",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Leon Switch",
+     "state": "TX",
+     "county": "Comanche",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Dublin",
+     "state": "TX",
+     "county": "Erath",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.5,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: POI established on Leon Switch-Dublin 69 kV line, 0.5 mi; energized 12/15/2023.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-oncor-itasca-cut-in",
+   "name": "Hillsboro Switch - Alvarado Switch 69 kV cut-in to new Itasca substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Itasca",
+     "state": "TX",
+     "county": "Hill",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Hillsboro Switch",
+     "state": "TX",
+     "county": "Hill",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Alvarado Switch",
+     "state": "TX",
+     "county": "Johnson",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.1,
+   "miles_upgraded": 0,
+   "in_service": "2025-02",
+   "stage": "built",
+   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: cut-in energized 2/7/2025.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-ercot-cnp-mining-mining-corner",
+   "name": "MINING - MINING Corner 69 kV Ckt 16C partial reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "CenterPoint Energy Houston Electric",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "MINING",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "MINING Corner",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.74,
+   "in_service": "2026-06",
+   "stage": "in construction",
+   "stage_basis": "PUCT 25.83 progress report (Project 57477), CenterPoint, June 2025: start 9/2/2025, finish 6/30/2026.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_171_1507815.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-cnp-mining-str-24448",
+   "name": "MINING - Structure 24448 69 kV Ckt 16C partial rebuild/reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "CenterPoint Energy Houston Electric",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "MINING",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Structure 24448",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.94,
+   "in_service": "2026-11",
+   "stage": "in construction",
+   "stage_basis": "PUCT 25.83 progress report (Project 57477), CenterPoint, June 2025: start 9/1/2025, finish 11/30/2026.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_171_1507815.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-cnp-galena-park-str-36554",
+   "name": "Galena Park - Structure 36554 69 kV Ckt 20Z partial rebuild/reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "CenterPoint Energy Houston Electric",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Galena Park",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Structure 36554",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.88,
+   "in_service": "2024-02",
+   "stage": "built",
+   "stage_basis": "PUCT 25.83 progress report (Project 57477), CenterPoint, June 2025: energized 2/6/2024, 98%.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_171_1507815.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-cnp-genral-university",
+   "name": "GENRAL - University 69 kV Ckt 12B partial rebuild/reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "CenterPoint Energy Houston Electric",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "GENRAL",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "University",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.07,
+   "in_service": "2026-10",
+   "stage": "in construction",
+   "stage_basis": "PUCT 25.83 progress report (Project 57477), CenterPoint, June 2025: start 12/2/2024, 90% complete, finish 10/30/2026.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_171_1507815.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-cnp-genral-university-ph2",
+   "name": "GENRAL - University 69 kV Ckt 12B partial rebuild/reconductor (Phase 2)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "CenterPoint Energy Houston Electric",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "GENRAL",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "University",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.57,
+   "in_service": "2024-10",
+   "stage": "built",
+   "stage_basis": "PUCT 25.83 progress report (Project 57477), CenterPoint, June 2025: energized 10/21/2024, 98%.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_171_1507815.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-cnp-clinton-bringhurst",
+   "name": "Clinton - Bringhurst 69 kV Ckt 12A partial rebuild/reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "CenterPoint Energy Houston Electric",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Clinton",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Bringhurst",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.19,
+   "in_service": "2027-01",
+   "stage": "planned",
+   "stage_basis": "PUCT 25.83 progress report (Project 57477), CenterPoint, June 2025: start 1/5/2026, finish 1/30/2027, 0% at report date.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_171_1507815.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-cnp-genral-bringhurst",
+   "name": "GENRAL - Bringhurst 69 kV Ckt 12A partial rebuild/reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "CenterPoint Energy Houston Electric",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "GENRAL",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Bringhurst",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.04,
+   "in_service": "2027-05",
+   "stage": "in construction",
+   "stage_basis": "PUCT 25.83 progress report (Project 57477), CenterPoint, June 2025: start 4/8/2025, 20%, finish 5/30/2027.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_171_1507815.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-cnp-kirby-bellaire",
+   "name": "Kirby - Bellaire 69 kV Ckt 40A partial rebuild/reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "CenterPoint Energy Houston Electric",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Kirby",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Bellaire",
+     "state": "TX",
+     "county": "Harris",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.73,
+   "in_service": "2026-09",
+   "stage": "planned",
+   "stage_basis": "PUCT 25.83 progress report (Project 57477), CenterPoint, June 2025: start 8/18/2025, finish 9/18/2026, 0% at report date.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_171_1507815.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-tnmp-hico-iredell",
+   "name": "Hico - Iredell 69 kV rebuild (wood to steel monopoles)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Texas-New Mexico Power",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Hico",
+     "state": "TX",
+     "county": "Hamilton",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Iredell",
+     "state": "TX",
+     "county": "Bosque",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": null,
+   "in_service": "2025-05",
+   "stage": "in construction",
+   "stage_basis": "PUCT 25.83 progress report (Project 57477), TNMP revised June 2025 (filed Oct 2025): replace wood pole structures with steel monopoles; start 3/5/2024, finish 5/1/2025, 10% complete at report; mileage not given.",
+   "docket": "57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_230_1552342.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-aeptc-stevens-tap-waterworks",
+   "name": "Stevens Tap - Waterworks 69 kV double-circuit line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "AEP Texas Central",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Stevens Tap",
+     "state": "TX",
+     "county": "Nueces",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Waterworks",
+     "state": "TX",
+     "county": "Nueces",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0.12,
+   "miles_upgraded": 0,
+   "in_service": "2027-11",
+   "stage": "approved",
+   "stage_basis": "PUCT Docket 59851 CCN amendment: Notice of Approval 9/9/2026; application schedules construction from Dec 2026 and energization by Nov 2027.",
+   "docket": "59851",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/59851_17_1681157.PDF"
+   ]
+  },
+  {
+   "key": "kv10-ercot-stec-fresa-loop",
+   "name": "Fresa 69 kV double-circuit loop transmission line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "South Texas Electric Cooperative",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Fresa",
+     "state": "TX",
+     "county": "Atascosa",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "existing STEC 69 kV line",
+     "state": "TX",
+     "county": "Atascosa",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": null,
+   "miles_upgraded": 0,
+   "in_service": null,
+   "stage": "proposed",
+   "stage_basis": "PUCT Docket 60509: CCN application filed 11/17/2026 for a 69 kV double-circuit loop in Atascosa County; in-service date not stated in the filing read.",
+   "docket": "60509",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/60509_1_1703265.PDF"
+   ]
+  },
+  {
+   "key": "kv10-pjm-smeco-chalk-point-hughesville",
+   "name": "Chalk Point - Hughesville 69 kV transmission rebuild (four lines)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MD",
+   "utility": "Southern Maryland Electric Cooperative (SMECO)",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "Chalk Point",
+     "state": "MD",
+     "county": "Prince George's",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Hughesville",
+     "state": "MD",
+     "county": "Charles",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.3,
+   "in_service": "2027-07",
+   "stage": "in construction",
+   "stage_basis": "SMECO transmission-upgrade page: rebuild of four 69 kV lines between Chalk Point and Hughesville (~7.3 mi); construction began July 2026 for about 12 months, poles being set Nov 2026; in_service estimated from that duration.",
+   "docket": null,
+   "sources": [
+    "https://www.smeco.coop/transmission-upgrade/",
+    "https://www.straughanenvironmental.com/projects/stride-program-2",
+    "https://92be7134-1227-46d8-a6c9-51d3629aabda.libsyn.com/69-kv-transmission-line-rebuild-63"
+   ]
+  },
+  {
+   "key": "kv10-pjm-penelec-utica-polk",
+   "name": "Utica-area - Polk 34.5 kV line rebuild",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "PA",
+   "utility": "FirstEnergy Pennsylvania Electric (Penelec)",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "Utica-area substation (Route 322)",
+     "state": "PA",
+     "county": "Venango",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Polk substation",
+     "state": "PA",
+     "county": "Venango",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13,
+   "in_service": "2025-04",
+   "stage": "built",
+   "stage_basis": "FirstEnergy news release (Apr 2025): work completed to rebuild 13 mi of 34.5 kV line from a substation off Route 322 north of Utica to the Polk substation (Venango/Crawford area); month from release date.",
+   "docket": null,
+   "sources": [
+    "https://www.firstenergycorp.com/newsroom/news_articles/work-completed-to-upgrade-electric-system-in-nw-pa.html"
+   ]
+  },
+  {
+   "key": "kv10-pjm-meted-marshalls-creek-reconductor",
+   "name": "Marshalls Creek Road 34.5 kV line reconductor (Brushy Mountain Rd - Wooddale Rd)",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "PA",
+   "utility": "FirstEnergy Metropolitan Edison (Met-Ed)",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "Brushy Mountain Road",
+     "state": "PA",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "road intersection; no coordinates"
+    },
+    {
+     "name": "Wooddale Road",
+     "state": "PA",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "road intersection; no coordinates"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.6,
+   "in_service": "2024-10",
+   "stage": "built",
+   "stage_basis": "FirstEnergy news release (Oct 2024): work completed replacing 1.6 mi of 34.5 kV line along Marshalls Creek Road; month from release date.",
+   "docket": null,
+   "sources": [
+    "https://www.firstenergycorp.com/newsroom/news_articles/work-completed-to-meet-future-energy-demands-of-monroe-county.html"
+   ]
+  },
+  {
+   "key": "kv10-pjm-dlc-watson-county-jail",
+   "name": "Watson - County Jail 23 kV circuit 22025",
+   "kv": 23,
+   "project_type": "new line",
+   "state": "PA",
+   "utility": "Duquesne Light",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "Watson",
+     "state": "PA",
+     "county": "Allegheny",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "County Jail",
+     "state": "PA",
+     "county": "Allegheny",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": null,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Duquesne Light 2026 summer readiness report to PA PUC lists new 23 kV circuit 22025 established from the new Watson substation; Watson energized Oct-Dec 2025 per DLC newsroom; circuit-level month not stated, year-end 2025 used.",
+   "docket": null,
+   "sources": [
+    "https://www.puc.pa.gov/media/3961/2026_dlc_summer_readiness_report.pdf",
+    "https://newsroom.duquesnelight.com/duquesne-light-companys-new-substation-ready-to-power-up-downtown-pittsburgh"
+   ]
+  },
+  {
+   "key": "kv10-pjm-dlc-watson-duquesne-university",
+   "name": "Watson - Duquesne University 23 kV circuits 22031 and 22033",
+   "kv": 23,
+   "project_type": "new line",
+   "state": "PA",
+   "utility": "Duquesne Light",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "Watson",
+     "state": "PA",
+     "county": "Allegheny",
+     "new": true,
+     "location_basis": "no coordinates; county from source"
+    },
+    {
+     "name": "Duquesne University",
+     "state": "PA",
+     "county": "Allegheny",
+     "new": false,
+     "location_basis": "no coordinates; county from source"
+    }
+   ],
+   "miles_new": null,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Duquesne Light 2026 summer readiness report lists two new 23 kV circuits (22031, 22033) from Watson to Duquesne University; Watson energized Oct-Dec 2025; circuit-level month not stated, year-end 2025 used.",
+   "docket": null,
+   "sources": [
+    "https://www.puc.pa.gov/media/3961/2026_dlc_summer_readiness_report.pdf",
+    "https://newsroom.duquesnelight.com/duquesne-light-companys-new-substation-ready-to-power-up-downtown-pittsburgh"
+   ]
+  }
+ ]
+}

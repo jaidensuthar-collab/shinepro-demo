@@ -1,0 +1,1258 @@
+{
+ "source": "Line Watch under-115 kV sweep, west (Dec 8, 2026): WestConnect TPPL, utility 10-year plans, IRPs, wildfire plans, state siting dockets, BLM/CEQA notices and co-op sources for Western U.S. outside CAISO plus AK and HI.",
+ "checked": "2026-12-08",
+ "swept": [
+  "WestConnect Transmission Plan Project List (Oct 21, 2026), all 534 rows re-read for Below 115 kV: https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+  "EPE 2026 System Expansion Plan 2027-2036, Tables 3-5 and project sheets: https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+  "Colorado Rule 3627 2026 Ten-Year Transmission Plan report with Appendices E and F: https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+  "PacifiCorp 2027 IRP draft Vol. I, ch. 4 transmission: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf",
+  "BPA 2025 Transmission Plan (no sub-115 kV line projects): https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf",
+  "SRP improvement projects index and project pages: https://www.srpnet.com/grid-water-management/grid-management/improvement-projects",
+  "APS power line siting projects index and project pages: https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Power-Line-Siting/Power-Line-Siting-Projects/",
+  "Xcel Energy transmission project pages (Fruita-Uintah, Ute-Rifle-De Beque, others): https://xcelenergytransmission.com/projects/fruita-uintah",
+  "BLM ePlanning project pages (Carey-Pabco, Antler mine, Antares-Meadview): https://eplanning.blm.gov",
+  "PUCN docket notice 26-09008 and NV Energy 2026 IRP Vol. 29: https://es.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-29.pdf",
+  "Hawaiian Electric project pages and HPUC decisions (search excerpts): https://www.hawaiianelectric.com/about-us/our-vision-and-commitment/investing-in-the-future/overhead-power-line-replacement-project-in-kalaeloa",
+  "DOE SPARK selections Sept 2026 and Kit Carson board minutes: https://www.energy.gov/sites/default/files/2026-09/NOFO%203580%20Selections%20-%20September%202026%20-%20web.pdf",
+  "CEQAnet IID and SMUD filings: https://ceqanet.lci.ca.gov/2025060807",
+  "CEC reviews of IID and MID IRPs: https://efiling.energy.ca.gov/GetDocument.aspx?DocumentContentId=102936&tn=265923",
+  "PGE 2026 CEP/IRP Appendix K and OPUC filing: https://assets.ctfassets.net/416ywc1laqmd/4jECoXJ0n7hdtu8jVllWX4/d04643d8a49a5af7f061cb447bf215a0/2026_CEP___IRP_-_Appendix_K_-_Long_Term_Transmission_Options.pdf",
+  "Idaho Power West Central Mountains Electrical Plan reference guide: https://docs.idahopower.com/pdfs/EnergyEnvironment/wcmep-meeting-1-reference-guide.pdf",
+  "Rocky Mountain Power 2027-2029 Utah Wildfire Mitigation Plan: https://pscdocs.utah.gov/electric/26docs/2603535/346353UTWldfrMtgtnPln202720298-6-2026.pdf",
+  "AVEC, AEA, MEA, GVEA, Chugach project pages (search excerpts): https://avec.org/about/projects",
+  "NorthWestern Energy 2024 MT rate-case transmission testimony (search excerpts): https://northwesternenergy.com/docs/default-source/default-document-library/billing-and-payment/rates-and-tariffs/montana/2024-montana-rate-review/cashell-direct-testimony.pdf",
+  "PNM 2027 rate review T&D testimony and 20-year transmission outlook (search excerpts; no named sub-115 kV line projects): https://www.pnm.com/documents/d/pnm.com/pnm_20-year-transmission-outlook_92025",
+  "Utah, Montana/Wyoming and New Mexico co-op/muni searches (search excerpts: Midway CUP, Hurricane City IFFP, UAMPS TSA, Flathead Electric news): https://www.midwaycityut.gov/wp-content/uploads/2023/06/PC-7-11-2023-Item-4-CUP-Rocky-Mountain-Power-Judge-Transmission-Line.pdf",
+  "Earlier K2 west, AK/HI and kV115 research files (leads only): /home/user/shinepro-demo/k2-line-watch/data/sources/"
+ ],
+ "blocked": [
+  "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf: TLS failure against a private OATI root CA in the prior K2 sweep; not re-attempted, not bypassed"
+ ],
+ "left_out": {
+  "kv10-west-epe-alamo-neely-tornillo": "EPE Alamo-Neely 69 kV in-and-out at Tornillo: ISD May 2033, outside window",
+  "kv10-west-epe-bovee-reconfig": "EPE Bovee 69 kV reconfiguration (Dec 2026): line ends not named",
+  "kv10-west-epe-hawkins": "EPE Hawkins substation work: substation only",
+  "kv10-west-epe-americas-passmore": "EPE Americas-Passmore 69 kV: withdrawn from plan",
+  "kv10-west-epe-115-conversions": "EPE Sparks-San Felipe, Americas-Bovee/Lane, Dyer, Alamo-San Felipe 69 to 115 kV conversions: conversion to 115 kV or more",
+  "kv10-west-srp-tobin": "SRP Tobin pole replacement: equipment only",
+  "kv10-west-srp-humphrey-turpen": "SRP Humphrey-Turpen 69 kV: energized March 2022, before window",
+  "kv10-west-aps-north-peoria": "APS North Peoria 69 kV: completed 2021, before window",
+  "kv10-west-unse-antares-meadview": "UNS Antares-Meadview 69 kV: BLM approved Oct 2022; no ISD or completion found",
+  "kv10-west-trico-bicknell-green-valley": "Trico Bicknell-Green Valley 69 kV: finished before June 2023",
+  "kv10-west-navopache-double-circuit": "Navopache parallel 69 kV to double-circuit conversion (CWP 2024-27): ends not named",
+  "kv10-west-smud-jackson": "SMUD Jackson bulk 69 kV lines: ISD Dec 2032, outside window",
+  "kv10-west-mid-clough-stockton": "MID Clough-Stockton 69 kV re-route and Mountain House 69 kV lines: no ends or dates stated",
+  "kv10-west-iid-cn-cl": "IID CN/CL line upgrade: ends not stated",
+  "kv10-west-pac-walla-walla": "PacifiCorp Walla Walla 11.68 mi 69 kV rebuild: no ends or date",
+  "kv10-west-pac-conversions": "PacifiCorp Portland 57 kV, Roseburg 69 to 115 kV, Pilot Butte; PGE Main/St Louis 57 to 115 kV; Clallam PUD 69 to 115 kV: conversions to 115 kV or more",
+  "kv10-west-rmp-judge-midway": "RMP Judge-Midway 46 kV rebuild: 2023 CUP filing gave ISD Oct 2024; completion not confirmed in an opened source",
+  "kv10-west-hurricane-sky-mountain": "Hurricane City new 69 kV line to Sky Mountain (2027): only one end named",
+  "kv10-west-uamps-washington-69": "UAMPS/St. George Washington and Mill Creek 69 kV lines: existing facilities in TSA description; no new work dated",
+  "kv10-west-fec-whitefish-69": "Flathead Electric Whitefish 34.5 to 69 kV reinsulation: line ends not named",
+  "kv10-west-nwe-line-creek-red-lodge": "NorthWestern Line Creek-Red Lodge 50 kV rebuild: completed 2023, month not stated, likely before window",
+  "kv10-west-nwe-trident-belgrade": "NorthWestern Trident-Belgrade West 50 kV cutover to 161 kV: conversion to 115 kV or more",
+  "kv10-west-nwe-other": "NorthWestern Montana: no other named sub-115 kV line projects found",
+  "kv10-west-psco-glenwood-rifle": "PSCo Glenwood-Rifle 69 to 115 kV: conversion",
+  "kv10-west-wapa-glendo-podolak": "WAPA Glendo-Podolak: conversion to 115 kV",
+  "kv10-west-tristate-cross-point": "Tri-State Cross Point 230/69 kV: substation only",
+  "kv10-west-psrec-shaffer-skedaddle": "Plumas-Sierra Shaffer/Skedaddle 60 kV: substation work",
+  "kv10-west-heco-south-maui": "Hawaiian Electric South Maui 69 kV reconductor: grant application, ends not named",
+  "kv10-west-heco-puuloa-waiau": "HECO Pu'uloa Solar 46 kV extension (2025-0436) and Waiau 46 kV underground extension (2025-0211): within-plant or tiny with unnamed ends",
+  "kv10-west-heco-hardening": "HECO 69/46 kV wildfire hardening and transmission reclosers: program or equipment",
+  "kv10-west-heco-koa-ridge": "HECO Koa Ridge 46 kV relocation: approved 2023; no in-window date found",
+  "kv10-west-kiuc": "KIUC 57.1 kV: no line projects found",
+  "kv10-west-gvea-new-era": "GVEA New ERA 64 mi line: no voltage, scope or timeline; GVEA 69 kV pole replacement is a program",
+  "kv10-west-avec-shungnak-kobuk": "AVEC Shungnak-Kobuk intertie replacement and Ambler-Shungnak intertie: voltage not stated",
+  "kv10-west-chugach-girdwood": "Chugach Girdwood-Indian (115 kV) and AEEC Soldotna-Sterling (230 kV): 115 kV or more",
+  "kv10-west-bpa": "BPA 2025 Transmission Plan: no sub-115 kV line projects",
+  "kv10-west-mdu-poplar": "MDU Poplar 69 kV (eastern Montana): outside this region"
+ },
+ "projects": [
+  {
+   "key": "kv10-west-epe-americas-bovee",
+   "name": "Americas - Bovee 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Americas",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bovee",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 0,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 System Expansion Plan (2027-2036) Table 4 and project sheet: reconductor the future Americas-Bovee 69 kV line to 230 MVA, ISD May 2027; WestConnect TPPL (Oct 2026) status Planned.",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ],
+   "caiso_id": "1591",
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-epe-lane-americas",
+   "name": "Lane - Americas 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Lane",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Americas",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 3.62,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 4 and project sheet: reconductor Lane-Americas 69 kV line to 230 MVA, ISD May 2027 (later to be converted to 115 kV); WestConnect TPPL status Planned, 3.62 mi.",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ],
+   "caiso_id": "1436",
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-epe-clint-san-felipe",
+   "name": "Clint - San Felipe 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Clint",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "San Felipe",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 0,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 4 and project sheet: reconductor Clint-San Felipe 69 kV line to 230 MVA, ISD May 2029.",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ],
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-epe-rio-bosque-ascarate",
+   "name": "Rio Bosque - Ascarate 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Rio Bosque",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ascarate",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 10.21,
+   "in_service": "2030-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 4 and project sheet: reconductor Rio Bosque-Ascarate 69 kV line, ISD May 2030; TPPL row (10.21 mi) status Planned.",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ],
+   "caiso_id": "1438",
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-epe-socorro-valley",
+   "name": "Socorro - Valley 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Socorro",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Valley",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 0,
+   "in_service": "2030-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 4 and project sheet: reconductor Socorro-Valley 69 kV line to 230 MVA, ISD May 2030.",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ],
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-epe-bovee-valley",
+   "name": "Bovee - Valley 69 kV Line Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Bovee",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Valley",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 0,
+   "in_service": "2031-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 4 and project sheet: reconductor Bovee-Valley 69 kV line to 230 MVA for Far East El Paso load growth, ISD May 2031.",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ],
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-epe-rio-grande-sunset",
+   "name": "Rio Grande - Sunset 69 kV Lines 5500/5600 Rebuild and Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Rio Grande",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    },
+    {
+     "name": "Sunset",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 5,
+   "in_service": "2026-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 3 lists Rio Grande-Sunset 69 kV Lines 5500/5600 rebuild/reconductor with planned/actual ISD May 2026; TPPL (Oct 2026) still shows Planned, 5 mi. Completion not confirmed.",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ],
+   "caiso_id": "1271",
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-epe-clint-valley",
+   "name": "Clint - Valley 69 kV Line Rebuild and Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Clint",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Valley",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 3.415,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026) lists Clint-Valley 69 kV rebuild/reconductor as In-Service, ISD 2025 (year only).",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ],
+   "caiso_id": "1435",
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-psco-fruita-uintah",
+   "name": "Fruita - Uintah 69 kV Transmission Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Public Service Company of Colorado (Xcel Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Fruita",
+     "state": "CO",
+     "county": "Mesa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Uintah",
+     "state": "CO",
+     "county": "Mesa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 4.4,
+   "in_service": "2027-12",
+   "stage": "in construction",
+   "stage_basis": "Xcel project page: new 4.4-mile 69 kV line replaces the 1956 line; Mesa County permits filed, construction begins fall 2026, in service 2027 (year only).",
+   "sources": [
+    "https://xcelenergytransmission.com/projects/fruita-uintah"
+   ],
+   "docket": "",
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-psco-ute-rifle-debeque",
+   "name": "Ute Rifle - De Beque 69 kV Transmission Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Public Service Company of Colorado (Xcel Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Ute Rifle",
+     "state": "CO",
+     "county": "Garfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "De Beque",
+     "state": "CO",
+     "county": "Mesa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 32,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "Xcel project page: ~32-mile 69 kV rebuild began spring 2025, resumes spring 2026, all work complete by end of 2026 (year only).",
+   "sources": [
+    "https://xcelenergytransmission.com/projects/ute-rifle-de-beque"
+   ],
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-psco-mitchell-creek-ute",
+   "name": "Mitchell Creek - Ute Rifle 69 kV Line Rebuild (Circuit 6584)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Public Service Company of Colorado (Xcel Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Mitchell Creek",
+     "state": "CO",
+     "county": "Garfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ute (Rifle)",
+     "state": "CO",
+     "county": "Garfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 25,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "Xcel project page: ~25 miles of 69 kV rebuilt, construction early 2026; WestConnect TPPL (Oct 2026) lists Circuit 6584 rebuild with ISD 2026 (year only).",
+   "sources": [
+    "https://xcelenergytransmission.com/projects/mitchell-creek-to-ute-rifle-rebuild-project",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ],
+   "caiso_id": "1664",
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-psco-vineland-ute",
+   "name": "Vineland - Ute Grand Junction 69 kV Line Rebuild (Circuit 6671)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Public Service Company of Colorado (Xcel Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Vineland",
+     "state": "CO",
+     "county": "Mesa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ute Grand Junction",
+     "state": "CO",
+     "county": "Mesa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 7.6,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026): rebuild existing 69 kV circuit 6671, 7.6 mi, status Planned, ISD 2028 (year only).",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ],
+   "caiso_id": "1665",
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-psco-alamosa-mosca-slv",
+   "name": "Alamosa - Mosca - San Luis Valley 69 kV Circuits 6935/6936 Uprate",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Public Service Company of Colorado (Xcel Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Alamosa",
+     "state": "CO",
+     "county": "Alamosa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mosca",
+     "state": "CO",
+     "county": "Alamosa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "San Luis Valley",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    }
+   ],
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "Colorado Rule 3627 2026 10-year plan (Proceeding 26M-0051E): PSCo proposes uprating the Alamosa-Mosca-SLV 69 kV line to 800 A in CCPG San Luis Valley Phase 1.5 study; no date.",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-srp-honor-pico",
+   "name": "Honor - Pico 69 kV Transmission Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Salt River Project",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Honor Switchyard",
+     "state": "AZ",
+     "county": "Maricopa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pico",
+     "state": "AZ",
+     "county": "Maricopa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2025-09",
+   "stage": "built",
+   "stage_basis": "SRP project page: new 69 kV line from Honor Switchyard (36th St & McDowell Rd) to Pico Substation (52nd St & McDowell Rd); construction July-Aug 2025, energization September 2025.",
+   "sources": [
+    "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/honor-pico"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-srp-anderson-wilkins",
+   "name": "Anderson - Wilkins 69 kV Transmission Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Salt River Project",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Anderson",
+     "state": "AZ",
+     "county": "Maricopa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wilkins",
+     "state": "AZ",
+     "county": "Maricopa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2026-05",
+   "stage": "in construction",
+   "stage_basis": "SRP project page: new 69 kV line Anderson (7th Ave & Baseline) to Wilkins (48th St & Southern), mostly on existing structures; construction from February 2026, in service 'Spring 2026' (month approximated as May). Energization not confirmed.",
+   "sources": [
+    "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/east-anderson"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-srp-bartlett-parker",
+   "name": "Bartlett - Parker 69 kV Transmission Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Salt River Project",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Bartlett",
+     "state": "AZ",
+     "county": "Maricopa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Parker",
+     "state": "AZ",
+     "county": "Maricopa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "SRP project page: second new 69 kV line Bartlett (40th St & Fremont) to Parker (40th St & Wier), mostly replacing 12 kV poles; construction planned January 2027, no in-service date.",
+   "sources": [
+    "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects/east-anderson"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-srp-bartlett-wilkins",
+   "name": "Bartlett - Wilkins 69 kV Transmission Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Salt River Project",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Bartlett",
+     "state": "AZ",
+     "county": "Maricopa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wilkins",
+     "state": "AZ",
+     "county": "Maricopa",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "SRP improvement-projects index (Dec 2026) lists a third new 69 kV line connecting Bartlett Substation (40th St & Fremont) to Wilkins Substation (48th St & Southern); no schedule given.",
+   "sources": [
+    "https://www.srpnet.com/grid-water-management/grid-management/improvement-projects"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-aps-merrill-coolidge",
+   "name": "Merrill - Coolidge 69 kV Transmission Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Arizona Public Service",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Merrill",
+     "state": "AZ",
+     "county": "Pinal",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Coolidge",
+     "state": "AZ",
+     "county": "Pinal",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 8.5,
+   "in_service": "2027-03",
+   "stage": "planned",
+   "stage_basis": "APS project page: ~8.5-mile double-circuit-capable 69 kV line between existing Merrill and Coolidge substations; permitting 2024, construction Q4 2026, in service Q1 2027 (quarter; month approximated).",
+   "sources": [
+    "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Power-Line-Siting/Power-Line-Siting-Projects/Merrill-Coolidge-69kV"
+   ],
+   "docket": "",
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-aps-toltec-arizola",
+   "name": "Toltec - Arizola 69 kV Line Rebuild (Pinal Electrical Improvement Project)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "AZ",
+   "utility": "Arizona Public Service",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Toltec",
+     "state": "AZ",
+     "county": "Pinal",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Arizola",
+     "state": "AZ",
+     "county": "Pinal",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2027-06",
+   "stage": "in construction",
+   "stage_basis": "APS PEIP page: rebuild existing Toltec-Arizola 69 kV line along the railroad and Toltec Buttes Rd in 2026 Q1-Q4; 69 kV work energized and complete 2027 Q2 (quarter; month approximated). June 2026 open house: construction starting summer 2026.",
+   "sources": [
+    "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Power-Line-Siting/Power-Line-Siting-Projects/Pinal_Project",
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Power-Line-Siting/Power-Line-Siting-Projects/Pinal-Project/PEIP_PreConstruction-Open-House-Posters.pdf?sc_lang=en"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-aps-arica-toltec",
+   "name": "Arica - Toltec Buttes Road 69 kV Line (Pinal Electrical Improvement Project)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Arizona Public Service",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Arica",
+     "state": "AZ",
+     "county": "Pinal",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Toltec-Arizola 69 kV line at Toltec Buttes Road",
+     "state": "AZ",
+     "county": "Pinal",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2027-06",
+   "stage": "approved",
+   "stage_basis": "APS PEIP page: build new 69 kV line from Arica Substation to Toltec Buttes Road 2026 Q3-2027 Q2 on the APS 'Selected Route' (siting completed Q4 2025); 69 kV facilities energized 2027 Q2 (month approximated).",
+   "sources": [
+    "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Power-Line-Siting/Power-Line-Siting-Projects/Pinal_Project"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-aps-oak-creek-mcguireville",
+   "name": "Oak Creek - McGuireville 69 kV Transmission Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Arizona Public Service",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Oak Creek",
+     "state": "AZ",
+     "county": "Yavapai",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "McGuireville",
+     "state": "AZ",
+     "county": "Yavapai",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 13.7,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "APS Nov 2026 customer letter: construction of the new 69 kV line between McGuireville and Oak Creek substations completed; substation work continues through end of 2026 (year only). Coconino NF permit June 2025; 13.7 mi per Forest Service.",
+   "sources": [
+    "https://www.aps.com/en/About/Construction-and-Power-Line-Siting/Reliability-upgrades/Oak-Creek-McGuireville-Project",
+    "https://www.aps.com/-/media/APS/APSCOM-PDFs/About/Construction-and-Power-Line-Siting/Power-Line-Siting/Power-Line-Siting-Projects/Oak-Creek-Mcguireville/OCMG_Cust_Letter_Nov_26.pdf?sc_lang=en",
+    "https://www.fs.usda.gov/r03/coconino/newsroom/releases/coconino-national-forest-taking-next-steps-oak-creek-mcguireville"
+   ],
+   "docket": "",
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-unse-antler-mine",
+   "name": "Antler Copper Mine 69 kV Power Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "UNS Electric / Antler Operations",
+   "market": "West",
+   "ends": [
+    {
+     "name": "UNS Electric system (tap point not named)",
+     "state": "AZ",
+     "county": "Mohave",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Antler Copper Mine",
+     "state": "AZ",
+     "county": "Mohave",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 11.6,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "BLM ePlanning (Nov 2026): EA in progress for Antler copper mine ancillary facilities incl. a proposed 11.6-mile 69 kV line (applicants Antler Operations and UNS Electric); draft EA comment period Oct 20-Nov 3, 2026.",
+   "sources": [
+    "https://eplanning.blm.gov/Project-Home/?id=c1dbebec-a7f2-f011-8407-001dd80db62a"
+   ],
+   "docket": "",
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-nve-carey-pabco",
+   "name": "Carey - Pabco 69 kV Transmission Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NV",
+   "utility": "NV Energy (Nevada Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Carey",
+     "state": "NV",
+     "county": "Clark",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pabco",
+     "state": "NV",
+     "county": "Clark",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 6.7,
+   "in_service": "",
+   "stage": "approved",
+   "stage_basis": "BLM Las Vegas FO EA DOI-BLM-NV-S010-2025-0028-EA: rebuild ~6.7-mile 69 kV line parallel to the existing line (for a solar interconnection); FONSI/decision Aug 26, 2026. No in-service date.",
+   "sources": [
+    "https://eplanning.blm.gov/Project-Home?id=e10aabe9-a7f2-f011-8406-001dd802fdea"
+   ],
+   "docket": "",
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-psrec-fort-sage",
+   "name": "Plumas-Sierra Fort Sage 69 kV Transmission Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "NV, CA",
+   "utility": "Plumas-Sierra Rural Electric Cooperative",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Ft. Sage",
+     "state": "NV",
+     "county": "Washoe",
+     "new": false,
+     "location_basis": "lat/lon of the 69 kV change-of-ownership dead-end 0.25 mi outside Ft. Sage substation, from NV Energy 2026 IRP Vol. 29 service agreement 24-000067",
+     "lat": 40.07789,
+     "lon": -119.97894
+    },
+    {
+     "name": "Plumas-Sierra 69 kV system (west end not named)",
+     "state": "CA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    }
+   ],
+   "miles_new": 14.25,
+   "in_service": "2028-12",
+   "stage": "proposed",
+   "docket": "PUCN 26-09008",
+   "stage_basis": "PUCN notice: UEPA application filed Sept 10, 2026 for a 14.25-mile 69 kV line to interconnect with Fort Sage Substation, Washoe County. PSREC Aug 2026 member letter: line expected in service 2028 (year only).",
+   "sources": [
+    "https://puc-onbase.nv.gov/api/Document/AaRs1n5SpNNWkpbt0K4NSc1rqTzUY2GcYFYF7e0Tfo6IfN9Eeq%C3%89Gs5rpAJ1MaIhlzUSqnDxvSVWAUuRZtrJgwX0%3D",
+    "https://www.psrec.coop/news-releases/a-letter-to-the-members-2",
+    "https://es.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-29.pdf"
+   ],
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-heco-ceip46-kalaeloa",
+   "name": "CEIP-46 46 kV Overhead Line Replacement (CEIP Substation - Fort Barrette Road, Kalaeloa)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "HI",
+   "utility": "Hawaiian Electric",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "CEIP",
+     "state": "HI",
+     "county": "Honolulu",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Fort Barrette Road (end of reconductored segment)",
+     "state": "HI",
+     "county": "Honolulu",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 2.4,
+   "in_service": "2027-06",
+   "stage": "approved",
+   "docket": "HPUC 2023-0345",
+   "stage_basis": "Hawaiian Electric project page: replace ~12,500 ft of 46 kV CEIP-46 overhead line along Roosevelt Ave; PUC D&O No. 41730 (May 27, 2025) approved; construction from April 2027, in service by end of June 2027.",
+   "sources": [
+    "https://www.hawaiianelectric.com/about-us/our-vision-and-commitment/investing-in-the-future/overhead-power-line-replacement-project-in-kalaeloa"
+   ],
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-kcec-questa-taos",
+   "name": "Questa - Taos 69 kV Line Reconductor and Dynamic Line Rating",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "Kit Carson Electric Cooperative",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Questa",
+     "state": "NM",
+     "county": "Taos",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Taos",
+     "state": "NM",
+     "county": "Taos",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 25.5,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "DOE SPARK selection (Sept 2026, app. 3580-1743) for Questa-Taos 69 kV corridor reconductoring; KCEC board minutes Sept 29, 2026: 25.5 miles, 69 kV retained, must be complete by end of 2028 (year only). Award not yet final.",
+   "sources": [
+    "https://www.energy.gov/sites/default/files/2026-09/NOFO%203580%20Selections%20-%20September%202026%20-%20web.pdf",
+    "https://kitcarson.com/wp-content/uploads/2026/10/Approved-Minutes-September-29-2026.pdf"
+   ],
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-iid-ave42-northview",
+   "name": "IID 92 kV Line Upgrade, Avenue 42 Substation - Northview Substation",
+   "kv": 92,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Imperial Irrigation District",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Avenue 42",
+     "state": "CA",
+     "county": "Riverside",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Northview",
+     "state": "CA",
+     "county": "Riverside",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 4,
+   "in_service": "2026-04",
+   "stage": "approved",
+   "stage_basis": "CEQAnet SCH 2025060807: IID approved the ~4-mile 92 kV line upgrade (Indio area) Sept 2, 2025, Notice of Determination filed; document gives anticipated completion April 2026. Completion not confirmed.",
+   "sources": [
+    "https://ceqanet.lci.ca.gov/2025060807",
+    "https://ceqanet.lci.ca.gov/Project/2025060807"
+   ],
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-iid-p-line",
+   "name": "IID P-Line 92 kV Replacement, Gateway Substation - East Highline Hydro Plant",
+   "kv": 92,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Imperial Irrigation District",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Gateway",
+     "state": "CA",
+     "county": "Imperial",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Highline Hydro Plant",
+     "state": "CA",
+     "county": "Imperial",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 5.9,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "CEQAnet SCH 2026030093: IID Notice of Exemption (Mar 3, 2026) for replacing ~5.9 miles of the 92 kV P-Line; no in-service date stated.",
+   "sources": [
+    "https://ceqanet.opr.ca.gov/2026030093"
+   ],
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-iid-k-line",
+   "name": "IID K-Line 92 kV Hardening, Niland - Mecca",
+   "kv": 92,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Imperial Irrigation District",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Niland",
+     "state": "CA",
+     "county": "Imperial",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mecca",
+     "state": "CA",
+     "county": "Riverside",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 28,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CEC staff review of IID 2024 IRP (TN 265923) lists hardening/rebuild of the ~28-mile 92 kV K-line between Niland and Mecca as a planned transmission improvement; no date stated.",
+   "sources": [
+    "https://efiling.energy.ca.gov/GetDocument.aspx?DocumentContentId=102936&tn=265923"
+   ],
+   "docket": "",
+   "miles_new": 0
+  },
+  {
+   "key": "kv10-west-pge-faraday-estacada",
+   "name": "South Milliken 57 kV Rebuild, Faraday - Estacada",
+   "kv": 57,
+   "project_type": "upgrade",
+   "state": "OR",
+   "utility": "Portland General Electric",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Faraday",
+     "state": "OR",
+     "county": "Clackamas",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Estacada",
+     "state": "OR",
+     "county": "Clackamas",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2025-10",
+   "stage": "built",
+   "stage_basis": "PGE 2026 CEP/IRP Appendix K: Faraday-Estacada 57 kV segment of the South Milliken rebuild placed in service 10/09/2025.",
+   "sources": [
+    "https://assets.ctfassets.net/416ywc1laqmd/4jECoXJ0n7hdtu8jVllWX4/d04643d8a49a5af7f061cb447bf215a0/2026_CEP___IRP_-_Appendix_K_-_Long_Term_Transmission_Options.pdf",
+    "https://edocs.puc.state.or.us/efdocs/HAQ/re18haq344889112.pdf"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-pge-estacada-river-mill",
+   "name": "South Milliken 57 kV Rebuild, Estacada - River Mill",
+   "kv": 57,
+   "project_type": "upgrade",
+   "state": "OR",
+   "utility": "Portland General Electric",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Estacada",
+     "state": "OR",
+     "county": "Clackamas",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "River Mill",
+     "state": "OR",
+     "county": "Clackamas",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "PGE 2026 CEP/IRP Appendix K: Estacada-River Mill 57 kV segment of the South Milliken rebuild in service December 2025.",
+   "sources": [
+    "https://assets.ctfassets.net/416ywc1laqmd/4jECoXJ0n7hdtu8jVllWX4/d04643d8a49a5af7f061cb447bf215a0/2026_CEP___IRP_-_Appendix_K_-_Long_Term_Transmission_Options.pdf",
+    "https://edocs.puc.state.or.us/efdocs/HAQ/re18haq344889112.pdf"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-ipc-emmett-montour",
+   "name": "Emmett - Montour 69 kV Line Rebuild (West Central Mountains Electrical Plan)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "ID",
+   "utility": "Idaho Power",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Emmett",
+     "state": "ID",
+     "county": "Gem",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Montour",
+     "state": "ID",
+     "county": "Gem",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "Idaho Power WCMEP meeting 1 reference guide: rebuild of the Emmett-Montour 69 kV line identified for the 0-10 year horizon; no date.",
+   "sources": [
+    "https://docs.idahopower.com/pdfs/EnergyEnvironment/wcmep-meeting-1-reference-guide.pdf"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-ipc-cambridge-starkey",
+   "name": "Cambridge - Starkey 69 kV Line Rebuild (West Central Mountains Electrical Plan)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "ID",
+   "utility": "Idaho Power",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Cambridge",
+     "state": "ID",
+     "county": "Washington",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Starkey",
+     "state": "ID",
+     "county": "Adams",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "Idaho Power WCMEP meeting 1 reference guide: rebuild of the Cambridge-Starkey 69 kV line identified for the 0-10 year horizon; no date.",
+   "sources": [
+    "https://docs.idahopower.com/pdfs/EnergyEnvironment/wcmep-meeting-1-reference-guide.pdf"
+   ],
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0
+  },
+  {
+   "key": "kv10-west-rmp-park-city-judge",
+   "name": "Park City - Judge 46 kV Line Undergrounding (PKC12/JUD11)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "UT",
+   "utility": "Rocky Mountain Power (PacifiCorp)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Park City",
+     "state": "UT",
+     "county": "Summit",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Judge",
+     "state": "UT",
+     "county": "Summit",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_upgraded": 3.5,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "RMP 2027-2029 Utah Wildfire Mitigation Plan (PSC docket 26-035-35) Table 4-1: Park City-Judge 46 kV (PKC12/JUD11), 3.5 mi underground, year 2027 (year only). Named-line wildfire rebuild.",
+   "docket": "UPSC 26-035-35",
+   "sources": [
+    "https://pscdocs.utah.gov/electric/26docs/2603535/346353UTWldfrMtgtnPln202720298-6-2026.pdf"
+   ],
+   "miles_new": 0
+  }
+ ]
+}

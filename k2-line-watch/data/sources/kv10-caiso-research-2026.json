@@ -1,0 +1,2504 @@
+{
+ "source": "Line Watch under-115 kV sweep, California ISO area (Dec 8, 2026): CAISO TDF approved-project lists (Jan/Jul 2025, Jul 2026) and 2023-24 to 2025-26 transmission plans; CPUC GO 131-E 2026 annual and Q3 2026 reports and Transmission Project Review spreadsheets for PG&E, SCE and SDG&E",
+ "checked": "2026-12-08",
+ "swept": [
+  "CAISO approved projects (TDF Attachment 1), Jul 2026: https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+  "CAISO approved projects, Jul 2025: https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2025.xlsx",
+  "CAISO approved projects, Jan 2025: https://www.caiso.com/documents/approved-projects-transmission-planning-process-jan-2025.xlsx",
+  "CAISO 2025-2026 Transmission Plan (Tables 8-1/8-2/8-3): https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf",
+  "CAISO 2024-2025 Transmission Plan (keyword search): https://www.caiso.com/documents/iso-board-approved-2024-2025-transmission-plan.pdf",
+  "CAISO 2023-2024 Transmission Plan (keyword search): https://www.caiso.com/documents/iso-board-approved-2023-2024-transmission-plan.pdf",
+  "CPUC GO 131-E annual report 2026, PG&E: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx",
+  "CPUC GO 131-E annual report 2026, SCE: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx",
+  "CPUC GO 131-E annual report 2026, SDG&E: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sdge-go-131-e-annual-report-20260731_rev-1.xlsx",
+  "CPUC GO 131-E Q3 2026 update, PG&E: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/pge-cpuc-q3-update-2026-0915.pdf",
+  "CPUC GO 131-E Q3 2026 update, SCE: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/sce-cpuc-q3-update-2026-1001.pdf",
+  "CPUC GO 131-E Q3 2026 update, SDG&E: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/sdge-cpuc-q3-update-2026-0910.pdf",
+  "CPUC Transmission Project Review, PG&E Nov 2026 spreadsheet: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+  "CPUC Transmission Project Review, SCE Jun 2026 spreadsheet: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sce/public-sce-june-2026-tpr-project-spreadsheet.xlsx",
+  "CPUC Transmission Project Review, SDG&E Jul 2026 spreadsheet: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx"
+ ],
+ "blocked": [],
+ "left_out": {
+  "kv10-caiso-vaca-plainfield-60kv": "Vaca - Plainfield 60 kV reconductor (2324-R-18): PG&E TPR Nov 2026 ISD 2032-12, outside window (TDF Jul 2026 said 2030-05)",
+  "kv10-caiso-weimar-1-60kv": "Weimar #1 60 kV reconductor (AL 7473-E, in service 2025-12-22): line's far end not stated",
+  "kv10-caiso-valley-springs-60kv": "Valley Springs #1/#2 60 kV Cu reconductor (52.8 mi, 2029-12): ends not stated",
+  "kv10-caiso-electra-valley-springs": "Electra - Valley Springs 60 kV reconductor: TPR Nov 2026 shows On Hold",
+  "kv10-caiso-hamilton-branch-chester": "Hamilton Branch - Chester 60 kV rebuild: on hold",
+  "kv10-caiso-vasco-herdlyn": "Vasco - Herdlyn 60 kV clearance mitigation: structure/clearance work only",
+  "kv10-caiso-potter-valley-mendocino": "Potter Valley - Mendocino 60 kV: tower replacement with 0.42 mi reconductor, structure work",
+  "kv10-caiso-helm-crescent": "Generator network upgrade 70 kV 4.7 mi reconductor at Crescent SW Sta: line ends not stated in row read",
+  "kv10-caiso-tulucay-gen-tie": "Tulucay 60 kV storage interconnection (2 mi): gen-tie without named second end",
+  "kv10-caiso-lakeview-gen-tie": "Lakeview 70 kV solar interconnection (0.5 mi): gen-tie without named second end",
+  "kv10-caiso-san-miguel-new-70kv": "San Miguel New 70 kV Line (2425-R-20): TDF 2032-06, GO 131-E 2033-12, outside window",
+  "kv10-caiso-monta-vista-loyola": "Monta Vista - Loyola 60 kV: ISD 2032-01 (TPR) / 2034 (TDF), outside window",
+  "kv10-caiso-pge-post-2031": "Coburn - Oil Fields, Kingsburg - Lemoore, Wishon - San Joaquin #3, Desabla - Centerville, Spaulding - Summit, Rio Dell Tap, Smartville - Nicolaus #1, Henrietta load line, Wheeler Ridge - Weedpatch 70 kV: ISD 2032 or later",
+  "kv10-caiso-salinas-area": "Salinas Area Reinforcement: 60 kV lines converted to 115 kV",
+  "kv10-caiso-pge-cancelled": "Salinas - Firestone #1/#2 and Tulucay - Napa #2 capacity increase: rescoped/cancelled; Cascade - Benton dropped",
+  "kv10-caiso-pge-relocations": "PG&E road/levee relocations (e.g. Lakeville #2 Novato Caltrans), SCADA switch, capacitor and substation-only work",
+  "kv10-caiso-pge-prewindow": "Fulton - Fitch Mountain (2019), Colgate - Challenge reliability (2021), Weimar #1 emergency rebuild (2022): before Dec 2023",
+  "kv10-caiso-control-silver-peak": "Control - Silver Peak 55 kV TLRR (A.21-08-009): Q3 2026 operating date Q1 2032, outside window",
+  "kv10-caiso-eagle-mountain-kem": "Eagle Mountain - Blythe TLRR incl. Eagle Mountain - KEM 66 kV (1 mi each): main line 161 kV, 66 kV pieces short reconfigurations",
+  "kv10-caiso-sce-other": "Amador - Anita 66 kV (substation project, line scope unclear), Athena storage (no ISD/ends), Santiago undergrounding, Kramer - Coolwater loop (on hold); Timepiece, Cal City, Off Road, Brightline are 115 kV",
+  "kv10-caiso-sdge-post-2031": "Penasquitos - Mira Sorrento #2, TL600B (2035), TL6959 rearrange (2032), Border - San Ysidro (2033), New Downtown (2033), Del Oro (2032)",
+  "kv10-caiso-sdge-w2s": "SDG&E wood-to-steel and cable replacement projects (TL675, TL627, TL6939, TL6910, TL691, TL6917, TL615/TL659, TL611, TL631, TL610, TL6952): routine hardening, no stated ends",
+  "kv10-caiso-tl690b-tl697": "TL690B and TL697 reconductor (2526-R-27, Dec 2031): ends not stated",
+  "kv10-caiso-sdge-prewindow": "TL6975 Escondido - San Marcos (Feb 2023), Rose Canyon - La Jolla (Oct 2023): before window",
+  "kv10-caiso-vea": "VEA/GLW: no sub-115 kV line projects found (Beatty, Gamebird are 138/230 kV)"
+ },
+ "projects": [
+  {
+   "key": "kv10-caiso-giffen-70kv-tap-recond",
+   "name": "Giffen 70 kV Tap Line Reconductor",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Giffen",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Giffen Tap junction (tapped line not named in source)",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "GO 131-E 2026 annual report and PG&E TPR (Nov 2026) list it Operational, in service 2023-12-21; CAISO TDF Jul 2025 shows In-Service.",
+   "docket": "AL 6600-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2025.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-manteca-1-60kv-recond",
+   "name": "Manteca Jct - Banta Carbona Jct 60 kV (Manteca #1) Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Manteca Jct",
+     "state": "CA",
+     "county": "San Joaquin",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Banta Carbona Jct",
+     "state": "CA",
+     "county": "San Joaquin",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.13,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "PG&E TPR (Nov 2026) and GO 131-E 2026 report: Operational, in service 2024-12-23 (NOC AL 7359-E approved).",
+   "docket": "AL 7359-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-caribou-plumas-jct-60kv-rebuild",
+   "name": "Caribou - Plumas Jct 60 kV Rebuild (Caribou PH to Grays Flat, Phase 1)",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Caribou PH",
+     "state": "CA",
+     "county": "Plumas",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Grays Flat",
+     "state": "CA",
+     "county": "Plumas",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.25,
+   "in_service": "2025-11",
+   "stage": "built",
+   "stage_basis": "PG&E TPR (Nov 2026): Phase 1 Operational, in service 2025-11-26; post-Dixie-fire rebuild and reconductor of Caribou #2 and Caribou-Plumas Jct in double-circuit configuration.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-san-miguel-paso-robles-70kv-ph1",
+   "name": "San Miguel - Paso Robles 70 kV Reconductor Phase 1 (Estrella project)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "San Miguel",
+     "state": "CA",
+     "county": "San Luis Obispo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Paso Robles",
+     "state": "CA",
+     "county": "San Luis Obispo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6,
+   "in_service": "2026-03",
+   "stage": "built",
+   "stage_basis": "PG&E TPR (Nov 2026) shows Operational, in service 2026-03-30; part of the CPUC-approved Estrella project (PTC A.17-01-023).",
+   "docket": "A.17-01-023",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/pge-cpuc-q3-update-2026-0915.pdf",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1314-R-06"
+  },
+  {
+   "key": "kv10-caiso-colgate-smartville-2-60kv",
+   "name": "Colgate - Smartville #2 60 kV Conductor Segment Replacement",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Colgate",
+     "state": "CA",
+     "county": "Yuba",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Smartville",
+     "state": "CA",
+     "county": "Yuba",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2026-04",
+   "stage": "built",
+   "stage_basis": "PG&E TPR (Nov 2026): Operational, in service 2026-04-22; ~4 circuit miles reconductored under NOC AL 7735-E.",
+   "docket": "AL 7735-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-cortina-1-60kv-recond",
+   "name": "Cortina - Dunnigan (Cortina #1) 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Cortina",
+     "state": "CA",
+     "county": "Colusa",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Dunnigan",
+     "state": "CA",
+     "county": "Yolo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 26.2,
+   "in_service": "2027-07",
+   "stage": "approved",
+   "stage_basis": "NOC AL 7836-E approved; PG&E TPR (Nov 2026) ISD 2027-07-27, construction start 2027-02. CAISO TDF Jul 2026 shows 2028-03-17.",
+   "docket": "AL 7836-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx"
+   ],
+   "caiso_id": "2324-R-03"
+  },
+  {
+   "key": "kv10-caiso-cortina-3-60kv-recond",
+   "name": "Cortina - Wadham Jct - Wescot (Cortina #3) 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Cortina",
+     "state": "CA",
+     "county": "Colusa",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Wescot",
+     "state": "CA",
+     "county": "Colusa",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.5,
+   "in_service": "2031-12",
+   "stage": "approved",
+   "stage_basis": "Approved in the CAISO 2024-25 plan; TDF Jul 2026 and PG&E TPR show ISD Dec 2031; CPUC filing not yet made.",
+   "docket": "",
+   "sources": [
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/iso-board-approved-2024-2025-transmission-plan.pdf"
+   ],
+   "caiso_id": "2425-R-05"
+  },
+  {
+   "key": "kv10-caiso-weber-mormon-jct-60kv",
+   "name": "Weber - Mormon Jct 60 kV Rebuild/Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Weber",
+     "state": "CA",
+     "county": "San Joaquin",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Mormon Jct",
+     "state": "CA",
+     "county": "San Joaquin",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.2,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "NOC AL 7813-E approved; PG&E TPR (Nov 2026) ISD 2027-12-15, construction start 2027-05. TDF Jul 2026 shows 2027-06-16.",
+   "docket": "AL 7813-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2122-R-16"
+  },
+  {
+   "key": "kv10-caiso-tulucay-basalt-60kv-recond",
+   "name": "Tulucay - Basalt section of Tulucay - Napa #2 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Tulucay",
+     "state": "CA",
+     "county": "Napa",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Basalt",
+     "state": "CA",
+     "county": "Napa",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.4,
+   "in_service": "2027-04",
+   "stage": "in construction",
+   "stage_basis": "PG&E TPR (Nov 2026): Construction 10-25%, started 2026-08-18, ISD 2027-04-01; TDF Jul 2026 shows 2026-12-14.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2223-R-24"
+  },
+  {
+   "key": "kv10-caiso-borden-coppermine-70kv",
+   "name": "Borden - Coppermine 70 kV Reconductor",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Borden",
+     "state": "CA",
+     "county": "Madera",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Coppermine",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13,
+   "in_service": "2028-05",
+   "stage": "approved",
+   "stage_basis": "CAISO-approved (2021-22 plan); PG&E TPR (Nov 2026) ISD 2028-05-16; TDF Jul 2026 shows 2030-04-05.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2122-R-05"
+  },
+  {
+   "key": "kv10-caiso-bridgeville-garberville-60kv",
+   "name": "Bridgeville - Garberville 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Bridgeville",
+     "state": "CA",
+     "county": "Humboldt",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Garberville",
+     "state": "CA",
+     "county": "Humboldt",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 36.2,
+   "in_service": "2031-10",
+   "stage": "approved",
+   "stage_basis": "CAISO-approved (2022-23 plan); PG&E TPR (Nov 2026) ISD 2031-10-30, NOC expected; TDF Jul 2026 and Q3 2026 report show 2030-10-31.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/pge-cpuc-q3-update-2026-0915.pdf"
+   ],
+   "caiso_id": "2223-R-07"
+  },
+  {
+   "key": "kv10-caiso-wheeler-ridge-san-bernard-70kv",
+   "name": "Wheeler Ridge - San Bernard 70 kV Reconductor (Tejon Area Reinforcement)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Wheeler Ridge",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "San Bernard",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.9,
+   "in_service": "2028-04",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2023-24 plan; GO 131-E 2026 report gives ISD 2028-04-28 for this segment, filing TBD.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2324-R-17"
+  },
+  {
+   "key": "kv10-caiso-wheeler-ridge-tejon-70kv",
+   "name": "Wheeler Ridge - Tejon 70 kV Reconductor (Tejon Area Reinforcement)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Wheeler Ridge",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Tejon",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2029-04",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2023-24 plan; PG&E TPR (Nov 2026) ISD Apr 2029 (GO 131-E 2026 report shows 2027-04-30); TDF overall 2030-04-30.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2324-R-17"
+  },
+  {
+   "key": "kv10-caiso-san-bernard-tejon-70kv",
+   "name": "San Bernard - Tejon 70 kV Reconductor (Tejon Area Reinforcement)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "San Bernard",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Tejon",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.1,
+   "in_service": "2030-04",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2023-24 plan; PG&E TPR (Nov 2026) ISD Apr 2030; TDF Jul 2026 project ISD 2030-04-30.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2324-R-17"
+  },
+  {
+   "key": "kv10-caiso-martin-sneath-lane-60kv",
+   "name": "Martin - Sneath Lane 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Martin",
+     "state": "CA",
+     "county": "San Mateo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Sneath Lane",
+     "state": "CA",
+     "county": "San Mateo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.2,
+   "in_service": "2030-07",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2023-24 plan; PG&E TPR (Nov 2026) ISD 2030-07-31; TDF Jul 2026 shows 2030-05-31.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2324-R-12"
+  },
+  {
+   "key": "kv10-caiso-millbrae-sneath-lane-60kv",
+   "name": "Millbrae - Sneath Lane 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Millbrae",
+     "state": "CA",
+     "county": "San Mateo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Sneath Lane",
+     "state": "CA",
+     "county": "San Mateo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.5,
+   "in_service": "2030-07",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2023-24 plan; PG&E TPR (Nov 2026) ISD 2030-07-31; TDF Jul 2026 shows 2030-05-31.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2324-R-12"
+  },
+  {
+   "key": "kv10-caiso-konocti-eagle-rock-60kv",
+   "name": "Konocti - Eagle Rock 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Konocti",
+     "state": "CA",
+     "county": "Lake",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Eagle Rock",
+     "state": "CA",
+     "county": "Lake",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.7,
+   "in_service": "2030-05",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2024-25 plan; PG&E TPR (Nov 2026) and TDF Jul 2026 ISD 2030-05-31.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.caiso.com/documents/iso-board-approved-2024-2025-transmission-plan.pdf"
+   ],
+   "caiso_id": "2425-R-11"
+  },
+  {
+   "key": "kv10-caiso-jefferson-stanford-60kv-recable",
+   "name": "Jefferson - Stanford 60 kV Underground Recabling (Menlo - SLAC 60 kV Tap)",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Menlo",
+     "state": "CA",
+     "county": "San Mateo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "SLAC 60 kV Tap",
+     "state": "CA",
+     "county": "San Mateo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.9,
+   "in_service": "2029-05",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2024-25 plan; PG&E TPR (Nov 2026) and TDF Jul 2026 ISD 2029-05-01.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.caiso.com/documents/iso-board-approved-2024-2025-transmission-plan.pdf"
+   ],
+   "caiso_id": "2425-R-09"
+  },
+  {
+   "key": "kv10-caiso-lakeville-2-60kv-recond",
+   "name": "Lakeville #2 60 kV Reconductor (Petaluma A - Lakeville Jct, Cotati section)",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Petaluma A",
+     "state": "CA",
+     "county": "Sonoma",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Lakeville Jct",
+     "state": "CA",
+     "county": "Sonoma",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Cotati",
+     "state": "CA",
+     "county": "Sonoma",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.39,
+   "in_service": "2030-04",
+   "stage": "approved",
+   "stage_basis": "Lakeville 60 kV Area Reinforcement, CAISO-approved 2017-18; PG&E TPR (Nov 2026) status Planning, ISD 2030-04-05; TDF Jul 2026 shows 2028-12-01.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1718-R-04"
+  },
+  {
+   "key": "kv10-caiso-lockeford-mosher-60kv-recond",
+   "name": "Lockeford - Mosher (Lockeford 60 kV Line No. 1) Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Lockeford",
+     "state": "CA",
+     "county": "San Joaquin",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Mosher",
+     "state": "CA",
+     "county": "San Joaquin",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.6,
+   "in_service": "2028-10",
+   "stage": "approved",
+   "stage_basis": "Mosher Transmission Project, CAISO-approved 2013-14; PG&E TPR (Nov 2026) ISD 2028-10-25 (phase 2 2029-09-04); TDF Jul 2026 shows 2029-05-31.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1314-R-18"
+  },
+  {
+   "key": "kv10-caiso-coleman-red-bluff-60kv",
+   "name": "Coleman - Red Bluff 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Coleman",
+     "state": "CA",
+     "county": "Shasta",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Red Bluff",
+     "state": "CA",
+     "county": "Tehama",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 48,
+   "in_service": "2028-01",
+   "stage": "approved",
+   "stage_basis": "NOC AL 7766-E approved; PG&E TPR (Nov 2026) ISD Jan-Mar 2028; TDF Jul 2026 shows 2028-03-28.",
+   "docket": "AL 7766-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx"
+   ],
+   "caiso_id": "1718-R-14"
+  },
+  {
+   "key": "kv10-caiso-los-banos-santa-nella-70kv",
+   "name": "Los Banos - Santa Nella 70 kV Reconductor (Oro Loma 70 kV Area Reinforcement)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Los Banos",
+     "state": "CA",
+     "county": "Merced",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Santa Nella",
+     "state": "CA",
+     "county": "Merced",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.4,
+   "in_service": "2028-06",
+   "stage": "approved",
+   "stage_basis": "NOC AL 7985-E approved; PG&E TPR (Nov 2026) ISD 2028-06-23; TDF Jul 2026 project ISD 2028-05-23.",
+   "docket": "AL 7985-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1011-R-16"
+  },
+  {
+   "key": "kv10-caiso-mercy-springs-canal-70kv",
+   "name": "Mercy Springs SW Sta - Canal 70 kV Reconductor (Oro Loma 70 kV Area Reinforcement)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Mercy Springs SW Sta",
+     "state": "CA",
+     "county": "Merced",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Canal",
+     "state": "CA",
+     "county": "Merced",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 10.8,
+   "in_service": "2028-04",
+   "stage": "approved",
+   "stage_basis": "CAISO-approved Oro Loma 70 kV Area Reinforcement; PG&E TPR (Nov 2026) ISD 2028-04-14.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1011-R-16"
+  },
+  {
+   "key": "kv10-caiso-mercy-springs-ortiga-70kv-new",
+   "name": "Mercy Springs SW Sta - Ortiga New 70 kV Circuit (Oro Loma Phase 2)",
+   "kv": 70,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Mercy Springs SW Sta",
+     "state": "CA",
+     "county": "Merced",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Ortiga",
+     "state": "CA",
+     "county": "Merced",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 4,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "Rescoped Oro Loma 70 kV reinforcement (CAISO-approved); PG&E TPR (Nov 2026) ISD 2030-12-11, but TDF Jul 2026 and 2025-26 plan show May 2032.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf"
+   ],
+   "caiso_id": "1011-R-16"
+  },
+  {
+   "key": "kv10-caiso-los-banos-area-70kv-new",
+   "name": "New Los Banos-area 230/70 kV Substation - Mercy Springs 70 kV Line (Los Banos 70 kV Area Reinforcement)",
+   "kv": 70,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "New 230/70 kV substation near Dos Amigos PP",
+     "state": "CA",
+     "county": "Merced",
+     "new": true,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Mercy Springs",
+     "state": "CA",
+     "county": "Merced",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 1,
+   "miles_upgraded": 0,
+   "in_service": "2030-11",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2022-23 plan; GO 131-E 2026 report ISD 2030-11-21; TDF Jul 2026 shows 2031-01-29. About 1 mile of new 70 kV line.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx"
+   ],
+   "caiso_id": "2223-R-10"
+  },
+  {
+   "key": "kv10-caiso-reedley-dinuba-70kv",
+   "name": "Reedley - Dinuba 70 kV New Circuit and Line #1 Upgrade",
+   "kv": 70,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Reedley",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Dinuba",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 7.7,
+   "miles_upgraded": 0,
+   "in_service": "2030-11",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2023-24 plan: second circuit added on the Reedley-Dinuba line (double circuit, ~7.7 mi); PG&E TPR (Nov 2026) ISD 2030-11-07, TDF Jul 2026 2030-05-01.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2324-R-14"
+  },
+  {
+   "key": "kv10-caiso-camden-kingsburg-70kv",
+   "name": "Camden - Kingsburg 70 kV Reconductor (Camden 70 kV Reinforcement)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Camden",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Kingsburg",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 14.9,
+   "in_service": "2030-05",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2023-24 plan; PG&E TPR (Nov 2026) ISD 2030-05-13; TDF Jul 2026 2030-03-19.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2324-R-02"
+  },
+  {
+   "key": "kv10-caiso-ignacio-alto-60kv",
+   "name": "Ignacio - Alto 60 kV Reconductor (Ignacio Area Reinforcement)",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Ignacio",
+     "state": "CA",
+     "county": "Marin",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Alto",
+     "state": "CA",
+     "county": "Marin",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 17.8,
+   "in_service": "2030-04",
+   "stage": "approved",
+   "stage_basis": "CAISO-approved 2017-18; PG&E TPR (Nov 2026) ISD 2030-04-05; TDF Jul 2026 shows 2030-12-31.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1718-R-15"
+  },
+  {
+   "key": "kv10-caiso-san-miguel-paso-robles-70kv-ph2",
+   "name": "San Miguel - Paso Robles 70 kV Reconductor Phase 2 (Estrella project)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "San Miguel",
+     "state": "CA",
+     "county": "San Luis Obispo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Paso Robles",
+     "state": "CA",
+     "county": "San Luis Obispo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6,
+   "in_service": "2028-03",
+   "stage": "approved",
+   "stage_basis": "Part of the CPUC-approved Estrella project (PTC A.17-01-023); PG&E Q3 2026 report lists Phase 2 reconductoring orders with ISD 2028-03-31.",
+   "docket": "A.17-01-023",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/pge-cpuc-q3-update-2026-0915.pdf",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1314-R-06"
+  },
+  {
+   "key": "kv10-caiso-union-san-miguel-paso-robles-70kv",
+   "name": "Union - San Miguel / Paso Robles 70 kV New Line (Estrella project)",
+   "kv": 70,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Union",
+     "state": "CA",
+     "county": "San Luis Obispo",
+     "new": true,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "San Miguel",
+     "state": "CA",
+     "county": "San Luis Obispo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Paso Robles",
+     "state": "CA",
+     "county": "San Luis Obispo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 21,
+   "miles_upgraded": 0,
+   "in_service": "2029-03",
+   "stage": "in construction",
+   "stage_basis": "PTC A.17-01-023 approved; PG&E Q3 2026 report shows the Estrella project in Construction, with the 21-mile new 70 kV line order due 2029-03-30 and new Union 70 kV substation 2029-03-29.",
+   "docket": "A.17-01-023",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/pge-cpuc-q3-update-2026-0915.pdf",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1314-R-06"
+  },
+  {
+   "key": "kv10-caiso-loyola-los-altos-60kv",
+   "name": "Loyola - Los Altos 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Loyola",
+     "state": "CA",
+     "county": "Santa Clara",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Los Altos",
+     "state": "CA",
+     "county": "Santa Clara",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.2,
+   "in_service": "2031-04",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2025-26 plan; PG&E TPR (Nov 2026) ISD 2031-04-08; TDF Jul 2026 shows May 2034.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf"
+   ],
+   "caiso_id": "2526-R-09"
+  },
+  {
+   "key": "kv10-caiso-east-marysville-60kv-loop",
+   "name": "Pease - Marysville 60 kV Loop-in to East Marysville",
+   "kv": 60,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "East Marysville",
+     "state": "CA",
+     "county": "Yuba",
+     "new": true,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Pease",
+     "state": "CA",
+     "county": "Yuba",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Marysville",
+     "state": "CA",
+     "county": "Yuba",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "East Marysville 115/60 kV project approved by CAISO (1819-E-01); PG&E TPR (Nov 2026) ISD 2030-12-31; TDF Jul 2026 2030-01-29. Loop-in length not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1819-E-01"
+  },
+  {
+   "key": "kv10-caiso-hopland-geysers-jct-60kv",
+   "name": "Hopland - Geysers Jct 60 kV Reconductor (Fulton - Hopland line)",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Hopland",
+     "state": "CA",
+     "county": "Mendocino",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Geysers Jct",
+     "state": "CA",
+     "county": "Sonoma",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 24.21,
+   "in_service": "2027-03",
+   "stage": "in construction",
+   "stage_basis": "Generator network upgrade under NOC AL 7532-E (approved); PG&E TPR (Nov 2026) Construction 25-50%, started 2025-11-03, ISD 2027-03-31.",
+   "docket": "AL 7532-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-geysers-jct-fitch-mountain-60kv",
+   "name": "Geysers Jct - Fitch Mountain Jct 60 kV Reconductor (Fulton - Hopland line)",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Geysers Jct",
+     "state": "CA",
+     "county": "Sonoma",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Fitch Mountain Jct",
+     "state": "CA",
+     "county": "Sonoma",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7,
+   "in_service": "2027-03",
+   "stage": "approved",
+   "stage_basis": "Generator network upgrade under NOC AL 7532-E (approved); PG&E TPR (Nov 2026) Engineering >50%, construction start 2027-01-05, ISD 2027-03-11.",
+   "docket": "AL 7532-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-caruthers-lemoore-nas-70kv-cu",
+   "name": "Caruthers - Lemoore NAS - Camden 70 kV Reconductor (Cu sections)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Caruthers",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Lemoore NAS",
+     "state": "CA",
+     "county": "Kings",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Camden",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13,
+   "in_service": "2027-09",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR (Nov 2026): Engineering >50%, ISD 2027-09-03; replaces ~13 mi of 1/0 Cu conductor; CPUC filing TBD.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-caruthers-lemoore-nas-70kv-aac",
+   "name": "Caruthers - Lemoore NAS - Camden 70 kV Reconductor (AAC sections)",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Caruthers",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Lemoore NAS",
+     "state": "CA",
+     "county": "Kings",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Camden",
+     "state": "CA",
+     "county": "Fresno",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12.24,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR (Nov 2026): Engineering <50%, ISD 2029-12-01; reconductors 12.24 mi of AAC sections.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-copus-old-river-70kv",
+   "name": "Copus - Old River 70 kV Reconductor",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Copus",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Old River",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 19.6,
+   "in_service": "2030-08",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR (Nov 2026): Planning, ISD 2030-08-19.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-arco-cholame-70kv-rebuild",
+   "name": "Arco - Cholame 70 kV Segment Rebuild",
+   "kv": 70,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Arco",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Cholame",
+     "state": "CA",
+     "county": "San Luis Obispo",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.4,
+   "in_service": "2030-05",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR (Nov 2026): Engineering <50%, ISD 2030-05-01; rebuild of ~8.4 mi from Berrenda Junction.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-salinas-fort-ord-60kv-rebuild",
+   "name": "Salinas - Fort Ord #1/#2 60 kV Rebuild (Cu section)",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Salinas",
+     "state": "CA",
+     "county": "Monterey",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Fort Ord",
+     "state": "CA",
+     "county": "Monterey",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR (Nov 2026): Engineering <50%, ISD 2030-12-01.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-del-monte-fort-ord-60kv-rebuild",
+   "name": "Del Monte - Fort Ord #1/#2 60 kV Rebuild",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Del Monte",
+     "state": "CA",
+     "county": "Monterey",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Fort Ord",
+     "state": "CA",
+     "county": "Monterey",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.3,
+   "in_service": "2030-03",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR (Nov 2026): Engineering >50%, ISD 2030-03-28; NOC to be filed.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-hat-creek-westwood-60kv",
+   "name": "Hat Creek #1 - Westwood 60 kV Conductor Replacement",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Hat Creek #1",
+     "state": "CA",
+     "county": "Shasta",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Westwood",
+     "state": "CA",
+     "county": "Lassen",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 10,
+   "in_service": "2028-04",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR (Nov 2026): Engineering >50%, ISD 2028-04-19 (GO 131-E 2026 report 2027-12-31).",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-colgate-challenge-60kv",
+   "name": "Colgate - Challenge 60 kV Reconductor",
+   "kv": 60,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Colgate",
+     "state": "CA",
+     "county": "Yuba",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Challenge",
+     "state": "CA",
+     "county": "Yuba",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.44,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "GO 131-E 2026 report: replace ~9.44 mi of conductor, filing TBD, ISD 2031-12-01.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-saugus-del-valle-66kv",
+   "name": "Saugus - Del Valle 66 kV Rebuild (Del Valle 66/16 kV Project)",
+   "kv": 66,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Saugus",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Del Valle",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.5,
+   "in_service": "2029-04",
+   "stage": "in construction",
+   "stage_basis": "SCE GO 131-E 2026 report: advice letter approved, construction start 2025-11-03, ISD 2029-04-13.",
+   "docket": "AL 5505-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-del-valle-fillmore-66kv",
+   "name": "Del Valle - Fillmore 66 kV Rebuild (Del Valle 66/16 kV Project)",
+   "kv": 66,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Del Valle",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Fillmore",
+     "state": "CA",
+     "county": "Ventura",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.5,
+   "in_service": "2029-04",
+   "stage": "in construction",
+   "stage_basis": "SCE GO 131-E 2026 report: advice letter approved, construction start 2025-11-03, ISD 2029-04-13.",
+   "docket": "AL 5505-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-gorman-kern-river-66kv",
+   "name": "Banducci - Gorman - Kern River #1 66 kV Rebuild (Gorman - Kern River TLRR)",
+   "kv": 66,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Kern River",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Gorman",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Banducci",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 65,
+   "in_service": "2029-09",
+   "stage": "approved",
+   "stage_basis": "SCE Q3 2026 report: CPUC approved the PTC in October 2025; ~65 mi rebuild, operating date Q3 2029 (GO 131-E report 2029-07-16).",
+   "docket": "A.22-02-014",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/sce-cpuc-q3-update-2026-1001.pdf",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-rector-riverway-2-66kv",
+   "name": "Rector - Riverway No. 2 66 kV New Line",
+   "kv": 66,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Rector",
+     "state": "CA",
+     "county": "Tulare",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Riverway",
+     "state": "CA",
+     "county": "Tulare",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-06",
+   "stage": "proposed",
+   "stage_basis": "SCE Q3 2026 report: SCE-proposed new 66 kV line of about 4-12 miles, design under consideration, operating date June 2029; filing date TBD.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/sce-cpuc-q3-update-2026-1001.pdf",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-melt-66kv-loop",
+   "name": "Melt 66 kV Substation Loop-in and Melt - Rosamond / Corum - Goldtown - Melt 66 kV Reconductor",
+   "kv": 66,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Melt",
+     "state": "CA",
+     "county": "Kern",
+     "new": true,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Rosamond",
+     "state": "CA",
+     "county": "Kern",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Corum",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Goldtown",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 2,
+   "miles_upgraded": 9,
+   "in_service": "2028-03",
+   "stage": "in construction",
+   "stage_basis": "SCE GO 131-E 2026 report: advice letter approved, construction start 2026-05-01, ISD 2028-03-30 (line segments 1, 1 and 9 mi).",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-retention-66kv-loop",
+   "name": "Saugus - Haskell - Retention and Lockheed - Retention 66 kV Loop-in",
+   "kv": 66,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Retention",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": true,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Saugus",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Lockheed",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0.2,
+   "miles_upgraded": 0,
+   "in_service": "2027-04",
+   "stage": "in construction",
+   "stage_basis": "SCE GO 131-E 2026 report: advice letter approved, construction start 2026-08-03, ISD 2027-04-30.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-saugus-santa-susana-66kv",
+   "name": "Saugus - Chatsworth - Royal - Santa Susana 66 kV Reconductor",
+   "kv": 66,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Saugus",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Santa Susana",
+     "state": "CA",
+     "county": "Ventura",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.1,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "SCE GO 131-E 2026 report: advice letter approved, construction start 2027-01-04, ISD 2027-12-31.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-santa-clara-colonia-66kv",
+   "name": "Santa Clara - Colonia 66 kV Reconductor",
+   "kv": 66,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Santa Clara",
+     "state": "CA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    },
+    {
+     "name": "Colonia",
+     "state": "CA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "SCE GO 131-E 2026 report: advice letter to be filed, ISD 2027-06-30 (scope change).",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-sawtelle-culver-infirmary-66kv",
+   "name": "Sawtelle - Infirmary and Culver - Infirmary 66 kV Lines (West LA VA Campus)",
+   "kv": 66,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Infirmary",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Sawtelle",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Culver",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0.8,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "SCE GO 131-E 2026 report: advice letter to be filed, ISD 2028-12-01; Q3 2026 report lists permitting for Q2 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/sce-cpuc-q3-update-2026-1001.pdf"
+   ]
+  },
+  {
+   "key": "kv10-caiso-chino-cinema-66kv",
+   "name": "Chino - Firehouse No. 2 / Chino - Archibald - Cinema 66 kV (Cinema Substation)",
+   "kv": 66,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Cinema",
+     "state": "CA",
+     "county": "San Bernardino",
+     "new": true,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Chino",
+     "state": "CA",
+     "county": "San Bernardino",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Archibald",
+     "state": "CA",
+     "county": "San Bernardino",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Firehouse",
+     "state": "CA",
+     "county": "San Bernardino",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0.6,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SCE GO 131-E 2026 report: construct new 66 kV Cinema Substation with 0.6 mi of line work; advice letter to be filed, ISD 2030-06-01.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-long-beach-pier-s-66kv",
+   "name": "Long Beach - Pier S 66 kV Line (Pier S BESS)",
+   "kv": 66,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Long Beach",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Pier S",
+     "state": "CA",
+     "county": "Los Angeles",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0.1,
+   "miles_upgraded": 0,
+   "in_service": "2028-02",
+   "stage": "planned",
+   "stage_basis": "SCE GO 131-E 2026 report: advice letter to be filed, ISD 2028-02-02 (customer action).",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sce-annual-go-131e-iva-and-ivc-report-20260731.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-tl674a-del-mar-ncw-69kv",
+   "name": "TL674A Del Mar - North City West 69 kV Underground Loop-in",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Del Mar",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "North City West",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 7.25,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "SDG&E GO 131-E 2026 report and TPR (Jul 2026): PTC A.17-06-029 approved, Operational, in service 2023-12-15.",
+   "docket": "A.17-06-029",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sdge-go-131-e-annual-report-20260731_rev-1.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-tl605-silvergate-urban-69kv",
+   "name": "TL605 Silvergate - Urban 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Silvergate",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Urban",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2,
+   "in_service": "2024-11",
+   "stage": "built",
+   "stage_basis": "SDG&E TPR (Jul 2026): Operational, in service 2024-11-20; CAISO-approved 2015-16.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2025.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-tl649d-san-ysidro-otay-lake-69kv",
+   "name": "TL649D San Ysidro - Otay Lake Tap 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "San Ysidro",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Otay Lake Tap",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "CAISO TDF Jul 2025 lists it in close-out with in-service 2024-12-16.",
+   "docket": "",
+   "sources": [
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2025.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-tl698-monserate-avocado-69kv",
+   "name": "TL698 Monserate - Avocado 69 kV Fire Hardening and Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Monserate",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Avocado",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.16,
+   "in_service": "2024-08",
+   "stage": "built",
+   "stage_basis": "SDG&E TPR (Jul 2026): Operational, in service 2024-08-23; steel structures and reconductor on the 69 kV tie line.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-caiso-tl632-granite-69kv-loop",
+   "name": "TL632 Granite 69 kV Underground Loop-in",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Granite",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "TL632 (existing 69 kV line)",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 1.9,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "AL 4597-E approved; SDG&E TPR (Jul 2026) Construction over 75%, ISD 2026-12-17; TDF Jul 2026 2027-05-17.",
+   "docket": "AL 4597-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sdge-go-131-e-annual-report-20260731_rev-1.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1415-R-07"
+  },
+  {
+   "key": "kv10-caiso-tl603-national-city-sweetwater-69kv",
+   "name": "TL603 National City - Sweetwater 69 kV Loop-in (Sweetwater Reliability Enhancement)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "National City",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Sweetwater",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 2,
+   "miles_upgraded": 0,
+   "in_service": "2026-11",
+   "stage": "in construction",
+   "stage_basis": "SDG&E TPR (Jul 2026): Construction 25-50%, ISD 2026-11-20; makes TL603D and TL603B one continuous line.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1213-R-32"
+  },
+  {
+   "key": "kv10-caiso-tl623c-san-ysidro-otay-69kv",
+   "name": "TL623C San Ysidro - Otay Tap 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "San Ysidro",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Otay Tap",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.3,
+   "in_service": "2027-04",
+   "stage": "approved",
+   "stage_basis": "CAISO-approved (1718-R-09, 2526-R-26); TDF Jul 2026 ISD 2027-04-05 / 2027-05-31, Design; TPR Engineering >50%.",
+   "docket": "",
+   "sources": [
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx"
+   ],
+   "caiso_id": "1718-R-09"
+  },
+  {
+   "key": "kv10-caiso-tl690e-stuart-tap-las-pulgas-69kv",
+   "name": "TL690E Stuart Tap - Las Pulgas 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Stuart Tap",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Las Pulgas",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.5,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "CAISO-approved 2013-14; SDG&E TPR (Jul 2026) Permitting, ISD 2030-06-26; TDF Jul 2026 2030-04-17.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1314-R-24"
+  },
+  {
+   "key": "kv10-caiso-tl690a-san-luis-rey-oceanside-69kv",
+   "name": "TL690A San Luis Rey - Oceanside Tap 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "San Luis Rey",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Oceanside Tap",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-07",
+   "stage": "approved",
+   "stage_basis": "CAISO-approved 2013-14 (1314-R-24); 2025-26 transmission plan table gives in-service Jul 2029.",
+   "docket": "",
+   "sources": [
+    "https://www.caiso.com/documents/board-approved-2025-2026-transmission-plan.pdf"
+   ],
+   "caiso_id": "1314-R-24"
+  },
+  {
+   "key": "kv10-caiso-tl695-talega-basilone-69kv",
+   "name": "TL695 Talega - Japanese Mesa - Basilone 69 kV Rebuild (Camp Pendleton)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Talega",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Basilone",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Japanese Mesa",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.7,
+   "in_service": "2029-03",
+   "stage": "approved",
+   "stage_basis": "PTC A.16-04-022 approved; SDG&E GO 131-E 2026 report and TPR: Permitting, construction start 2027-06-16, ISD 2029-03-21.",
+   "docket": "A.16-04-022",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sdge-go-131-e-annual-report-20260731_rev-1.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "1112-R-27"
+  },
+  {
+   "key": "kv10-caiso-tl680c-san-marcos-melrose-69kv",
+   "name": "TL680C San Marcos - Melrose Tap 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "San Marcos",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Melrose Tap",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.3,
+   "in_service": "2029-10",
+   "stage": "approved",
+   "stage_basis": "CAISO-approved (2223-P-14); TDF Jul 2026 ISD 2029-10-25, but SDG&E GO 131-E 2026 report shows 2032-12-31.",
+   "docket": "",
+   "sources": [
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sdge-go-131-e-annual-report-20260731_rev-1.xlsx"
+   ],
+   "caiso_id": "2223-P-14"
+  },
+  {
+   "key": "kv10-caiso-tl6977-coronado-69kv",
+   "name": "TL6977 Station B - Coronado 69 kV New Line and TL650/TL655 Reconductor (Coronado Island Reliability Reinforcement)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Station B",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Coronado",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Silvergate",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-08",
+   "stage": "approved",
+   "stage_basis": "AL 4862-E approved (July 2026); SDG&E GO 131-E 2026 report ISD 2028-08-17, construction start 2026-10-06. Mileage not stated.",
+   "docket": "AL 4862-E",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sdge-go-131-e-annual-report-20260731_rev-1.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx"
+   ],
+   "caiso_id": "2425-R-03"
+  },
+  {
+   "key": "kv10-caiso-valley-center-escondido-69kv",
+   "name": "Valley Center - Escondido / Lilac 69 kV New Double-Circuit Line (Valley Center System Improvement)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "San Diego Gas & Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Valley Center",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Escondido",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    },
+    {
+     "name": "Lilac",
+     "state": "CA",
+     "county": "San Diego",
+     "new": false,
+     "location_basis": "no coordinates; county from source location field or utility service area"
+    }
+   ],
+   "miles_new": 5,
+   "miles_upgraded": 0,
+   "in_service": "2030-02",
+   "stage": "approved",
+   "stage_basis": "Approved in CAISO 2023-24 plan; GO 131-E 2026 report and TDF ISD 2030-02-15, PTC to be filed (Q3 2027); SDG&E Q3 2026 report says 2031.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/sdge-go-131-e-annual-report-20260731_rev-1.xlsx",
+    "https://www.caiso.com/documents/approved-projects-transmission-planning-process-jul-2026.xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/sdge-cpuc-q3-update-2026-0910.pdf",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx"
+   ],
+   "caiso_id": "2324-R-19"
+  }
+ ]
+}

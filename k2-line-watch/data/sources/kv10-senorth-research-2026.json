@@ -1,0 +1,2986 @@
+{
+ "source": "Line Watch under-115 kV sweep, senorth (Dec 8, 2026): CTPC 2023-2025 collaborative plans and mid-year updates, SERTP 2023-2026 regional plans, DESC $2M+ project lists 2024-2030, Santee Cooper 2026 IRP, LG&E/KU 2024 TEP, KY PSC dockets, Big Rivers 2026 IRP, RUS FONSIs, utility project pages",
+ "checked": "2026-12-08",
+ "swept": [
+  "CTPC 2025 Collaborative Transmission Plan report (read in full): https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+  "CTPC 2025 plan mid-year update, Aug 2026 (read in full): https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf",
+  "CTPC 2024 plan and Jul 2025 mid-year update (read in full): https://www.carolinastpc.org/media/reference/2025/02/28/2024_CTPC_Collaborative_Transmission_Plan_FINAL_Report_02-28-2025.pdf ; https://carolinastpc.org/media/reference/2025/07/24/2025_Mid-Year_Update_to_2024_CTPC_Transmission_Plan__FINAL_07242025.pdf",
+  "CTPC 2023 plan and Jul 2024 mid-year update: https://carolinastpc.org/media/reference/2024/06/24/2023_NCTPC_Collaborative_Transmission_Plan_Report_02222024_FINAL.pdf ; https://carolinastpc.org/media/reference/2024/07/22/2023_Collaborative_Transmission_Plan_MidYear_Update_FINAL_07-19-2024.pdf",
+  "SERTP 2026 regional transmission plan (DEC/DEP/TVA/LG&E-KU/Santee Cooper/DESC rows, read in full): https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+  "SERTP 2023, 2024, 2025 regional plans and 2026 preliminary plan: https://www.southeasternrtp.com/",
+  "DESC $2M-and-above project descriptions 2026-2030, 2025-2029, 2024-2028 (read in full): https://www.scrtp.com/assets/pdfs/home/2026-2030-2million-and-above-project-descriptions.pdf",
+  "Santee Cooper 2026 Triennial IRP transmission appendix: https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
+  "Santee Cooper power line project pages (Bennettsville-Latta, Varnville-Robertville): https://www.santeecooper.com/community/power-line-projects/bennettsville-latta",
+  "LG&E/KU 2024 Transmission Expansion Plan, KY PSC 2024-00326 (read in full): https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf",
+  "KU and LG&E KY PSC annual reports 2023-2025, transmission lines added tables: https://psc.ky.gov/",
+  "KY PSC 2025-00311 EKPC data responses (KU network upgrades): https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
+  "Big Rivers 2026 IRP ch. 7 transmission tables (KY PSC 2026-00268): https://psc.ky.gov/pscecf/2026-00268/senthia.santana%40bigrivers.com/09292026115438/2026_IRP_Public_Redacted_and_Appendices.pdf",
+  "KUB 2025 long-range plan workshop: https://www.kub.org/uploads/2025_Long_Range_Plan_Workshop_Presentation_-_4.15.25.pdf",
+  "Duke Energy Carolinas Appendix K (CTPC) greenfield alternatives: https://carolinastpc.org/",
+  "Duke Energy transmission project pages via search excerpts: https://www.duke-energy.com/our-company/about-us/electric-transmission-projects",
+  "RUS FONSI Central Electric Cobblestone Park II: https://www.rd.usda.gov/media/file/download/cobblestone-fonsi-signed-2-20-2025.pdf",
+  "TVA current transmission system projects list: http://www.tva.gov/power/projects",
+  "EKPC 2026 PJM local plan submission (checked for overlap only): https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261006/20261006-informational-only---ekpc-local-plan-submission-of-supplemental-projects-for-2026.pdf"
+ ],
+ "blocked": [
+  "https://www.oasis.oati.com/ (LG&E/KU OASIS, TEP and ITO documents): TLS verification failed with the proxy CA bundle (curl error 60); not bypassed",
+  "https://www.duke-energy.com/ project pages: scripted fetches returned 403 in earlier sweeps; only search-tool excerpts of these pages were used"
+ ],
+ "left_out": {
+  "kv10-senorth-terrell-44kv-conversion": "Terrell 44 kV Line conversion (Lookout - Marshall), W200173: in service 2035, outside window",
+  "kv10-senorth-hinkle": "Hinkle 100 kV line project (CTPC): in service 2033, outside window",
+  "kv10-senorth-sycamore": "Sycamore 100 kV line project (CTPC): in service 2037, outside window",
+  "kv10-senorth-lemley": "Lemley 100 kV line project (CTPC): in service 2033, outside window",
+  "kv10-senorth-ferrell-white": "Ferrell White 100 kV line (CTPC): in service 2032, outside window",
+  "kv10-senorth-swepsonville": "Swepsonville 100 kV line (CTPC): in service 2032, outside window",
+  "kv10-senorth-gastonia-2-clover": "Gastonia #2 / Clover 100 kV (CTPC): in service 2032, outside window",
+  "kv10-senorth-harley-hogback-mvst": "Harley/Hogback MVST (CTPC): in service 2034, outside window",
+  "kv10-senorth-woodruff-mvst": "Woodruff 100 kV MVST (CTPC): conceptual, not a line with two named ends",
+  "kv10-senorth-harley-ctpcdec02": "Harley 100 kV Line (Tiger Tie - Campobello Tie) CTPCDEC02: removed from plan in mid-year update",
+  "kv10-senorth-pinewood-ras-woodlawn": "Pinewood RAS and Woodlawn breaker items (CTPC): cancelled / not line work",
+  "kv10-senorth-appendix-k-alternatives": "Duke Appendix K greenfield 100 kV alternatives: screening only, not planned projects",
+  "kv10-senorth-bannertown": "Bannertown 100 kV (CTPC): economic study only, not a planned project",
+  "kv10-senorth-silas-windmere": "Silas and Windmere 100 kV projects (CTPC): in service 2023, before Dec 2023 window",
+  "kv10-senorth-switzer-44kv": "Switzer 44 kV rebuild with new 100 kV circuit, W250223 (2028): only structure numbers 48-139.5 given, no named ends",
+  "kv10-senorth-stemmons": "Stemmons line upgrade (Riverbend - new Moores Chapel switching station, ~9 mi, 2029): voltage not stated in excerpt",
+  "kv10-senorth-cel-river": "Cel-River Extension 100 kV (York Co SC, May 2027): ends not named in source seen",
+  "kv10-senorth-desc-coit-gills-creek": "DESC Coit - Gills Creek 33 kV line: converted to 115 kV, out of scope",
+  "kv10-senorth-desc-hooks-modoc": "DESC Hooks - Modoc / Modoc - McCormick / Stevens Creek - Hooks 115/46 kV: already in kv115 southeast file",
+  "kv10-senorth-desc-adams-run-red-house": "DESC Adams Run - Red House Rd: structure replacement program, not line rebuild",
+  "kv10-senorth-desc-jackson-46kv": "DESC Jackson 46 kV substation replacement: substation only",
+  "kv10-senorth-santee-varnville-robertville": "Santee Cooper Varnville - Robertville/Nixville tap 69 kV rebuild: rebuilt as new 115 kV line, out of scope",
+  "kv10-senorth-santee-marion-latta": "Santee Cooper Marion - Latta #2 69 kV portions: rebuilt as 230/115 kV",
+  "kv10-senorth-santee-williamsburg-bess": "Santee Cooper Williamsburg BESS 69 kV switching station: substation only",
+  "kv10-senorth-ku-springfield-n-springfield": "KU Springfield KU - N Springfield and Corbin 1 - Corbin 2 69 kV upgrades (2025-00311): eliminated by double-circuit option",
+  "kv10-senorth-lke-1201-fawkes": "LG&E/KU TEP 1201 Fawkes - Ducannon Lane EKPC 69 kV: relay/CT work only",
+  "kv10-senorth-lke-1206-wickliffe": "LG&E/KU TEP 1206 Wickliffe 69 kV sectionalization: switch status only",
+  "kv10-senorth-brec-bon-harbor-omu": "Big Rivers Bon Harbor - OMU Sub 'M' 69 kV (completed 2026): duplicate of already-loaded MISO 'Bon Harbor 69 kV ckt 1'; Big Rivers Table 7.2(b) planned list is blank in public IRP",
+  "kv10-senorth-ekpc-leads": "EKPC 69 kV (Coburg - Heartland/Campbellsville, Big Hill - Three Links, Thunder Ridge - Dewey Dam, Renaker - Williamstown, Nelson County - Balltown): EKPC is in PJM; belongs to PJM agent, several already loaded",
+  "kv10-senorth-kub-69kv-program": "KUB 69 kV rebuild program segments (Powell Emory Rd, Whittle Springs, Corryton, East Town): program segments without two named ends",
+  "kv10-senorth-tva-waldens-creek": "TVA Waldens Creek (Sevier Co TN): voltage of new line not stated; TVA project-list items are mostly 161 kV"
+ },
+ "projects": [
+  {
+   "key": "kv10-senorth-cokesbury-coronaca-hodges",
+   "name": "Cokesbury 100 kV Line (Coronaca - Hodges) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Coronaca",
+     "state": "SC",
+     "county": "Greenwood",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hodges",
+     "state": "SC",
+     "county": "Greenwood",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.2,
+   "in_service": "2025-07",
+   "stage": "built",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 9.2 mi 477 ACSR with 1272 ACSR; in service 7/1/2025.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W190242"
+  },
+  {
+   "key": "kv10-senorth-cherokee-peach-valley-enola",
+   "name": "Cherokee 100 kV Line (Peach Valley - Enola Retail) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Peach Valley",
+     "state": "SC",
+     "county": "Spartanburg",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 35.00648,
+     "lon": -81.89624
+    },
+    {
+     "name": "Enola Retail",
+     "state": "SC",
+     "county": "Spartanburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.2,
+   "in_service": "2026-06",
+   "stage": "built",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 1.2 mi 2/0 CU with 954 ACSR; in service 6/25/2026.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200010"
+  },
+  {
+   "key": "kv10-senorth-coronaca-creto",
+   "name": "Coronaca 100 kV Line (Coronaca - Creto) Rebuild and Second Circuit",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Coronaca",
+     "state": "SC",
+     "county": "Greenwood",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Creto",
+     "state": "SC",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    }
+   ],
+   "miles_new": 8.9,
+   "miles_upgraded": 8.9,
+   "in_service": "2026-07",
+   "stage": "built",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 8.9 mi with 954 ACSR and add second 954 ACSR circuit; in service 7/27/2026.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200039"
+  },
+  {
+   "key": "kv10-senorth-earl-shelby-hilltop",
+   "name": "Earl 100 kV Line (Customer Tap - Customer Tap, Shelby Tie - Hilltop Tie) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Shelby Tie",
+     "state": "NC",
+     "county": "Cleveland",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 35.25714,
+     "lon": -81.54404
+    },
+    {
+     "name": "Hilltop Tie",
+     "state": "NC",
+     "county": "Gaston",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 35.26724,
+     "lon": -81.31957
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.2,
+   "in_service": "2026-03",
+   "stage": "built",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 3.2 mi bundled 336 ACSR with bundled 954 ACSR between customer taps on the Earl lines; in service 3/31/2026.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W210192"
+  },
+  {
+   "key": "kv10-senorth-island-creek-conversion",
+   "name": "Island Creek 44 kV Line Conversion to Double-Circuit 100 kV (Oakboro Tie)",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Oakboro Tie",
+     "state": "NC",
+     "county": "Stanly",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Island Creek 44 kV line deliveries",
+     "state": "NC",
+     "county": "Stanly",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild Island Creek 44 kV as double-circuit 100 kV (477 ACSS/TW), breakers at Oakboro Tie; in service 12/15/2025. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200379"
+  },
+  {
+   "key": "kv10-senorth-wateree-great-falls",
+   "name": "Wateree 100 kV Line (Great Falls - Wateree) Six-Wiring",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Great Falls",
+     "state": "SC",
+     "county": "Chester",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wateree",
+     "state": "SC",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 19.8,
+   "in_service": "2024-11",
+   "stage": "built",
+   "stage_basis": "CTPC 2024 plan and Jul 2025 mid-year update: six-wire 19.8 mi of the Wateree 100 kV line; in service 11/7/2024.",
+   "docket": "",
+   "sources": [
+    "https://www.carolinastpc.org/media/reference/2025/02/28/2024_CTPC_Collaborative_Transmission_Plan_FINAL_Report_02-28-2025.pdf",
+    "https://carolinastpc.org/media/reference/2025/07/24/2025_Mid-Year_Update_to_2024_CTPC_Transmission_Plan__FINAL_07242025.pdf"
+   ],
+   "ctpc_id": "W190286"
+  },
+  {
+   "key": "kv10-senorth-lee-lee-shady-grove",
+   "name": "Lee 100 kV Line (Lee - Shady Grove) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lee",
+     "state": "SC",
+     "county": "Anderson",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 34.60177,
+     "lon": -82.43429
+    },
+    {
+     "name": "Shady Grove",
+     "state": "SC",
+     "county": "Greenville",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 34.76084,
+     "lon": -82.42463
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.9,
+   "in_service": "2025-06",
+   "stage": "built",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 11.9 mi Lee 100 kV line; in service 6/4/2025.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf",
+    "https://www.duke-energy.com/Our-Company/About-Us/Electric-Transmission-Projects/Piedmont-and-Lee-Transmission"
+   ],
+   "ctpc_id": "W230192"
+  },
+  {
+   "key": "kv10-senorth-buckhorn-efland-conversion",
+   "name": "Buckhorn 44 kV Conversion: Eno - Mebane 100 kV Tap to Efland Retail / Piedmont EMC Del 10",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Eno - Mebane 100 kV line (tap)",
+     "state": "NC",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Efland Retail",
+     "state": "NC",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Piedmont EMC Del 10",
+     "state": "NC",
+     "county": "Orange",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2.2,
+   "miles_upgraded": 0,
+   "in_service": "2024-05",
+   "stage": "built",
+   "stage_basis": "CTPC 2023 mid-year update (Jul 2024): 2.2 mi double-circuit 44/100 kV with new 100 kV tap from the Eno-Mebane line to Efland Retail and Piedmont EMC Del 10; in service 5/18/2024.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2024/07/22/2023_Collaborative_Transmission_Plan_MidYear_Update_FINAL_07-19-2024.pdf"
+   ],
+   "ctpc_id": "0107"
+  },
+  {
+   "key": "kv10-senorth-wylie-arrowood",
+   "name": "Wylie 100 kV Line (Wylie - Arrowood Retail) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC, NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Wylie",
+     "state": "SC",
+     "county": "York",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Arrowood Retail",
+     "state": "NC",
+     "county": "Mecklenburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.9,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 7.9 mi 477 ACSR with B-477 ACSR; status 'underway', projected in service 2026-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200030"
+  },
+  {
+   "key": "kv10-senorth-monroe-lancaster-monroe",
+   "name": "Monroe 100 kV Line (Lancaster - Monroe) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC, NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lancaster",
+     "state": "SC",
+     "county": "Lancaster",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Monroe",
+     "state": "NC",
+     "county": "Union",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 23.75,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 23.75 mi 2/0 Cu with 1158 ACSS/TW, single-circuit sections made double circuit; status 'underway', projected in service 2027-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200031"
+  },
+  {
+   "key": "kv10-senorth-panther-parkwood-e-durham",
+   "name": "Panther 100 kV Lines (Parkwood Tie - East Durham Tie) Upgrade and Extension",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Parkwood Tie",
+     "state": "NC",
+     "county": "Durham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Durham Tie",
+     "state": "NC",
+     "county": "Durham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 14.4,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: extend the Panther 100 kV lines in existing right of way, 14.4 mi of 954 ACSR, networked to E Durham Tie; status 'underway', projected in service 2030-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200034"
+  },
+  {
+   "key": "kv10-senorth-sevier-e-greenville-verdae",
+   "name": "Sevier 100 kV Line (East Greenville - Verdae Retail Tap) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "East Greenville",
+     "state": "SC",
+     "county": "Greenville",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Verdae Retail Tap",
+     "state": "SC",
+     "county": "Greenville",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.5,
+   "in_service": "2027-06",
+   "stage": "in construction",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 4.5 mi to 795 ACSS/TW; status 'underway', projected in service 2027-06. Duke project page (search excerpt) gives construction mid-2026 to mid-2027.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf",
+    "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/sevier-transmission-line-upgrade"
+   ],
+   "ctpc_id": "W200042"
+  },
+  {
+   "key": "kv10-senorth-page-guilford-greensboro",
+   "name": "Page and Guilford 100 kV Lines (Greensboro - North Greensboro) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Greensboro",
+     "state": "NC",
+     "county": "Guilford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Greensboro",
+     "state": "NC",
+     "county": "Guilford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 4 mi of both double-circuit lines to 1158 ACSS/TW; status 'underway', projected in service 2028-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200061"
+  },
+  {
+   "key": "kv10-senorth-dairyhill-shelby",
+   "name": "Dairyhill 100 kV Line (Shelby - Customer Tap) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Shelby",
+     "state": "NC",
+     "county": "Cleveland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Customer Tap",
+     "state": "NC",
+     "county": "Cleveland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.4,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 5.4 mi 336 ACSR with 1272 ACSR; status 'underway', projected in service 2029-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200120"
+  },
+  {
+   "key": "kv10-senorth-pinewood-lawsons-fork-una",
+   "name": "Pinewood 100 kV Line (Lawsons Fork - Una Retail) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lawsons Fork",
+     "state": "SC",
+     "county": "Spartanburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Una Retail",
+     "state": "SC",
+     "county": "Spartanburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2028-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 4 mi 477 ACSR with 1272 ACSR; status 'underway', projected in service 2028-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf",
+    "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/pinewood"
+   ],
+   "ctpc_id": "W200148"
+  },
+  {
+   "key": "kv10-senorth-reidsville-wolf-creek-dan-river-sadler",
+   "name": "Reidsville and Wolf Creek 100 kV Lines (Dan River - Sadler) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Dan River",
+     "state": "NC",
+     "county": "Rockingham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sadler",
+     "state": "NC",
+     "county": "Rockingham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 16.4,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 8.2 mi per line (both double-circuit lines) to 1272 ACSR; status 'planned', projected in service 2030-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200149"
+  },
+  {
+   "key": "kv10-senorth-troutman-statesville-dunbar",
+   "name": "Troutman 44 kV Line Rebuild (Statesville Tie - Dunbar Lines) with New 100 kV Dunbar Bl Circuit",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Statesville Tie",
+     "state": "NC",
+     "county": "Iredell",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dunbar 100 kV lines / Perth Rd Retail",
+     "state": "NC",
+     "county": "Iredell",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.9,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild Troutman 44 kV line as double circuit 954 ACSR, 44 kV one side and 100 kV (Dunbar Bl) the other; convert Perth Rd Retail delivery to 100 kV; 7.9 mi per SERTP 2026; status 'underway', projected in service 2030-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+   ],
+   "ctpc_id": "W200150"
+  },
+  {
+   "key": "kv10-senorth-dan-river-n-greensboro",
+   "name": "Dan River 100 kV Line (Dan River - North Greensboro) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Dan River",
+     "state": "NC",
+     "county": "Rockingham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Greensboro",
+     "state": "NC",
+     "county": "Guilford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 25.9,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 25.9 mi to 1272 ACSR; status 'planned', projected in service 2029-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200162"
+  },
+  {
+   "key": "kv10-senorth-steam-dan-river-cc",
+   "name": "Steam 100 kV Line (Dan River CC - Dan River Steam) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Dan River CC",
+     "state": "NC",
+     "county": "Rockingham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dan River Steam",
+     "state": "NC",
+     "county": "Rockingham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.5,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 0.5 mi; status 'planned', projected in service 2029-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200168"
+  },
+  {
+   "key": "kv10-senorth-lakewood-remount",
+   "name": "Lakewood 100 kV Line (Lakewood - Remount Road Retail) Reconductor",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lakewood",
+     "state": "NC",
+     "county": "Mecklenburg",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 35.25032,
+     "lon": -80.87665
+    },
+    {
+     "name": "Remount Road Retail",
+     "state": "NC",
+     "county": "Mecklenburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: reconductor 2 mi with 795 ACSS/TW; status 'underway', projected in service 2028-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200170"
+  },
+  {
+   "key": "kv10-senorth-skybrook-winecoff-eastfield",
+   "name": "Skybrook 100 kV Line (Winecoff - Eastfield Retail) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Winecoff",
+     "state": "NC",
+     "county": "Cabarrus",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Eastfield Retail",
+     "state": "NC",
+     "county": "Mecklenburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.9,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 7.9 mi 477 ACSR with 1272 ACSR; status 'planned', projected in service 2028-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200412"
+  },
+  {
+   "key": "kv10-senorth-bethania-shattalon",
+   "name": "Bethania and Shattalon 100 kV Lines (Rural Hall - Shattalon) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Rural Hall",
+     "state": "NC",
+     "county": "Forsyth",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Shattalon",
+     "state": "NC",
+     "county": "Forsyth",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.5,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 5.5 mi of both double-circuit lines to 795 ACSS/TW; status 'planned', projected in service 2029-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200582"
+  },
+  {
+   "key": "kv10-senorth-crab-orchard-harrisburg-amity",
+   "name": "Crab Orchard 100 kV Line (Harrisburg - Amity) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Harrisburg",
+     "state": "NC",
+     "county": "Cabarrus",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 35.31304,
+     "lon": -80.69245
+    },
+    {
+     "name": "Amity",
+     "state": "NC",
+     "county": "Mecklenburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.45,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 6.45 mi to 1272 ACSR; status 'planned', projected in service 2029-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200590"
+  },
+  {
+   "key": "kv10-senorth-crest-st-eno-tie",
+   "name": "Crest St 100 kV Line (Eno Tie - Crest St Switching Station) Uprate",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Eno Tie",
+     "state": "NC",
+     "county": "Durham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Crest St Switching Station",
+     "state": "NC",
+     "county": "Durham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: uprate by raising towers; mileage not stated; status 'planned', projected in service 2031-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200592"
+  },
+  {
+   "key": "kv10-senorth-davidson-river-n-greenville-marietta",
+   "name": "Davidson River 100 kV Line (North Greenville - Marietta) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "North Greenville Tie",
+     "state": "SC",
+     "county": "Greenville",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 34.89045,
+     "lon": -82.43739
+    },
+    {
+     "name": "Marietta",
+     "state": "SC",
+     "county": "Greenville",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.5,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 11.5 mi 250 Cu/477 ACSR with 1272 ACSR; status 'underway', projected in service 2028-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W200599"
+  },
+  {
+   "key": "kv10-senorth-batte-concord-winecoff",
+   "name": "Batte 100 kV Line (Concord - Winecoff) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Concord",
+     "state": "NC",
+     "county": "Cabarrus",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Winecoff",
+     "state": "NC",
+     "county": "Cabarrus",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.63,
+   "in_service": "2028-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 1.63 mi; status 'underway', projected in service 2028-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W220474"
+  },
+  {
+   "key": "kv10-senorth-cabarrus-wildcat-westfork",
+   "name": "Cabarrus 100 kV Line (Wildcat - Westfork) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Wildcat",
+     "state": "NC",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    },
+    {
+     "name": "Westfork",
+     "state": "NC",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.1,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 3.1 mi; status 'underway', projected in service 2027-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W220507"
+  },
+  {
+   "key": "kv10-senorth-delta-research-triangle-ellis",
+   "name": "Delta 100 kV Line (Research Triangle Retail - Ellis Road Retail) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Research Triangle Retail",
+     "state": "NC",
+     "county": "Durham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ellis Road Retail",
+     "state": "NC",
+     "county": "Durham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.6,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 2.6 mi; status 'underway', projected in service 2028-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W220543"
+  },
+  {
+   "key": "kv10-senorth-concord-city-del-3",
+   "name": "Concord 100 kV Line (Concord - Concord City Del 3) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Concord",
+     "state": "NC",
+     "county": "Cabarrus",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Concord City Del 3",
+     "state": "NC",
+     "county": "Cabarrus",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.6,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 5.6 mi; status 'underway', projected in service 2027-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W220559"
+  },
+  {
+   "key": "kv10-senorth-kennedy-orchard-newton",
+   "name": "Kennedy 100 kV Line (Orchard - Newton Tap) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Orchard",
+     "state": "NC",
+     "county": "Catawba",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Newton Tap",
+     "state": "NC",
+     "county": "Catawba",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.2,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 4.2 mi; status 'planned', projected in service 2029-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W230087"
+  },
+  {
+   "key": "kv10-senorth-nanny-mountain-clover-bethel",
+   "name": "Nanny Mountain 1 44 kV Line (Clover Tie - Bethel Retail - Customer) Rebuild and 100 kV Conversion",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Clover Tie (str 73.0)",
+     "state": "SC",
+     "county": "York",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bethel Retail",
+     "state": "SC",
+     "county": "York",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.7,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 0.5 mi as double circuit and convert 1.2 mi to 100 kV; status 'planned', projected in service 2026-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W230158"
+  },
+  {
+   "key": "kv10-senorth-ashe-st-durham-main",
+   "name": "Ashe St 100 kV Line (Durham Main - Ashe St) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Durham Main",
+     "state": "NC",
+     "county": "Durham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ashe St",
+     "state": "NC",
+     "county": "Durham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.2,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 3.2 mi; status 'underway', projected in service 2028-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W230402"
+  },
+  {
+   "key": "kv10-senorth-taylors-tiger-tie-customer",
+   "name": "Taylors 100 kV Line (Tiger Tie - Customer Station)",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Tiger Tie",
+     "state": "SC",
+     "county": "Greenville",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 34.95321,
+     "lon": -82.15557
+    },
+    {
+     "name": "Customer Station",
+     "state": "SC",
+     "county": "Greenville",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: 100 kV line from Tiger Tie to a customer station; mileage not stated; status 'planned', projected in service 2029-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W250072"
+  },
+  {
+   "key": "kv10-senorth-cliffside-5-customer-tap",
+   "name": "Cliffside 100 kV Lines (Cliffside 5 - Customer Tap / Inman Tie)",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "NC, SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Cliffside 5",
+     "state": "NC",
+     "county": "Rutherford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Inman Tie",
+     "state": "SC",
+     "county": "Spartanburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 20,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: Cliffside 100 kV lines from Cliffside 5 to a customer tap; SERTP 2026 gives about 20 mi to Inman Tie; status 'planned', projected in service 2030-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+   ],
+   "ctpc_id": "W250207"
+  },
+  {
+   "key": "kv10-senorth-duncan-cliffside-inman",
+   "name": "Duncan 100 kV Line (Cliffside 5 - Inman Tie)",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC, SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Cliffside 5",
+     "state": "NC",
+     "county": "Rutherford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Inman Tie",
+     "state": "SC",
+     "county": "Spartanburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: Duncan 100 kV line work between Cliffside 5 and Inman Tie; mileage not stated; status 'planned', projected in service 2028-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W250212"
+  },
+  {
+   "key": "kv10-senorth-cherokee-azp-chesnee",
+   "name": "Cherokee 100 kV Lines (AZP Tap - Chesnee Tie)",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "AZP Tap",
+     "state": "SC",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated"
+    },
+    {
+     "name": "Chesnee Tie",
+     "state": "SC",
+     "county": "Spartanburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: Cherokee 100 kV lines AZP Tap to Chesnee Tie; mileage not stated; status 'planned', projected in service 2030-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W250214"
+  },
+  {
+   "key": "kv10-senorth-piedmont-lee-shady-grove",
+   "name": "Piedmont 100 kV Line (Lee - Shady Grove) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lee",
+     "state": "SC",
+     "county": "Anderson",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 34.60177,
+     "lon": -82.43429
+    },
+    {
+     "name": "Shady Grove",
+     "state": "SC",
+     "county": "Greenville",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 34.76084,
+     "lon": -82.42463
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12.7,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 12.7 mi; status 'underway', projected in service 2026-12.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf",
+    "https://www.duke-energy.com/Our-Company/About-Us/Electric-Transmission-Projects/Piedmont-and-Lee-Transmission"
+   ],
+   "ctpc_id": "W200169"
+  },
+  {
+   "key": "kv10-senorth-clinton-bush-river-laurens",
+   "name": "Clinton 100 kV Line (Bush River - Laurens) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Bush River",
+     "state": "SC",
+     "county": "Newberry",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Laurens",
+     "state": "SC",
+     "county": "Laurens",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 29.3,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 29.3 mi; status 'underway', projected in service 2026-12. Duke project page (search excerpt) says phase 1 finished Dec 2025.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf",
+    "https://www.duke-energy.com/Our-Company/About-Us/Electric-Transmission-Projects/Clinton-Line-Rebuild"
+   ],
+   "ctpc_id": "W220122"
+  },
+  {
+   "key": "kv10-senorth-broadway-toxaway-belton-lee",
+   "name": "Broadway B/W and Toxaway 100 kV Lines (Belton - Lee) Rebuild",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Belton",
+     "state": "SC",
+     "county": "Anderson",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 34.53136,
+     "lon": -82.49107
+    },
+    {
+     "name": "Lee",
+     "state": "SC",
+     "county": "Anderson",
+     "new": false,
+     "location_basis": "HIFLD substation point (exact name match)",
+     "lat": 34.60177,
+     "lon": -82.43429
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.4,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 6.4 mi of the Broadway B/W lines; status 'planned', projected in service 2027-12. Duke Broadway/Toxaway page (search excerpt): Broadway in service May 2027, Toxaway Sep 2027.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf",
+    "https://www.duke-energy.com/our-company/grid-infrastructure/south-carolina/broadway-toxaway"
+   ],
+   "ctpc_id": "W230029"
+  },
+  {
+   "key": "kv10-senorth-champion-bush-river-newberry-pv",
+   "name": "Champion B/W 100 kV Lines (Bush River - Newberry PV) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Bush River",
+     "state": "SC",
+     "county": "Newberry",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Newberry PV",
+     "state": "SC",
+     "county": "Newberry",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8,
+   "in_service": "2028-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 8 mi; status 'planned', projected in service 2028-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W240161"
+  },
+  {
+   "key": "kv10-senorth-earl-bl-wh-cliffside",
+   "name": "Earl Bl/Wh 100 kV Lines Rebuild (part of Cliffside 500/230 kV project)",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Cliffside",
+     "state": "NC",
+     "county": "Rutherford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Earl lines (rebuild section)",
+     "state": "NC",
+     "county": "Cleveland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: rebuild 5 mi of the Earl Bl/Wh 100 kV lines as part of the Cliffside 500/230 kV project; status 'planned', projected in service 2030-06.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "W250215"
+  },
+  {
+   "key": "kv10-senorth-beulah-lookout-energyunited-18",
+   "name": "Beulah 100 kV Line (Lookout Tie - EnergyUnited Del 18) Upgrade",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lookout Tie",
+     "state": "NC",
+     "county": "Catawba",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "EnergyUnited Del 18",
+     "state": "NC",
+     "county": "Iredell",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.5,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CTPC 2025 Collaborative Transmission Plan (Apr 2026) and Aug 2026 mid-year update: upgrade 5.5 mi to 1272 ACSR; listed as a conceptual (not yet approved) project with no in-service date.",
+   "docket": "",
+   "sources": [
+    "https://carolinastpc.org/media/reference/2026/04/22/2025_CTPC_Collaborative_Transmission_Plan_Report_FINAL_04-16-2026.pdf",
+    "https://carolinastpc.org/media/reference/2026/08/14/2025_Collaborative_Transmission_Plan_MidYear_Update_08-13-26.pdf"
+   ],
+   "ctpc_id": "CTPCDEC01"
+  },
+  {
+   "key": "kv10-senorth-lee-cc-lee-steam-busline",
+   "name": "Lee CC - Lee Steam 100 kV Busline (new)",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lee CC",
+     "state": "SC",
+     "county": "Anderson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lee Steam",
+     "state": "SC",
+     "county": "Anderson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "SERTP 2026 regional plan lists a new Lee CC - Lee Steam 100 kV busline, in-service year 2028 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-lowe-riverbend-webbs-chapel",
+   "name": "Lowe 100 kV Line Rebuild (Riverbend Steam - Cowans Ford Dam - Webbs Chapel Retail)",
+   "kv": 100,
+   "project_type": "upgrade",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Riverbend Steam",
+     "state": "NC",
+     "county": "Gaston",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cowans Ford Dam",
+     "state": "NC",
+     "county": "Lincoln",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Webbs Chapel Retail",
+     "state": "NC",
+     "county": "Lincoln",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "Duke project page (search excerpt): rebuild about 13 mi to 100 kV standards; northern phase done summer 2026, southern phase Dec 2026.",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/Our-Company/About-Us/Electric-Transmission-Projects/Lowe-Line-Rebuild"
+   ]
+  },
+  {
+   "key": "kv10-senorth-henry-fork-tap",
+   "name": "Henry Fork 100 kV Tap Line to New Henry Fork Substation",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Henry Fork",
+     "state": "NC",
+     "county": "Catawba",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "existing Duke 100 kV line (tap point)",
+     "state": "NC",
+     "county": "Catawba",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "Duke project page (search excerpt): new 100 kV line to new Henry Fork substation, completion 2026 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/henry-fork"
+   ]
+  },
+  {
+   "key": "kv10-senorth-baux-mountain-tap",
+   "name": "Baux Mountain 100 kV Line to New Old Hollow Rd Substation",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Baux Mountain (new substation, Old Hollow Rd)",
+     "state": "NC",
+     "county": "Forsyth",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "existing Duke 100 kV line (tap point)",
+     "state": "NC",
+     "county": "Forsyth",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "Duke project page (search excerpt): new 100 kV line from an existing 100 kV line to a new substation on Old Hollow Rd; preferred route expected fall 2026; no in-service date.",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/baux-mountain",
+    "https://www.nclandlawyer.com/project/old-hollow-road-baux-mtn-rd-100-kilovolt-transmission-line/"
+   ]
+  },
+  {
+   "key": "kv10-senorth-highway-801-mooresville",
+   "name": "Highway 801 100 kV Line (New Mooresville Substation - Existing Line near Mazeppa Rd)",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Highway 801 (new substation, Mooresville)",
+     "state": "NC",
+     "county": "Iredell",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "existing 100 kV line near Mazeppa Rd",
+     "state": "NC",
+     "county": "Iredell",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "proposed",
+   "stage_basis": "Duke project page (search excerpt): new 100 kV line from a new Mooresville substation to the existing line near Mazeppa Rd; completion 2028 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/Our-Company/About-Us/Electric-Transmission-Projects/Highway-801-Project"
+   ]
+  },
+  {
+   "key": "kv10-senorth-perth-road-elmwood-temp-tap",
+   "name": "Perth Road Retail - Elmwood Temporary 100 kV Tap",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "NC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Perth Road Retail",
+     "state": "NC",
+     "county": "Iredell",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Elmwood",
+     "state": "NC",
+     "county": "Iredell",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 7.5,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "in construction",
+   "stage_basis": "Duke project page (search excerpt): temporary 100 kV tap about 7.5 mi; construction Oct 2025-2026, completion 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/our-company/grid-infrastructure/north-carolina/perth-road"
+   ]
+  },
+  {
+   "key": "kv10-senorth-big-ferguson-green-pond",
+   "name": "Big Ferguson 100 kV Line (Rebuild of De-energized Sock Hill - Switzer Line to New Green Pond Rd Substation)",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Big Ferguson (new substation, Green Pond Rd/SC 417)",
+     "state": "SC",
+     "county": "Spartanburg",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sock Hill - Switzer line",
+     "state": "SC",
+     "county": "Spartanburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "Duke project page (search excerpt): new 100 kV line and substation at Green Pond Rd/SC 417, rebuilding the de-energized Sock Hill-Switzer line; no date given.",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/big-ferguson"
+   ]
+  },
+  {
+   "key": "kv10-senorth-harrison-bridge-fork-shoals",
+   "name": "Harrison Bridge 100 kV Line to New Fork Shoals Rd Substation",
+   "kv": 100,
+   "project_type": "new line",
+   "state": "SC",
+   "utility": "Duke Energy Carolinas",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Harrison Bridge (new substation, Fork Shoals Rd/SC 418)",
+     "state": "SC",
+     "county": "Greenville",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "existing Duke 100 kV line (tap point)",
+     "state": "SC",
+     "county": "Greenville",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "proposed",
+   "stage_basis": "Duke project page (search excerpt): new 100 kV line to a substation at Fork Shoals Rd/SC 418, 2027-2028 (year only, upper end used).",
+   "docket": "",
+   "sources": [
+    "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/harrison-bridge"
+   ]
+  },
+  {
+   "key": "kv10-senorth-desc-cameron-jct-elloree",
+   "name": "Cameron Junction - Elloree 46 kV Line Rebuild",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Dominion Energy South Carolina",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Cameron Junction",
+     "state": "SC",
+     "county": "Calhoun",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Elloree",
+     "state": "SC",
+     "county": "Orangeburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.3,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "DESC 2026-2030 $2M-and-above project descriptions (SCRTP): rebuild 7.3 mi; planned, in service 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.scrtp.com/assets/pdfs/home/2026-2030-2million-and-above-project-descriptions.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-desc-elloree-santee-city",
+   "name": "Elloree - Santee City 46 kV Line Rebuild",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Dominion Energy South Carolina",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Elloree",
+     "state": "SC",
+     "county": "Orangeburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Santee City",
+     "state": "SC",
+     "county": "Orangeburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.35,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "DESC 2026-2030 $2M-and-above project descriptions (SCRTP): rebuild 8.35 mi; status 'in progress', in service 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.scrtp.com/assets/pdfs/home/2026-2030-2million-and-above-project-descriptions.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-desc-urquhart-aiken-psa",
+   "name": "Urquhart - Aiken PSA Tap 46 kV Line Rebuild",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Dominion Energy South Carolina",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Urquhart",
+     "state": "SC",
+     "county": "Aiken",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Aiken PSA Tap",
+     "state": "SC",
+     "county": "Aiken",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.5,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "DESC 2026-2030 $2M-and-above project descriptions (SCRTP): rebuild 4.5 mi; planned, in service 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.scrtp.com/assets/pdfs/home/2026-2030-2million-and-above-project-descriptions.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-desc-orangeburg-1-cameron-jct",
+   "name": "Orangeburg #1 - Cameron Junction 46 kV Line Rebuild (115 kV insulation)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Dominion Energy South Carolina",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Orangeburg #1",
+     "state": "SC",
+     "county": "Orangeburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cameron Junction",
+     "state": "SC",
+     "county": "Calhoun",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.5,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "DESC 2026-2030 $2M-and-above project descriptions (SCRTP): rebuild 7.5 mi with 115 kV insulation, operated at 46 kV; in service 2028 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.scrtp.com/assets/pdfs/home/2026-2030-2million-and-above-project-descriptions.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-desc-cameron-jct-st-matthews",
+   "name": "Cameron Junction - Cameron - St. Matthews 46 kV Line Rebuild",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Dominion Energy South Carolina",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Cameron Junction",
+     "state": "SC",
+     "county": "Calhoun",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cameron",
+     "state": "SC",
+     "county": "Calhoun",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "St. Matthews",
+     "state": "SC",
+     "county": "Calhoun",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.8,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "DESC 2026-2030 $2M-and-above project descriptions (SCRTP): rebuild 9.8 mi; in service 2028 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.scrtp.com/assets/pdfs/home/2026-2030-2million-and-above-project-descriptions.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-desc-calhoun-county-north",
+   "name": "Calhoun County - North 46 kV Line Rebuild",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Dominion Energy South Carolina",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Calhoun County",
+     "state": "SC",
+     "county": "Calhoun",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North",
+     "state": "SC",
+     "county": "Orangeburg",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.5,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "DESC 2026-2030 $2M-and-above project descriptions (SCRTP): rebuild 9.5 mi; in service 2029 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.scrtp.com/assets/pdfs/home/2026-2030-2million-and-above-project-descriptions.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-santee-bennettsville-latta",
+   "name": "Bennettsville - Latta #2 69 kV Line Rebuild (double circuit) and New #1 Line",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "SC",
+   "utility": "Santee Cooper",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Bennettsville",
+     "state": "SC",
+     "county": "Marlboro",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Latta",
+     "state": "SC",
+     "county": "Dillon",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 22.4,
+   "in_service": "2027-12",
+   "stage": "in construction",
+   "stage_basis": "Santee Cooper project page: rebuild about 17 mi as double circuit and 5.4 mi to form a new #1 line; construction from July 2026, in service Dec 1, 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.santeecooper.com/community/power-line-projects/bennettsville-latta"
+   ]
+  },
+  {
+   "key": "kv10-senorth-santee-cedar-knoll-fold-ins",
+   "name": "Cedar Knoll 230/69 kV Substation Fold-ins of Blythewood - Pomaria and Blythewood - Columbia 69 kV Lines",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "SC",
+   "utility": "Santee Cooper",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Cedar Knoll",
+     "state": "SC",
+     "county": "Richland",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Blythewood - Pomaria 69 kV line",
+     "state": "SC",
+     "county": "Richland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Blythewood - Columbia 69 kV line",
+     "state": "SC",
+     "county": "Richland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "Santee Cooper 2026 IRP transmission appendix: new 230-69 kV Cedar Knoll substation with fold-in of the Blythewood-Pomaria and Blythewood-Columbia 69 kV lines; no date given.",
+   "docket": "",
+   "sources": [
+    "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-cepc-cobblestone-park-ii",
+   "name": "Cobblestone Park II 69 kV Line (Scout Motors)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "SC",
+   "utility": "Central Electric Power Cooperative",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Cobblestone Park II (new distribution substation)",
+     "state": "SC",
+     "county": "Richland",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Central Electric 69 kV system (tap point not stated)",
+     "state": "SC",
+     "county": "Richland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 1.8,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "approved",
+   "stage_basis": "RUS Finding of No Significant Impact signed Feb 20, 2025 for a new 1.80-mi 69 kV line to serve Fairfield Electric's new Cobblestone Park II substation at the Scout Motors site, Blythewood; no in-service date stated.",
+   "docket": "",
+   "sources": [
+    "https://www.rd.usda.gov/media/file/download/cobblestone-fonsi-signed-2-20-2025.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-lke-elizabethtown-4-hodgenville",
+   "name": "Elizabethtown #4 - Hodgenville 69 kV Line Uprate (MOT 185F)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Elizabethtown #4",
+     "state": "KY",
+     "county": "Hardin",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hodgenville",
+     "state": "KY",
+     "county": "Larue",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.51,
+   "in_service": "2024-03",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 612, 8.51 mi, estimated implementation 3/7/2024. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "612"
+  },
+  {
+   "key": "kv10-senorth-lke-hodgenville-hodgenville-ekpc",
+   "name": "Hodgenville - Hodgenville EKPC 69 kV Line Uprate (MOT 176F)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Hodgenville",
+     "state": "KY",
+     "county": "Larue",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hodgenville EKPC",
+     "state": "KY",
+     "county": "Larue",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.53,
+   "in_service": "2024-03",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 832, 2.53 mi, estimated implementation 3/21/2024. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "832"
+  },
+  {
+   "key": "kv10-senorth-lke-bardstown-industrial-tap",
+   "name": "Bardstown - Bardstown Industrial Tap 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Bardstown",
+     "state": "KY",
+     "county": "Nelson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bardstown Industrial Tap",
+     "state": "KY",
+     "county": "Nelson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.37,
+   "in_service": "2025-04",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 870, 1.37 mi, estimated implementation 4/3/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "870"
+  },
+  {
+   "key": "kv10-senorth-lke-cmc-tap-paris",
+   "name": "CMC Tap - Paris 69 kV Radial Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "CMC Tap",
+     "state": "KY",
+     "county": "Bourbon",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Paris",
+     "state": "KY",
+     "county": "Bourbon",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.61,
+   "in_service": "2025-04",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1197, 0.61 mi, estimated implementation 4/16/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "1197"
+  },
+  {
+   "key": "kv10-senorth-lke-middletown-mid-valley-simpsonville",
+   "name": "Middletown - Mid Valley Simpsonville 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Louisville Gas and Electric (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Middletown",
+     "state": "KY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mid Valley Simpsonville",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.16,
+   "in_service": "2025-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 92, 7.16 mi, estimated implementation 5/14/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "92"
+  },
+  {
+   "key": "kv10-senorth-lke-skylight-harmony-landing",
+   "name": "Skylight - Harmony Landing 69 kV Line Uprate (MOT 212F)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Louisville Gas and Electric (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Skylight",
+     "state": "KY",
+     "county": "Oldham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Harmony Landing",
+     "state": "KY",
+     "county": "Oldham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.11,
+   "in_service": "2025-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 590, 4.11 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "590"
+  },
+  {
+   "key": "kv10-senorth-lke-aiken-eastwood-west",
+   "name": "Aiken - Eastwood West 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Louisville Gas and Electric (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Aiken",
+     "state": "KY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Eastwood West",
+     "state": "KY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.37,
+   "in_service": "2025-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 659, 3.37 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "659"
+  },
+  {
+   "key": "kv10-senorth-lke-worthington-6659-tap",
+   "name": "Worthington - 6659 Tap 69 kV Reconductor (Worthington - Freys Hill line)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Louisville Gas and Electric (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Worthington",
+     "state": "KY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "6659 Tap",
+     "state": "KY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.49,
+   "in_service": "2025-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 728, 1.49 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "728"
+  },
+  {
+   "key": "kv10-senorth-lke-taylor-harrods-creek",
+   "name": "Taylor - Harrods Creek 69 kV Line Uprate (MOT 212F)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Louisville Gas and Electric (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Taylor",
+     "state": "KY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Harrods Creek",
+     "state": "KY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.02,
+   "in_service": "2025-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 734, 5.02 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "734"
+  },
+  {
+   "key": "kv10-senorth-lke-bardstown-ind-tap-east-bardstown",
+   "name": "Bardstown Industrial Tap - East Bardstown 69 kV Line Uprate (MOT 212F)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Bardstown Industrial Tap",
+     "state": "KY",
+     "county": "Nelson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Bardstown",
+     "state": "KY",
+     "county": "Nelson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.58,
+   "in_service": "2025-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 967, 0.58 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "967"
+  },
+  {
+   "key": "kv10-senorth-lke-shelbyville-south-shelby-co-tap",
+   "name": "Shelbyville South - Shelby Co Tap 69 kV Line Uprate (MOT 170F)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Shelbyville South",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Shelby Co Tap",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.96,
+   "in_service": "2025-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1107, 1.96 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "1107"
+  },
+  {
+   "key": "kv10-senorth-lke-frankfort-versailles-west-tap",
+   "name": "Frankfort - Versailles West Tap 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Frankfort",
+     "state": "KY",
+     "county": "Franklin",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Versailles West Tap",
+     "state": "KY",
+     "county": "Woodford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.92,
+   "in_service": "2025-11",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1123, 9.92 mi, estimated implementation 11/30/2025. Completion not confirmed in any source read.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "1123"
+  },
+  {
+   "key": "kv10-senorth-lke-centerfield-penal-farm-tap",
+   "name": "Centerfield - Penal Farm Tap 69 kV Line Uprate (MOT 150F)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Louisville Gas and Electric (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Centerfield",
+     "state": "KY",
+     "county": "Oldham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Penal Farm Tap",
+     "state": "KY",
+     "county": "Oldham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.48,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1121, 2.48 mi, estimated implementation 5/30/2027.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "1121"
+  },
+  {
+   "key": "kv10-senorth-lke-skylight-penal-farm",
+   "name": "Skylight - Penal Farm 69 kV Reconductor (Centerfield - Harrods Creek line)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Louisville Gas and Electric (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Skylight",
+     "state": "KY",
+     "county": "Oldham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Penal Farm",
+     "state": "KY",
+     "county": "Oldham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.83,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 253, 7.83 mi, estimated implementation 5/30/2028.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "253"
+  },
+  {
+   "key": "kv10-senorth-lke-dozier-heights-earlington-n",
+   "name": "Dozier Heights - Earlington N 69 kV Line Uprate (MOT 145F)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Dozier Heights",
+     "state": "KY",
+     "county": "Hopkins",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Earlington N",
+     "state": "KY",
+     "county": "Hopkins",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.8,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1205, 2.8 mi, estimated implementation 5/30/2028.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "1205"
+  },
+  {
+   "key": "kv10-senorth-lke-simpsonville-w-shelby",
+   "name": "Simpsonville - W Shelby 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Simpsonville",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "W Shelby",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.5,
+   "in_service": "2028-11",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1202, 2.5 mi, estimated implementation 11/30/2028.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "1202"
+  },
+  {
+   "key": "kv10-senorth-lke-finchville-shelby-co-tap",
+   "name": "Finchville - Shelby Co Tap 69 kV Line Uprate (MOT 195F)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Finchville",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Shelby Co Tap",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.2,
+   "in_service": "2030-05",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 864, 3.2 mi, estimated implementation 5/30/2030.",
+   "docket": "2024-00326",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+   ],
+   "tep_id": "864"
+  },
+  {
+   "key": "kv10-senorth-ku-campbellsville-tap-taylor-co",
+   "name": "Campbellsville Tap - Taylor Co 69 kV Line Upgrade (EKPC generation network upgrade)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Campbellsville Tap",
+     "state": "KY",
+     "county": "Taylor",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Taylor Co",
+     "state": "KY",
+     "county": "Taylor",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.38,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "KY PSC case 2025-00311 (EKPC Cooper/Liberty generation CPCN), EKPC data responses Dec 2025/Jan 2026: KU network upgrade of 0.38 mi of the Campbellsville Tap - Taylor Co 69 kV line; case pending, no date.",
+   "docket": "2025-00311",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-ku-mile-lane-tap-campbellsville",
+   "name": "Mile Lane Tap - Campbellsville 69 kV Line Upgrade (EKPC generation network upgrade)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Mile Lane Tap",
+     "state": "KY",
+     "county": "Taylor",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Campbellsville",
+     "state": "KY",
+     "county": "Taylor",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.21,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "KY PSC case 2025-00311 (EKPC Cooper/Liberty generation CPCN), EKPC data responses Dec 2025/Jan 2026: KU network upgrade of 2.21 mi of the Mile Lane Tap - Campbellsville 69 kV line; case pending, no date.",
+   "docket": "2025-00311",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-ku-lebanon-springfield-ku",
+   "name": "Lebanon - Springfield KU 69 kV Line Upgrade (EKPC generation network upgrade)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Lebanon",
+     "state": "KY",
+     "county": "Marion",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Springfield KU",
+     "state": "KY",
+     "county": "Marion",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.58,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "KY PSC case 2025-00311 (EKPC Cooper/Liberty generation CPCN), EKPC data responses Dec 2025/Jan 2026: KU network upgrade of 6.58 mi of the Lebanon - Springfield KU 69 kV line; case pending, no date.",
+   "docket": "2025-00311",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-ku-north-london-pittsburg",
+   "name": "North London KU - Pittsburg 69 kV Line Upgrade (EKPC generation network upgrade)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "North London KU",
+     "state": "KY",
+     "county": "Laurel",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pittsburg",
+     "state": "KY",
+     "county": "Laurel",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.9,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "KY PSC case 2025-00311 (EKPC Cooper/Liberty generation CPCN), EKPC data responses Dec 2025/Jan 2026: KU network upgrade of 1.9 mi of the North London KU - Pittsburg 69 kV line; case pending, no date.",
+   "docket": "2025-00311",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+   ]
+  },
+  {
+   "key": "kv10-senorth-ku-corbin-east-sweet-hollow",
+   "name": "Corbin East - Sweet Hollow 69 kV Line Upgrade (EKPC generation network upgrade)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Corbin East",
+     "state": "KY",
+     "county": "Whitley",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sweet Hollow",
+     "state": "KY",
+     "county": "Whitley",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.2,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "KY PSC case 2025-00311 (EKPC Cooper/Liberty generation CPCN), EKPC data responses Dec 2025/Jan 2026: KU network upgrade of 2.2 mi of the Corbin East - Sweet Hollow 69 kV line; case pending, no date.",
+   "docket": "2025-00311",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
+    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+   ]
+  }
+ ]
+}

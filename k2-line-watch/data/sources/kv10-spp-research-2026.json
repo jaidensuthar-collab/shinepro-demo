@@ -1,0 +1,1195 @@
+{
+ "source": "Line Watch under-115 kV sweep, SPP (Dec 8, 2026): SPP NTCs/QPT gaps, AEP project pages, Nebraska PRB, PUCT 25.83 reports, co-op and municipal reports",
+ "checked": "2026-12-08",
+ "swept": [
+  "SPP Q4 2026 QPT Appendix 1 (all rows under 115 kV): https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx",
+  "SPP NTC 220943 NIPCO: https://spp.org/documents/76737/ntc%20220943%20nipco.pdf",
+  "SPP NTC 220977 WFEC: https://spp.org/documents/75523/ntc%20220977%20wfec.doc.pdf",
+  "SPP NTC 220975 AEP: https://www.spp.org/documents/75521/ntc%20220975%20aep.doc.pdf",
+  "Nebraska PRB 24th biennial report: https://nebraskalegislature.gov/FloorDocs/109/PDF/Agencies/Power_Review_Board/347_20261014-102136.pdf",
+  "PRB-4068 application: https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4068%20-%20Southern%20PPD%20%281.2%20mile%2069%20kV%20in%20Merrick%20Co%29%20Application.pdf",
+  "Southern PPD annual reports 2024/2025: http://southernpd.com/wp-content/uploads/2024AnnualReport.pdf ; http://southernpd.com/wp-content/uploads/2025AnnualReport.pdf",
+  "AEP Transmission AR/LA/OK/TX project pages and fact sheets: https://aeptransmission.com/",
+  "PUCT project 57477 SWEPCO/SPS/URECC/LEC 25.83 reports: https://interchange.puc.texas.gov/Documents/57477_196_1516751.ZIP",
+  "Liberty (Empire) MO PSC transmission reports: https://www.efis.psc.mo.gov/Document/Display/854626 ; https://www.efis.psc.mo.gov/Document/Display/820279",
+  "KMEA annual reports 2024/2025: https://kmea.com/wp-content/uploads/2026/05/2025-Annual-Report-FINAL.pdf",
+  "OPPD Cass-to-Sarpy and Bellevue project documents: https://www.oppdcommunityconnect.com/cass-to-sarpy-transmission-project",
+  "SD PUC EL24-011 and NorthWestern 10-year plans: https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
+  "East River member news: https://centralec.coop/east-river-upgrading-grid-members",
+  "Prairie Land 2024 projects recap: https://www.prairielandelectric.com/2024-projects-recap-excerpt-2024-annual-report",
+  "Midwest Energy Feb 2026 newsletter: https://www.mwenergy.com/assets/documents/February_2026.pdf"
+ ],
+ "blocked": [
+  "https://evergy.com/: captcha (skipped per instructions)",
+  "https://govdocs.nebraska.gov/ (23rd PRB biennial report): connection reset",
+  "https://interchange.puc.texas.gov/ project 57477: no SWEPCO/SPS 25.83 reports filed there after Jul/Aug 2025 (not a block; later reports not found)",
+  "https://aeptransmission.com/oklahoma/CaddoGrady/ and louisiana/KingstonGravelPoint/: 404"
+ ],
+ "left_out": {
+  "kv10-spp-central-city-prb4050": "City of Central City 2.2 mi 34.5-to-69 kV rebuild (PRB-4050, approved Apr 2025): approved but no in-service date stated",
+  "kv10-spp-central-city-prb4068": "Southern PPD Central City 115 - Central City 1.2 mi 69 kV (PRB-4068, approved Nov 2025): approved but no in-service date stated",
+  "kv10-spp-butler-david-city": "Butler PPD ~1 mi 69 kV to new David City substation (PRB-4036): far end not named",
+  "kv10-spp-prb-service-drops": "PRB-4037/4048/4051/4074/4075 12.5-14.4 kV lines to wells/customers: service drops, not lines between two places; PRB-4069 withdrawn",
+  "kv10-spp-wapa-denison-newtap": "WAPA Denison - new 69 kV tap station 0.82 mi: QPT \"In Service\" with no date",
+  "kv10-spp-hwy99-oakgrove": "Highway 99 Tap - Oakgrove and KPP Winfield - Rainbow (QPT): withdrawn",
+  "kv10-spp-gilmer-pittsburg": "Gilmer - Pittsburg (Cox Tap) and Little Mound - Gilmer: converted to 138 kV",
+  "kv10-spp-dierks-west-murfreesboro": "Dierks - West Murfreesboro 69 kV: rebuilt to operate at 138 kV capacity, likely conversion",
+  "kv10-spp-mount-pleasant-petty": "Mount Pleasant - Petty: rebuilt to 138 kV capability, operating voltage unclear",
+  "kv10-spp-beckville-poynter": "Beckville - Poynter AEP page: duplicate of loaded Beckville - Bearcat Tap / Henderson REC rows",
+  "kv10-spp-kilgore-sabine": "Kilgore - Sabine 69 kV cut-in: construction finished Nov 2024 but no energized date",
+  "kv10-spp-swepco-minor": "Memphis - Estelline retermination, Lone Star Shell Ordnance tap, Petty - Mt Pleasant retermination: under 0.1 mi terminal work",
+  "kv10-spp-sps-mcpr": "SPS Aug 2025 MCPR 69 kV rebuilds (Z60, Y96, Y79 etc.): circuit numbers only, no ends",
+  "kv10-spp-liberty-older": "Liberty TR0150 Atlas - Kodiak (2023), TR0910 Boston - Greenfield (2021-22): before window; Ozark - Branson: 161 kV conversion",
+  "kv10-spp-kmea": "KMEA: Augusta 1.7 mi 69 kV (2024) and Evergy 69 kV line into Neodesha (2025): ends not named",
+  "kv10-spp-oppd-cass-sarpy-69": "OPPD Cass-to-Sarpy ~10 mi 69 kV rebuilt as double circuit with 345 kV: 69 kV ends not named",
+  "kv10-spp-oppd-bellevue": "OPPD Bellevue Olde Towne >3 mi 69 kV rebuild (Q2 2029): ends not named",
+  "kv10-spp-nwe-faulkton-wacota": "NorthWestern Faulkton (Wacota) tie to East River 69 kV: possible only, voltage and ends not set",
+  "kv10-spp-east-river-mitchell": "East River Mitchell-area rebuilds: voltages unclear, partly duplicates of loaded SD rows",
+  "kv10-spp-sppd-bne-datacenter": "Southern PPD Aurora - B-NE Data Center 2 mi (2024): new vs rebuild and voltage unclear",
+  "kv10-spp-ple-relocations": "Prairie Land 34.5 kV relocations (Hwy 281 3.3 mi, Phillipsburg airport 0.5 mi): relocation/undergrounding for roads",
+  "kv10-spp-horseshoe-lake": "OG&E Horseshoe Lake West - East 69 kV: one span reconductor",
+  "kv10-spp-lea-plains": "LEA Plains Int 115/69 kV (NTC 220953): transformer/substation only",
+  "kv10-spp-midwest-energy": "Midwest Energy GRIP rebuilds: 115 kV"
+ },
+ "projects": [
+  {
+   "key": "kv10-spp-denison-j6-boyer-69",
+   "name": "Denison - J6 Boyer 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IA",
+   "utility": "Northwest Iowa Power Cooperative (NIPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Denison",
+     "state": "IA",
+     "county": "Crawford",
+     "new": false,
+     "location_basis": "substation named in source; county from town location"
+    },
+    {
+     "name": "J6 Boyer",
+     "state": "IA",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.88,
+   "in_service": "2027-07",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220943 issued; Q4 2026 QPT status \"NTC - Commitment Window\", estimated in-service 2027-07-31 (NTC letter gives 10/31/2028).",
+   "docket": "SPP-NTC-220943",
+   "sources": [
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx",
+    "https://spp.org/documents/76737/ntc%20220943%20nipco.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-k338-j17-69",
+   "name": "K338 - J17 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IA",
+   "utility": "Northwest Iowa Power Cooperative (NIPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "K338",
+     "state": "IA",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "J17 Switching Station",
+     "state": "IA",
+     "county": "",
+     "new": true,
+     "location_basis": "NTC: new 69 kV switching station near Denison - Manning tap and K338 - K318 lines"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.98,
+   "in_service": "2028-10",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220943 (Mar 5, 2026) directs rebuild of 3.98 mi K338 - J17 69 kV for generator interconnection; estimated in-service 10/31/2028.",
+   "docket": "SPP-NTC-220943",
+   "sources": [
+    "https://spp.org/documents/76737/ntc%20220943%20nipco.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-k335-j6-boyer-69",
+   "name": "K335 - J6 Boyer 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IA",
+   "utility": "Northwest Iowa Power Cooperative (NIPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "K335",
+     "state": "IA",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "J6 Boyer",
+     "state": "IA",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.69,
+   "in_service": "2028-10",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220943 (Mar 5, 2026): rebuild 0.69 mi K335 - J6 Boyer 69 kV; estimated in-service 10/31/2028.",
+   "docket": "SPP-NTC-220943",
+   "sources": [
+    "https://spp.org/documents/76737/ntc%20220943%20nipco.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-k335-k338-69",
+   "name": "K335 - K338 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IA",
+   "utility": "Northwest Iowa Power Cooperative (NIPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "K335",
+     "state": "IA",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "K338",
+     "state": "IA",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.33,
+   "in_service": "2028-10",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220943 (Mar 5, 2026): rebuild 0.33 mi K338 - K335 69 kV line 1; estimated in-service 10/31/2028.",
+   "docket": "SPP-NTC-220943",
+   "sources": [
+    "https://spp.org/documents/76737/ntc%20220943%20nipco.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-buford-dekalb-south-dekalb-tap-69",
+   "name": "Buford - DeKalb 69 kV Line Tap at South Dekalb Switch Station",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "AEP (SWEPCO) / East Texas Electric Cooperative",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "South Dekalb Switch Station",
+     "state": "TX",
+     "county": "",
+     "new": true,
+     "location_basis": "QPT: new 69 kV substation"
+    },
+    {
+     "name": "Buford",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "DeKalb",
+     "state": "TX",
+     "county": "Bowie",
+     "new": false,
+     "location_basis": "county from town location"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-04",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220950 (2025 ITP); Q4 2026 QPT \"NTC - Commitment Window\", in-service 2031-04-01. Tap of existing Buford - DeKalb 69 kV Ckt 1; tap length not stated.",
+   "docket": "SPP-NTC-220950",
+   "sources": [
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-spp-cox-pittsburg-69-reroute",
+   "name": "Cox - Pittsburg 69 kV Ckt 1 Reroute",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "East Texas Electric Cooperative (ETEC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Cox",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Pittsburg",
+     "state": "TX",
+     "county": "Camp",
+     "new": false,
+     "location_basis": "county from town location"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 10,
+   "in_service": "2028-10",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220974 (2025 ITP); Q4 2026 QPT \"NTC - Commitment Window\", reroute of existing 10-mile 69 kV line, in-service 2028-10-27. Line stays 69 kV (separate Gilmer - Pittsburg 138 kV conversion excluded).",
+   "docket": "SPP-NTC-220974",
+   "sources": [
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-spp-cleo-corner-cleo-west-69",
+   "name": "Cleo Corner - Cleo West 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "OK",
+   "utility": "Western Farmers Electric Cooperative (WFEC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Cleo Corner",
+     "state": "OK",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Cleo West",
+     "state": "OK",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.58,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220977 (Dec 15, 2025), transmission-service upgrade; date is the SPP need date 12/1/2025 (no completion found).",
+   "docket": "SPP-NTC-220977",
+   "sources": [
+    "https://spp.org/documents/75523/ntc%20220977%20wfec.doc.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-west-booneville-booneville-69",
+   "name": "West Booneville - Booneville 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "West Booneville",
+     "state": "AR",
+     "county": "Logan",
+     "new": false,
+     "location_basis": "county from town location"
+    },
+    {
+     "name": "Booneville (AECC)",
+     "state": "AR",
+     "county": "Logan",
+     "new": false,
+     "location_basis": "county from town location"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.71,
+   "in_service": "2029-06",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220975 (Dec 15, 2025); need date 6/1/2029.",
+   "docket": "SPP-NTC-220975",
+   "sources": [
+    "https://www.spp.org/documents/75521/ntc%20220975%20aep.doc.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-bloomburg-south-texarkana-69",
+   "name": "Bloomburg - South Texarkana 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Bloomburg Substation",
+     "state": "AR",
+     "county": "Miller",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "South Texarkana Substation (SWAEC)",
+     "state": "AR",
+     "county": "Miller",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13.5,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "AEP page (summer 2026 update): pre-construction ROW work starting, pole replacement to begin fall 2026, conclude late 2027 (season mapped to month).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/arkansas/Bloomburg-Texarkana/"
+   ]
+  },
+  {
+   "key": "kv10-spp-de-queen-nashville-69",
+   "name": "De Queen - Nashville 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "De Queen Substation",
+     "state": "AR",
+     "county": "Sevier",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Nashville Substation",
+     "state": "AR",
+     "county": "Howard",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 29,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "AEP page: construction early 2027, conclude spring 2028; environmental surveys/easements under way summer 2026 (season mapped to month).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/arkansas/DQ-Nashville/"
+   ]
+  },
+  {
+   "key": "kv10-spp-dierks-mena-69",
+   "name": "Dierks - Mena 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Dierks Substation",
+     "state": "AR",
+     "county": "Howard",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Mena Substation",
+     "state": "AR",
+     "county": "Polk",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 15,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "AEP page late-2025 update: phase 1 rebuilt summer 2025, phase 2 under construction, construction to conclude late 2026.",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/arkansas/Dierks-Mena/"
+   ]
+  },
+  {
+   "key": "kv10-spp-blanchard-lieberman-69",
+   "name": "Blanchard - Lieberman 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Blanchard Substation",
+     "state": "LA",
+     "county": "Caddo",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Lieberman Substation",
+     "state": "LA",
+     "county": "Caddo",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "AEP page spring 2026: construction to begin fall 2027 and conclude the following spring (season mapped to month).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/louisiana/Blanchard-Lieberman/"
+   ]
+  },
+  {
+   "key": "kv10-spp-blanchard-north-market-69",
+   "name": "Blanchard - North Market 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Blanchard Substation",
+     "state": "LA",
+     "county": "Caddo",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "North Market Substation",
+     "state": "LA",
+     "county": "Caddo",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13.5,
+   "in_service": "2026-05",
+   "stage": "planned",
+   "stage_basis": "AEP fact sheet: construction early 2025, in service spring 2026; page last updated spring 2024 and no completion found, so stage kept planned.",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/louisiana/Blanchard-NorthMarket/"
+   ]
+  },
+  {
+   "key": "kv10-spp-ellerbe-road-fern-street-69",
+   "name": "Ellerbe Road - Fern Street 69 kV Relocation/Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Ellerbe Road Substation",
+     "state": "LA",
+     "county": "Caddo",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Fern Street Substation",
+     "state": "LA",
+     "county": "Caddo",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.5,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "AEP fact sheet: construction begins early 2027, in service late 2027 (season mapped to month); replace/relocate ~2.5 mi of 69 kV in Shreveport.",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/louisiana/Ellerbe-Fern/"
+   ]
+  },
+  {
+   "key": "kv10-spp-hobart-snyder-69",
+   "name": "Hobart City - Snyder 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "OK",
+   "utility": "AEP (PSO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Hobart City Substation",
+     "state": "OK",
+     "county": "Kiowa",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Snyder Substation",
+     "state": "OK",
+     "county": "Kiowa",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 15,
+   "in_service": "2027-07",
+   "stage": "planned",
+   "stage_basis": "AEP page late-2025 schedule: pre-construction summer 2026, construction begins fall 2026, concludes summer 2027 (season mapped to month); start not confirmed.",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/oklahoma/Hobart-Snyder/"
+   ]
+  },
+  {
+   "key": "kv10-spp-weleetka-okemah-69",
+   "name": "Weleetka Power Station - Okemah 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "OK",
+   "utility": "AEP (PSO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Weleetka Power Station",
+     "state": "OK",
+     "county": "Okfuskee",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Okemah Substation",
+     "state": "OK",
+     "county": "Okfuskee",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12,
+   "in_service": "2027-07",
+   "stage": "planned",
+   "stage_basis": "AEP page: construction to start late 2026 and finish summer 2027 (season mapped to month).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/oklahoma/Weleetka-Okemah/"
+   ]
+  },
+  {
+   "key": "kv10-spp-bartlesville-comanche-blake-69",
+   "name": "Bartlesville Comanche - Blake 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "OK",
+   "utility": "AEP (PSO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Bartlesville Comanche Substation",
+     "state": "OK",
+     "county": "Washington",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Blake Substation",
+     "state": "OK",
+     "county": "Osage",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 17,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "AEP page: pre-construction late 2028, construction early 2029, conclude late 2029.",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/oklahoma/Bartlesville-Blake/"
+   ]
+  },
+  {
+   "key": "kv10-spp-red-oak-talihina-69",
+   "name": "Red Oak - Talihina (WFEC) 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "OK",
+   "utility": "AEP (PSO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Red Oak Substation",
+     "state": "OK",
+     "county": "Latimer",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Talihina (WFEC) Substation",
+     "state": "OK",
+     "county": "Le Flore",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 15,
+   "in_service": "2027-05",
+   "stage": "in construction",
+   "stage_basis": "AEP page: pre-construction late 2025, line construction starts early 2026, in service spring 2027 (season mapped to month).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/oklahoma/RedOak-Talihina/"
+   ]
+  },
+  {
+   "key": "kv10-spp-vinita-vinita-junction-69",
+   "name": "Vinita - Vinita Junction 69 kV Rebuild (NES - Vinita project)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "OK",
+   "utility": "AEP (PSO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Vinita Substation",
+     "state": "OK",
+     "county": "Craig",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Vinita Junction Substation",
+     "state": "OK",
+     "county": "Craig",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.5,
+   "in_service": "2030-03",
+   "stage": "planned",
+   "stage_basis": "AEP fact sheet: 69 kV segment of NES - Vinita rebuild; facilities in service early 2030 (season mapped to month). The 138 kV part is out of scope.",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/oklahoma/NES-Vinita/"
+   ]
+  },
+  {
+   "key": "kv10-spp-grand-saline-quitman-69",
+   "name": "Grand Saline - Quitman 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Grand Saline Substation",
+     "state": "TX",
+     "county": "Van Zandt",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Quitman Substation",
+     "state": "TX",
+     "county": "Wood",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 21,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "AEP fact sheet: construction begins early 2027, construction complete spring 2028 (season mapped to month).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/texas/GrandSaline-Quitman/"
+   ]
+  },
+  {
+   "key": "kv10-spp-winfield-winnsboro-69",
+   "name": "Winfield - Winnsboro 69 kV Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Winfield",
+     "state": "TX",
+     "county": "Titus",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Winnsboro",
+     "state": "TX",
+     "county": "Franklin",
+     "new": false,
+     "location_basis": "named in source; county per fact sheet county list"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 35,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "AEP page early 2026: construction begins late 2026, concludes spring 2028 (season mapped to month). 28 mi Winfield - Winnsboro plus 7 mi connector to a substation east of Mount Vernon.",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/texas/Winfield-Winnsboro/"
+   ]
+  },
+  {
+   "key": "kv10-spp-bann-kings-highway-toc-69",
+   "name": "Bann - Kings Highway - Texarkana Operations Center 69 kV Rebuild (West Texarkana)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Bann Substation",
+     "state": "TX",
+     "county": "Bowie",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Kings Highway Substation",
+     "state": "TX",
+     "county": "Bowie",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Texarkana Operations Center Substation",
+     "state": "TX",
+     "county": "Bowie",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7,
+   "in_service": "2025-05",
+   "stage": "planned",
+   "stage_basis": "AEP fact sheet: construction fall 2024, in service spring 2025; no energization confirmation found, so stage kept planned.",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/texas/WestTexarkana/"
+   ]
+  },
+  {
+   "key": "kv10-spp-sabine-parish-asteroid-69",
+   "name": "Belmont - Marthaville Tap to Asteroid Substation 69 kV",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "LA",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Belmont - Marthaville 69 kV line (tap point)",
+     "state": "LA",
+     "county": "Sabine",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Asteroid Substation",
+     "state": "LA",
+     "county": "Sabine",
+     "new": true,
+     "location_basis": "fact sheet: proposed new substation in NE Sabine Parish"
+    }
+   ],
+   "miles_new": 8,
+   "miles_upgraded": 0,
+   "in_service": "2026-10",
+   "stage": "in construction",
+   "stage_basis": "AEP page summer 2026: construction began early 2026, expected completion fall 2026 (season mapped to month).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/louisiana/SabineParish/"
+   ]
+  },
+  {
+   "key": "kv10-spp-jefferson-switch-superior-69",
+   "name": "Jefferson Switch Station - Superior 69 kV Rebuild (Texas portion)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Jefferson Switch Station",
+     "state": "TX",
+     "county": "Marion",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Superior",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "line runs to Superior in Louisiana; Texas portion ends at state line"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 18.32,
+   "in_service": "2026-05",
+   "stage": "planned",
+   "stage_basis": "SWEPCO PUCT 25.83 report (Jul 2025): rebuild/reconductor 18.32 mi to 138 kV standards, continuing to operate at 69 kV; est. start 2025-07-15, finish 2026-05-31, 0% complete.",
+   "docket": "PUCT 57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_196_1516751.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-spp-clarksville-sabine-69-cut-in",
+   "name": "Clarksville - Sabine 69 kV Cut-in",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "AEP (SWEPCO)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Clarksville",
+     "state": "TX",
+     "county": "Gregg",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Sabine Substation",
+     "state": "TX",
+     "county": "Gregg",
+     "new": true,
+     "location_basis": "report: new Sabine Substation"
+    }
+   ],
+   "miles_new": 0.1,
+   "miles_upgraded": 0,
+   "in_service": "2025-04",
+   "stage": "built",
+   "stage_basis": "SWEPCO PUCT 25.83 report (Jul 2025): construction finished 2025-03-03, energized 2025-04-15.",
+   "docket": "PUCT 57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_196_1516751.ZIP"
+   ]
+  },
+  {
+   "key": "kv10-spp-riverton-joplin-69-rebuild",
+   "name": "Riverton Sub 167 - Joplin Sub 145 69 kV Rebuild (TR0134)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MO",
+   "utility": "Liberty Utilities (Empire District Electric)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Riverton Sub 167",
+     "state": "KS",
+     "county": "Cherokee",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Joplin Sub 145",
+     "state": "MO",
+     "county": "Jasper",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "Liberty MO PSC filing: TR0134 segments rebuilt, completed 2024 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.efis.psc.mo.gov/Document/Display/854626",
+    "https://www.efis.psc.mo.gov/Document/Display/820279"
+   ]
+  },
+  {
+   "key": "kv10-spp-jayhawk-galena-69",
+   "name": "Jayhawk Sub 339 - Galena Sub 278 69 kV New Line (TR0134)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Liberty Utilities (Empire District Electric)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Jayhawk Sub 339",
+     "state": "KS",
+     "county": "Cherokee",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Galena Sub 278",
+     "state": "KS",
+     "county": "Cherokee",
+     "new": false,
+     "location_basis": "named in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "Liberty MO PSC filing: new 69 kV Jayhawk - Galena line under TR0134, completed 2024 (year only); old Riverton - Galena line retired.",
+   "docket": "",
+   "sources": [
+    "https://www.efis.psc.mo.gov/Document/Display/854626",
+    "https://www.efis.psc.mo.gov/Document/Display/820279"
+   ]
+  },
+  {
+   "key": "kv10-spp-sppd-tyler-north-hampton-tap",
+   "name": "Tyler Substation - North Hampton Tap 69 kV Conversion",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Southern Public Power District",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Tyler Substation",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "North Hampton Tap",
+     "state": "NE",
+     "county": "Hamilton",
+     "new": false,
+     "location_basis": "named in source; county from town location"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "Southern PPD 2024 annual report lists this segment (6 mi) in its 2024 system overview while \"nearing completion of a system-wide project converting 34.5KV sub-transmission system to 69KV\"; year only; voltage per that program.",
+   "docket": "",
+   "sources": [
+    "http://southernpd.com/wp-content/uploads/2024AnnualReport.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-sppd-north-aurora-north-hampton-tap",
+   "name": "North Aurora - North Hampton Tap 69 kV Conversion",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Southern Public Power District",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "North Aurora",
+     "state": "NE",
+     "county": "Hamilton",
+     "new": false,
+     "location_basis": "named in source; county from town location"
+    },
+    {
+     "name": "North Hampton Tap",
+     "state": "NE",
+     "county": "Hamilton",
+     "new": false,
+     "location_basis": "named in source; county from town location"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "Southern PPD 2024 annual report lists this segment (3 mi) in its 2024 system overview while \"nearing completion of a system-wide project converting 34.5KV sub-transmission system to 69KV\"; year only; voltage per that program.",
+   "docket": "",
+   "sources": [
+    "http://southernpd.com/wp-content/uploads/2024AnnualReport.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-sppd-gi-115-chapman",
+   "name": "Grand Island 115 Sub - Chapman Sub 69 kV Conversion",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Southern Public Power District",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "GI 115 Substation",
+     "state": "NE",
+     "county": "Hall",
+     "new": false,
+     "location_basis": "named in source; county from town location"
+    },
+    {
+     "name": "Chapman Substation",
+     "state": "NE",
+     "county": "Merrick",
+     "new": false,
+     "location_basis": "named in source; county from town location"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "Southern PPD 2024 annual report lists this segment (5 mi) in its 2024 system overview while \"nearing completion of a system-wide project converting 34.5KV sub-transmission system to 69KV\"; year only; voltage per that program.",
+   "docket": "",
+   "sources": [
+    "http://southernpd.com/wp-content/uploads/2024AnnualReport.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-sppd-north-hampton-north-aurora-tap",
+   "name": "North Hampton - North Aurora Tap 69 kV Conversion",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Southern Public Power District",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "North Hampton",
+     "state": "NE",
+     "county": "Hamilton",
+     "new": false,
+     "location_basis": "named in source; county from town location"
+    },
+    {
+     "name": "North Aurora Tap",
+     "state": "NE",
+     "county": "Hamilton",
+     "new": false,
+     "location_basis": "named in source; county from town location"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Southern PPD 2025 annual report lists this segment (5 mi) in its 2025 system overview while \"nearing completion of a system-wide project converting 34.5KV sub-transmission system to 69KV\"; year only; voltage per that program.",
+   "docket": "",
+   "sources": [
+    "http://southernpd.com/wp-content/uploads/2025AnnualReport.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-st-francis-oneok-34",
+   "name": "St. Francis Substation - ONEOK Pump Station 34.5 kV Line",
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Prairie Land Electric Cooperative",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "St. Francis 115 kV Substation",
+     "state": "KS",
+     "county": "Cheyenne",
+     "new": false,
+     "location_basis": "named in source; county from town location"
+    },
+    {
+     "name": "ONEOK liquid natural gas pump station",
+     "state": "KS",
+     "county": "",
+     "new": true,
+     "location_basis": "source: new pump station"
+    }
+   ],
+   "miles_new": 6,
+   "miles_upgraded": 0,
+   "in_service": "2024-10",
+   "stage": "built",
+   "stage_basis": "Prairie Land 2024 annual report excerpt: about 6 mi of 34.5 kV built to new ONEOK pump station, completed and commissioned October 2024.",
+   "docket": "",
+   "sources": [
+    "https://www.prairielandelectric.com/2024-projects-recap-excerpt-2024-annual-report"
+   ]
+  },
+  {
+   "key": "kv10-spp-pratt-lake-sharpe-69",
+   "name": "Pratt - Lake Sharpe 69 kV Tie Line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "SD",
+   "utility": "East River Electric Power Cooperative",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Pratt Substation",
+     "state": "SD",
+     "county": "Hughes",
+     "new": false,
+     "location_basis": "named in source"
+    },
+    {
+     "name": "Lake Sharpe Substation",
+     "state": "SD",
+     "county": "Hyde",
+     "new": true,
+     "location_basis": "source: new substation"
+    }
+   ],
+   "miles_new": 15.75,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "SD PUC EL24-011 amended application describes a new ~15.75 mi 69 kV Pratt - Lake Sharpe tie (RUS loan item); no in-service date or construction status found.",
+   "docket": "EL24-011",
+   "sources": [
+    "https://puc.sd.gov/commission/dockets/electric/2024/el24-011/AmendApplicationRedline.pdf"
+   ]
+  }
+ ]
+}

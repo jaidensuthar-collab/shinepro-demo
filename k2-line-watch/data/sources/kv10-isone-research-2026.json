@@ -1,0 +1,588 @@
+{
+ "source": "ISO-NE region sub-115 kV (10-114 kV) line projects sweep, kv10 brief",
+ "checked": "2026-12-08",
+ "swept": [
+  "ISO-NE RSP Project List, Oct 2026 Rev 1 (xlsx, read in full)",
+  "ISO-NE Asset Condition List, Oct 2026 Rev 1 (xlsx, read in full)",
+  "National Grid LSP 2025 and 2026 (a3.0) PAC presentations",
+  "Versant Power LSP 2025 and 2026 (a4.0); Versant PAG 2024 presentation; Versant news",
+  "Avangrid/CMP LSP 2025 and 2026 (a8.0); CMP Integrated Grid Plan App. C",
+  "VELCO Vermont LSP 2026; Rhode Island Energy LSP 2026 (no sub-115 kV lines)",
+  "Eversource CT 2026 forecast of loads and resources (line table); CSC petition Pe1707; CSC 2024 forecast report App. B",
+  "MA EFSB open dockets, decisions and Section 72 pages",
+  "VT PUC case pages; GMP Kingdom/Hartford plan exhibits; GMP northwest VT plan; VSPC GT minutes 2024 and 2026",
+  "NH DOE crossing-license (CRE) staff recommendations; Eversource NH projects page",
+  "Eversource Martha's Vineyard project page; National Grid New England projects site",
+  "Unitil ESMP and grid-mod reports (web search); WEC, VEC, BED, Stowe via VSPC 2026 minutes; MMWEC annual report"
+ ],
+ "blocked": [
+  "oasis.oati.com (Versant MPUC Ch. 330 PDFs): TLS verification failed via proxy; used search excerpts only",
+  "uinet.com Avangrid 2025 LSP and cmpco.com IGP via curl: HTTP/2 error / empty reply (read through a fetch service instead)",
+  "ISO-NE 2026 Eversource LSP PDF: guessed URLs returned 404; not found"
+ ],
+ "left_out": {
+  "ngrid-e5-f6-central-western-ma": "E-5/F-6 69 kV Millbury-Deerfield (EFSB 25-01): construction 2029-2035, in service after Dec 2031",
+  "ngrid-u21-v22": "U-21/V-22 69 kV rebuild: in service Nov 2033, outside window",
+  "ngrid-t20-spencer-webster": "T-20 69 kV Spencer-Webster rebuild: in service Q2 2032, outside window",
+  "ngrid-w23": "W-23 69 kV refurbishment (ACL 536): mainly structure replacement, only 0.15 mi reconductor",
+  "ngrid-s19": "S-19 69 kV: targeted structure replacement",
+  "ngrid-attleboro-taps": "Attleboro taps AT#1/AT#2: ends not stated",
+  "ngrid-3386": "3386 34.5 kV line (Comerford area): ends not stated",
+  "rsp-1842": "RSP 1842 A-1/B-2 reconductor: cancelled",
+  "rsp-1873": "RSP 1873 400-1 69 kV rebuild: cancelled",
+  "es-gales-ferry-montville": "Montville-Card/Gales Ferry 69 kV: converted to 115 kV",
+  "versant-4407-6907": "Versant Line 4407 44-to-69 kV conversion (Line 6907): far end and date not stated",
+  "versant-line2-line29": "Versant Lines 2 and 29: voltage or ends not stated",
+  "versant-trpi": "Versant targeted rebuilds Lines 9/23/74/80/86/88: no ends, targeted structure work",
+  "cmp-misc-sections": "CMP Sections 180A, 92, 182, 31, 5/35: no ends stated; 188 and TIDE Section 72/185A: 2032; 53 and 151A1: structures only",
+  "cmp-raven-farms": "CMP Sections 198/102/104 reroutes into new Raven Farms 115 kV sub (concept 2031): ends other than the new sub not stated",
+  "cmp-baldwin-shaw-mills": "Baldwin-Shaw Mills tie: voltage unclear",
+  "cmp-kent-hill-town-farm": "Kent Hill and Town Farm Rd reconductors: two ends not stated",
+  "gmp-tl60": "GMP TL60 46 kV refeed (24-0636-PET): completion date not found",
+  "gmp-pole-work": "GMP TL65 and other pole/laminate replacements: routine pole replacement",
+  "velco-k24": "VELCO K24-5: structure work only",
+  "es-nantucket": "Nantucket Island Ready: 2037",
+  "unitil-3348": "Unitil 3348 34.5 kV line: crossing re-license only, no rebuild",
+  "wec-jackson-corners-mt-knox": "WEC Jackson Corners / Mt Knox: substation rebuilds only",
+  "es-nh-115": "Eversource NH Q195, X178 etc.: 115 kV"
+ },
+ "projects": [
+  {
+   "key": "kv10-isone-ngrid-a1b2-vt-nh",
+   "market": "ISO-NE",
+   "docket": "VT PUC 22-5303-PET",
+   "miles_new": 0,
+   "miles_upgraded": 7,
+   "name": "A-1/B-2 69 kV Lines Asset Condition Refurbishment (Vermont and New Hampshire portions)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "VT, NH",
+   "utility": "National Grid (New England Power Co.)",
+   "ends": [
+    {
+     "name": "Vernon #13 Substation",
+     "state": "VT",
+     "county": "Windham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "NH/MA state line (Winchester)",
+     "state": "NH",
+     "county": "Cheshire",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List (Oct 2026) rows 453/454 (A-1/B-2 VT and NH refurbishment) show In-service, Dec 2025; a June 2026 local news report says the NH/VT work is complete. About 7 mi from Vernon VT to the MA line. VT CPG issued Jul 2023.",
+   "id": "ISO-NE ACL 453, 454",
+   "sources": [
+    "https://www.newenglanda1b2.com/project-resources.php",
+    "https://www.iso-ne.com/static-assets/documents/100018/a07_01_nep_24_tca_09.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100041/final_project_list_presentation-oct_2026_clean.pdf"
+   ]
+  },
+  {
+   "key": "kv10-isone-ngrid-a1b2-warwick-sterling",
+   "market": "ISO-NE",
+   "docket": "EFSB 23-02 / D.P.U. 23-45",
+   "miles_new": 0,
+   "miles_upgraded": 47,
+   "name": "A-1/B-2 69 kV Warwick-to-Sterling Replacement Project (Massachusetts portion, incl. Chestnut Hill and Crystal Lake taps)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid (New England Power Co.)",
+   "ends": [
+    {
+     "name": "MA/NH state line (Warwick)",
+     "state": "MA",
+     "county": "Franklin",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pratts Junction Substation",
+     "state": "MA",
+     "county": "Worcester",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Chestnut Hill Substation (via Royalston Switching Station tap)",
+     "state": "MA",
+     "county": "Worcester",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Crystal Lake Substation (via Gardner Switching Station tap)",
+     "state": "MA",
+     "county": "Worcester",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2030-03",
+   "stage": "in construction",
+   "stage_basis": "EFSB final decision 06-04-2026 approved the rebuild of the 69 kV A-1/B-2 lines (built to 115 kV capability but operated at 69 kV), including the 6 mi Royalston-Chestnut Hill and 1.2 mi Gardner-Crystal Lake taps; construction began June 2026 (local press Jul 2026). ISO-NE ACL row 237 gives in service Mar 2030; press says late 2030.",
+   "id": "ISO-NE ACL 237",
+   "sources": [
+    "https://www.mass.gov/info-details/warwick-to-sterling-replacement-project",
+    "https://www.mass.gov/doc/final-decision-warwick-sterling-replacement-project-06-04-2026/download",
+    "https://www.newenglanda1b2.com/project-resources.php"
+   ]
+  },
+  {
+   "key": "kv10-isone-ngrid-o15n-palmer-ware",
+   "market": "ISO-NE",
+   "docket": "EFSB 24-02 / D.P.U. 24-190",
+   "miles_new": 0,
+   "miles_upgraded": 10.35,
+   "name": "O-15N 69 kV Line Asset Condition Replacement (Palmer to Ware Transmission Project)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid (New England Power Co.)",
+   "ends": [
+    {
+     "name": "Palmer #503 Substation",
+     "state": "MA",
+     "county": "Hampden",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ware #501 Substation",
+     "state": "MA",
+     "county": "Hampshire",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "EFSB final decision 08/28/2026 approved the 10.35 mi O-15N rebuild; construction to start mid-2027, in service Q4 2028 (National Grid PAC presentation Jul 2026; ISO-NE ACL row 537, Dec 2028).",
+   "id": "ISO-NE ACL 537",
+   "sources": [
+    "https://www.mass.gov/info-details/palmer-to-ware-transmission-project",
+    "https://www.iso-ne.com/static-assets/documents/100037/a3.1_ngrid_o15n_69kv_acr.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100041/final_project_list_presentation-oct_2026_clean.pdf"
+   ]
+  },
+  {
+   "key": "kv10-isone-ngrid-b69-quabbin",
+   "market": "ISO-NE",
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 2,
+   "name": "B-69 69 kV Line Rebuild, Quabbin Tower to Quabbin Switching Station (Belchertown Reliability Project)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid (New England Power Co.)",
+   "ends": [
+    {
+     "name": "Quabbin Tower",
+     "state": "MA",
+     "county": "Hampshire",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Quabbin Switching Station",
+     "state": "MA",
+     "county": "Hampshire",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2030-08",
+   "stage": "proposed",
+   "stage_basis": "National Grid 2026 LSP lists the B-69 Quabbin Tower-Quabbin Switching Station rebuild (~2 mi, Belchertown) as Proposed, in service Aug-30; project page shows construction spring-fall 2029. Rebuilt to 115 kV spec; the line is 69 kV today.",
+   "sources": [
+    "https://newenglandprojects.nationalgrid.com/fur/massachusetts/belchertown-reliability-project",
+    "https://www.iso-ne.com/static-assets/documents/100041/a3.0_ngrid_2026_lsp.pdf"
+   ]
+  },
+  {
+   "key": "kv10-isone-es-680-black-rock-burritt",
+   "market": "ISO-NE",
+   "docket": "CSC Petition 1707",
+   "miles_new": 0,
+   "miles_upgraded": 0.3,
+   "name": "680 Line Black Rock - Burritt 69 kV Partial Rebuild and Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource (CL&P)",
+   "ends": [
+    {
+     "name": "Black Rock Substation",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Burritt Substation",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "CT Siting Council approved Petition 1707 on 08/06/2026; Eversource reported construction started 08/10/2026 (0.3 mi rebuild/reconductor of the 0.98 mi line in New Britain). In-service year only: Eversource 2026 forecast of loads and resources lists 680 Black Rock-Burritt 69 kV for 2026. Eversource LSP ID ES-23-LSP-115.",
+   "sources": [
+    "https://portal.ct.gov/csc/3_petitions/petition-nos-1701-1800/pe1707",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf"
+   ]
+  },
+  {
+   "key": "kv10-isone-es-mv-falmouth-oak-bluffs",
+   "market": "ISO-NE",
+   "docket": "",
+   "miles_new": 9.1,
+   "miles_upgraded": 0,
+   "name": "Martha's Vineyard Reliability Project - new 23 kV cable, Falmouth to Oak Bluffs",
+   "kv": 23,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource (NSTAR Electric)",
+   "ends": [
+    {
+     "name": "Falmouth Station",
+     "state": "MA",
+     "county": "Barnstable",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Eastville Avenue (East Chop), Oak Bluffs",
+     "state": "MA",
+     "county": "Dukes",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2026-06",
+   "stage": "built",
+   "stage_basis": "Eversource project page: new 23 kV cable (about 2.7 mi land + 6.1 mi submarine + 0.3 mi on-island) in service June 2026; a Jul 2026 Eversource release says both cables were energized and carried load during the July 3-4 peak.",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/massachusetts-projects/marthas-vineyard-reliability-91-cable-replacement"
+   ]
+  },
+  {
+   "key": "kv10-isone-es-91-cable-west-chop",
+   "market": "ISO-NE",
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 8.2,
+   "name": "91 Cable Replacement - 23 kV, Falmouth to West Chop (Tisbury)",
+   "kv": 23,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource (NSTAR Electric)",
+   "ends": [
+    {
+     "name": "Falmouth Station",
+     "state": "MA",
+     "county": "Barnstable",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Chop (Tisbury)",
+     "state": "MA",
+     "county": "Dukes",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2026-06",
+   "stage": "built",
+   "stage_basis": "Eversource project page: replacement of the 23 kV 91 cable (about 2.7 mi land + 5.5 mi submarine) to West Chop, in service June 2026; energized ahead of the July 2026 peak per Eversource release.",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/massachusetts-projects/marthas-vineyard-reliability-91-cable-replacement"
+   ]
+  },
+  {
+   "key": "kv10-isone-cmp-section1-augusta-mccoys",
+   "market": "ISO-NE",
+   "docket": "MPUC 2022-00244",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "name": "CMP Section 1 34.5 kV Partial Rebuild, Augusta East Side - McCoy's",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "ends": [
+    {
+     "name": "Augusta East Side Substation",
+     "state": "ME",
+     "county": "Kennebec",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "McCoy's Substation",
+     "state": "ME",
+     "county": "Kennebec",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Avangrid 2026 LSP (PAC) lists the Section 1 rebuild as 2025, In Service; year only. MPUC approved the stipulation 7/11/2024.",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/a8.0_avangrid_2026_lsp.pdf"
+   ]
+  },
+  {
+   "key": "kv10-isone-cmp-section110-sanford",
+   "market": "ISO-NE",
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "name": "CMP Section 110 34.5 kV Rebuild, Sanford - South Sanford",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "ends": [
+    {
+     "name": "Sanford Substation",
+     "state": "ME",
+     "county": "York",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South Sanford Substation",
+     "state": "ME",
+     "county": "York",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Avangrid 2025 LSP lists the Section 110 rebuild Sanford-South Sanford with 795 ACSR, in service 2025; year only.",
+   "sources": [
+    "https://www.cmpco.com/documents/d/cmp/avangrid_2025_lsp_topac-presentation_final"
+   ]
+  },
+  {
+   "key": "kv10-isone-cmp-section56-winslow-county-road",
+   "market": "ISO-NE",
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "name": "CMP Section 56 34.5 kV Upgrade, Winslow - County Road",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "ends": [
+    {
+     "name": "Winslow Substation",
+     "state": "ME",
+     "county": "Kennebec",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "County Road Substation",
+     "state": "ME",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "Avangrid 2026 LSP lists the Section 56 Winslow-County Road upgrade (for interconnection queue QP1087) as Planned, 2028; year only.",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/a8.0_avangrid_2026_lsp.pdf"
+   ]
+  },
+  {
+   "key": "kv10-isone-cmp-section136-bolt-hill-pnsy",
+   "market": "ISO-NE",
+   "docket": "MPUC 2024-308",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "name": "CMP new 34.5 kV Section 136 and Section 176 rebuild, Bolt Hill - Portsmouth Naval Shipyard",
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "ends": [
+    {
+     "name": "Bolt Hill Substation",
+     "state": "ME",
+     "county": "York",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "PNSY (Portsmouth Naval Shipyard)",
+     "state": "ME",
+     "county": "York",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "Avangrid 2026 LSP lists the new Section 136 and the Section 176 rebuild from the new Bolt Hill substation to PNSY as Planned, 2029; year only. Bolt Hill approved in MPUC Docket 2024-308 (per CMP integrated grid plan).",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/a8.0_avangrid_2026_lsp.pdf"
+   ]
+  },
+  {
+   "key": "kv10-isone-versant-6905-madawaska-limestone",
+   "market": "ISO-NE",
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 42,
+   "name": "Versant Line 6905 69 kV Phased Rebuild, Madawaska - Limestone",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Versant Power",
+   "ends": [
+    {
+     "name": "Madawaska Substation",
+     "state": "ME",
+     "county": "Aroostook",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Limestone Substation",
+     "state": "ME",
+     "county": "Aroostook",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2030-12",
+   "stage": "in construction",
+   "stage_basis": "Versant Oct 20, 2026 post says crews are rebuilding a 7.5 mi phase of Line 6905; Versant PAG 2024 presentation says the phased rebuild (~42 mi, six phases) runs through 2030; year only.",
+   "sources": [
+    "https://www.versantpower.com/about/news-press-releases/blog-details/more-than-a-rebuild--strengthening-reliability-for-customers-in-northern-maine",
+    "https://www.versantpower.com/docs/default-source/mp-planning-advisory-group/pag-meeting-2024-presentation.pdf?sfvrsn=55f47798_1"
+   ]
+  },
+  {
+   "key": "kv10-isone-versant-line32-burns-youngs",
+   "market": "ISO-NE",
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 3.3,
+   "name": "Versant Line 32 34.5 kV Reconductor, Burns Corner - Youngs Corner (Mount Desert Island)",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Versant Power",
+   "ends": [
+    {
+     "name": "Burns Corner Substation",
+     "state": "ME",
+     "county": "Hancock",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Youngs Corner Substation",
+     "state": "ME",
+     "county": "Hancock",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "Versant 2026 LSP lists the Line 32 reconductor (3.3 mi, MDI loop, '35kV') as Planned, Dec-28.",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/a4.0_versant_2026_lsp.pdf"
+   ]
+  },
+  {
+   "key": "kv10-isone-versant-line7-graham-veazie",
+   "market": "ISO-NE",
+   "docket": "",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "name": "Versant Line 7 46 kV Reconductor, Graham - Veazie",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Versant Power",
+   "ends": [
+    {
+     "name": "Graham Substation",
+     "state": "ME",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Veazie Substation",
+     "state": "ME",
+     "county": "Penobscot",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2030-12",
+   "stage": "proposed",
+   "stage_basis": "Versant 2026 LSP lists the 46 kV Line 7 reconductor Graham-Veazie (266 ACSR to 795 ACSR) as Concept, 2030; year only.",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/a4.0_versant_2026_lsp.pdf"
+   ]
+  },
+  {
+   "key": "kv10-isone-gmp-line105-taftsville-windsor",
+   "market": "ISO-NE",
+   "docket": "VT PUC 22-3085-PET",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "name": "GMP 46 kV Line 105 Rebuild/Reconductor, Taftsville - Windsor",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "VT",
+   "utility": "Green Mountain Power",
+   "ends": [
+    {
+     "name": "Taftsville Substation",
+     "state": "VT",
+     "county": "Windsor",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Windsor Substation",
+     "state": "VT",
+     "county": "Windsor",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "in_service": "2024-05",
+   "stage": "built",
+   "stage_basis": "VSPC Geographic Targeting minutes (Jun 21, 2024): 'Taftsville to Windsor reconductoring project was completed in May 2024.' Section 248 certificate case 22-3085-PET.",
+   "sources": [
+    "https://www.vermontspc.com/sites/default/files/2024-08/24%20Jun%2021%20GT%20minutes_draft_0.pdf",
+    "https://puc.vermont.gov/event/puc-case-no-22-3085-pet-scheduling-conference-green-mountain-power-corporation-certificate"
+   ]
+  }
+ ]
+}

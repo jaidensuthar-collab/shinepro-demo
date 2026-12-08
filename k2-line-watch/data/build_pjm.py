@@ -25,7 +25,7 @@ PJM_RESEARCH = os.path.join(B.HERE, "sources", "pjm-research-2026.json")
 MARKET_PJM = "PJM"
 PJM_STATES = ("PA", "OH", "VA", "WV", "MD", "NJ", "DE", "DC", "NC", "KY", "IL", "IN", "MI", "TN")
 
-LINE_EQUIP = re.compile(r"^(Transmission Line|Conductor|Transmission Structures|Tie-in|Line and Terminal Equipment|Cable)", re.I)
+LINE_EQUIP = re.compile(r"^(Transmission Line|Distribution Line|Conductor|Transmission Structures|Tie-in|Line and Terminal Equipment|Cable)", re.I)
 # PJM's equipment field is sometimes the station work ('Circuit Breaker', 'Substation') when the description is a line:
 # 'two new 2.5 mile 138 kV lines from Tollway substation to the customer site'.
 LINE_SAID = re.compile(r"\b(new|rebuild\w*|reconduct\w*|construct\w*|build\w*|extension|extend\w*|establish\w*|greenfield|install\w*)\b.{0,60}?\d+(?:\.\d+)?\s*-?\s*mi(?:le)?s?\b.{0,60}?\b(line|lines|circuit|circuits|cable|feed|feeds|radial|radials)\b|"
@@ -100,8 +100,9 @@ def pjm_rows():
         lineish = LINE_EQUIP.match(eq) or blank
         strong_new = re.search(r"\b(build|construct|establish)\w*\s+(an?\s+)?(new|greenfield)\b.{0,60}\b(substation|station|switchyard|switching station)\b|"
                                r"\brelocat\w*\s+the\s+[\w .'-]{0,40}?\b(substation|station)\b", desc, re.I)
-        if strong_new and re.search(r"\b(line|lines|building|house|relay\w*)\b", strong_new.group(0), re.I):
-            strong_new = None   # 'a new control building at X substation', 'a new 230 kV line into X station'
+        if strong_new and re.search(r"\b(line|lines|circuit|overhead|underground|building|house|relay\w*)\b", strong_new.group(0), re.I):
+            strong_new = None   # 'a new control building at X substation', 'a new 230 kV line into X station',
+            # 'a new single circuit 69 kV overhead from existing Kellam substation to new Cheriton substation'
         new_sub = bool(strong_new) or ((SUB_EQUIP.match(eq) or blank) and NEW_SUB.search(desc) and not OLD_SUB.search(desc))
         if new_sub and not LINE_SAID.search(desc):   # a new station without a line length is the station, not a line
             kv = max([int(n) for n in re.findall(r"\d+", r["Voltage"] or "")] + [int(n) for n in re.findall(r"(\d{3})\s*(?:/\s*\d{3}\s*)?-?\s*kV", desc, re.I)] or [0])
@@ -110,7 +111,7 @@ def pjm_rows():
                 continue
         elif ((lineish and (LINE_WORK.search(desc) or LINE_SAID_KV.search(desc) or LINE_REWORK.search(desc))) or LINE_SAID.search(desc)
               or (LINE_EQUIP.match(eq) and MILES.search(desc) and re.search(r"\binstall\w*\b", desc, re.I))) \
-                and not NOT_LINE.search(desc) and not fiber_only:
+                and (not NOT_LINE.search(desc) or LINE_SAID.search(desc)) and not fiber_only:   # 'install a breaker ..., construct a new 7.6 mile line'
             kv = line_kv(r)
             ptype = "new line" if NEW_LINE.search(desc) and not re.search(r"\b(rebuild|reconductor|uprate)\b", desc, re.I) else "upgrade"
         elif (SUB_EQUIP.match(eq) or blank) and NEW_SUB.search(desc) and not OLD_SUB.search(desc):
