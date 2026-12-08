@@ -177,6 +177,12 @@ class SppPlaces:
                               + (f", {s['operator']}" if s.get("operator") else "")})
 
         self.keys = list(self.pts)
+        # Hand-researched points for line ends the maps don't place by name (sources/kv115-locations-2026.json, Dec 2026):
+        # keyed by name and state, used before the maps. County-only finds sit at the county's center.
+        self.manual = {}
+        f = os.path.join(B.HERE, "sources", "kv115-locations-2026.json")
+        for s in json.load(open(f))["stations"] if os.path.exists(f) else []:
+            self.manual[(sbase(s["name"]), s["state"])] = s
         self.towns = {}
         f = os.path.join(B.HERE, "sources", "census-places.json")
         for st, name, lat, lon in json.load(open(f))["places"] if os.path.exists(f) else []:
@@ -209,6 +215,10 @@ class SppPlaces:
         """strict: only substations in the states SPP lists for the row. Otherwise any state, but only within about
         200 miles of the line's other end (a line from Oklahoma into the Panhandle ends in Texas)."""
         b = sbase(name)
+        m = next((self.manual[(b, st)] for st in states if (b, st) in self.manual), None)
+        if m:
+            return {"name": name, "county": m.get("county", ""), "state": m["state"], "lat": m["lat"], "lon": m["lon"],
+                    "confidence": m["confidence"], "basis": m["basis"], "source": m["source"]}
         r = self.researched.get(b)
         if r:
             return {"name": name, "county": r.get("county", ""), "state": r.get("state", states[0]), "lat": r["lat"], "lon": r["lon"],
