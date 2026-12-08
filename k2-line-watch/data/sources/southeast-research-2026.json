@@ -21,7 +21,7 @@
   "Duke Energy Carolinas 2025 Cluster Study Phase 1 report rev1 (network upgrades): https://www.oasis.oati.com/woa/docs/DUK/DUKdocs/2025_DEC_Cluster_Study_(Phase_1)_Report_rev1.pdf",
   "Duke Energy Florida transmission project pages (Polk County Reliability, DeLand West-Dona Vista, Osceola and Polk Reliability): https://www.duke-energy.com/our-company/about-us/electric-transmission-projects",
   "Duke Energy North Carolina grid infrastructure project list and individual project pages: https://www.duke-energy.com/our-company/grid-infrastructure/north-carolina",
-  "EKPC 2025 IRP long-term transmission construction plan (KY PSC 2025-00208, PSC DR1-5), LG&E/KU-side upgrades: https://psc.ky.gov/pscecf/2025-00208/jacob.watson@ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf",
+  "EKPC 2025 IRP long-term transmission construction plan (KY PSC 2025-00208, PSC DR1-5), LG&E/KU-side upgrades: https://psc.ky.gov/Case/ViewCaseFilings/2025-00208 (filing PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf, 08/22/2025)",
   "FERC Energy Infrastructure Update, November 2025 (electric transmission highlights): https://docs.publicnow.com/viewDoc.aspx?filename=77133%5CEXT%5C6E2A9135FD83D201A04DC8940B2510E2894081D2_C1D7416EF4BA2303026588DD417D6F6B5A7500EE.PDF",
   "FERC Energy Infrastructure Updates 2024-2025 (via ACEG/Grid Strategies appendix and Nov 2025 update): https://cleanenergygrid.org/wp-content/uploads/2025/07/ACEG_Grid-Strategies_Fewer-New-Miles-2025_vF.pdf",
   "FPL 2023 TYSP Sec. III.E and Schedule 10 (PSC filing 02484-2023), for solar substations energized in 2024: https://www.psc.state.fl.us/library/FILINGS/2023/02484-2023/02484-2023.pdf",
@@ -11094,7 +11094,7 @@
    "sources": [
     "https://www.southeasternrtp.com/docs/general/2025/2025%20SERTP%20Preliminary%20Expansion%20Plan%20Report%20(Non-CEII).pdf",
     "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
-    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson@ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00208 (filing PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf, 08/22/2025)"
    ]
   },
   {
@@ -11231,7 +11231,7 @@
    "sources": [
     "https://psc.ky.gov/pscscf/2021%20Cases/2021-00127//20220304_PSC_ORDER.pdf",
     "https://psc.ky.gov/pscecf/2021-00127/tosterloh%40sturgillturner.com/09072021042315/00_Rhudes_Creek_Site_Assessment_Report.pdf",
-    "http://psc.ky.gov/pscecf/2025-00045/rick.lovekamp@lge-ku.com/04172025035922/02-JI_DR1_LGE_KU_RESPONSES_PUBLIC.pdf",
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00045 (filing 02-JI_DR1_LGE_KU_RESPONSES_PUBLIC.pdf, 04/17/2025)",
     "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
    ]
   },
@@ -11463,7 +11463,7 @@
    "docket": "KY PSC 2025-00208 (EKPC IRP)",
    "caiso_id": "",
    "sources": [
-    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson@ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00208 (filing PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf, 08/22/2025)"
    ]
   },
   {
@@ -11496,7 +11496,7 @@
    "docket": "KY PSC 2025-00208 (EKPC IRP)",
    "caiso_id": "SERTP 2024 LG&E/KU: ARTEMUS TAP TO FARLEY 161KV TRANSMISSION LINE",
    "sources": [
-    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson@ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf",
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00208 (filing PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf, 08/22/2025)",
     "https://www.southeasternrtp.com/docs/general/2024/2024_Regional_Transmission_Plan_and_Input_Assumptions.pdf"
    ]
   }

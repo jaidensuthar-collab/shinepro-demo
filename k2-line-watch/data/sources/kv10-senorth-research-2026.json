@@ -11,7 +11,7 @@
   "DESC $2M-and-above project descriptions 2026-2030, 2025-2029, 2024-2028 (read in full): https://www.scrtp.com/assets/pdfs/home/2026-2030-2million-and-above-project-descriptions.pdf",
   "Santee Cooper 2026 Triennial IRP transmission appendix: https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf",
   "Santee Cooper power line project pages (Bennettsville-Latta, Varnville-Robertville): https://www.santeecooper.com/community/power-line-projects/bennettsville-latta",
-  "LG&E/KU 2024 Transmission Expansion Plan, KY PSC 2024-00326 (read in full): https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf",
+  "LG&E/KU 2024 Transmission Expansion Plan, KY PSC 2024-00326 (read in full): https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)",
   "KU and LG&E KY PSC annual reports 2023-2025, transmission lines added tables: https://psc.ky.gov/",
   "KY PSC 2025-00311 EKPC data responses (KU network upgrades): https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
   "Big Rivers 2026 IRP ch. 7 transmission tables (KY PSC 2026-00268): https://psc.ky.gov/pscecf/2026-00268/senthia.santana%40bigrivers.com/09292026115438/2026_IRP_Public_Redacted_and_Appendices.pdf",
@@ -2265,7 +2265,7 @@
    "sources": [
     "https://psc.ky.gov/pscecf/2025-00113/rick.lovekamp%40lge-ku.com/06132025102815/23-2025_PSC_DR1_KU_Attach_to_Q25_-_Constr_Proj.pdf",
     "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp%40lge-ku.com/10182024014139/08-LGE_KU_2024_IRP_Volume_III.pdf",
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "612"
   },
@@ -2300,7 +2300,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 832, 2.53 mi, estimated implementation 3/21/2024. Completion not confirmed in any source read.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "832"
   },
@@ -2335,7 +2335,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 870, 1.37 mi, estimated implementation 4/3/2025. Completion not confirmed in any source read.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "870"
   },
@@ -2371,7 +2371,7 @@
    "docket": "2024-00326",
    "sources": [
     "https://psc.ky.gov/pscecf/2025-00113/rick.lovekamp%40lge-ku.com/06132025102815/23-2025_PSC_DR1_KU_Attach_to_Q25_-_Constr_Proj.pdf",
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "1197"
   },
@@ -2409,7 +2409,7 @@
     "https://psc.ky.gov/pscecf/2025-00113/rick.lovekamp%40lge-ku.com/06132025102815/23-2025_PSC_DR1_KU_Attach_to_Q25_-_Constr_Proj.pdf",
     "https://psc.ky.gov/Case/ViewCaseFilings/2025-00113",
     "http://apps.lge-ku.com/oasis/TransOutageData/lgee_outages.csv",
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "92"
   },
@@ -2445,7 +2445,7 @@
    "docket": "2024-00326",
    "sources": [
     "https://psc.ky.gov/pscecf/2025-00114/rick.lovekamp%40lge-ku.com/07162025111819/15-2025_PSC_DR2_LGE_Attach_to_Q71_-_Capital_Expenditures_by_Project.pdf",
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "590"
   },
@@ -2480,7 +2480,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 659, 3.37 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "659"
   },
@@ -2515,7 +2515,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 728, 1.49 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "728"
   },
@@ -2550,7 +2550,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 734, 5.02 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "734"
   },
@@ -2585,7 +2585,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 967, 0.58 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "967"
   },
@@ -2620,7 +2620,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1107, 1.96 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "1107"
   },
@@ -2655,7 +2655,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1123, 9.92 mi, estimated implementation 11/30/2025. Completion not confirmed in any source read.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "1123"
   },
@@ -2690,7 +2690,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1121, 2.48 mi, estimated implementation 5/30/2027.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "1121"
   },
@@ -2727,7 +2727,7 @@
    "sources": [
     "http://apps.lge-ku.com/oasis/TransOutageData/lgee_outages.csv",
     "https://psc.ky.gov/pscecf/2025-00114/rick.lovekamp%40lge-ku.com/07162025111819/15-2025_PSC_DR2_LGE_Attach_to_Q71_-_Capital_Expenditures_by_Project.pdf",
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "253"
   },
@@ -2762,7 +2762,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1205, 2.8 mi, estimated implementation 5/30/2028.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "1205"
   },
@@ -2797,7 +2797,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1202, 2.5 mi, estimated implementation 11/30/2028.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "1202"
   },
@@ -2832,7 +2832,7 @@
    "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 864, 3.2 mi, estimated implementation 5/30/2030.",
    "docket": "2024-00326",
    "sources": [
-    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2024-00326 (filing 10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf, 12/18/2024)"
    ],
    "tep_id": "864"
   },
@@ -2868,7 +2868,7 @@
    "docket": "2025-00311",
    "sources": [
     "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
-    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00311 (filing PSC_DR2_Response_5_-_Cost_Justification.pdf, 01/15/2026)"
    ]
   },
   {
@@ -2903,7 +2903,7 @@
    "docket": "2025-00311",
    "sources": [
     "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
-    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00311 (filing PSC_DR2_Response_5_-_Cost_Justification.pdf, 01/15/2026)"
    ]
   },
   {
@@ -2938,7 +2938,7 @@
    "docket": "2025-00311",
    "sources": [
     "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
-    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00311 (filing PSC_DR2_Response_5_-_Cost_Justification.pdf, 01/15/2026)"
    ]
   },
   {
@@ -2973,7 +2973,7 @@
    "docket": "2025-00311",
    "sources": [
     "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
-    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00311 (filing PSC_DR2_Response_5_-_Cost_Justification.pdf, 01/15/2026)"
    ]
   },
   {
@@ -3008,7 +3008,7 @@
    "docket": "2025-00311",
    "sources": [
     "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
-    "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00311 (filing PSC_DR2_Response_5_-_Cost_Justification.pdf, 01/15/2026)"
    ]
   },
   {
