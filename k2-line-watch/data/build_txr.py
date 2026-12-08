@@ -27,8 +27,11 @@ RESEARCH_FILES = [RESEARCH, os.path.join(HERE, "sources", "spp-research-2026.jso
                   os.path.join(HERE, "sources", "us-process-research-2026.json"),
                   os.path.join(HERE, "sources", "us-sources2-research-2026.json"),   # and new kinds of sources (federal reviews, grants, studies, filings)
                   os.path.join(HERE, "sources", "us-sources3-research-2026.json")] + \
-    [os.path.join(HERE, "sources", f"kv115-{r}-research-2026.json") for r in ("isone", "nyiso", "caiso", "west", "southeast", "miso", "spp", "akhi")]
-# (us-sources3: a third sweep, Nov 17: long-range plans, permits, boards, open maps, builders, offshore wind; kv115-*: the 115 kV sweep, Dec 8 2026)
+    [os.path.join(HERE, "sources", f"kv115-{r}-research-2026.json") for r in ("isone", "nyiso", "caiso", "west", "southeast", "miso", "spp", "akhi")] + \
+    [os.path.join(HERE, "sources", f"kv10-{r}-research-2026.json")
+     for r in ("isone", "nyiso", "caiso", "west", "sesouth", "senorth", "mison", "misos", "spp", "pjm-ercot")]
+# (us-sources3: a third sweep, Nov 17: long-range plans, permits, boards, open maps, builders, offshore wind; kv115-*: the 115 kV sweep,
+# Dec 8 2026; kv10-*: the 10-114 kV sweep, step 2 of the Dec 7 call)
 CORRECTION_FILES = [CORRECTIONS, os.path.join(HERE, "sources", "spp-corrections-2026.json"),
                     os.path.join(HERE, "sources", "caiso-corrections-2026.json"),
                     os.path.join(HERE, "sources", "us-process-corrections-2026.json"),
@@ -38,7 +41,11 @@ CORRECTION_FILES = [CORRECTIONS, os.path.join(HERE, "sources", "spp-corrections-
 
 def load_research():
     files = [json.load(open(f)) for f in RESEARCH_FILES if os.path.exists(f)]
-    return {"checked": max((f.get("checked", "") for f in files), default=""), "projects": [p for f in files for p in f["projects"]]}
+    projects = [p for f in files for p in f["projects"]]
+    for p in projects:   # 34.5 kV stays 34.5; 69.0 reads as 69
+        kv = float(B.num(p["kv"]))
+        p["kv"] = int(kv) if kv == int(kv) else kv
+    return {"checked": max((f.get("checked", "") for f in files), default=""), "projects": projects}
 
 
 def load_corrections():
@@ -89,7 +96,7 @@ def ends_of(x):
 
 
 def tpit_pairs():
-    """End-substation pairs of every ERCOT report row at 115 kV+, in or out of the window."""
+    """End-substation pairs of every ERCOT report row at 10 kV+, in or out of the window."""
     out, ids = [], set()
     for r in B.read_tpit(os.path.join(HERE, "sources", "ercot-tpit-2026-10.xlsx")):
         ids.add(str(r["id"]).strip().upper())

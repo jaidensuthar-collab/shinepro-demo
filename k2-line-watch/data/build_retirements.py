@@ -21,6 +21,8 @@ import os
 import re
 from collections import defaultdict
 
+import pagedata
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "sources")
 WEB = os.path.join(HERE, "..", "web")
@@ -88,7 +90,7 @@ def main():
     nso = load("ercot-nso-2026.json")
     hifld = load("hifld-tx-substations.json")["substations"]
     osm = load("osm-tx-substations.json")["substations"]
-    lw = json.load(open(os.path.join(WEB, "data", "texas-lines.json")))
+    lw = pagedata.load(os.path.join(WEB, "data", "texas-lines.json"), sites=False)   # lines split across files since Dec 2026
     plants_idx = eia["plants"]
 
     plants = {}

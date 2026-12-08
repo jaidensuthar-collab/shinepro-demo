@@ -40,6 +40,9 @@ import subprocess
 import sys
 import urllib.request
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
+import pagedata  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state")
 DATA = os.path.join(HERE, "data")
@@ -303,7 +306,8 @@ def cmd_texas(args):
         print("**Texas lines list**: no source changed, no rebuild.\n" + "\n".join("- " + l for l in out))
         return 0
 
-    committed = read_json(os.path.join(WEB, "data", "texas-lines.json"))
+    page = os.path.join(WEB, "data", "texas-lines.json")
+    committed = pagedata.load(page, sites=False) if os.path.exists(page) else None   # lines split across files since Dec 2026
     projects = os.path.join(STATE, "projects")
     code, so, se = py(os.path.join("data", "build_catalog.py"), projects)
     if code != 0:
@@ -312,7 +316,7 @@ def cmd_texas(args):
     code, so, se = py(os.path.join("data", "check_catalog.py"))
     passed = code == 0 and "checks passed" in so
     tail = [l for l in so.splitlines() if "checks passed" in l]
-    added, removed, stages = lines_diff(committed, read_json(os.path.join(WEB, "data", "texas-lines.json")))
+    added, removed, stages = lines_diff(committed, pagedata.load(page, sites=False))
     out.append(f"Data checks: {tail[-1] if tail else 'see output'}" + ("" if passed else " (FAILED: do not publish)"))
     out.append(f"Lines added: {len(added)}; removed: {len(removed)}; stage changes: {len(stages)}")
     for x in added[:15]:

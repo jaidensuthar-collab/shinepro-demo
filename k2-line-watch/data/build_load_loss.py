@@ -39,6 +39,8 @@ from collections import defaultdict
 
 import openpyxl
 
+import pagedata
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "sources")
 WEB = os.path.join(HERE, "..", "web")
@@ -238,7 +240,7 @@ def main():
     for path in glob.glob(os.path.join(SRC, "osm-*-substations.json")):
         osm += [o for o in json.load(open(path))["substations"] if o.get("name") and o.get("lat") is not None]
     osm = Grid(osm)
-    lw = json.load(open(os.path.join(WEB, "data", "texas-lines.json")))
+    lw = pagedata.load(os.path.join(WEB, "data", "texas-lines.json"), sites=False)   # lines split across files since Dec 2026
     stations = Grid([s for s in lw.get("stations") or [] if s.get("lat") is not None])
     eps = []
     for x in lw["lines"]:

@@ -6,8 +6,8 @@ Source: SPP's 2026 Transmission Expansion Plan (STEP) project list, Appendix 1 (
 https://www.spp.org/documents/76727/2026%20spp%20transmission%20expansion%20(step)%20plan.zip
 Every upgrade SPP has approved or is tracking, with owner, state, in-service date, status and end buses.
 
-Same scope and stages as the ERCOT list: new and rebuilt lines 115 kV and up and new 345 kV+ substations, built in the
-last 3 years or due within the next 5. Terminal equipment, transformers, reactors and 69/115 kV work are left out.
+Same scope and stages as the ERCOT list: new and rebuilt lines 10 kV and up and new 345 kV+ substations, built in the
+last 3 years or due within the next 5. Terminal equipment, transformers, reactors and switching changes are left out.
 
     python3 data/build_spp.py        # prints what it would add
 """

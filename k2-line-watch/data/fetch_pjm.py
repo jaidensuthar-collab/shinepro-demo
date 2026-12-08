@@ -1,6 +1,6 @@
 """Fetch PJM's full transmission upgrade list (the data behind PJM's Project Construction page: every baseline,
 supplemental and network upgrade with status, voltage, location and dates) and keep the rows Line Watch can use:
-115 kV and up (by the voltage field or the description), not cancelled or withdrawn, and in service from 2023 on or
+10 kV and up (by the voltage field or the description), not cancelled or withdrawn, and in service from 2023 on or
 not yet in service. Writes sources/pjm-upgrades.json. The full XML is about 25 MB, so it is not kept.
 
     python3 data/fetch_pjm.py
@@ -40,7 +40,7 @@ def main():
     rows = []
     for u in root:
         r = {c.tag: (c.text or "").strip() for c in u}
-        if r.get("Status") in ("Cancelled", "W") or kv_of(r) < 115:
+        if r.get("Status") in ("Cancelled", "W") or kv_of(r) < 10:
             continue
         done = date_of(r.get("ActualInServiceDate"))
         if r.get("Status") == "IS" and (not done or done < datetime.date(2023, 1, 1)):

@@ -1,5 +1,5 @@
 """PJM lines for Line Watch: every PJM upgrade (baseline, supplemental and generator-interconnection network
-upgrades) that is a new or upgraded line at 115 kV and up, or a new substation / switching station at 230 kV and up,
+upgrades) that is a new or upgraded line at 10 kV and up, or a new substation / switching station at 230 kV and up,
 in the window. Source: PJM's Project Construction data (sources/pjm-upgrades.json, refreshed by fetch_pjm.py).
 
 PJM status -> Line Watch stage:
@@ -63,13 +63,14 @@ FIBER = re.compile(r"fiber|opgw|\bADLT\b|dielectric|exit transition", re.I)
 
 def line_kv(r):
     """The line's own voltage: the kV written next to 'line' when there is one ('a new 7.5 mile 69 kV line'), else
-    the description's kV values, else PJM's voltage field."""
-    near = [int(n) for n in re.findall(r"(\d{2,3})\s*-?\s*kV\s+(?:\S+\s+){0,3}?(?:line|lines|circuit|circuits|cable|UG)\b", r["Description"], re.I)]
+    the description's kV values, else PJM's voltage field. 34.5 kV stays 34.5."""
+    kv = lambda n: (lambda f: int(f) if f == int(f) else f)(float(n))
+    near = [kv(n) for n in re.findall(r"(?<![\d.])(\d{2,3}(?:\.\d)?)\s*-?\s*kV\s+(?:\S+\s+){0,3}?(?:line|lines|circuit|circuits|cable|UG)\b", r["Description"], re.I)]
     if near:   # the line most of the description is about; a passing mention of a nearby line does not count
         c = Counter(near)
         return max(c, key=lambda k: (c[k], k))
-    said = [int(n) for n in re.findall(r"(\d{2,3})\s*-?\s*kV", r["Description"], re.I)]
-    field = [int(n) for n in re.findall(r"\d+", r["Voltage"] or "")]
+    said = [kv(n) for n in re.findall(r"(?<![\d.])(\d{2,3}(?:\.\d)?)\s*-?\s*kV", r["Description"], re.I)]
+    field = [kv(n) for n in re.findall(r"\d+(?:\.\d+)?", r["Voltage"] or "")]
     return max(said or field or [0])
 
 

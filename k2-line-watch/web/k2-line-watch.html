@@ -436,7 +436,7 @@ section.feed h2, section.research h2 { font-family: var(--display); font-size: 2
 
   <div id="p-lines" role="tabpanel" aria-labelledby="t-lines" class="panel land" hidden>
     <section class="lhead">
-      <p>New and upgraded lines (115 kV+) in Texas (ERCOT, SPP, MISO and El Paso Electric), Oklahoma, SPP (15 states, Texas to the Dakotas, Montana, Wyoming and Colorado), MISO (15 states), PJM (13 states and DC), CAISO (California with its Nevada and Arizona edges), New York (NYISO), New England (ISO-NE), the West outside California and SPP (Arizona to Washington) and the Southeast (Georgia, the Carolinas, Tennessee, Alabama, Mississippi, Kentucky and Florida), U.S. only, built since <span id="cutoff">November 2023</span> or due in service <span id="window">through November 2031</span>. <span class="pmeta" id="linesstamp">Loading...</span> <span class="pmeta" id="checkline"></span></p>
+      <p>New and upgraded lines (10 kV and up: sub-transmission and larger distribution lines as well as transmission) in Texas (ERCOT, SPP, MISO and El Paso Electric), Oklahoma, SPP (15 states, Texas to the Dakotas, Montana, Wyoming and Colorado), MISO (15 states), PJM (13 states and DC), CAISO (California with its Nevada and Arizona edges), New York (NYISO), New England (ISO-NE), the West outside California and SPP (Arizona to Washington) and the Southeast (Georgia, the Carolinas, Tennessee, Alabama, Mississippi, Kentucky and Florida), U.S. only, built since <span id="cutoff">November 2023</span> or due in service <span id="window">through November 2031</span>. <span class="pmeta" id="linesstamp">Loading...</span> <span class="pmeta" id="checkline"></span></p>
       <p class="dl"><b>Download:</b> <button type="button" class="linkbtn" id="layergj">GIS layer (.geojson, zipped)</button> · <button type="button" class="linkbtn" id="layerkml">Google Earth (.kml, zipped)</button> · <b>New only:</b> <button type="button" class="linkbtn" id="newgj" title="Lines not yet built, substations not on HIFLD or OpenStreetMap, and mapped substations being expanded">GIS layer (.geojson, zipped)</button> · <button type="button" class="linkbtn" id="newkml">Google Earth (.kml, zipped)</button> · <button type="button" class="linkbtn" id="linesdl">Lines (.csv)</button> · <button type="button" class="linkbtn" id="subsdl">Substations (.csv)</button> <span class="pmeta" id="linesdlnote"></span> <span class="pmeta" id="dlscope">All regions in one file; pick a region below for just that region.</span></p>
     </section>
     <div class="recs stages" id="linesrecs"></div>
@@ -588,7 +588,7 @@ section.feed h2, section.research h2 { font-family: var(--display); font-size: 2
     <section>
       <h2>What this page is</h2>
       <p>K2 Renew buys land before the grid gets to it. Land near a new high-voltage line, and above all near the substations at each end, becomes worth much more once the line is built. This page is the research layer: where new lines are going, who is building them, how far along they are, and whether their substations are new or existing. K2's GIS team takes the layer into its own map; routes and parcels are the next phase.</p>
-      <p><b>Lines (U.S.)</b> is the main list: every new or upgraded line of 115 kV and up in the continental U.S. built in the last 3 years or due in service within the next 5, from the grid operators' project lists, every state's siting cases and utility filings. <b>Early signals</b> tracks Texas and Oklahoma lines before the official lists show them (planning meetings, open houses, route cases, news). A monitor checks the public sources every day at 7am and 5pm Central, and the list is rebuilt when ERCOT, SPP or PJM post new data.</p>
+      <p><b>Lines (U.S.)</b> is the main list: every new or upgraded line of 10 kV and up in the U.S. built in the last 3 years or due in service within the next 5, from the grid operators' project lists, every state's siting cases and utility filings. <b>Early signals</b> tracks Texas and Oklahoma lines before the official lists show them (planning meetings, open houses, route cases, news). A monitor checks the public sources every day at 7am and 5pm Central, and the list is rebuilt when ERCOT, SPP or PJM post new data.</p>
     </section>
 
     <section>
@@ -876,6 +876,8 @@ section.feed h2, section.research h2 { font-family: var(--display); font-size: 2
   fetch("data/texas-lines.json").then((r) => r.ok ? r.json() : null)
   .then((d) => d && !d.sites ? fetch(d.sites_file || "data/line-sites.json").then((r) => r.ok ? r.json() : {}).catch(() => ({}))
     .then((s) => { d.sites = (s && s.sites) || []; return d; }) : d)   // the substations are in their own file
+  .then((d) => d && (d.lines_files || []).length ? Promise.all(d.lines_files.map((f) => fetch(f).then((r) => r.ok ? r.json() : {}).catch(() => ({}))))
+    .then((parts) => { d.lines = (d.lines || []).concat(...parts.map((p) => (p && p.lines) || [])); return d; }) : d)   // lines under 115 kV are in their own file(s)
   .then((d) => {
     if (!d) { $("linesstamp").textContent = "The Texas line list could not load. Reload the page to try again."; return; }
     LS.checks = d.checks || null; LS.regions = d.regions || {};

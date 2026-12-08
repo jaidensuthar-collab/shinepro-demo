@@ -1,6 +1,6 @@
 """Build the phase 1 Texas line catalog for K2 Line Watch.
 
-Every new or upgraded ERCOT transmission line (115 kV and up), plus new 345 kV+ substations, from
+Every new or upgraded ERCOT line (10 kV and up; 115 kV until step 2 of the Dec 7 call), plus new 345 kV+ substations, from
 ERCOT's Transmission Project and Information Tracking report (TPIT), joined to the Line Watch project
 cards. Each line gets the phase 1 fields (FIELDS.md): project type, lifecycle, in-service date,
 purpose, program, route status, located end substations and K2's recommended next step.
@@ -25,6 +25,9 @@ import sys
 
 import openpyxl
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pagedata  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 WEB = os.path.join(HERE, "..", "web")
 TPIT_URL = "https://www.ercot.com/gridinfo/planning"
@@ -33,14 +36,22 @@ QUEUE_URL = "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
 TODAY = datetime.date.today()
 # Richard (Oct 26 team call): every line built in the last 3 years, plus everything in construction, approved, planned or proposed.
 CUTOFF = TODAY.replace(year=TODAY.year - 3, day=1)
-MIN_KV = 115   # lowest line voltage Line Watch keeps (138 kV until Dec 2026; Richard asked for 115 kV on the Dec 7 call)
+MIN_KV = 10   # lowest line voltage Line Watch keeps (138 kV until Dec 2026; 115 kV after the Dec 7 call, then 10 kV: step 2 of that call)
+PAGE_FILE_MAX = 14_000_000   # bytes per lines-under-115 file (publish limit 16 MB per file)
+PAGE_SPLIT_KV = 115   # lines under this voltage go in their own page file (data/lines-under-115.json)
+
+
+def kv_band(kv):
+    """Voltage class: 0 under 100 kV (sub-transmission and distribution), 1 for 100-137 kV, 2 for 138 kV and up."""
+    return 0 if kv < 100 else 1 if kv < 138 else 2
 
 
 def stands_for(listed_kv, kv):
-    """Whether a listed line can stand in for a researched one with the same ends or id. A 115-137 kV line is the lower,
-    local network: it never stands in for a 138 kV+ line between the same substations (SPP's Ainsworth Wind - Bassett 115 kV
-    is not the Calamus - O'Neill 345 kV line; PJM's s2623 row is the 115 kV circuit of a 230 kV double-circuit rebuild)."""
-    return not (listed_kv < 138 <= kv)
+    """Whether a listed line can stand in for a researched one with the same ends or id. A lower voltage class is a
+    different, more local network: it never stands in for a line of a higher class between the same substations (SPP's
+    Ainsworth Wind - Bassett 115 kV is not the Calamus - O'Neill 345 kV line; PJM's s2623 row is the 115 kV circuit of a
+    230 kV double-circuit rebuild; a 69 kV rebuild is not the 115 kV line beside it)."""
+    return kv_band(listed_kv) >= kv_band(kv)
 
 
 def kv_index(pairs):
@@ -648,7 +659,7 @@ def first_seen(lines):
     seen = json.load(open(f)) if os.path.exists(f) else {}
     prev_f = os.path.join(WEB, "data", "texas-lines.json")
     prev = {}
-    for x in (json.load(open(prev_f)).get("lines", []) if os.path.exists(prev_f) else []):
+    for x in (pagedata.load(prev_f, sites=False)["lines"] if os.path.exists(prev_f) else []):
         if x.get("first_seen"):
             prev.setdefault((x["name"], x["kv"]), x["first_seen"])
     root = lambda i: re.sub(r"[A-Z]$", "", i)
@@ -1073,8 +1084,7 @@ def write_exports(out, sites):
                 w.writerow({**site_props(st, names), "lat": st["lat"] if st["lat"] is not None else "", "lon": st["lon"] if st["lon"] is not None else ""})
         lf = [line_feats[x["id"]] for x in ls if x["id"] in line_feats]
         sf = [site_feats[st["id"]] for st in ss if st["id"] in site_feats]
-        json.dump({"type": "FeatureCollection", "name": f"K2 Line Watch: {title}", "features": lf + sf},
-                  open(os.path.join(ex, f"k2-{key}-layer.geojson"), "w"))
+        write_geojson(os.path.join(ex, f"k2-{key}-layer.geojson"), lf + sf, f"K2 Line Watch: {title}")
         write_kml(os.path.join(ex, f"k2-{key}-layer.kml.xml"), lf, sf, title)   # the page serves .kml as .xml
         # New only: what is not already there. Lines not yet built, and substations not on HIFLD or OpenStreetMap, plus
         # mapped ones being expanded (more power coming to a place K2 already knows). John's ask on Nov 12.
@@ -1085,11 +1095,10 @@ def write_exports(out, sites):
             if why and st["id"] in site_feats:
                 f = site_feats[st["id"]]
                 ns.append({**f, "properties": {**f["properties"], "new_only_reason": why}})
-        json.dump({"type": "FeatureCollection", "name": f"K2 Line Watch: {title}, new only", "features": nl + ns},
-                  open(os.path.join(ex, f"k2-{key}-new-only.geojson"), "w"))
+        write_geojson(os.path.join(ex, f"k2-{key}-new-only.geojson"), nl + ns, f"K2 Line Watch: {title}, new only")
         write_kml(os.path.join(ex, f"k2-{key}-new-only.kml.xml"), nl, ns, f"{title}, new only")
         if key in ("all", "texas"):   # the two whole layers also as plain .kml and line-only GeoJSON; regions stay lean
-            json.dump({"type": "FeatureCollection", "features": lf}, open(os.path.join(ex, f"k2-{key}-lines.geojson"), "w"))
+            write_geojson(os.path.join(ex, f"k2-{key}-lines.geojson"), lf)
             shutil.copyfile(os.path.join(ex, f"k2-{key}-layer.kml.xml"), os.path.join(ex, f"k2-{key}-layer.kml"))
 
 
@@ -1142,8 +1151,19 @@ def map_check(sites):
 KML_SKIP = {"geometry_note", "check_link", "recommendation_reason", "tap_note", "status_reason", "location_basis", "stage_detail"}
 
 
-# A layer still over 15 MB (the all-regions one, since 115 kV lines were added in Dec 2026) keeps only these fields;
+# A layer still over 15 MB (the all-regions one, since 115 kV and then 10 kV lines were added in Dec 2026) keeps only these fields;
 # its GeoJSON and CSV keep every field.
+def write_geojson(path, feats, name=None):
+    """A GeoJSON layer. With lines down to 10 kV the whole-U.S. layers pass the 16 MB publish limit, so a file over
+    KML_MAX is written again with the KML_CORE fields only (plus feature_type, name, kv and the new-only reason)."""
+    fc = lambda fs: {"type": "FeatureCollection", **({"name": name} if name else {}), "features": fs}
+    json.dump(fc(feats), open(path, "w"), separators=(",", ":"))
+    if os.path.getsize(path) > KML_MAX:
+        keep = KML_CORE | {"feature_type", "name", "new_only_reason", "lat", "lon"}
+        json.dump(fc([{**f, "properties": {k: v for k, v in f["properties"].items() if k in keep}} for f in feats]),
+                  open(path, "w"), separators=(",", ":"))
+
+
 KML_CORE = {"id", "kv", "stage", "in_service", "project_type", "from", "to", "county_from", "county_to", "state", "market", "builder",
             "miles_new", "miles_upgraded", "docket", "recommended_next_step", "priority_score", "source", "queue_mw",
             "county", "status", "max_kv", "work", "work_stage", "work_in_service", "line_count", "location_quality"}
@@ -1311,7 +1331,7 @@ def build(projects_src, tpit_path, queue_path=None):
                         "Texas and SPP researched projects": json.load(open(TXR_FILE))["source"],
                         "HIFLD substations": HIFLD_URL,
                         "OpenStreetMap substations": "https://www.openstreetmap.org/", "ERCOT interconnection queue (GIS report)": QUEUE_URL},
-            "scope": f"Texas (ERCOT, SPP, MISO and El Paso Electric), Oklahoma (SPP), MISO and PJM: new and upgraded lines 115 kV and up and new 345 kV+ substations, from proposed to built since {CUTOFF:%B %Y}, in service by {HORIZON}, plus Line Watch cards not yet in ERCOT's report",
+            "scope": f"Texas (ERCOT, SPP, MISO and El Paso Electric), Oklahoma (SPP), MISO and PJM: new and upgraded lines 10 kV and up and new 345 kV+ substations, from proposed to built since {CUTOFF:%B %Y}, in service by {HORIZON}, plus Line Watch cards not yet in ERCOT's report",
             "regions": {k: {"title": t, "lines": sum(1 for x in out if f(x))} for k, (t, f) in REGIONS.items()},
             "map_radius_miles": MAP_RADIUS,
             "cutoff": CUTOFF.isoformat(), "horizon": HORIZON, "stages": STAGE_HELP}
@@ -1324,7 +1344,25 @@ def build(projects_src, tpit_path, queue_path=None):
                    "description": x["description"].replace(x["lifecycle_basis"], "").strip(" .") if x.get("lifecycle_basis") else x["description"],
                    "endpoints": [slim(e) for e in x["endpoints"]]} for x in out]
     # The substations go in their own file (data/line-sites.json): with 115 kV lines the one file passed the 16 MB limit.
-    json.dump({**meta, "lines": page_lines, "stations": stations, "sites_file": "data/line-sites.json"},
+    # Lines under 115 kV go in their own file(s) too (step 2, Dec 2026), each under PAGE_FILE_MAX; pagedata.load and the
+    # page put them back together.
+    low = [x for x in page_lines if x["kv"] < PAGE_SPLIT_KV]
+    chunks, files, size = [], [], 0
+    for x in low:
+        n = len(json.dumps(x, separators=(",", ":"))) + 1
+        if not chunks or size + n > PAGE_FILE_MAX:
+            chunks.append([])
+            size = 0
+        chunks[-1].append(x)
+        size += n
+    for old in glob.glob(os.path.join(WEB, "data", "lines-under-115*.json")):
+        os.remove(old)
+    for i, c in enumerate(chunks):
+        name = f"data/lines-under-115{'-' + str(i + 1) if i else ''}.json"
+        json.dump({"built": meta["built"], "lines": c}, open(os.path.join(WEB, name), "w"), separators=(",", ":"))
+        files.append(name)
+    json.dump({**meta, "lines": [x for x in page_lines if x["kv"] >= PAGE_SPLIT_KV], "lines_files": files, "stations": stations,
+               "sites_file": "data/line-sites.json"},
               open(os.path.join(WEB, "data", "texas-lines.json"), "w"), separators=(",", ":"))
     json.dump({"built": meta["built"], "sites": [slim(st) for st in sites]},
               open(os.path.join(WEB, "data", "line-sites.json"), "w"), separators=(",", ":"))

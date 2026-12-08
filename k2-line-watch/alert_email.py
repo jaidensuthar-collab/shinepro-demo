@@ -17,6 +17,10 @@ import datetime as dt
 import json
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "data"))
+import pagedata  # noqa: E402
 
 PAGE = "https://claude.ai/artifact/FCARNQ1KQBr5r5DX9V6XfG"
 LOOKBACK_DAYS = 3
@@ -42,7 +46,7 @@ MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 def load_lines(path=LINES):
     try:
-        return json.load(open(path)).get("lines", [])
+        return pagedata.load(path, sites=False).get("lines", [])   # lines split across files since Dec 2026
     except (OSError, ValueError):
         return []
 
