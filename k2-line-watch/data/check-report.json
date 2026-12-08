@@ -171,7 +171,7 @@
  },
  {
   "check": "Time window (2023-12 built to 2031-12 due) and stage names",
-  "checked": 7546,
+  "checked": 7545,
   "errors": [],
   "warnings": [
    "spp-170157 Medanos - Lynch 115 kV Ckt 1 New Line: built, but its source gives no finish date, so the 2023-12 start can't be checked",
@@ -186,7 +186,7 @@
  },
  {
   "check": "Substation points are in their state and in the county the source lists",
-  "checked": 7696,
+  "checked": 7764,
   "errors": [],
   "warnings": [
    "substation Kammer: point is 5 miles outside Marshall County, the county its source lists",
@@ -270,18 +270,18 @@
    "substation Coleman: point is 6 miles outside Shasta County, the county its source lists",
    "substation Colgate: point is 5 miles outside Yuba County, the county its source lists",
    "substation Dunnigan: point is 8 miles outside Yolo County, the county its source lists",
-   "989 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, pjm-b3800.2"
+   "959 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, pjm-b3800.2"
   ]
  },
  {
   "check": "Substation status agrees between lines and substations",
-  "checked": 9845,
+  "checked": 9840,
   "errors": [],
   "warnings": []
  },
  {
   "check": "Downloads match the page (CSV, GeoJSON, KML, new-only layers)",
-  "checked": 31644,
+  "checked": 31735,
   "errors": [],
   "warnings": []
  },
@@ -356,9 +356,8 @@
    "substation Spruce (TX): marked new, but OpenStreetMap J. K. Spruce Switchyard is 0.03 miles away on a public map; it may be built already or sit beside an existing station",
    "substation WAParish/Whaley (TX): marked new, but HIFLD PARISH is 0.03 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Welsh HVDC (TX): marked new, but HIFLD unnamed substation is 0.02 miles away on a public map; it may be built already or sit beside an existing station",
-   "substation El Rio (CA): marked new, but HIFLD ELVERTA is 0.07 miles away on a public map; it may be built already or sit beside an existing station",
-   "substation Kelker (CO): marked new, but HIFLD unnamed substation is 0.12 miles away on a public map; it may be built already or sit beside an existing station",
-   "substation Pocket (CA): marked new, but HIFLD POCKET is 0.07 miles away on a public map; it may be built already or sit beside an existing station",
+   "substation El Rio (CA): marked new, but OpenStreetMap Elverta Substation is 0.01 miles away on a public map; it may be built already or sit beside an existing station",
+   "substation Pocket (CA): marked new, but OpenStreetMap Pocket Substation is 0.06 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Knott (OR): marked new, but HIFLD KNOTT is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Redington (AZ): marked new, but HIFLD SAN MANUEL is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Roberts Creek (OR): marked new, but HIFLD ROBERTS CREEK is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
@@ -388,7 +387,6 @@
    "mtep25-51320 Lumberjack 345 kV substation: Lumberjack has no public location yet",
    "mtep25-50296 Jupiter 345 kV substation: Jupiter has no public location yet",
    "mtep25-50419 DAEC 345 kV substation: DAEC has no public location yet",
-   "mtep25-51382 Rootbeer 345 kV substation: Rootbeer has no public location yet",
    "misor-ell-j2302-500-sw New 500 kV switching station on Daniel - McKnight 500 kV (J2302 interconnection): J2302 500 kV switching station has no public location yet",
    "misor-eal-heth-500-sub Heth 500 kV new substation (J1060): Heth has no public location yet",
    "misor-mo-scarlet-345-sub Scarlet 345 kV substation (tap of Labadie - Montgomery 345 kV): Scarlet has no public location yet",
@@ -445,7 +443,6 @@
    "misor-mi-delorean-beveridge-goss-138 Beveridge - Goss 138 kV loop-in to new DeLorean station (~2 mi double circuit, 175 MW Consumers Energy load): DeLorean 138 kV station has no public location yet",
    "misor-mi-delorean-beveridge-goss-138 Beveridge - Goss 138 kV loop-in to new DeLorean station (~2 mi double circuit, 175 MW Consumers Energy load): Beveridge - Goss 138 kV line has no public location yet",
    "mtep25-50867 Lewiston - Trienda 138 kV ckt X-68: Lewiston has no public location yet",
-   "mtep25-51440 Huster - McClay 138 kV: Huster has no public location yet",
    "mtep25-51440 Huster - McClay 138 kV: McClay has no public location yet",
    "mtep25-50367 Clinton Rail Air Park Substation 161 kV: Clinton Rail Air Park Substation has no public location yet",
    "mtep25-50382 Avery 120 kV: Avery has no public location yet",
@@ -457,7 +454,6 @@
    "misor-p2c-il-beehive-dupoferry-138 Beehive - Dupo Ferry 138 kV (Rush Island reinforcement): Dupo Ferry has no public location yet",
    "misor-p3-il-ppi-babylon-steamboat-138 Babylon - Steamboat 138 kV (new PPI Babylon 138/69 kV substation to new Ameren Steamboat ring bus): Babylon has no public location yet",
    "misor-p3-il-ppi-babylon-steamboat-138 Babylon - Steamboat 138 kV (new PPI Babylon 138/69 kV substation to new Ameren Steamboat ring bus): Steamboat (Ameren ring bus on Castro Jct - Monmouth Blvd W 138 kV, at PPI Ellisville tap) has no public location yet",
-   "mtep25-27300 Spencer Creek 345 kV substation upgrade: Spencer Creek has no public location yet",
    "misor-ell-sunrise-230-sub Sunrise 230 kV new substation: Sunrise has no public location yet",
    "misor-ell-crown-230-sub Crown 230 kV station (Jeff Davis Electric Co-op): Crown has no public location yet",
    "misor-ell-midbend-230-sub Midbend 230 kV station: Midbend has no public location yet",
@@ -488,7 +484,6 @@
    "mtep25-51468 Substation 91 - Utica Ridge 161 kV ckt 1: Utica Ridge has no public location yet",
    "mtep25-51470 Nucor - Wolf Creek 345 kV: Wolf Creek has no public location yet",
    "misor-saratoga-7-mile-creek-138 Saratoga - 7 Mile Creek 138 kV: 7 Mile Creek has no public location yet",
-   "misor-mo-rushisland-joachim-345-reconductor Rush Island - Joachim 345 kV reconductor: Joachim has no public location yet",
    "misor-mi-hagensville-jct-interconnection-138 Hagensville Junction interconnection to Rockport - Port Calcite 138 kV line: Hagensville Junction has no public location yet",
    "misor-mi-hagensville-jct-interconnection-138 Hagensville Junction interconnection to Rockport - Port Calcite 138 kV line: Rockport - Port Calcite 138 kV line (METC) has no public location yet",
    "misor-jdec-230-loop-lines JDEC 230 kV Loop: Holly Beach - Crown, Holly Beach - Fulton - Sturlese - Hackett - Manchester - Chalkley 230 kV: Fulton has no public location yet",
@@ -515,7 +510,6 @@
    "mtep25-50354 Slugger - LGE Trimble Co Jct 345 kV ckt 1: LGE Trimble Co Jct has no public location yet",
    "mtep25-50356 New Station - Regal 138 kV: New Station has no public location yet",
    "mtep25-50357 New Station - Vestaburg 138 kV: New Station has no public location yet",
-   "mtep25-50396 McCredie - Overton 345 kV: McCredie has no public location yet",
    "mtep25-50411 Harco South - Carrier Mills 161 kV: Harco South has no public location yet",
    "mtep25-50452 Franklin - Tibbe 138 kV: Franklin has no public location yet",
    "mtep25-50452 Franklin - Tibbe 138 kV: Tibbe has no public location yet",
@@ -543,7 +537,6 @@
    "misor-mo-wildwood-eatherton-babler-138 Wildwood - Eatherton and Wildwood - Babler 138 kV (two new lines): Eatherton has no public location yet",
    "misor-mo-wildwood-eatherton-babler-138 Wildwood - Eatherton and Wildwood - Babler 138 kV (two new lines): Babler has no public location yet",
    "misor-mi-lark-washtenaw-138-sag Lark - Washtenaw Jct. 138 kV sag upgrade: Washtenaw Junction has no public location yet",
-   "misor-p2c-mo-stoddard-essex-161-rebuild Stoddard - Essex 161 kV rebuild: Stoddard has no public location yet",
    "misor-p2c-mo-troy-pike-161-rebuild Troy - Pike 161 kV rebuild (Pike to Auburn tap): Pike has no public location yet",
    "misor-p2c-il-mo-sioux-meppen-hull-138-rebuild Sioux - Meppen North - Hull 138 kV rebuild: Meppen North has no public location yet",
    "misor-p2c-il-prest-steeleville-138-rebuild Prest - Steeleville 138 kV rebuild (line 1476): Prest has no public location yet",
@@ -571,7 +564,6 @@
    "mtep25-51245 Port Acres - Legend 230 kV ckt 2: Legend has no public location yet",
    "mtep25-50278 Big Cedar - Customer Owned Substation 345 kV: Customer Owned Substation has no public location yet",
    "mtep25-50279 Big Cedar - Customer Owned Substation 345 kV: Customer Owned Substation has no public location yet",
-   "mtep25-50404 California - Apache Flat Tap 161 kV: Apache Flat Tap has no public location yet",
    "mtep25-50591 Saint Joe - Everton Road 161 kV: Saint Joe has no public location yet",
    "mtep25-50591 Saint Joe - Everton Road 161 kV: Everton Road has no public location yet",
    "mtep25-28391 Hibbing - Maturi 115 kV: Maturi has no public location yet",
@@ -594,13 +586,11 @@
    "misor-long-rapids-airport-138 Airport - Long Rapids (Alpena) 138 kV rebuild and Mio - Airport extension: Long Rapids has no public location yet",
    "mtep25-50282 Big Cedar - Customer Owned Substation 345 kV: Customer Owned Substation has no public location yet",
    "mtep25-50283 Big Cedar - Customer Owned Substation 345 kV: Customer Owned Substation has no public location yet",
-   "mtep25-50361 Big Creek - Warrenton 161 kV: Big Creek has no public location yet",
    "mtep25-50365 Bland - Gasco 138 kV: Gasco has no public location yet",
    "mtep25-50451 Gray Summit - Tibbe 138 kV: Tibbe has no public location yet",
    "mtep25-50490 Cormorant - Tamarac 115 kV ckt 1: Cormorant has no public location yet",
    "mtep25-50592 Everton Road - Harrison East 161 kV: Everton Road has no public location yet",
    "mtep25-50683 Southwest - Stout CT 138 kV ckt 02: Stout CT has no public location yet",
-   "mtep25-50735 South Sioux Falls - Lincoln 115 kV: Lincoln has no public location yet",
    "mtep25-50752 Le Sauk - St. Stephens 115 kV ckt 1: Le Sauk has no public location yet",
    "mtep25-50752 Le Sauk - St. Stephens 115 kV ckt 1: St. Stephens has no public location yet",
    "mtep25-51482 Tipton West - Cammack Rd Jct 230 kV: Cammack Rd Jct has no public location yet",
@@ -617,10 +607,8 @@
    "misor-oak-creek-oakview-138-uprate Oak Creek - Oakview 138 kV (836) uprate: Oakview has no public location yet",
    "misor-pulliam-maplewood-138 Pulliam SW YD - Maplewood 138 kV (X-76) rebuild: Pulliam has no public location yet",
    "misor-il-hoosier-fairfieldsouth-wheelercreek-138 Fairfield South - Wheeler Creek 138 kV (Wheeler Creek to Kays, 69 kV to 138 kV rebuild): Wheeler Creek has no public location yet",
-   "misor-mo-joachim-boydbranch-stfrancois-138-reconductor Joachim - Boyd Branch - St. Francois 138 kV reconductors (3 lines): Joachim has no public location yet",
    "misor-mo-joachim-boydbranch-stfrancois-138-reconductor Joachim - Boyd Branch - St. Francois 138 kV reconductors (3 lines): Boyd Branch has no public location yet",
    "misor-etr-raywood-pintail-138-rebuild Raywood - Pintail 138 kV rebuild: Pintail has no public location yet",
-   "misor-p2c-mo-page-sioux-138-river-crossing-rebuild Page - Sioux 138 kV Missouri River crossing rebuild: Page (relocated to Bugle) has no public location yet",
    "misor-eml-big-black-river-500-230-sub Big Black River 500/230 kV substation: Big Black River has no public location yet",
    "misor-cannoli-345-swst Cannoli 345 kV switching station (Project Cannoli): Cannoli switching station (Van Buren Township) has no public location yet",
    "misor-amil-mogul-ph3-345-sub New 345 kV substation splitting Pana - Austin and Kincaid - Austin 345 kV (RECC data center near Virden, Mogul Phase 3): New substation (Mogul Phase 3, name not given) has no public location yet",
@@ -854,12 +842,12 @@
    "pjm-s4060.1 Anguin - NBY 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2025-08 has passed and PJM has not marked it in service)",
    "pjm-s4063.1 Jug Street 345 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-07 has passed and PJM has not marked it in service)",
    "pjm-s4064.2 Badger - Fiesta 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-07 has passed and PJM has not marked it in service)",
-   "485 PJM lines have no end substation on public maps yet (they are in the tables, not on the map)"
+   "482 PJM lines have no end substation on public maps yet (they are in the tables, not on the map)"
   ]
  },
  {
   "check": "Texas and SPP sweep: researched lines have sources; corrections to official lists are deliberate",
-  "checked": 3365,
+  "checked": 3363,
   "errors": [],
   "warnings": [
    "tpit-102815 SandLake - North McCamey Transmission Line Addition: stage 'built' but ERCOT says 'Under Construction' (changed on purpose: Line Watch research: LCRA (July 2026) says the North McCamey-Sand Lake 345 kV line is complete and energized, and Oncor's Q2 2026 release says it placed its por)",
@@ -937,11 +925,10 @@
  },
  {
   "check": "U.S. only (every line and substation is in a U.S. state)",
-  "checked": 17391,
+  "checked": 17385,
   "errors": [],
   "warnings": [
    "pjms-pjm-east-marl-500-pa-portion MidAtlantic Resiliency Link 500 kV - Pennsylvania portions (502 Junction - WV border, Greene/Fayette): ends at the national border; only the U.S. part is listed",
-   "sppr-evergy-buffalo-flats-delaware-345 Buffalo Flats - Delaware 345 kV (Kansas portion, Branson 345 kV overlay): ends at the national border; only the U.S. part is listed",
    "tpit-99022 Border - Quarry Field 345 kV double-circuit line: ends at the national border; only the U.S. part is listed",
    "spp-156248 North Dakota/Saskatchewan Border (Tableland) - Wheelock 230 kV Ckt 1: ends at the national border; only the U.S. part is listed",
    "spp-122823 Border - Woodward Tap 345 kV Substation: ends at the national border; only the U.S. part is listed",
