@@ -171,7 +171,7 @@
  },
  {
   "check": "Time window (2023-12 built to 2031-12 due) and stage names",
-  "checked": 7545,
+  "checked": 7544,
   "errors": [],
   "warnings": [
    "spp-170157 Medanos - Lynch 115 kV Ckt 1 New Line: built, but its source gives no finish date, so the 2023-12 start can't be checked",
@@ -181,7 +181,7 @@
    "spp-143453 Nashua - St. Joe 345kV GEN-2017-183 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-12 start can't be checked",
    "spp-143343 Stillwell - Clinton 161kV GEN-2017-108 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-12 start can't be checked",
    "spp-143364 Abilene Energy Center - Northview 115kV GEN-2017-120 Interconnection (Non-Shared NU) (WERE): built, but its source gives no finish date, so the 2023-12 start can't be checked",
-   "942 lines have no in-service date yet, so the 2031-12 end can't be checked for them (West 232, PJM 204, SPP 196, MISO 103, ERCOT (Texas) 79, Southeast 73, NYISO 20, CAISO 19, ISO-NE 14, WECC 1, Alaska and Hawaii 1)"
+   "941 lines have no in-service date yet, so the 2031-12 end can't be checked for them (West 232, PJM 204, SPP 196, MISO 103, ERCOT (Texas) 78, Southeast 73, NYISO 20, CAISO 19, ISO-NE 14, WECC 1, Alaska and Hawaii 1)"
   ]
  },
  {
@@ -281,13 +281,13 @@
  },
  {
   "check": "Downloads match the page (CSV, GeoJSON, KML, new-only layers)",
-  "checked": 31735,
+  "checked": 31733,
   "errors": [],
   "warnings": []
  },
  {
   "check": "Every project on Oncor's CCN Public Viewer is in the list",
-  "checked": 27,
+  "checked": 26,
   "errors": [],
   "warnings": []
  },
@@ -348,8 +348,8 @@
    "spp-133046 Explorer - Claremore 69 kV GEN-2017-077 Interconnection (TOIF) (AEPW): stage 'in construction' is estimated (estimated: planned in-service date 2025-05 has passed and SPP has not marked it complete)",
    "spp-133047 Explorer - Claremore 69 kV GEN-2017-077 Interconnection (Non-Shared NU) (AEPW): stage 'in construction' is estimated (estimated: planned in-service date 2025-05 has passed and SPP has not marked it complete)",
    "substation Dunham (TX): marked new, but OpenStreetMap Oncor Dunham Substation is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
-   "substation HILLJE/JULIA (TX): marked new, but HIFLD HILLJE is 0.01 miles away on a public map; it may be built already or sit beside an existing station",
-   "substation HILLJE/WOLF (TX): marked new, but HIFLD HILLJE is 0.01 miles away on a public map; it may be built already or sit beside an existing station",
+   "substation HILLJE/JULIA (TX): marked new, but HIFLD HILLJE is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
+   "substation HILLJE/WOLF (TX): marked new, but HIFLD HILLJE is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Jordan/King (TX): marked new, but OpenStreetMap King Substation is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Lamesa (TX): marked new, but HIFLD unnamed substation is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
    "substation Pin Oak 345 kV Switch (TX): marked new, but OpenStreetMap Big Brown Station is 0.0 miles away on a public map; it may be built already or sit beside an existing station",
@@ -925,7 +925,7 @@
  },
  {
   "check": "U.S. only (every line and substation is in a U.S. state)",
-  "checked": 17385,
+  "checked": 17384,
   "errors": [],
   "warnings": [
    "pjms-pjm-east-marl-500-pa-portion MidAtlantic Resiliency Link 500 kV - Pennsylvania portions (502 Junction - WV border, Greene/Fayette): ends at the national border; only the U.S. part is listed",
