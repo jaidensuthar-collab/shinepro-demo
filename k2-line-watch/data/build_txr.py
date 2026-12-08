@@ -87,7 +87,7 @@ def ends_of(x):
 
 
 def tpit_pairs():
-    """End-substation pairs of every ERCOT report row at 138 kV+, in or out of the window."""
+    """End-substation pairs of every ERCOT report row at 115 kV+, in or out of the window."""
     out, ids = [], set()
     for r in B.read_tpit(os.path.join(HERE, "sources", "ercot-tpit-2026-10.xlsx")):
         ids.add(str(r["id"]).strip().upper())

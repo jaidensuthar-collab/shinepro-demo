@@ -4,7 +4,7 @@ Sources, both kept by hand (MISO's own site refuses automated downloads):
   sources/miso-etr-2026.json   Entergy Texas, from its monthly construction report to the Texas PUC and its project pages
   sources/miso-lrtp-2026.json  MISO's 18 Tranche 1 345 kV projects, from MISO's public dashboard (June 30, 2026)
   sources/miso-mtep25-appendix-a.xlsx  MISO's MTEP25 Appendix A (new local projects the board approved in Dec 2025),
-                               downloaded by Jaiden from MISO's site: lines 138 kV+ and new 345 kV+ substations
+                               downloaded by Jaiden from MISO's site: lines 115 kV+ and new 345 kV+ substations
 Stations are placed from HIFLD and OpenStreetMap by name in the state given, checked against the county when one is
 given; new stations go next to the station the source names ("near") or to the county center.
 """
@@ -180,7 +180,7 @@ def lrtp_lines(places=None):
 
 
 def mtep_rows():
-    """MTEP25 facilities Line Watch keeps: new and upgraded lines 138 kV+ and new 345 kV+ substations, in the window."""
+    """MTEP25 facilities Line Watch keeps: new and upgraded lines 115 kV+ and new 345 kV+ substations, in the window."""
     import openpyxl
     if not os.path.exists(MTEP_FILE):
         return []

@@ -165,7 +165,7 @@ map (John) take the layer in; routes, county records and parcels are phase 2 for
     the 5-year window (window confirmed Nov 12, 2026: built in the last 3 years to due within 5).
   - MISO's MTEP25 Appendix A (Nov 13, 2026), `data/sources/miso-mtep25-appendix-a.xlsx` (Jaiden downloaded it from
     MISO's site), ids `mtep25-<facility id>`: the new local projects MISO's board approved in Dec 2025 (data as of
-    Oct 2025), new and upgraded lines 138 kV+ and new 345 kV+ substations in the window. Stages: M4 in service = built;
+    Oct 2025), new and upgraded lines 115 kV+ (138 kV+ before Dec 2026) and new 345 kV+ substations in the window. Stages: M4 in service = built;
     M3 = in construction; past its date = in construction (estimated); upgrade of an existing line or due within 18
     months = approved; otherwise planned. Rows that repeat an Entergy Texas project are skipped. Earlier MTEP cycles
     still being built (MTEP21-24) are in MISO's Appendix A status report, not in this file.
@@ -187,7 +187,7 @@ map (John) take the layer in; routes, county records and parcels are phase 2 for
 - **PJM (Nov 13, 2026)** (`data/fetch_pjm.py` -> `data/sources/pjm-upgrades.json`, `data/build_pjm.py`, market `PJM`,
   ids `pjm-<upgrade id>`): every upgrade in PJM's Project Construction data (the XML behind
   pjm.com/planning/m/project-construction: baseline, supplemental and generator-interconnection network upgrades)
-  that is a new or upgraded line at 138 kV+ (by the line's own voltage in the description, else PJM's voltage field)
+  that is a new or upgraded line at 115 kV+ (by the line's own voltage in the description, else PJM's voltage field)
   or a new substation / switching station at 230 kV+. Equipment-only work (breakers, relays, fiber, terminal
   equipment) is left out, as are cancelled, withdrawn and on-hold upgrades. Stages: IS = built; UC = in
   construction; EP = approved for an upgrade or anything due within 18 months, else planned; PL = planned for a

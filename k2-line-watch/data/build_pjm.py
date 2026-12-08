@@ -1,5 +1,5 @@
 """PJM lines for Line Watch: every PJM upgrade (baseline, supplemental and generator-interconnection network
-upgrades) that is a new or upgraded line at 138 kV and up, or a new substation / switching station at 230 kV and up,
+upgrades) that is a new or upgraded line at 115 kV and up, or a new substation / switching station at 230 kV and up,
 in the window. Source: PJM's Project Construction data (sources/pjm-upgrades.json, refreshed by fetch_pjm.py).
 
 PJM status -> Line Watch stage:

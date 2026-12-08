@@ -1,6 +1,6 @@
 """Build the phase 1 Texas line catalog for K2 Line Watch.
 
-Every new or upgraded ERCOT transmission line (138 kV and up), plus new 345 kV+ substations, from
+Every new or upgraded ERCOT transmission line (115 kV and up), plus new 345 kV+ substations, from
 ERCOT's Transmission Project and Information Tracking report (TPIT), joined to the Line Watch project
 cards. Each line gets the phase 1 fields (FIELDS.md): project type, lifecycle, in-service date,
 purpose, program, route status, located end substations and K2's recommended next step.
@@ -1300,7 +1300,7 @@ def build(projects_src, tpit_path, queue_path=None):
                         "Texas and SPP researched projects": json.load(open(TXR_FILE))["source"],
                         "HIFLD substations": HIFLD_URL,
                         "OpenStreetMap substations": "https://www.openstreetmap.org/", "ERCOT interconnection queue (GIS report)": QUEUE_URL},
-            "scope": f"Texas (ERCOT, SPP, MISO and El Paso Electric), Oklahoma (SPP), MISO and PJM: new and upgraded lines 138 kV and up and new 345 kV+ substations, from proposed to built since {CUTOFF:%B %Y}, in service by {HORIZON}, plus Line Watch cards not yet in ERCOT's report",
+            "scope": f"Texas (ERCOT, SPP, MISO and El Paso Electric), Oklahoma (SPP), MISO and PJM: new and upgraded lines 115 kV and up and new 345 kV+ substations, from proposed to built since {CUTOFF:%B %Y}, in service by {HORIZON}, plus Line Watch cards not yet in ERCOT's report",
             "regions": {k: {"title": t, "lines": sum(1 for x in out if f(x))} for k, (t, f) in REGIONS.items()},
             "map_radius_miles": MAP_RADIUS,
             "cutoff": CUTOFF.isoformat(), "horizon": HORIZON, "stages": STAGE_HELP}

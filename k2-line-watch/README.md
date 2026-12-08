@@ -53,7 +53,7 @@ play, and rewrites it in plain English (what happened, where, why K2 cares, what
 It drops:
 
 * work on existing lines: rebuilds, reconductoring, relocations, pole or cable swaps
-* anything under 138 kV, and generator hookup lines (wind, solar, POI, collector)
+* anything under 115 kV (138 kV before Dec 2026), and generator hookup lines (wind, solar, POI, collector)
 * ERCOT planning documents under 345 kV, scope documents and meeting admin
 * utility project pages under 345 kV, or pages that say the line is already energized
 * routine case paperwork (procedural orders, counsel changes, discovery); route maps,
