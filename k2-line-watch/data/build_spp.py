@@ -107,7 +107,7 @@ def classify(d):
     if kind and not re.search(r"(NEW|BUILD|INSTALL|CONSTRUCT|ESTABLISH)\b.{0,40}(SUBSTATION|SWITCHING STATION|SWITCHYARD)", name, re.I):
         site = re.sub(r"(?i)\s+\d{3}(/\d{2,3})?\s*kV.*$", "", name).strip() or name
         return kv, "substation upgrade", kind, [site], 0.0, 0.0, gen0
-    if kv < 138 or re.search(r"TERMINAL|TRANSFORMER|\bXFR\b|REACTOR|CAPACITOR|STATCOM|SVC\b|BREAKER|RELAY|METER|RING BUS|"
+    if kv < B.MIN_KV or re.search(r"TERMINAL|TRANSFORMER|\bXFR\b|REACTOR|CAPACITOR|STATCOM|SVC\b|BREAKER|RELAY|METER|RING BUS|"
                              r"WAVE ?TRAP|JUMPER|SWITCHES|CT\b|BUS TIE", name, re.I):
         return None
     m = lambda rx: re.search(rx, text, re.I)

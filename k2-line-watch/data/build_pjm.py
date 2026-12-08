@@ -122,7 +122,7 @@ def pjm_rows():
             ptype = "substation upgrade"   # work at an existing 230 kV+ station: transformers, expansion, new bays
         else:
             continue
-        if kv < 138:
+        if kv < B.MIN_KV:
             continue
         d = date_of(r["ActualInServiceDate"]) if st == "IS" else None
         d = d or date_of(r["RevisedInServiceDate"]) or date_of(r["ProjectedInServiceDate"]) or date_of(r["ISAInServiceDate"]) or date_of(r["RequiredDate"])
@@ -224,8 +224,8 @@ def pjm_lines(places=None):
             seen_mi[key] = x["id"]
     # Projects PJM's list does not carry (generator ties, merchant lines, announced data-center hookups, state cases),
     # from research (sources/pjm-research-2026.json); ones with the same end substations as a PJM row are skipped.
-    have = {frozenset((B.base(e["name"]), e.get("state", "")) for e in x["endpoints"]) for x in out if x["project_type"] != "substation upgrade"}
-    out += research_lines(places, have, {x["pjm_upgrade"] for x in out}, path=PJM_RESEARCH, prefix="pjmr-", market=MARKET_PJM)
+    have = B.kv_index((frozenset((B.base(e["name"]), e.get("state", "")) for e in x["endpoints"]), x["kv"]) for x in out if x["project_type"] != "substation upgrade")
+    out += research_lines(places, have, B.kv_index((x["pjm_upgrade"], x["kv"]) for x in out), path=PJM_RESEARCH, prefix="pjmr-", market=MARKET_PJM)
     return out
 
 

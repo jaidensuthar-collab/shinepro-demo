@@ -15,7 +15,7 @@ What it checks (errors fail the run, warnings are listed for a person to look at
   7. Every SPP line matches its rows in SPP's STEP project list: voltage, in-service date, and a stage that agrees
      with SPP's status. Substations SPP's project calls new but with a mapped substation within 0.2 mi are
      listed for a person to look at.
-  9. Every PJM upgrade Line Watch keeps (lines 138 kV+, new substations 230 kV+) is in the list with PJM's
+  9. Every PJM upgrade Line Watch keeps (lines 115 kV+, new substations 230 kV+) is in the list with PJM's
      voltage, in-service date and status.
   8. Every MISO line matches its source (Entergy Texas's PUC report and project pages, MISO's MTEP25 Appendix A,
      MISO's Tranche 1 dashboard):

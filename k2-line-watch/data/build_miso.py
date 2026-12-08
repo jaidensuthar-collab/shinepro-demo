@@ -195,7 +195,7 @@ def mtep_rows():
         isd = r["Expected ISD"].strftime("%Y-%m") if isinstance(r["Expected ISD"], datetime.datetime) else str(r["Expected ISD"] or "")[:7]
         desc = re.sub(r"\s+", " ", str(r["Description"] or "")).strip()
         ftype = r["Facility Type"]
-        if kv < 138 or not isd or isd > B.HORIZON or isd < B.CUTOFF.strftime("%Y-%m"):
+        if kv < B.MIN_KV or not isd or isd > B.HORIZON or isd < B.CUTOFF.strftime("%Y-%m"):
             continue
         if NOT_A_PLACE.search(str(r["From Sub"] or "")):
             continue   # a budget line ('Blanket for SCADA switches', 'Various Lines'), not one project at one place
@@ -274,21 +274,23 @@ def research_lines(places=None, have=(), have_mtep=(), path=None, prefix="misor-
     if src is None and not os.path.exists(path):
         return []
     src, places = src or json.load(open(path)), places or MisoPlaces()
-    out, seen = [], set(have)
+    out, seen, have_mtep = [], dict(have), have_mtep or {}   # {end key: kV}, {official project id: kV}
+    hit = lambda k, kv: k in seen and B.stands_for(seen[k], kv)
     for p in src["projects"]:
         p = {**p, "kv": B.stated_kv(int(p["kv"]), p["name"])}   # 'Calcite 220 kV' stays 220 kV
         isd = p.get("in_service") or ""
-        if p["kv"] < 138 or (isd and (isd > B.HORIZON or isd < B.CUTOFF.strftime("%Y-%m"))) or p["stage"] not in STAGES:
+        if p["kv"] < B.MIN_KV or (isd and (isd > B.HORIZON or isd < B.CUTOFF.strftime("%Y-%m"))) or p["stage"] not in STAGES:
             continue
         if p["stage"] == "built" and not isd:
             continue   # built, but no date to show it is within the last 3 years
         key = frozenset((B.base(e["name"]), e["state"]) for e in p["ends"])
-        if any(p.get(k) and str(p[k]) in have_mtep for k in ("mtep_id", "pjm_id")) or p["key"] in DROP:
+        if any(p.get(k) and str(p[k]) in have_mtep and B.stands_for(have_mtep[str(p[k])], p["kv"]) for k in ("mtep_id", "pjm_id")) or p["key"] in DROP:
             continue
         circ = frozenset(B.circuits(p["name"])) if by_circuit else frozenset()
-        if (key, circ) in seen if circ else key in seen:
+        if hit((key, circ), p["kv"]) if circ else hit(key, p["kv"]):
             continue   # 'A - B #3' is another line than 'A - B #2' (the caller already checked the official lists)
-        seen.update({key, (key, circ)} if circ else {key})
+        for k in ({key, (key, circ)} if circ else {key}):
+            seen[k] = max(seen.get(k, 0), p["kv"])
         ends = []
         for e in p["ends"]:
             if e.get("lat") is not None:
@@ -321,8 +323,8 @@ def miso_lines():
     etr = etr_lines(places)
     pairs = {frozenset(B.base(e["name"]) for e in x["endpoints"]) for x in etr}
     known = etr + lrtp_lines(places) + mtep_lines(places, pairs)
-    have = {frozenset((B.base(e["name"]), e.get("state", "")) for e in x["endpoints"]) for x in known if x["project_type"] != "substation upgrade"}
-    have_mtep = {re.sub(r"\D", "", x["program"]) for x in known if x["id"].startswith("mtep25-")}
+    have = B.kv_index((frozenset((B.base(e["name"]), e.get("state", "")) for e in x["endpoints"]), x["kv"]) for x in known if x["project_type"] != "substation upgrade")
+    have_mtep = B.kv_index((re.sub(r"\D", "", x["program"]), x["kv"]) for x in known if x["id"].startswith("mtep25-"))
     drop = json.load(open(CORRECTIONS_FILE))["drop"] if os.path.exists(CORRECTIONS_FILE) else {}
     return [x for x in known + research_lines(places, have, have_mtep) if x["id"] not in drop]   # withdrawn or cancelled since the list was made
 

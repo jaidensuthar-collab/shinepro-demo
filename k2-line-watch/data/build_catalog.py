@@ -33,6 +33,24 @@ QUEUE_URL = "https://www.ercot.com/misapp/GetReports.do?reportTypeId=15933"
 TODAY = datetime.date.today()
 # Richard (Oct 26 team call): every line built in the last 3 years, plus everything in construction, approved, planned or proposed.
 CUTOFF = TODAY.replace(year=TODAY.year - 3, day=1)
+MIN_KV = 115   # lowest line voltage Line Watch keeps (138 kV until Dec 2026; Richard asked for 115 kV on the Dec 7 call)
+
+
+def stands_for(listed_kv, kv):
+    """Whether a listed line can stand in for a researched one with the same ends or id. A 115-137 kV line is the lower,
+    local network: it never stands in for a 138 kV+ line between the same substations (SPP's Ainsworth Wind - Bassett 115 kV
+    is not the Calamus - O'Neill 345 kV line; PJM's s2623 row is the 115 kV circuit of a 230 kV double-circuit rebuild)."""
+    return not (listed_kv < 138 <= kv)
+
+
+def kv_index(pairs):
+    """{key: highest kV} from (key, kv) pairs."""
+    out = {}
+    for k, kv in pairs:
+        out[k] = max(out.get(k, 0), kv)
+    return out
+
+
 HORIZON = TODAY.replace(year=TODAY.year + 5).strftime("%Y-%m")   # window: built in the last 3 years to in service within 5 years
 STAGES = ["built", "in construction", "approved", "planned", "proposed"]
 STAGE_HELP = {"built": "In service within the last 3 years",
@@ -882,7 +900,7 @@ def classify(r):
     new_mi, upg_mi = num(r["new_mi"]), num(r["upg_mi"])
     # Equipment words only rule a record out when it builds no line: a new line that also adds an autotransformer,
     # breakers or relays at its ends is still a line (Del Sol - Frontera 345 kV, RELLIS - TNP One 345 kV).
-    if kv < 138 or MODEL_RECORD.search(text):
+    if kv < MIN_KV or MODEL_RECORD.search(text):
         return None
     if new_mi < 1 and upg_mi < 1 and kv >= 230 and not NEW_STATION.search(title) and sub_upgrade(text):
         gen = GENERATOR.search(text) or (POI.search(text) and not str(r["rpg"] or "").strip() and not GRID_PLAN.search(text))

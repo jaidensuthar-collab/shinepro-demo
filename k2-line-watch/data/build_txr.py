@@ -83,7 +83,7 @@ def same(a, b):
 
 def ends_of(x):
     return (frozenset(str(x.get("state", "TX")).replace(" ", "").split(",")), [t for t in (toks(e["name"]) for e in x["endpoints"]) if t],
-            B.circuits(x["name"]))
+            B.circuits(x["name"]), x["kv"])
 
 
 def tpit_pairs():
@@ -91,7 +91,7 @@ def tpit_pairs():
     out, ids = [], set()
     for r in B.read_tpit(os.path.join(HERE, "sources", "ercot-tpit-2026-10.xlsx")):
         ids.add(str(r["id"]).strip().upper())
-        if B.num(r["kv"]) < 138:
+        if B.num(r["kv"]) < B.MIN_KV:
             continue
         names = [t for t in (toks(n) for n, _ in B.terminals(r) if n) if t]   # bus-number ends named from the title
         if len(names) >= 2:
@@ -122,7 +122,7 @@ def duplicate(p, listed, pairs):
     ends = [t for t in (toks(e["name"]) for e in p["ends"]) if t]
     states = pstates(p) | {e["state"] for e in p["ends"]}
     mine = B.circuits(p["name"])
-    listed = [h for st, h, c in listed if st & states and not (mine and c and not mine & c)]   # same names in another state are other stations; '#3' is not '#2'
+    listed = [h for st, h, c, kv in listed if st & states and not (mine and c and not mine & c) and B.stands_for(kv, p["kv"])]   # same names in another state are other stations; '#3' is not '#2'
     if len(ends) >= 2:
         if any(covers(ends, h) for h in listed):
             return True
@@ -147,9 +147,9 @@ def txr_lines(out):
         if duplicate(p, listed, pairs) or (p.get("docket") and (str(p["docket"]).strip(), p["kv"]) in dockets and p["project_type"] != "new substation"):
             continue
         keep.append(p)
-        listed.append((frozenset(pstates(p) | {e["state"] for e in p["ends"]}), [t for t in (toks(e["name"]) for e in p["ends"]) if t], B.circuits(p["name"])))   # the sweep files overlap each other too
+        listed.append((frozenset(pstates(p) | {e["state"] for e in p["ends"]}), [t for t in (toks(e["name"]) for e in p["ends"]) if t], B.circuits(p["name"]), p["kv"]))   # the sweep files overlap each other too
     places = MisoPlaces(states=STATES)
-    have = {frozenset((B.base(e["name"]), e.get("state", "")) for e in x["endpoints"]) for x in out if x["project_type"] != "substation upgrade"}
+    have = B.kv_index((frozenset((B.base(e["name"]), e.get("state", "")) for e in x["endpoints"]), x["kv"]) for x in out if x["project_type"] != "substation upgrade")
     lines = []
     for m, label in MARKETS.items():
         part = [p for p in keep if p.get("market", "ERCOT") == m]
