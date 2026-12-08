@@ -26,7 +26,8 @@ RESEARCH_FILES = [RESEARCH, os.path.join(HERE, "sources", "spp-research-2026.jso
                   os.path.join(HERE, "sources", "southeast-research-2026.json"),   # and the Southeast (SERTP and Florida)
                   os.path.join(HERE, "sources", "us-process-research-2026.json"),
                   os.path.join(HERE, "sources", "us-sources2-research-2026.json"),   # and new kinds of sources (federal reviews, grants, studies, filings)
-                  os.path.join(HERE, "sources", "us-sources3-research-2026.json")]   # and a third sweep (Nov 17): long-range plans, permits, boards, open maps, builders, offshore wind
+                  os.path.join(HERE, "sources", "us-sources3-research-2026.json")] + \
+    [os.path.join(HERE, "sources", f"kv115-{r}-research-2026.json") for r in ("isone", "nyiso", "caiso", "west", "southeast", "miso", "spp")]   # 115 kV sweep (Dec 8, 2026)   # and a third sweep (Nov 17): long-range plans, permits, boards, open maps, builders, offshore wind
 CORRECTION_FILES = [CORRECTIONS, os.path.join(HERE, "sources", "spp-corrections-2026.json"),
                     os.path.join(HERE, "sources", "caiso-corrections-2026.json"),
                     os.path.join(HERE, "sources", "us-process-corrections-2026.json"),

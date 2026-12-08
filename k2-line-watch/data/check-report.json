@@ -158,7 +158,7 @@
  },
  {
   "check": "Time window (2023-12 built to 2031-12 due) and stage names",
-  "checked": 5173,
+  "checked": 5673,
   "errors": [],
   "warnings": [
    "spp-170157 Medanos - Lynch 115 kV Ckt 1 New Line: built, but its source gives no finish date, so the 2023-12 start can't be checked",
@@ -168,12 +168,12 @@
    "spp-143453 Nashua - St. Joe 345kV GEN-2017-183 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-12 start can't be checked",
    "spp-143343 Stillwell - Clinton 161kV GEN-2017-108 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-12 start can't be checked",
    "spp-143364 Abilene Energy Center - Northview 115kV GEN-2017-120 Interconnection (Non-Shared NU) (WERE): built, but its source gives no finish date, so the 2023-12 start can't be checked",
-   "830 lines have no in-service date yet, so the 2031-12 end can't be checked for them (PJM 201, West 198, SPP 176, MISO 85, ERCOT (Texas) 78, Southeast 59, CAISO 16, NYISO 9, ISO-NE 7, WECC 1)"
+   "863 lines have no in-service date yet, so the 2031-12 end can't be checked for them (West 218, PJM 201, SPP 178, MISO 89, ERCOT (Texas) 78, Southeast 59, CAISO 17, ISO-NE 13, NYISO 9, WECC 1)"
   ]
  },
  {
   "check": "Substation points are in their state and in the county the source lists",
-  "checked": 4660,
+  "checked": 5281,
   "errors": [],
   "warnings": [
    "substation Kammer: point is 5 miles outside Marshall County, the county its source lists",
@@ -241,18 +241,23 @@
    "substation Triangle: point is 4 miles outside Midland County, the county its source lists",
    "substation Vealmoor: point is 6 miles outside Howard County, the county its source lists",
    "substation Yucca Drive: point is 10 miles outside Ector County, the county its source lists",
-   "1018 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, spp-170054"
+   "substation Devon: point is 7 miles outside New Haven County, the county its source lists",
+   "substation Dixon Landing: point is 4 miles outside Alameda County, the county its source lists",
+   "substation Grizzly: point is 4 miles outside Alameda County, the county its source lists",
+   "substation Milvon: point is 5 miles outside New Haven County, the county its source lists",
+   "substation Shepaug: point is 3 miles outside New Haven County, the county its source lists",
+   "1088 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, spp-170054"
   ]
  },
  {
   "check": "Substation status agrees between lines and substations",
-  "checked": 6333,
+  "checked": 7187,
   "errors": [],
   "warnings": []
  },
  {
   "check": "Downloads match the page (CSV, GeoJSON, KML, new-only layers)",
-  "checked": 20321,
+  "checked": 22726,
   "errors": [],
   "warnings": []
  },
@@ -761,7 +766,7 @@
  },
  {
   "check": "Texas and SPP sweep: researched lines have sources; corrections to official lists are deliberate",
-  "checked": 1892,
+  "checked": 2392,
   "errors": [],
   "warnings": [
    "tpit-102815 SandLake - North McCamey Transmission Line Addition: stage 'built' but ERCOT says 'Under Construction' (changed on purpose: Line Watch research: LCRA (July 2026) says the North McCamey-Sand Lake 345 kV line is complete and energized, and Oncor's Q2 2026 release says it placed its por)",
@@ -839,7 +844,7 @@
  },
  {
   "check": "U.S. only (every line and substation is in a U.S. state)",
-  "checked": 11506,
+  "checked": 12860,
   "errors": [],
   "warnings": [
    "pjms-pjm-east-marl-500-pa-portion MidAtlantic Resiliency Link 500 kV - Pennsylvania portions (502 Junction - WV border, Greene/Fayette): ends at the national border; only the U.S. part is listed",
@@ -852,8 +857,11 @@
    "spp-143182 Chisholm - Woodward - Border 345 kV Ckt 1: ends at the national border; only the U.S. part is listed",
    "pjms-nextera-lake-erie-connector-us Lake Erie Connector +/-320 kV HVDC - U.S. portion (US/Canada border in Lake Erie - Erie Converter Station - Erie West 345 kV): ends at the national border; only the U.S. part is listed",
    "tpit-99020 Border 345/138 kV Switch and two new 345/138 kV Autotransformers: ends at the national border; only the U.S. part is listed",
+   "isner-kv115-isne-line-114-border-industrial-park-tap Line 114 extension, Eversource/National Grid border - Industrial Park Tap (Eversource portion): ends at the national border; only the U.S. part is listed",
+   "isner-kv115-isne-line-114-dartmouth-bell-rock Line 114 extension, Dartmouth town line - Bell Rock (National Grid portion): ends at the national border; only the U.S. part is listed",
    "nyr-gb-chpe-llc-ny-canada-border-astoria-annex Champlain Hudson Power Express (NY/Canada border - Astoria Annex) +/-400 kV HVDC: ends at the national border; only the U.S. part is listed",
    "isner-rsp-1819 NECEC HVDC: Maine/Canada border (Beattie Twp) - Merrill Road \u00b1320 kV: ends at the national border; only the U.S. part is listed",
+   "westr-kv115-west-nve-bordertown-california Bordertown - California 120 kV Line (New): ends at the national border; only the U.S. part is listed",
    "pjmr-grain-belt-express-il-in Grain Belt Express Phase II (Illinois HVDC segment, Clark County converter, AC connector to AEP Sullivan): ends at the national border; only the U.S. part is listed",
    "westr-nv-western-bounty-hvdc Western Bounty Transmission Line (Auriga converter - Nevada/Oregon border, 500-800 kV, Segments 1-3): ends at the national border; only the U.S. part is listed",
    "tpit-76690 Add Atchison POD: ends at the national border; only the U.S. part is listed",

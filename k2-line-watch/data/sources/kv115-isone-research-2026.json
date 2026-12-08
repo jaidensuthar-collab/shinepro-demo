@@ -1,0 +1,3130 @@
+{
+ "source": "Line Watch 115 kV sweep, New England (Dec 8, 2026): ISO-NE RSP Project List and Asset Condition List (Oct 2026 revised), utility Local System Plans and CT forecast reports, state siting dockets (CSC, MA EFSB/DPU, NH SEC, MPUC, VT PUC, RI EFSB), utility project pages",
+ "checked": "2026-12-08",
+ "swept": [
+  "ISO-NE RSP Project List Oct 2026 revised (read in full): https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+  "ISO-NE Asset Condition List Oct 2026 revised (read in full): https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+  "National Grid Local System Plan: https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf",
+  "VELCO 2025 LSP: https://www.velco.com/sites/default/files/2025-10/VELCO_LSP_2025_Rev1.pdf",
+  "Avangrid (CMP/UI) 2025 LSP: https://www.uinet.com/documents/d/uinet/avangrid_2025_lsp_topac-presentation_final",
+  "New Hampshire Transmission LSP (OATI, read via fetch service; no lines)",
+  "Eversource CT 2026 Forecast of Loads and Resources: https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf",
+  "UI 2026 Report on Loads and Resources: https://portal.ct.gov/-/media/csc/forecast/2026/2026-02-27--ui-report-on-loads-and-resources-f-2026.pdf",
+  "CT Siting Council petitions 1601-1700: https://portal.ct.gov/csc/3_petitions/petition-nos-1601-1700",
+  "CT Siting Council petitions 1701-1800: https://portal.ct.gov/csc/3_petitions/petition-nos-1701-1800",
+  "CT Siting Council Docket 516R: https://portal.ct.gov/csc/1_applications-and-other-pending-matters/applications/4_docketnos500s/docket-no-516r",
+  "MA EFSB/DPU open dockets: https://www.mass.gov/info-details/efsb-and-dpu-siting-open-dockets",
+  "MA EFSB transmission decisions: https://www.mass.gov/info-details/efsb-electric-transmission-line-decisions",
+  "MA DPU Section 72 orders: https://www.mass.gov/info-details/dpu-section-72-orders",
+  "NH SEC 25-072 docket: https://www.puc.nh.gov/VirtualFileRoom/Docket.aspx?DocketNumber=SEC%2025-072",
+  "Maine PUC case 2025-00276: https://mpuc-cms.maine.gov/CQM.Public.WebUI/Common/CaseMaster.aspx?CaseNumber=2025-00276&FRM=0",
+  "CMP Greater Portland transmission upgrades: https://www.cmpco.com/ourcompany/reliableservice/greater-portland-transmission-upgrades-projects",
+  "VT PUC K42 CPG order: https://www.velco.com/sites/default/files/2024-09/FCLU%20Order%208-19-2024.pdf",
+  "RI EFSB docket list: https://ripuc.ri.gov/general-information/efsb",
+  "Eversource CT / MA / NH project pages and UCMP pages: https://www.eversource.com/residential/about/transmission-distribution/projects/",
+  "Versant Power transmission development page: https://www.versantpower.com/transmission-development",
+  "NEPOOL RC minutes 9/19/2023: https://www.iso-ne.com/static-assets/documents/100004/091923_rc_meeting_minutes.pdf",
+  "ISO-NE PAC presentations and minutes for line ends (Northern NH rebuilds, D-156, E-157, W-149, I-135S/J-136S, PAC minutes 7/25/2023, 5/15/2024, 8/26/2026): https://www.iso-ne.com/committees/planning/planning-advisory",
+  "RI EFSB SB-2021-05, SB-2014-1 and L190 filings: https://ripuc.ri.gov/general-information/efsb"
+ ],
+ "blocked": [
+  "Rhode Island Energy LSP on oasis.oati.com: TLS certificate verification failed; not read",
+  "https://www.versantpower.com/docs/default-source/oasis/versant-power-lsp-2025-r0-251021.pdf: returned 404 / HTML page",
+  "https://cmeec.com/wp-content/uploads/2025/11/LSP-presentation-2025.pptx: returned 404"
+ ],
+ "left_out": {
+  "rsp-1892": "Versant Line 59 Epping - Columbia rebuild (built 2024-04): voltage not stated in the row or any source opened",
+  "rsp-1870": "Mid-Cape conversion: conversion to 345 kV, outside scope",
+  "rsp-tide": "TIDE rows 1948-1954, 1973: ISD 2032-12, outside window",
+  "rsp-substations": "RSP 1877, 1890, 1904, 1905, 1928, 1929, 1939: substation / terminal work only",
+  "acl-structure-only": "ACL 216, 284, 315, 318, 330-332, 361, 363, 378, 379, 380, 382, 383, 389-405, 424, 425, 434, 443, 456, 458, 488-505, 521, 531, 533, 555 and similar: wood-pole / structure / OPGW replacement only, no conductor or line replacement",
+  "acl-385": "E-131 Adams - Readsboro refurbishment: structure and OPGW replacement per project site, not a conductor replacement",
+  "acl-hpff": "ACL 194, 297: HPFF cable refurbishment, not line replacement",
+  "acl-260": "Line 1825 copper conductor replacement: placed in service before window (June 2024 list) and voltage not confirmed",
+  "acl-ucmp-concept": "ACL 470-483 UCMP concept rows: voltage not stated, no date",
+  "acl-2033": "ACL 91, 151-154: ISD 2033, outside window",
+  "acl-69kv": "ACL 237, 337, 453, 454, 536, 537: 69 kV",
+  "acl-428": "M13 refurbishment: cancelled",
+  "rie-sb-2024-02": "Tiverton Tap L14/M13 rebuild (SB-2024-02, approved 9/23/2024): no in-service date or completion found",
+  "ma-69kv-115-standard": "Warwick - Sterling A1/B2 (EFSB 23-02), Palmer - Ware O15N (EFSB 24-02), Central/Western MA EFSB 25-01, NG LSP U-21/V-22, T-20, B-69: operated at 69 kV",
+  "ma-carver-kingston": "Carver - Kingston: energized Aug 2023, before window",
+  "ma-mystic-somerville": "UCMP Mystic - Somerville: ISD Q1 2032, outside window",
+  "ma-ucmp-345": "UCMP 345 kV cable projects: 345 kV",
+  "ma-burlington-dorchester": "Burlington - Woburn and Hyde Park - Dorchester supply initiatives: line voltage not stated",
+  "ma-marthas-vineyard": "Martha's Vineyard cable replacement: 23 kV",
+  "ma-trimount-345": "Trimount ESS 345 kV line: 345 kV (the 115 kV line is included)",
+  "ct-ui-fairfield-congress": "UI Fairfield - Congress (CSC Docket 516R): denied and ISD 2033",
+  "ct-ui-lpff": "UI LPFF cable replacements: ISD 2035",
+  "ct-pe1707-burritt": "Black Rock - Burritt (Pe1707): 69 kV",
+  "ct-1759-portland-hopewell": "Line 1759 Portland - Hopewell: structure and shield wire replacement only",
+  "me-versant-line-63": "Versant Line 63: status and scope not confirmed",
+  "vt-velco-k54": "VELCO K54: no line scope stated",
+  "ngrid-lsp-misc": "NG LSP rows 478-503/508, D911, L-164, M-191: voltage not stated or ISD 2034",
+  "acl-419": "S8 115 kV line asset condition project (ACL 419, built 2026-03; ~20 mi reconductor): end substations not public (PAC presentation was CEII)",
+  "acl-420": "V5/U6 115 kV line asset condition project (ACL 420, in construction, 2029-03; ~20 mi reconductor): end substations not public (PAC presentation was CEII)",
+  "acl-467": "A-179 115 kV line asset condition refurbishment (ACL 467, in construction, 2027-03): end substations not public",
+  "acl-439": "O-141/P-142 Pratts Junction - Millbury refurbishment (ACL 439): replaces 7 structures and adds OPGW only; PAC minutes 5/15/2024 say no conductor replacement"
+ },
+ "projects": [
+  {
+   "key": "kv115-isne-sudbury-hudson",
+   "name": "Sudbury - Hudson 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource; Hudson Light and Power",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Sudbury Station 342",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hudson substation",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1335 In-service, ISD 2024-12; RSP 1672 (HLP Forest Ave portion) In-service 2025-06",
+   "docket": "MA EFSB 17-02",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://www.mass.gov/info-details/efsb-electric-transmission-line-decisions"
+   ],
+   "caiso_id": "1335; 1672"
+  },
+  {
+   "key": "kv115-isne-mystic-woburn-211-514-second-cable",
+   "name": "Second Mystic - Woburn 115 kV cable (bifurcated 211-514 circuit)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Mystic substation",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Woburn substation",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-03",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1356 In-service, ISD 2024-03 (new second cable)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx"
+   ],
+   "caiso_id": "1356"
+  },
+  {
+   "key": "kv115-isne-bourne-west-barnstable",
+   "name": "Bourne #917 - West Barnstable #921 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Bourne #917",
+     "state": "MA",
+     "county": "Barnstable",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Barnstable #921",
+     "state": "MA",
+     "county": "Barnstable",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-05",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1725 In-service, ISD 2024-05",
+   "docket": "MA EFSB 19-06",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://www.mass.gov/info-details/efsb-electric-transmission-line-decisions"
+   ],
+   "caiso_id": "1725"
+  },
+  {
+   "key": "kv115-isne-somerset-bell-rock-n12-m13",
+   "name": "Somerset - Bell Rock N12/M13 separation and reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Somerset",
+     "state": "MA",
+     "county": "Bristol",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bell Rock (Fall River)",
+     "state": "MA",
+     "county": "Bristol",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.5,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1720 Planned, ISD 2029-12; DPU 22-95 order (2/27/2026) approved the line work",
+   "docket": "DPU 22-95",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://www.mass.gov/info-details/dpu-section-72-orders"
+   ],
+   "caiso_id": "1720"
+  },
+  {
+   "key": "kv115-isne-line-114-dartmouth-bell-rock",
+   "name": "Line 114 extension, Dartmouth town line - Bell Rock (National Grid portion)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Dartmouth town line (Eversource/National Grid border)",
+     "state": "MA",
+     "county": "Bristol",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bell Rock (Fall River)",
+     "state": "MA",
+     "county": "Bristol",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 4.2,
+   "miles_upgraded": 0,
+   "in_service": "2027-07",
+   "stage": "approved",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1722 Planned, ISD 2027-07; EFSB 21-04 approved April 2026; National Grid reports construction began Nov 2, 2026",
+   "docket": "MA EFSB 21-04",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://www.mass.gov/info-details/efsb-electric-transmission-line-decisions",
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/massachusetts-projects/acushnet-to-fall-river-reliability-project"
+   ],
+   "caiso_id": "1722"
+  },
+  {
+   "key": "kv115-isne-line-114-border-industrial-park-tap",
+   "name": "Line 114 extension, Eversource/National Grid border - Industrial Park Tap (Eversource portion)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Eversource/National Grid border (Dartmouth)",
+     "state": "MA",
+     "county": "Bristol",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Industrial Park Tap",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 7.9,
+   "miles_upgraded": 0,
+   "in_service": "2027-07",
+   "stage": "in construction",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1730 Under Construction, ISD 2027-07",
+   "docket": "MA EFSB 21-04",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/massachusetts-projects/acushnet-to-fall-river-reliability-project"
+   ],
+   "caiso_id": "1730"
+  },
+  {
+   "key": "kv115-isne-201-502-medway-loop",
+   "name": "201-502 line loop into Medway #65 (201-502N / 201-502S)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Medway #65 substation",
+     "state": "MA",
+     "county": "Norfolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-11",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1732 In-service, ISD 2025-11 (loop-in)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx"
+   ],
+   "caiso_id": "1732"
+  },
+  {
+   "key": "kv115-isne-south-wrentham-reconductor",
+   "name": "South Wrentham C129S / C181N / D182N 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "South Wrentham",
+     "state": "MA",
+     "county": "Norfolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Union Street",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Berry Street",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-07",
+   "stage": "planned",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1901 Planned, ISD 2027-07",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx"
+   ],
+   "caiso_id": "1901"
+  },
+  {
+   "key": "kv115-isne-mystic-9-unit-93-tie",
+   "name": "Mystic 9 Unit 93 terminal - Mystic substation 115 kV tie line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Mystic 9 Unit 93 terminal",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Mystic substation fence line",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-03",
+   "stage": "planned",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1924 Planned, ISD 2028-03 (short tie line)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx"
+   ],
+   "caiso_id": "1924"
+  },
+  {
+   "key": "kv115-isne-cmp-section-80-highland-coopers-mills",
+   "name": "Section 80 Highland - Coopers Mills 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Highland",
+     "state": "ME",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Coopers Mills",
+     "state": "ME",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 21.7,
+   "in_service": "2024-08",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1882 In-service, ISD 2024-08",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx"
+   ],
+   "caiso_id": "1882"
+  },
+  {
+   "key": "kv115-isne-cmp-section-62-reconductor",
+   "name": "Section 62 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Crowleys",
+     "state": "ME",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Surowiec (Pownal)",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-07",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1894 In-service, ISD 2025-07; Ends per NEPOOL RC agenda 11/16/2021 (CMP-21-T08: Section 62 Crowleys - Surowiec); Surowiec location per ISO-NE/CMP SQTPSA",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2021/11/a00_111621_rc_agenda_rev1.docx",
+    "https://www.iso-ne.com/static-assets/documents/100040/sqtpsa-isone-cmp-26-01_fully_executed.pdf"
+   ],
+   "caiso_id": "1894"
+  },
+  {
+   "key": "kv115-isne-cmp-section-64-reconductor",
+   "name": "Section 64 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Larrabee Road (Lewiston)",
+     "state": "ME",
+     "county": "Androscoggin",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Surowiec (Pownal)",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-02",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1895 In-service, ISD 2025-02; Ends per NEPOOL RC agenda 11/16/2021 (CMP-21-T09: Section 64 Larrabee Road - Surowiec); locations per ISO-NE/CMP SQTPSA",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2021/11/a00_111621_rc_agenda_rev1.docx",
+    "https://www.iso-ne.com/static-assets/documents/100040/sqtpsa-isone-cmp-26-01_fully_executed.pdf"
+   ],
+   "caiso_id": "1895"
+  },
+  {
+   "key": "kv115-isne-cmp-section-82-2-uprate",
+   "name": "Section 82 (82-2 segment) Detroit - Section 82A Tap 115 kV uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Detroit",
+     "state": "ME",
+     "county": "Somerset",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Section 82A Tap",
+     "state": "ME",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.5,
+   "in_service": "2029-11",
+   "stage": "planned",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1937 Planned, ISD 2029-11 (structure replacement to raise rating); Avangrid 2025 LSP lists 'Rerate 115kV S.82 2028 Planned'",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://www.uinet.com/documents/d/uinet/avangrid_2025_lsp_topac-presentation_final"
+   ],
+   "caiso_id": "1937"
+  },
+  {
+   "key": "kv115-isne-rie-l190-4-5-reconductor",
+   "name": "L190-4 / L190-5 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Davisville Tap (North Kingstown)",
+     "state": "RI",
+     "county": "Washington",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Kingston No. 62 (South Kingstown)",
+     "state": "RI",
+     "county": "Washington",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12.5,
+   "in_service": "2025-01",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1815 In-service, ISD 2025-01; Ends per RIE L190 presentation to EFSB (SB-2022-03): Davisville Tap - West Kingston No. 62, 12.5 mi, reconductor for Eastern CT 2029 needs",
+   "docket": "RI EFSB SB-2022-03",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://ripuc.ri.gov/Docket-SB-2022-03",
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2022-08/L190%20PowerPoint%20Presentation%2008-09-22.PDF"
+   ],
+   "caiso_id": "1815"
+  },
+  {
+   "key": "kv115-isne-rie-g185n-k189-reconductor",
+   "name": "G-185N / K-189 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Drumrock (Warwick)",
+     "state": "RI",
+     "county": "Kent",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Kent County (Warwick)",
+     "state": "RI",
+     "county": "Kent",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1847 In-service, ISD 2024-12; Ends per RI EFSB SB-2021-05 order: K-189 thermal upgrade and G-185N reconductor, ~1 mi each, Drumrock - Kent County",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/efsb/2021_SB_05/SB-2021-05-Final-Order_signed_sealed.pdf"
+   ],
+   "caiso_id": "1847"
+  },
+  {
+   "key": "kv115-isne-rie-g185s-l190-reconductor",
+   "name": "G-185S / L-190 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Kent County (Warwick)",
+     "state": "RI",
+     "county": "Kent",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Kingston (South Kingstown)",
+     "state": "RI",
+     "county": "Washington",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-10",
+   "stage": "built",
+   "stage_basis": "ISO-NE RSP Project List Oct 2026 (revised): RSP 1848 In-service, ISD 2024-10; Ends are the G-185S line terminals per 2014 EFSB environmental report (Kent County - West Kingston); reconductored section length not stated",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_rsp_project_list_oct2026_revised.xlsx",
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/efsb/efsb/SB2014_1_ENVRpt.pdf"
+   ],
+   "caiso_id": "1848"
+  },
+  {
+   "key": "kv115-isne-ui-milvon-woodmont",
+   "name": "Milvon - Woodmont 88005A-1 / 89005B-1 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "United Illuminating",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Milvon",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Woodmont",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-04",
+   "stage": "in construction",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 155/156 Under Construction, ISD 2027-04; UI 2026 FLR lists lines as 115 kV",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/2026-02-27--ui-report-on-loads-and-resources-f-2026.pdf"
+   ],
+   "caiso_id": "155; 156"
+  },
+  {
+   "key": "kv115-isne-ui-woodmont-allings-crossing",
+   "name": "Woodmont - Allings Crossing 8804A / 8904B 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "United Illuminating",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Woodmont",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Allings Crossing",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-01",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 157/158 In-service, ISD 2026-01",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/2026-02-27--ui-report-on-loads-and-resources-f-2026.pdf"
+   ],
+   "caiso_id": "157; 158"
+  },
+  {
+   "key": "kv115-isne-ui-allings-crossing-elm-west",
+   "name": "Allings Crossing - Elm West 88003A-3 / 89003B-3 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "United Illuminating",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Allings Crossing",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Elm West",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-04",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 159/160 In-service, ISD 2025-04",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/2026-02-27--ui-report-on-loads-and-resources-f-2026.pdf"
+   ],
+   "caiso_id": "159; 160"
+  },
+  {
+   "key": "kv115-isne-ui-elm-west-west-river",
+   "name": "Elm West - West River 88003A-2 / 89003B-2 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "United Illuminating",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Elm West",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West River",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-10",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 161/162 In-service, ISD 2024-10",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/2026-02-27--ui-report-on-loads-and-resources-f-2026.pdf"
+   ],
+   "caiso_id": "161; 162"
+  },
+  {
+   "key": "kv115-isne-ui-derby-jct-ansonia",
+   "name": "Derby Junction - Ansonia 115 kV rebuild (lines 1560-3, 1594, 1808-2)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "United Illuminating",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Derby Junction",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ansonia",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-11",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 239 In-service, ISD 2025-11; UI FLR actual 11/2025",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/2026-02-27--ui-report-on-loads-and-resources-f-2026.pdf"
+   ],
+   "caiso_id": "239"
+  },
+  {
+   "key": "kv115-isne-es-plumtree-stony-hill-shepaug",
+   "name": "Lines 1268/1485/1622/1887 Plumtree - Stony Hill - Shepaug conductor replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Plumtree",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Stony Hill",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Shepaug",
+     "state": "CT",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 258 In-service, ISD 2024-12",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf"
+   ],
+   "caiso_id": "258"
+  },
+  {
+   "key": "kv115-isne-es-frost-bridge-noera-1163-1550",
+   "name": "Lines 1163/1550 Frost Bridge - Noera Jct reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Frost Bridge",
+     "state": "CT",
+     "county": "Litchfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Noera Junction",
+     "state": "CT",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.52,
+   "in_service": "2024-07",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 259 In-service, ISD 2024-07; 7.04 circuit miles (3.52 per line) per Eversource PAC update",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2023/01/a03_es_ct_copper_and_shield_wire_replacements.pdf"
+   ],
+   "caiso_id": "259"
+  },
+  {
+   "key": "kv115-isne-es-southington-schwab-1355-1610",
+   "name": "Lines 1355/1610 Southington - Schwab partial rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Southington",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Schwab",
+     "state": "CT",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 18.9,
+   "in_service": "2025-01",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 362 In-service, ISD 2025-01",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf"
+   ],
+   "caiso_id": "362"
+  },
+  {
+   "key": "kv115-isne-es-trumbull-norwalk-partial-rebuild",
+   "name": "Trumbull - Norwalk corridor partial 115 kV rebuilds (1637/1720/1714/1222)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Trumbull",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Norwalk",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 26.8,
+   "in_service": "2027-03",
+   "stage": "in construction",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 352 Under Construction, ISD 2027-03",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf",
+    "https://www.iso-ne.com/static-assets/documents/2022/11/a05_trumbull_corridor_partial_115_kv_line_rebuilds.pdf"
+   ],
+   "caiso_id": "352"
+  },
+  {
+   "key": "kv115-isne-es-snd-seg1-stevenson-pootatuck",
+   "name": "South Naugatuck - Devon rebuild Segment 1, Stevenson - Pootatuck",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Stevenson",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pootatuck",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.1,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 371 In-service, ISD 2023-12; 8.1 route mi / 24.3 circuit mi per Eversource PAC",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2023/02/a02_pac_2023_02_15_es_south_naugatuck_to_devon_corridor_rebuild.pdf"
+   ],
+   "caiso_id": "371"
+  },
+  {
+   "key": "kv115-isne-es-snd-seg2-pootatuck-west-devon",
+   "name": "South Naugatuck - Devon rebuild Segment 2, Pootatuck - West Devon Jct",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Pootatuck",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Devon Junction",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.25,
+   "in_service": "2024-06",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 372 In-service, ISD 2024-06; 3.25 route mi / 9.75 circuit mi",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2023/02/a02_pac_2023_02_15_es_south_naugatuck_to_devon_corridor_rebuild.pdf"
+   ],
+   "caiso_id": "372"
+  },
+  {
+   "key": "kv115-isne-es-snd-seg3-west-devon-devon",
+   "name": "South Naugatuck - Devon rebuild Segment 3, West Devon Jct - Devon",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "West Devon Junction",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Devon",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.5,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 373 Under Construction, ISD 2026-12; CSC approval Dec 2025; 1.5 route mi / 4.9 circuit mi (Eversource page says 2.17 mi)",
+   "docket": "CT Siting Council petition",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2023/02/a02_pac_2023_02_15_es_south_naugatuck_to_devon_corridor_rebuild.pdf",
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/connecticut-projects/west-devon-junction-to-devon-substation-rebuild"
+   ],
+   "caiso_id": "373"
+  },
+  {
+   "key": "kv115-isne-es-snd-seg4-christian-st-stevenson",
+   "name": "South Naugatuck - Devon rebuild Segment 4, Christian St Jct - Stevenson",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Christian Street Junction",
+     "state": "CT",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Stevenson",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.5,
+   "in_service": "2025-01",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 374 In-service, ISD 2025-01; 5.5 route mi / 11 circuit mi",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2023/02/a02_pac_2023_02_15_es_south_naugatuck_to_devon_corridor_rebuild.pdf"
+   ],
+   "caiso_id": "374"
+  },
+  {
+   "key": "kv115-isne-es-snd-seg5-towantic-south-naugatuck",
+   "name": "South Naugatuck - Devon rebuild Segment 5, Towantic - South Naugatuck",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Towantic",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South Naugatuck",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.0,
+   "in_service": "2026-05",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 375 In-service, ISD 2026-05; 8 route mi / 22.1 circuit mi",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2023/02/a02_pac_2023_02_15_es_south_naugatuck_to_devon_corridor_rebuild.pdf",
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/connecticut-projects/towantic-beacon-falls-junction"
+   ],
+   "caiso_id": "375"
+  },
+  {
+   "key": "kv115-isne-es-card-montville",
+   "name": "Card - Montville corridor reconductor (lines 1000/1090)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Card",
+     "state": "CT",
+     "county": "New London",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Montville",
+     "state": "CT",
+     "county": "New London",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 25.24,
+   "in_service": "2024-06",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 376 In-service, ISD 2024-06 (reconductor 1000 and 1090; OPGW on 1070/1080/1490)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf"
+   ],
+   "caiso_id": "376"
+  },
+  {
+   "key": "kv115-isne-es-1704-south-meadow-sw-hartford",
+   "name": "Line 1704 South Meadow - Southwest Hartford underground XLPE rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "South Meadow",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Southwest Hartford",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2027-03",
+   "stage": "in construction",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 412 Under Construction, ISD 2027-03",
+   "docket": "CT Siting Council Pe1605",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf",
+    "https://portal.ct.gov/csc/3_petitions/petition-nos-1601-1700/pe1605?archived=true"
+   ],
+   "caiso_id": "412"
+  },
+  {
+   "key": "kv115-isne-es-1722-sw-hartford-nw-hartford",
+   "name": "Line 1722 Southwest Hartford - Northwest Hartford underground XLPE rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Southwest Hartford",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Northwest Hartford",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 423 Under Construction, ISD 2026-12",
+   "docket": "CT Siting Council Pe1605",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf",
+    "https://portal.ct.gov/csc/3_petitions/petition-nos-1601-1700/pe1605?archived=true"
+   ],
+   "caiso_id": "423"
+  },
+  {
+   "key": "kv115-isne-es-1772-haddam-ct-river-crossing",
+   "name": "Line 1772 Haddam - Pratt & Whitney rebuild and CT River crossing",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Haddam",
+     "state": "CT",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pratt & Whitney",
+     "state": "CT",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.66,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 357 and 431 Under Construction, ISD 2026-12; Eversource FLR lists 1772 as 115 kV, 1.66 mi",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf"
+   ],
+   "caiso_id": "357; 431"
+  },
+  {
+   "key": "kv115-isne-es-1772-hurd-haddam-neck-reconductor",
+   "name": "Reconductoring east of Hurd State Park to Haddam Neck (115 kV line 1772 portion)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Hurd State Park",
+     "state": "CT",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Haddam Neck",
+     "state": "CT",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-07",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 432 In-service, ISD 2025-07 (row also covers 345 kV lines 362/376)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx"
+   ],
+   "caiso_id": "432"
+  },
+  {
+   "key": "kv115-isne-es-southington-berlin-1670-1771",
+   "name": "Lines 1670/1771 Southington - Berlin full rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Southington",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Berlin",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 10.16,
+   "in_service": "2029-09",
+   "stage": "proposed",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 515 Proposed, ISD 2029-09; CSC Pe1720 pending, decision due by 3/9/2027",
+   "docket": "CT Siting Council Pe1720",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf",
+    "https://portal.ct.gov/csc/3_petitions/petition-nos-1701-1800/pe1720"
+   ],
+   "caiso_id": "515"
+  },
+  {
+   "key": "kv115-isne-es-1231-1242-reconductor",
+   "name": "Lines 1231/1242 reconductor and structure replacements (western MA)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Ashfield substation",
+     "state": "MA",
+     "county": "Franklin",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Plainfield substation",
+     "state": "MA",
+     "county": "Hampshire",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 26,
+   "in_service": "2025-06",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 250 In-service, ISD 2025-06; NEPOOL RC minutes 9/19/2023 describe 1231/1242 115 kV lines, 51.62 conductor miles replaced; Line terminal substations Ashfield and Plainfield per Eversource 2023 LSP (ES-23-LSP-068); ~26 mi ROW Hinsdale - Montague per MA NHESP letter",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/100004/091923_rc_meeting_minutes.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100005/2023_11_15_topac_lsp_eversource_presentation.pdf",
+    "https://deerfieldma.us/DocumentCenter/View/1084/Eversource_Hinsdale-to-Montague_21-39898_52022"
+   ],
+   "caiso_id": "250"
+  },
+  {
+   "key": "kv115-isne-ngrid-b154n-c155n-king-st-tap",
+   "name": "B-154N / C-155N King Street Tap refurbishment (reconductor)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "King Street substation (Northampton)",
+     "state": "MA",
+     "county": "Hampshire",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 460 Planned, ISD 2027-12; National Grid LSP describes reconductor; Tap end per National Grid LSP (B-154N/C-155N line taps to King St; King Street Substation, Northampton)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf"
+   ],
+   "caiso_id": "460"
+  },
+  {
+   "key": "kv115-isne-ngrid-d156-refurb",
+   "name": "D-156 115 kV line asset condition refurbishment",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Northborough Road",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "West Framingham",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.5,
+   "in_service": "2026-06",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 468 In-service, ISD 2026-06; Ends per National Grid PAC presentation 3/19/2025 (D-156 Northborough Rd - West Framingham, 5.5 mi; conductor replaced in kind)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100021/a05_2025_03_19_pac_d-156_asset_condition_refurbishment_project.pdf"
+   ],
+   "caiso_id": "468"
+  },
+  {
+   "key": "kv115-isne-ngrid-e157-replacement",
+   "name": "E-157 / E-157E / E-157W 115 kV line asset condition replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Millbury",
+     "state": "MA",
+     "county": "Worcester",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Centech",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "East Main Street",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Northboro Road",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 14.4,
+   "in_service": "2029-12",
+   "stage": "proposed",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 529 Proposed, ISD 2029-12; Ends per National Grid PAC presentation 5/27/2026 (E-157W Millbury - Centech, E-157 Centech - East Main St, E-157E East Main St - Northboro Rd; 14.4 mi reconductor)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100035/a2.3_e-157_acr_pac_presentation_2026.pdf"
+   ],
+   "caiso_id": "529"
+  },
+  {
+   "key": "kv115-isne-ngrid-i135s-j136s-refurb",
+   "name": "I-135S / J-136S 115 kV line asset condition refurbishment",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Flagg Pond (Fitchburg)",
+     "state": "MA",
+     "county": "Worcester",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pratts Junction (Sterling)",
+     "state": "MA",
+     "county": "Worcester",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-03",
+   "stage": "proposed",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 553 Proposed, ISD 2027-03; Ends per National Grid project mailer Feb 2026 (8.1-mi I135S/J136S segment Flagg Pond - Pratts Junction); PAC minutes 8/26/2026: 1.13 circuit mi reconductored",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf",
+    "https://www.nationalgridus.com/media/construction-projects/pdfs/ne/western-ma/i135s-j136s-mainline/i135j136s-mainline-mailer-final.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100040/2026_08_26_pac_meeting_minute.pdf"
+   ],
+   "caiso_id": "553"
+  },
+  {
+   "key": "kv115-isne-es-b112-rebuild",
+   "name": "B112 115 kV line rebuild (Northern NH)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NH",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Beebe River (Campton)",
+     "state": "NH",
+     "county": "Grafton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "White Lake (Tamworth)",
+     "state": "NH",
+     "county": "Carroll",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 22.9,
+   "in_service": "2024-09",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 386 In-service, ISD 2024-09; Ends per Eversource PAC presentation 5/18/2023 (B112 Beebe River - White Lake, 22.9 mi)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2023/05/a03_2023_05_18_pac_northern_nh_rebuilds.pdf"
+   ],
+   "caiso_id": "386"
+  },
+  {
+   "key": "kv115-isne-es-q195-whitefield-littleton",
+   "name": "Q195 Whitefield - Littleton 115 kV line rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NH, VT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Whitefield",
+     "state": "NH",
+     "county": "Coos",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Moore (Littleton)",
+     "state": "NH",
+     "county": "Grafton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Littleton (tap)",
+     "state": "NH",
+     "county": "Grafton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 17.5,
+   "in_service": "2028-05",
+   "stage": "in construction",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 387 Under Construction, ISD 2028-05; Eversource page gives ISD Q4 2028 and ~9 mi in Waterford/Concord VT; ends per Eversource PAC 5/18/2023 (Whitefield - Moore with tap to Littleton, 17.5 mi)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/new-hampshire-projects/whitefield-to-littleton-q195-line-rebuild-project"
+   ],
+   "caiso_id": "387"
+  },
+  {
+   "key": "kv115-isne-es-u199-rebuild",
+   "name": "U199 115 kV line rebuild (Northern NH)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NH",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Littleton",
+     "state": "NH",
+     "county": "Grafton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Streeter Pond Tap (Sugar Hill)",
+     "state": "NH",
+     "county": "Grafton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.75,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 388 In-service, ISD 2025-12; Ends per Eversource PAC presentation 5/18/2023 and project page (U199 Littleton - Streeter Pond Tap, 9.75 mi)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.iso-ne.com/static-assets/documents/2023/05/a03_2023_05_18_pac_northern_nh_rebuilds.pdf"
+   ],
+   "caiso_id": "388"
+  },
+  {
+   "key": "kv115-isne-es-x178-beebe-river-whitefield",
+   "name": "X-178 Beebe River - Whitefield 115 kV line rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NH",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Beebe River",
+     "state": "NH",
+     "county": "Grafton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Whitefield",
+     "state": "NH",
+     "county": "Coos",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 49,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 444 Planned, ISD 2029-06; NH SEC 25-072 pending; Eversource ISD Q2 2029",
+   "docket": "NH SEC 25-072",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.puc.nh.gov/VirtualFileRoom/Docket.aspx?DocketNumber=SEC%2025-072",
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/new-hampshire-projects/beebe-river-to-whitefield-line-rebuild-project"
+   ],
+   "caiso_id": "444"
+  },
+  {
+   "key": "kv115-isne-ngrid-w149-refurb",
+   "name": "W-149 115 kV line asset condition refurbishment (NH and VT portions)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NH, VT",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Bellows Falls No. 14 Switchyard",
+     "state": "VT",
+     "county": "Windham",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Slayton Hill No. 39 (Lebanon)",
+     "state": "NH",
+     "county": "Grafton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mt. Support No. 16 (Lebanon)",
+     "state": "NH",
+     "county": "Grafton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wilder No. 16 Switchyard (Hartford)",
+     "state": "VT",
+     "county": "Windsor",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 44.2,
+   "in_service": "2030-06",
+   "stage": "proposed",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 447 (NH) and 440 (VT) Proposed, ISD 2030-06; Ends per National Grid PAC presentation 5/15/2024 (W-149S/W-149/W-149N Bellows Falls - Slayton Hill - Mt. Support - Wilder, 44.2 mi; rebuild with reconductoring)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100011/a04_ngrid_w149_acr_asset_condition_presenation.pdf"
+   ],
+   "caiso_id": "447; 440"
+  },
+  {
+   "key": "kv115-isne-velco-k42-georgia-highgate",
+   "name": "K42 Georgia - Highgate 115 kV line replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "VT",
+   "utility": "VELCO",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Georgia",
+     "state": "VT",
+     "county": "Franklin",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Highgate",
+     "state": "VT",
+     "county": "Franklin",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 16.7,
+   "in_service": "2026-04",
+   "stage": "built",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 305 In-service, ISD 2026-04; VT PUC CPG issued 8/19/2024",
+   "docket": "VT PUC Case 23-3734-PET",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://www.velco.com/sites/default/files/2024-09/FCLU%20Order%208-19-2024.pdf",
+    "https://www.velco.com/sites/default/files/2025-10/VELCO_LSP_2025_Rev1.pdf"
+   ],
+   "caiso_id": "305"
+  },
+  {
+   "key": "kv115-isne-rie-t172n-s171n-woonsocket-west-farnum",
+   "name": "T-172N / S-171N Woonsocket - Hartford Ave - West Farnum 115 kV reconductoring",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Woonsocket",
+     "state": "RI",
+     "county": "Providence",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Farnum",
+     "state": "RI",
+     "county": "Providence",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-06",
+   "stage": "in construction",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 426/427 Under Construction, ISD 2026-06",
+   "docket": "RI EFSB SB-2024-03",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://ripuc.ri.gov/general-information/efsb"
+   ],
+   "caiso_id": "426; 427"
+  },
+  {
+   "key": "kv115-isne-rie-e183w-franklin-sq-wampanoag",
+   "name": "E183W Franklin Square - Wampanoag 115 kV line rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Franklin Square",
+     "state": "RI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Wampanoag",
+     "state": "RI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "planned",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 430 Planned, ISD 2028-06; EFSB SB-2025-05 withdrawn 1/12/2026 as a maintenance project",
+   "docket": "RI EFSB SB-2025-05 (withdrawn)",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://ripuc.ri.gov/Docket-SB-2025-05"
+   ],
+   "caiso_id": "430"
+  },
+  {
+   "key": "kv115-isne-rie-1870s-wood-river-shunock",
+   "name": "1870S Wood River - Shunock 115 kV line rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Wood River",
+     "state": "RI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Shunock",
+     "state": "RI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "ISO-NE Asset Condition List Oct 2026 (revised): ACL 509 Planned, ISD 2027-12; 1870 shown as 115 kV in RIE circuit table (PUC record response)",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/final_asset_condition_list_oct2026_revised.xlsx",
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-03/26-05-EL%20-%202026%20Annual%20Retail%20Rate%20-%20RI%20Energy%20Responses%20to%20PUC%20Record%20Requests%20-%2003-26-2026.pdf"
+   ],
+   "caiso_id": "509"
+  },
+  {
+   "key": "kv115-isne-es-southington-black-rock-1820-1830",
+   "name": "Lines 1820/1830 Southington - Black Rock rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Southington",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Black Rock",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.3,
+   "in_service": "2027-12",
+   "stage": "proposed",
+   "stage_basis": "Eversource 2026 FLR Table 4-1: Proposed, 2027 (year only); part of CSC Pe1720",
+   "docket": "CT Siting Council Pe1720",
+   "sources": [
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf",
+    "https://portal.ct.gov/csc/3_petitions/petition-nos-1701-1800/pe1720"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-glenbrook-cedar-heights-1753-1792",
+   "name": "Lines 1753/1792 Glenbrook - Cedar Heights underground XLPE replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Glenbrook",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cedar Heights",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.0,
+   "in_service": "2029-12",
+   "stage": "in construction",
+   "stage_basis": "CSC Pe1661 decided 9/5/2025; construction commenced 11/13/2025; Eversource FLR ISD 2029 (year only)",
+   "docket": "CT Siting Council Pe1661",
+   "sources": [
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf",
+    "https://portal.ct.gov/csc/3_petitions/petition-nos-1601-1700/pe1661"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-middle-river-triangle-1270-1337",
+   "name": "Lines 1270/1337 Middle River - Triangle (Danbury) underground XLPE replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Middle River",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Triangle",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2029-12",
+   "stage": "in construction",
+   "stage_basis": "Eversource FLR: Under Construction, 2029 (year only); Eversource says construction began Oct 2025, completion late 2027",
+   "docket": "CT Siting Council Pe1642",
+   "sources": [
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf",
+    "https://portal.ct.gov/-/media/csc/3_petitions-medialibrary/petitions_medialibrary/mediapetitionnos1601-1700/pe1642/petitionersubmissions/pe1642_interrogatoryresponse_settwo.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-1732-weingart-still-river",
+   "name": "Line 1732 Weingart Rd Jct - Still River new 115 kV feed",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Weingart Road Junction",
+     "state": "CT",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Still River",
+     "state": "CT",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "proposed",
+   "stage_basis": "Eversource 2026 FLR: Concept, 2031 (year only)",
+   "docket": "",
+   "sources": [
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-southington-hanover-1690-1355",
+   "name": "Lines 1690/1355 Southington - Hanover partial rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Southington",
+     "state": "CT",
+     "county": "Hartford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hanover",
+     "state": "CT",
+     "county": "New Haven",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.85,
+   "in_service": "2024-11",
+   "stage": "built",
+   "stage_basis": "Eversource 2026 FLR: In-service 11/2024",
+   "docket": "",
+   "sources": [
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-sherwood-norwalk-walk-bridge",
+   "name": "Lines 1028/1146 Sherwood - Fitch St / South Norwalk relocation (Walk Bridge)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Sherwood",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South Norwalk",
+     "state": "CT",
+     "county": "Fairfield",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-05",
+   "stage": "built",
+   "stage_basis": "Eversource 2026 FLR and project page: relocation (partly underground) in service 5/2025",
+   "docket": "",
+   "sources": [
+    "https://portal.ct.gov/-/media/csc/forecast/2026/20260401-eversource-energy-2026-forecast-of-loads-and-resources.pdf",
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/connecticut-projects/norwalk-bridge-transmission-relocation-project"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-greater-cambridge-energy-program",
+   "name": "Greater Cambridge Energy Program 115 kV underground lines",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Cambridge",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Somerville",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Allston (Boston)",
+     "state": "MA",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 8.3,
+   "miles_upgraded": 0,
+   "in_service": "2029-03",
+   "stage": "in construction",
+   "stage_basis": "EFSB 22-03 approved 6/28/2024; construction began Jan 2025; Eversource ISD Q1 2029 (eight new 115 kV lines)",
+   "docket": "MA EFSB 22-03",
+   "sources": [
+    "https://www.mass.gov/info-details/efsb-electric-transmission-line-decisions",
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/massachusetts-projects/greater-cambridge-energy-project"
+   ]
+  },
+  {
+   "key": "kv115-isne-hmlp-weymouth-hingham",
+   "name": "Hingham Municipal Lighting Plant 115 kV underground line, Weymouth tap - Hingham",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Hingham Municipal Lighting Plant",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Weymouth tap station",
+     "state": "MA",
+     "county": "Norfolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hingham substation",
+     "state": "MA",
+     "county": "Plymouth",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 3.2,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "EFSB 24-01 final decision 10/5/2026; ISD Q4 2028",
+   "docket": "MA EFSB 24-01",
+   "sources": [
+    "https://heirp.com/wp-content/uploads/2026/10/EFSB-24-01-Final-Decision-10-05-26.pdf",
+    "https://www.mass.gov/info-details/hmlp-reliability-project"
+   ]
+  },
+  {
+   "key": "kv115-isne-trimount-ess-mystic-115",
+   "name": "Trimount ESS - Mystic 115 kV underground line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Trimount ESS LLC",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Trimount BESS substation (Everett)",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mystic substation #250 (Boston)",
+     "state": "MA",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-03",
+   "stage": "approved",
+   "stage_basis": "EFSB 25-05 final decision Feb 2026 (one 115 kV and one 345 kV line approved); COD 3/18/2028",
+   "docket": "MA EFSB 25-05 / DPU 24-152",
+   "sources": [
+    "https://www.mass.gov/info-details/everett-battery-project",
+    "https://www.mass.gov/info-details/efsb-and-dpu-siting-open-dockets"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-crystal-spring-extension",
+   "name": "Crystal Spring Extension 115 kV line (Mendall Road Tap - Crystal Spring)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Mendall Road Tap",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Crystal Spring",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 3,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "approved",
+   "stage_basis": "EFSB 25-03 final decision 7/29/2026; line on existing ROW in Acushnet and Mattapoisett; no ISD found",
+   "docket": "MA EFSB 25-03 / DPU 24-93/24-94",
+   "sources": [
+    "https://www.mass.gov/info-details/efsb-and-dpu-siting-open-dockets",
+    "https://www.mass.gov/info-details/efsb-electric-transmission-line-decisions"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-andrew-square-dewar-street",
+   "name": "Andrew Square - Dewar Street 115 kV underground line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Andrew Square (South Boston)",
+     "state": "MA",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dewar Street (Dorchester)",
+     "state": "MA",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2.1,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "Eversource project page: completion Q4 2026, restoration ongoing",
+   "docket": "MA EFSB 19-03",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/massachusetts-projects/andrew-square-to-dewar-street-reliability-project",
+    "https://www.mass.gov/info-details/efsb-electric-transmission-line-decisions"
+   ]
+  },
+  {
+   "key": "kv115-isne-ngrid-beverly-n192-cable",
+   "name": "Beverly N-192 Waite St - East Beverly 115 kV underground cable replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Waite Street",
+     "state": "MA",
+     "county": "Essex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Beverly",
+     "state": "MA",
+     "county": "Essex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-04",
+   "stage": "built",
+   "stage_basis": "Project site and City of Beverly: line energized about April 2025",
+   "docket": "MA EFSB 19-04",
+   "sources": [
+    "https://www.beverlyregionaltransmissionreliabilityproject.com/",
+    "https://beverlyma.gov/852/National-Grid-Beverly-Regional-Transmiss"
+   ]
+  },
+  {
+   "key": "kv115-isne-ngrid-t146-wilmington-loop",
+   "name": "T-146 loop into new Wilmington substation",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Wilmington substation",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-11",
+   "stage": "planned",
+   "stage_basis": "National Grid LSP: Planned, Nov-26",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-ngrid-midway-king-street",
+   "name": "Midway - King Street new 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Midway",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "King Street",
+     "state": "MA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-08",
+   "stage": "proposed",
+   "stage_basis": "National Grid LSP: Concept, Aug-30",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-ngrid-j136n-east-winchendon-tap",
+   "name": "J-136N East Winchendon Tap rebuild as double circuit",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "East Winchendon",
+     "state": "MA",
+     "county": "Worcester",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-06",
+   "stage": "proposed",
+   "stage_basis": "National Grid LSP: Proposed, Jun-29",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-ngrid-i135-east-winchendon-extension",
+   "name": "I-135 tap line extension to East Winchendon",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "East Winchendon",
+     "state": "MA",
+     "county": "Worcester",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "proposed",
+   "stage_basis": "National Grid LSP: Proposed, 2028 (year only)",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-ngrid-new-riverside-taps",
+   "name": "New Riverside substation taps off T7/S8 115 kV lines",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MA",
+   "utility": "National Grid",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "New Riverside substation",
+     "state": "MA",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county not determined"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "proposed",
+   "stage_basis": "National Grid LSP: Concept, 2031 (year only)",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national_grid_local_system_plan.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-ucmp-acushnet-new-bedford-142-143",
+   "name": "Acushnet - New Bedford lines 142/143 replacement (UCMP)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Acushnet",
+     "state": "MA",
+     "county": "Bristol",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "New Bedford",
+     "state": "MA",
+     "county": "Bristol",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.2,
+   "in_service": "2028-06",
+   "stage": "in construction",
+   "stage_basis": "Eversource page: construction started summer 2025, ISD summer 2028",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/massachusetts-projects/acushnet-to-new-bedford-line-142-143-maintenance-project"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-ucmp-brighton-electric-ave",
+   "name": "Brighton - Electric Avenue 115 kV cable replacement (UCMP)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Brighton",
+     "state": "MA",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Electric Avenue",
+     "state": "MA",
+     "county": "Suffolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.3,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "Eversource UCMP page: ISD 2029 (year only)",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/underground-cable-modernization/ucmp-brighton-to-electric-avenue"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-ucmp-dover-needham",
+   "name": "Dover - Needham 115 kV cable replacement (UCMP)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Dover",
+     "state": "MA",
+     "county": "Norfolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Needham",
+     "state": "MA",
+     "county": "Norfolk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.3,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "Eversource UCMP page: no ISD given",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/underground-cable-modernization/ucmp-dover-to-needham"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-ucmp-horn-pond-mystic",
+   "name": "Horn Pond (South Woburn) - Mystic 115 kV cable replacement (UCMP)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Horn Pond (Woburn)",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mystic (Everett)",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.7,
+   "in_service": "2028-06",
+   "stage": "proposed",
+   "stage_basis": "Eversource UCMP page: ISD Q2 2028",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/underground-cable-modernization/ucmp-ma/ucmp-horn-pond-to-everett"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-ucmp-mystic-everett",
+   "name": "Mystic - Everett 115 kV cable replacement (UCMP)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Mystic",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Everett",
+     "state": "MA",
+     "county": "Middlesex",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.7,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "Eversource UCMP page: ISD 2030 (year only)",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/underground-cable-modernization/ucmp-mystic-to-everett-line-replacement"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-springfield-1322-breckwood-east-springfield",
+   "name": "Line 1322 Breckwood - East Springfield cable replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Breckwood",
+     "state": "MA",
+     "county": "Hampden",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Springfield",
+     "state": "MA",
+     "county": "Hampden",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.8,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "Eversource page: completion Q2 2030",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/underground-cable-modernization/ucmp-springfield-line-1322"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-springfield-1433-breckwood-west-springfield",
+   "name": "Line 1433 Breckwood - West Springfield cable replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Breckwood",
+     "state": "MA",
+     "county": "Hampden",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Springfield",
+     "state": "MA",
+     "county": "Hampden",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.4,
+   "in_service": "2031-09",
+   "stage": "planned",
+   "stage_basis": "Eversource page: completion Q3 2031",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/underground-cable-modernization/ucmp-ma/ucmp-springfield-line-1433"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-springfield-1544-1755-clinton-west-springfield",
+   "name": "Lines 1544/1755 Clinton - West Springfield XLPE replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MA",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Clinton",
+     "state": "MA",
+     "county": "Hampden",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Springfield",
+     "state": "MA",
+     "county": "Hampden",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.1,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "Eversource page: completion Q2 2027",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/underground-cable-modernization/ucmp-springfield"
+   ]
+  },
+  {
+   "key": "kv115-isne-cmp-raven-farm-bayside",
+   "name": "Greater Portland Phase 1: Raven Farm - Bayside 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Raven Farm",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bayside (Portland)",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 12.2,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "MPUC CPCN case 2025-00276 pending (filing found complete July 2026)",
+   "docket": "MPUC 2025-00276",
+   "sources": [
+    "https://www.cmpco.com/ourcompany/reliableservice/greater-portland-transmission-upgrades-projects",
+    "https://mpuc-cms.maine.gov/CQM.Public.WebUI/Common/CaseMaster.aspx?CaseNumber=2025-00276&FRM=0"
+   ]
+  },
+  {
+   "key": "kv115-isne-cmp-bayside-south-portland",
+   "name": "Greater Portland Phase 2: Bayside - South Portland loop 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Bayside (Portland)",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South Portland",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CMP project page: Phase 2, no date",
+   "docket": "",
+   "sources": [
+    "https://www.cmpco.com/ourcompany/reliableservice/greater-portland-transmission-upgrades-projects"
+   ]
+  },
+  {
+   "key": "kv115-isne-cmp-old-orchard-beach-scarborough",
+   "name": "Greater Portland Phase 2: Old Orchard Beach - Scarborough 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Old Orchard Beach",
+     "state": "ME",
+     "county": "York",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Scarborough",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CMP project page: Phase 2, no date",
+   "docket": "",
+   "sources": [
+    "https://www.cmpco.com/ourcompany/reliableservice/greater-portland-transmission-upgrades-projects"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-s136-whitefield-berlin",
+   "name": "S136 Whitefield - Berlin Eastside 115 kV line rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NH",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Whitefield",
+     "state": "NH",
+     "county": "Coos",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Berlin Eastside",
+     "state": "NH",
+     "county": "Coos",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 26,
+   "in_service": "2026-06",
+   "stage": "in construction",
+   "stage_basis": "Eversource page: ISD Q2 2026; completion not confirmed",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/new-hampshire-projects/whitefield-berlin-line-rebuild"
+   ]
+  },
+  {
+   "key": "kv115-isne-es-f162-a164-greggs-jackman",
+   "name": "F162/A164 Greggs - Jackman 115 kV line rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NH",
+   "utility": "Eversource",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Greggs",
+     "state": "NH",
+     "county": "Hillsborough",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Jackman",
+     "state": "NH",
+     "county": "Hillsborough",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 20.58,
+   "in_service": "2026-03",
+   "stage": "built",
+   "stage_basis": "Eversource page: construction Q4 2024 - Q1 2026, described as complete",
+   "docket": "",
+   "sources": [
+    "https://www.eversource.com/residential/about/transmission-distribution/projects/new-hampshire-projects/greggs-substation-to-jackman-substation-simultaneous-line-rebuild-project"
+   ]
+  },
+  {
+   "key": "kv115-isne-rie-woonsocket-nasonville-u170",
+   "name": "Woonsocket - Nasonville new U-170 115 kV line and B23 Nasonville - West Farnum rebuild",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Woonsocket",
+     "state": "RI",
+     "county": "Providence",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Nasonville",
+     "state": "RI",
+     "county": "Providence",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Farnum",
+     "state": "RI",
+     "county": "Providence",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "RI EFSB SB-2025-01 open; advisory opinion found need not proven; final hearing July 2026; 4.7 mi total",
+   "docket": "RI EFSB SB-2025-01",
+   "sources": [
+    "https://ripuc.ri.gov/Docket-SB-2025-01",
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2025-10/SB-2025-01%20Preliminary%20Hearing%20Order%20-%20Final%20w-%20Signatures.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-rie-q143s-r144-admiral-st-woonsocket",
+   "name": "Q143S/R144 Admiral St Cable Terminal - Woonsocket 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Admiral Street Cable Terminal (Providence)",
+     "state": "RI",
+     "county": "Providence",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Woonsocket",
+     "state": "RI",
+     "county": "Providence",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.5,
+   "in_service": "2028-04",
+   "stage": "proposed",
+   "stage_basis": "RI EFSB SB-2025-02: notice of intent denied (Order 176), full application required; RIE ISD April 2028",
+   "docket": "RI EFSB SB-2025-02",
+   "sources": [
+    "https://ripuc.ri.gov/Docket-SB-2025-02",
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-05/SB-2025-02%20-%20QR%20Line%20Order176.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-rie-johnston-tap-rebuild",
+   "name": "Johnston Tap T172S-2 / S171-2 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Johnston",
+     "state": "RI",
+     "county": "Providence",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.9,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "RI EFSB Order 172 (SB-2025-03); RIE: ready for load Dec 2025, in service by March 2026",
+   "docket": "RI EFSB SB-2025-03",
+   "sources": [
+    "https://ripuc.ri.gov/Docket-SB-2025-03",
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2025-12/EFSB%20Order%20172%20-%20SB-2025-03%20Johnston%20Tap%20Line%20REV.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-rie-bristol-warren-tap-rebuild",
+   "name": "Bristol & Warren Tap F184N-4&5 / E183-3 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Warren",
+     "state": "RI",
+     "county": "Bristol",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bristol",
+     "state": "RI",
+     "county": "Bristol",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.2,
+   "in_service": "2026-06",
+   "stage": "approved",
+   "stage_basis": "RI EFSB SB-2025-04 approved 3/26/2026; ISD Q2 2026; completion not confirmed",
+   "docket": "RI EFSB SB-2025-04",
+   "sources": [
+    "https://ripuc.ri.gov/Docket-SB-2025-04",
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-02/Docket%20SB-2025-04%20-%20TNEC%27s%20Response%20to%20EFSB%27s%20Record%20Request%20-%2001-30-26.pdf"
+   ]
+  },
+  {
+   "key": "kv115-isne-rie-wickford-junction-tap",
+   "name": "Wickford Junction 115 kV tap line (under 1,000 ft)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Wickford Junction (North Kingstown)",
+     "state": "RI",
+     "county": "Washington",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "proposed",
+   "stage_basis": "RI EFSB SB-2026-01 notice of intent open; completion 2027 (year only)",
+   "docket": "RI EFSB SB-2026-01",
+   "sources": [
+    "https://ripuc.ri.gov/Docket-SB-2026-01",
+    "https://ripuc.ri.gov/general-information/efsb"
+   ]
+  },
+  {
+   "key": "kv115-isne-rie-l14-m13-mainline-tiverton-portsmouth",
+   "name": "L14/M13 mainline 115 kV rebuild, Tiverton - Portsmouth",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Tiverton",
+     "state": "RI",
+     "county": "Newport",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Portsmouth",
+     "state": "RI",
+     "county": "Newport",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "RI EFSB SB-2024-04 open; no ISD found",
+   "docket": "RI EFSB SB-2024-04",
+   "sources": [
+    "https://ripuc.ri.gov/Docket-SB-2024-04"
+   ]
+  }
+ ]
+}

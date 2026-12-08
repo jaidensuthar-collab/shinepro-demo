@@ -1,0 +1,4563 @@
+{
+ "source": "Line Watch 115 kV sweep, West (Dec 8, 2026): WestConnect public TPPL project list (Oct 21, 2026), NorthernGrid 2024-25 RTP and 2026-27 study scope, El Paso Electric 2026 System Expansion Plan and project pages, Colorado Rule 3627 2026 ten-year plan (PSCo, Tri-State, Black Hills, CSU), 2026 WECC Annual Progress Reports (NVE, BHC, PSE, PGE, BPA, PNM, TSGT, PSCo), NV Energy 2026 IRP, BPA 2025 Transmission Plan, Avista system assessment and IRP TAC, PacifiCorp LTSP, PNM NMPRC filings, Idaho PUC case",
+ "checked": "2026-12-08",
+ "swept": [
+  "WestConnect public TPPL project list, file 10_21_26_wc_tppl_project_list_public.xlsm, All Projects sheet, all 534 rows read (193 at 115 kV; IID/SMUD CA rows skipped): https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+  "WestConnect TPPL page (links to current and Feb 2026 lists): https://regplanning.westconnect.com/tppl.htm",
+  "NorthernGrid 2024-2025 Regional Transmission Plan (no 115 kV projects listed): https://www.northerngrid.net/private-media/documents/2024-2025_NorthernGrid_RTP.pdf",
+  "NorthernGrid 2024-2025 Approved Study Scope (no 115 kV rows): https://www.northerngrid.net/private-media/documents/2024_2025_Approved_Study_Scope.pdf",
+  "NorthernGrid 2026-2027 Study Scope, committed/uncommitted/terminal-facility lists (115 kV: Avista Carlin Bay-Ogara, Lewiston 115 kV mitigation, SNPD Getchell): https://www.northerngrid.net/private-media/documents/NG_Study_Scope_2026_2027_yAcCvCa.pdf",
+  "El Paso Electric 2026 System Expansion Plan 2027-2036, Tables 3-6 and Sec. 7 project summaries 2027-2031: https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+  "El Paso Electric project pages (Eastside Loop, Eastwind-Rattlesnake, Wellman-Wiwynn, Bovee-North Loop): https://www.epelectric.com/company/projects",
+  "Colorado Rule 3627 2026 combined 10-year plan (Proceeding 26M-0051E) Table 1 and utility sections: https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+  "Colorado Rule 3627 2026 Appendix F (Public Service project sheets): https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf",
+  "Colorado Rule 3627 2026 Appendix E (Tri-State project sheets): https://tristate.coop/wp-content/uploads/2026/08/appendix-e-tsgt-2026-10-yr-projects.pdf",
+  "Black Hills Colorado Electric 2025 Rule 3206 report: https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2025%20COE%20Rule%203206%20Report%20and%20Appendices.pdf",
+  "WECC 2026 Annual Progress Reports NVE, BHC, PSE, PSCo, PGE, BPA, EPE, PNM, AVA, TSGT, PacifiCorp: https://www.wecc.org/sites/default/files/documents/progress_report/2026/NVE%202026%20APR.pdf (same pattern for each)",
+  "NV Energy 2026 Joint IRP Vol. 2 (application exhibits, action plan list) and Vol. 9 (transmission narrative, approved-projects table): https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf ; https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-9.pdf",
+  "PUCN Docket 26-05007 status (draft Phase I order Sept 2026, Phase II/III hearings Oct-Nov 2026) via search results",
+  "BPA 2025 Transmission Plan (Attachment K) incl. Sec. 11.1 project list by planning area: https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf",
+  "Avista 2027 IRP T&D TAC presentation (Oct 7, 2026): https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2027/2027-irp-td-tac-presentations-final.pdf",
+  "Avista 2025-2026 System Assessment (Attachment K local planning report), Table 1: https://www.myavista.com/-/media/myavista/content-documents/about-us/dpag/20252026-avista-system-assessmentredactedva.pdf",
+  "Idaho PUC Case AVU-E-26-10 notice (Carlin Bay-O'Gara 115 kV CPCN) and Avista project page: https://puc.idaho.gov/Fileroom/PublicFiles/ELEC/AVU/AVUE2610/OrdNotc/20260831Notice_of_Application_Order_No_37151.pdf",
+  "PacifiCorp Local Transmission System Plan 2024-2025 Q4 draft (read through a fetch service; PACE and PACW project lists): https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf",
+  "PNM filings: Rule 440 No. 1329 Mesa del Sol (25-00088-UT errata), Hakimian testimony in 345 kV CCN, Mid-State routing testimony, 2025 rate case T&D testimony: https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2025%20PNM%20Econ%20Dev/25-00088-UT%2020260114%20PNM_Notice_of_Errata.pdf ; https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2026%20PNM%20CCN%20345kv/Hakimian.pdf ; https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2026%20PNM%20MidState%20Transmission/Adam%20McClellan.pdf ; https://www.pnmresources.com/~/media/Files/P/PNM-Resources/rates-and-filings/2025%20Rate%20Request/08%20-%20Warner%20Transmission%20and%20Distribution.pdf",
+  "NorthWestern Energy 2026 Montana IRP (transmission sections, via search) - no specific 115 kV line projects found"
+ ],
+ "blocked": [
+  "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf: direct curl fails TLS verification through the proxy; read only via an excerpt fetch service, so PacifiCorp lists may be incomplete"
+ ],
+ "left_out": {
+  "epe-austin-marlow": "Austin - Marlow 115 kV rebuild (TPPL In-Service 2023, year only): cannot confirm energized Dec 2023 or later",
+  "epe-alamo-lines": "Alamo - Bovee, Alamo - Wicked new 115 kV and Alamo - San Felipe 69->115 kV (TPPL 2030): not in EPE 2026 SEP; appear superseded by Tornillo 115 kV lines",
+  "epe-apollo-moongate": "Apollo - Moongate / Arroyo - Moongate 115 kV (TPPL 2027/2031): EPE 2026 SEP moves them to May 2034, outside window",
+  "epe-after-2031": "EPE 2026 SEP 115 kV lines dated 2032-2036 (Ascarate-Trowbridge, Rattlesnake-Tuskegee, Newman-Milagro, Anthony-Newman, Jornada-Arroyo, Anthony-Talavera, Diablo-Verde, Marlow-Trowbridge, Newman-McCombs 1/2, Future-4 lines, Arroyo-Talavera, Montoya-Thorn, Santa Teresa-Verde, Caliente-MPS, Montoya-Nuway, Rio Grande-Executive-Sunset North): outside window",
+  "epe-69kv": "EPE 69 kV reconductors (Americas-Bovee, Lane-Americas, Rio Bosque-Ascarate, Clint-San Felipe, Socorro-Valley, Bovee-Valley, Rio Grande-Sunset): under 115 kV",
+  "epe-eastwind-sub": "Eastwind 115 kV substation & related line reconfiguration (Dec-26): line work not described",
+  "psco-mitchell-creek-vineland": "PSCo Mitchell Creek - Ute and Vineland - Ute 69 kV rebuilds: 69 kV",
+  "psco-poder-substation": "PSCo Poder (Stock Show) substation tap of Circuit 9547 (>1 mi): mainly substation; no date in App. F",
+  "tsgt-montrose-ecec-dp": "Tri-State Montrose 115 kV interconnect, Eastern Colorado Energy Center (Hell Creek Tap ring bus), Rolling Meadows/Iron Mountain/Sunrise/Thoreau delivery points: substation/terminal work only",
+  "wapa-lovell-yellowtail": "WAPA RM Lovell - Yellowtail #1/#2 115 kV rebuild (TPPL Under Construction, ISD 2023): stale date, no current ISD; WAPA RM now in SPP RTO West",
+  "wapa-glendo-podolak": "WAPA RM Glendo - Podolak 69->115 kV (TPPL Planned 2024): stale date, no current status",
+  "srp-coolidge-hayden": "SRP Coolidge - Hayden 115 kV reroute (TPPL Conceptual, ISD 2024): stale date, no current status",
+  "csu-flying-horse": "CSU Flying Horse - Monument 115 kV series reactor: equipment only",
+  "nve-109-reconductor": "NV Energy #109 120 kV reconductor 6 mi (2026 IRP, 2030): line ends not stated",
+  "nve-124-clearance": "NV Energy Walker River - Buckeye #124 120 kV clearance fix (5 structures): minor clearance work, not a rebuild/uprate as described",
+  "bpa-completed": "BPA Cosmopolis-Satsop Park No.1 upgrade, South Elma-Satsop Park impairments, Astoria-Driscoll rebuild, McNary-Paterson Tap 115 kV line, Red Mountain-Horn Rapids reconductor: listed Completed in 2025 plan without dates",
+  "bpa-palisades-161": "BPA Cattle Creek-Palisades-Swan Valley rebuild: converted to 161 kV (138 kV+ list)",
+  "bpa-gerp2-115": "BPA GERP 2.0 North of Pearl / North of Marion 115 kV items (Keeler-Sherwood repurpose, Oregon City-Chemawa crossing): proposed with no date beyond 2030-2032 GERP schedules",
+  "ava-pine-street-rathdrum": "Avista Pine Street - Rathdrum 115 kV rebuild: under construction but no ISD given",
+  "ava-completed": "Avista Ninth & Central - Sunset reconductor and Boulder - Irvin #1 0.25 mi rebuild: complete, no date",
+  "pse-west-sound": "PSE West Sound Grid Improvements (new 18-mi Kitsap - Lemolo 115 kV, South Bremerton - Long Lake reconductor): planned operating date 2035, outside window",
+  "pac-pilot-butte": "PacifiCorp Pilot Butte area 69->115 kV conversion: ISD 6/2032, outside window",
+  "snpd-getchell": "Snohomish PUD Getchell 115 kV switching station loops (Snohomish-Murray, Delta-Stimson Crossing): in NorthernGrid scope without year; not a sweep-region utility list read in full",
+  "pnm-form1-rebuilds": "PNM Norton - Hernandez, Belen - Sun Ranch, Person - Kirtland 115 kV rebuilds: seen only as 2024 FERC Form 1 cost lines, status/dates unclear",
+  "mdu-poplar": "Montana-Dakota Poplar 60 kV -> 115 kV double circuit (MT DEQ grant Aug 2026): eastern MT outside WECC, no ISD",
+  "idaho-power-aps-srp-tep": "Idaho Power (138 kV+) and APS/TEP lines: none at 115-137 kV found in TPPL beyond those listed"
+ },
+ "projects": [
+  {
+   "key": "kv115-west-epe-chaparral-mccloud-east-escondido",
+   "name": "Chaparral - McCloud East - Escondido 115 kV Line Reconductor and Loop-in at McCloud East",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Chaparral",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "McCloud East",
+     "state": "TX",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Escondido",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.7,
+   "in_service": "2027-01",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 System Expansion Plan (2027-2036) Table 3/Sec. 7: reconductor Chaparral-Escondido 115 kV and cut in new McCloud East 115 kV substation (McCloud East sub listed Jan-26), ISD January 2027; WestConnect TPPL (Oct 2026) gives 9.697 mi, Texas.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-san-felipe-sparks-conversion",
+   "name": "Sparks - San Felipe 69 kV to 115 kV Line Conversion and Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Sparks",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "San Felipe",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13.3,
+   "in_service": "2026-01",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 3 (projects scheduled before 2027 peak): rebuild, reconductor and voltage conversion 69->115 kV of San Felipe-Sparks line, planned/actual ISD Jan-26; energization not confirmed. TPPL: 13.3 mi, Texas.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-pellicano-montwood",
+   "name": "Pellicano - Montwood 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Pellicano",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Montwood",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.8,
+   "in_service": "2026-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 3: reconductor Pellicano-Montwood 115 kV, planned/actual ISD May-26; energization not confirmed. TPPL: 3.8 mi.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-horizon-wicked-san-felipe",
+   "name": "Horizon - Wicked - San Felipe 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Horizon",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wicked",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "San Felipe",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 25.39,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Horizon-Wicked-San Felipe 115 kV line (New), status In-Service, in-service year 2025 (year only), 25.39 mi. Part of the Eastside Loop Expansion (EPE page: PUCT dockets 51476/51480).",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://www.epelectric.com/company/projects/eastside-loop-expansion"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-lane-wrangler",
+   "name": "Lane - Wrangler 115 kV Line Rebuild/Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Lane",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wrangler",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.08,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Lane-Wrangler 115 kV line (Rebuild, Reconductor), In-Service, year 2025 (year only), 1.08 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-wrangler-eastlake",
+   "name": "Wrangler - Eastlake 115 kV Line Rebuild/Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Wrangler",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Eastlake",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.53,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Planned, ISD 2027 (year only), 1.53 mi. Not listed separately in the EPE 2026 SEP tables.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-caliente-vista",
+   "name": "Caliente - Vista 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Caliente",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Vista",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-01",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 3 and Sec. 7.2: reconductor Caliente-Vista 115 kV to 380 MVA, ISD January 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-marvin-reroutes",
+   "name": "Marvin (FE-6) 115 kV Switching Station Line Reroutes (Marvin - Triumph, Marvin - MPS, Marvin - Dell City)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Marvin (FE-6)",
+     "state": "TX",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Triumph",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "MPS",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dell City",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.2: new Marvin (FE-6) 115 kV switching station replacing Coyote; Coyote-Triumph, Coyote-MPS and Coyote-Dell City 115 kV circuits rerouted into Marvin, ISD May 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-horizon-seabeck-wicked",
+   "name": "Horizon - Seabeck - Wicked 115 kV Loop-in at Seabeck",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Horizon",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Seabeck",
+     "state": "TX",
+     "county": "El Paso",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wicked",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.05,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.2: new Seabeck 115 kV switching station (Eastside Loop Expansion) splitting Horizon-Wicked 115 kV, ISD May 2027. TPPL lists Seabeck-Horizon rebuild 7.05 mi (2027).",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://www.epelectric.com/company/projects/eastside-loop-expansion"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-marvin-seabeck",
+   "name": "Marvin - Seabeck 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Marvin",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Seabeck",
+     "state": "TX",
+     "county": "El Paso",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 3 and Sec. 7.2: new 115 kV circuit Marvin-Seabeck, 380 MVA, ISD May 2027. Length not stated (TPPL: TBD).",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-caliente-diamond-head",
+   "name": "Caliente - Diamond Head 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Caliente",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Diamond Head",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 3 and Sec. 7.2: reconductor to 380 MVA, ISD May 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-rio-grande-ripley",
+   "name": "Rio Grande - Ripley 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Rio Grande",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ripley",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 3 and Sec. 7.2: reconductor to 380 MVA, ISD May 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-thorn-ripley",
+   "name": "Thorn - Ripley 115 kV Line Rebuild/Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Thorn",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ripley",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.86,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Table 3 and Sec. 7.2: rebuild/reconductor to 380 MVA, ISD May 2027. TPPL: 1.86 mi.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-eastlake-wiwynn-sparks",
+   "name": "Eastlake - Wiwynn - Sparks 115 kV Loop-in at Wiwynn and Wiwynn - Sparks Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Eastlake",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wiwynn",
+     "state": "TX",
+     "county": "El Paso",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sparks",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-10",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.2: split Eastlake-Sparks 115 kV to introduce Wiwynn 115 kV substation and reconductor Wiwynn-Sparks to 380 MVA, ISD Oct 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-seabeck-rattlesnake-wicked",
+   "name": "Seabeck - Rattlesnake - Wicked 115 kV Loop-in at Rattlesnake",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Seabeck",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rattlesnake",
+     "state": "TX",
+     "county": "El Paso",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wicked",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.3: new Rattlesnake 115 kV substation splitting the Seabeck-Wicked 115 kV line, ISD May 2028.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-dyer-austin-conversion",
+   "name": "Dyer - Austin 69 kV to 115 kV Line Conversion",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Dyer",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Austin",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.3: Dyer 69 kV bus conversion to 115 kV including the Dyer-Austin transmission line, ISD May 2028.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-eastwind-rattlesnake",
+   "name": "Eastwind - Rattlesnake 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Eastwind",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rattlesnake",
+     "state": "TX",
+     "county": "El Paso",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-11",
+   "stage": "proposed",
+   "stage_basis": "EPE project page: CCN application filed with PUCT June 30, 2026 (Docket 59899), decision anticipated Jan 2027, energize Nov 2028; 2026 SEP lists ISD May 2028.",
+   "docket": "59899",
+   "sources": [
+    "https://www.epelectric.com/company/projects/eastwind-rattlesnake",
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-anthony-vado-salopek",
+   "name": "Anthony - Vado - Salopek 115 kV Loop-in at Vado and Rebuild/Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Anthony",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Vado",
+     "state": "NM",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Salopek",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 18.23,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.3: in-and-out of Anthony-Salopek 115 kV at new Vado 345/115 kV substation; Anthony-Vado and Vado-Salopek rebuilt/reconductored to 380 MVA, ISD May 2028. TPPL: 6.39 + 11.84 mi, New Mexico.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-jornada-leasburg",
+   "name": "Jornada - Leasburg 115 kV Reconductor and Leasburg Cut-in (Jornada - Hatch)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Jornada",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Leasburg",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hatch",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.3: Leasburg cut into Jornada-Hatch 115 kV and Jornada-Leasburg reconductored to 380 MVA, ISD May 2028.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-americas-bovee-conversion",
+   "name": "Americas - Wellman - Bovee 69 kV to 115 kV Conversion, Reconductor and Loop-in at Wellman",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Americas",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wellman",
+     "state": "TX",
+     "county": "El Paso",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bovee",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.4: convert Americas-Bovee 69 kV line to 115 kV and reconductor (380 MVA), and cut in new Wellman 115 kV substation (ISD Mar/May 2029).",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-americas-lane-conversion",
+   "name": "Americas - Wiwynn - Lane 69 kV to 115 kV Conversion, Reconductor and Loop-in at Wiwynn",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Americas",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wiwynn",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lane",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.4: convert Americas-Lane 69 kV to 115 kV, reconductor to 380 MVA and loop in at Wiwynn, ISD May 2029. TPPL: 3 mi (2031).",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-marvin-pine-seabeck",
+   "name": "Marvin - Pine - Seabeck 115 kV Loop-in at Pine",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Marvin",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pine",
+     "state": "TX",
+     "county": "El Paso",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Seabeck",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.4: new Pine 345/115 kV substation splitting Seabeck-Marvin 115 kV, ISD May 2029. (TPPL still lists older Pine-Seabeck new 8.88 mi and Marvin-Pine reconductor 5.72 mi for 2031.)",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-bovee-tornillo",
+   "name": "Bovee - Tornillo 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Bovee",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tornillo",
+     "state": "TX",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.4: new 115 kV line, 380 MVA, ISD May 2029.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-san-felipe-tornillo",
+   "name": "San Felipe - Tornillo 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "San Felipe",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tornillo",
+     "state": "TX",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.4: new 115 kV line, 380 MVA, ISD May 2029.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-tornillo-wicked",
+   "name": "Tornillo - Wicked 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Tornillo",
+     "state": "TX",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wicked",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.4: new 115 kV line, 380 MVA, ISD May 2029.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-wellman-wiwynn",
+   "name": "Wellman - Wiwynn 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Wellman",
+     "state": "TX",
+     "county": "El Paso",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wiwynn",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-03",
+   "stage": "proposed",
+   "stage_basis": "EPE project page: CCN application filed with PUCT Nov 6, 2026 (Docket 60462), decision anticipated May 2027, energize Mar 2029; 2026 SEP ISD May 2029. Both ends in City of Socorro, El Paso County.",
+   "docket": "60462",
+   "sources": [
+    "https://www.epelectric.com/company/projects/wellman-wiwynn",
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-bovee-north-loop",
+   "name": "Bovee - North Loop 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Bovee",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Loop",
+     "state": "TX",
+     "county": "El Paso",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-03",
+   "stage": "proposed",
+   "stage_basis": "EPE project page (Dec 2026): PUCT CCN Docket 60555, application filing listed as Dec 11, 2026, decision anticipated June 2027, energize Mar 2029. The 2026 SEP lists it for May 2033; page date used.",
+   "docket": "60555",
+   "sources": [
+    "https://www.epelectric.com/company/projects/bovee-northloop",
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-tw1-domenici",
+   "name": "T_W1 - Domenici (WS-3) 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX, NM",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "T_W1",
+     "state": "NM",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Domenici (WS-3)",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 5,
+   "miles_upgraded": 0,
+   "in_service": "2030-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.5: new 115 kV line T_W1-Domenici (WS-3), ISD May 2030. TPPL: 5 mi, states \"Multiple\". End states not given by source; T_W1 sits on the Lava-Diablo 345 kV line.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-airport-arroyo",
+   "name": "Airport - Arroyo 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Airport",
+     "state": "NM",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Arroyo",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 15,
+   "miles_upgraded": 0,
+   "in_service": "2031-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.6: new 760 MVA 115 kV line, ISD May 2031. TPPL: 15 mi, New Mexico.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-escondido-oro-grande",
+   "name": "Escondido - Oro Grande 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX, NM",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Escondido",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Oro Grande",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 25,
+   "in_service": "2031-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.6: reconductor to 380 MVA, ISD May 2031. TPPL: 25 mi, states \"Multiple\".",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-epe-oro-grande-amrad",
+   "name": "Oro Grande - Amrad 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "El Paso Electric",
+   "market": "WECC",
+   "ends": [
+    {
+     "name": "Oro Grande",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Amrad",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.86,
+   "in_service": "2031-05",
+   "stage": "planned",
+   "stage_basis": "EPE 2026 SEP Sec. 7.6: reconductor to 380 MVA, ISD May 2031. TPPL: 7.86 mi, New Mexico.",
+   "docket": "",
+   "sources": [
+    "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-pnm-sky-ranch-115",
+   "name": "Sun Ranch - Rattlesnake 115 kV Line (New) with Belen/Huning Ranch - Sun Ranch Rebuilds and Person - Tome 46 to 115 kV Conversion (Sky Ranch)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "PNM",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Sun Ranch",
+     "state": "NM",
+     "county": "Valencia",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rattlesnake",
+     "state": "NM",
+     "county": "Valencia",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Huning Ranch",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Person",
+     "state": "NM",
+     "county": "Bernalillo",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tome",
+     "state": "NM",
+     "county": "Valencia",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-04",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026) \"New Sun Switching Station\": In-Service, 18 mi, new Sun Ranch 115 kV station, Sun Ranch-Rattlesnake new 115 kV line, upgrade Sun Ranch-Huning Ranch, 46->115 kV conversion. PNM rate-case testimony (24-00089-UT) lists Sky Ranch I online 4/12/2024; month taken from that.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://www.pnmresources.com/~/media/Files/P/PNM-Resources/rates-and-filings/2025%20Rate%20Request/08%20-%20Warner%20Transmission%20and%20Distribution.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pnm-mesa-del-sol",
+   "name": "Prosperity - Studio 115 kV Rebuild and New Studio - Sol - Sandia 115 kV Line (Mesa del Sol)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "PNM",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Prosperity",
+     "state": "NM",
+     "county": "Bernalillo",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Studio",
+     "state": "NM",
+     "county": "Bernalillo",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sol",
+     "state": "NM",
+     "county": "Bernalillo",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sandia",
+     "state": "NM",
+     "county": "Bernalillo",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-06",
+   "stage": "proposed",
+   "stage_basis": "PNM Rule 440 Filing No. 1329 (NMPRC Docket 25-00088-UT, filed Dec 2025; errata Jan 14, 2026): rebuild Prosperity-Studio radial 115 kV to 350 MVA and build new Studio-Sol-Sandia 115 kV; multi-phase, completion expected by June 2029.",
+   "docket": "25-00088-UT",
+   "sources": [
+    "https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2025%20PNM%20Econ%20Dev/25-00088-UT%2020260114%20PNM_Notice_of_Errata.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pnm-westpointe",
+   "name": "Westpointe 345/115 kV Station and Two 115 kV Lines to Rattlesnake",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "PNM",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Westpointe",
+     "state": "NM",
+     "county": "Valencia",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rattlesnake",
+     "state": "NM",
+     "county": "Valencia",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "PNM testimony (Hakimian, CCN 26-00041, 2026): Westpointe project in Valencia County with 345 kV station, 345/115 kV transformer and two 115 kV lines to existing Rattlesnake station; filed under SB 170 (Docket 25-00088-UT). No ISD given.",
+   "docket": "25-00088-UT",
+   "sources": [
+    "https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2026%20PNM%20CCN%20345kv/Hakimian.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pnm-prosperity-sandia",
+   "name": "Prosperity - Sandia 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "PNM",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Prosperity",
+     "state": "NM",
+     "county": "Bernalillo",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sandia",
+     "state": "NM",
+     "county": "Bernalillo",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 9,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "PNM CCN application for Rio Puerco-Pajarito-Prosperity 345 kV (NMPRC 26-00041; system study in Hakimian testimony): supporting new high-capacity Prosperity-Sandia 115 kV line (~9 mi) to be filed under Rule 440 after the 345 kV project (345 kV ISD Q1 2029). No 115 kV ISD given.",
+   "docket": "",
+   "sources": [
+    "https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2026%20PNM%20CCN%20345kv/Hakimian.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pnm-richmond-prager",
+   "name": "Richmond - Prager 115 kV Line Reconductor (advanced conductor)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "PNM",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Richmond",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Prager",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.5,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "PNM testimony (Hakimian, 2026): planned upgrade of the ~3.5-mile Prager-Richmond 115 kV line to advanced conductor, completion 2028 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2026%20PNM%20CCN%20345kv/Hakimian.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pnm-mid-state-wl-rebuild",
+   "name": "Willard - Hidden Mountain area 115 kV (WL line) Rebuild as 345/115 kV Double Circuit (Mid-State)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "PNM",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Willard",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hidden Mountain",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 31,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "PNM Mid-State 345 kV CCN/location application filed Oct 30, 2026 (routing study, McClellan testimony): preferred route rebuilds ~31 mi of existing PNM WL 115 kV line onto new 345/115 kV double-circuit structures between Willard and near Hidden Mountain. No ISD found in the pages read.",
+   "docket": "",
+   "sources": [
+    "https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2026%20PNM%20MidState%20Transmission/Adam%20McClellan.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-tsgt-nenm-gladstone-springer",
+   "name": "Gladstone - Springer 115 kV Line (New) (NENM Reliability Improvement)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Tri-State Generation and Transmission",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Gladstone",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Springer",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 32,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "WestConnect TPPL (Oct 2026): NENM Reliability Improvement, Conceptual, ISD TBD; new 32-mile 795 ACSR 115 kV line Gladstone-Springer.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-tsgt-nenm-hess-bravo-dome",
+   "name": "Gladstone-Hess 115 kV South Terminus - Clapham-Bravo Dome 115 kV South Terminus Line (New) (NENM Reliability Improvement)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Tri-State Generation and Transmission",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Gladstone-Hess line south terminus (Hess)",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Clapham-Bravo Dome line south terminus (Bravo Dome)",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 29,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "WestConnect TPPL (Oct 2026): NENM Reliability Improvement, Conceptual, ISD TBD; new 29-mile 1272 ACSR 115 kV line between the southern termini of the Gladstone-Hess and Clapham-Bravo Dome 115 kV lines.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-tsgt-slater-double-circuit",
+   "name": "Del Camino Tap - Slater 115 kV Double Circuit Rebuild (Slater - Longs Peak and Slater - Meadow)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Tri-State Generation and Transmission",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Del Camino Tap",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Slater",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Longs Peak",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Meadow",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.6,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "CO Rule 3627 2026 plan App. E (Proceeding 26M-0051E): Under Construction, construction 2025, planned ISD 2026 (year only), 1.6 mi; CPCN not required (C21-0437).",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-e-tsgt-2026-10-yr-projects.pdf",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-tsgt-lost-canyon-main-switch",
+   "name": "Lost Canyon - Main Switch 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CO",
+   "utility": "Tri-State Generation and Transmission",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Lost Canyon",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Main Switch",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 16,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Conceptual, ISD TBD, 16 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-tsgt-burlington-kcea",
+   "name": "Burlington - Burlington (KCEA) 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Tri-State Generation and Transmission",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Burlington",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Burlington (KCEA)",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Conceptual, ISD TBD, 2 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-tsgt-la-junta-tie",
+   "name": "La Junta (Tri-State) - La Junta (Black Hills) 115 kV Tie Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CO",
+   "utility": "Tri-State Generation and Transmission",
+   "market": "West",
+   "ends": [
+    {
+     "name": "La Junta (Tri-State)",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "La Junta (Black Hills)",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0.5,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CO Rule 3627 2026 plan Table 5: La Junta 115 kV Tie, conceptual, ISD TBD, CPCN NR; TPPL: 0.5 mi.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-ncap-ault-cloverly",
+   "name": "Ault - Husky - Collins Street - Cloverly 230/115 kV Line (Northern Colorado Area Plan), operated at 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Ault (WAPA)",
+     "state": "CO",
+     "county": "Weld",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Husky",
+     "state": "CO",
+     "county": "Weld",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Collins Street",
+     "state": "CO",
+     "county": "Weld",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cloverly",
+     "state": "CO",
+     "county": "Weld",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 20,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "CO Rule 3627 2026 plan and App. F: placed in service 2024 (year only), ~20-25 mi built for 230 kV double circuit but initially operated single-circuit 115 kV (PSCo 2026 WECC APR). CPCN R18-0153/C19-0080.",
+   "docket": "17A-0146E",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-metro-water-loop",
+   "name": "Line 9548 115 kV Loop-in to Metro Water Recovery Switching Station",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Metro Water Recovery",
+     "state": "CO",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Line 9548 (Cherokee - Thornton 115 kV)",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0.2,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "CO Rule 3627 2026 plan: customer-funded tap and loop of existing 115 kV Line 9548 into new switching station, placed in service 2025 (year only); App. F: 0.2 mi, In Service.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-avon-gilman",
+   "name": "Avon - Gilman 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Gilman",
+     "state": "CO",
+     "county": "Eagle",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Avon",
+     "state": "CO",
+     "county": "Eagle",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 10,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "CO Rule 3627 2026 App. F: Planned, 10 mi, ISD 2029 (year only), no CPCN required (C15-0590); normally open emergency backup for Holy Cross Energy.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-cherokee-broomfield",
+   "name": "Cherokee - Federal Heights - Semper - Broomfield 115 kV Circuits 9055/9558/9464 Uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Cherokee",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Federal Heights",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Semper",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Broomfield",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 26.3,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "CO Rule 3627 2026 App. F: Planned, 10 + 12.3 + 4 mi, ISD 2029 (year only); CPCN granted by Decision R26-0001, Proceeding 24A-0560E.",
+   "docket": "24A-0560E",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-9335-arapahoe-bancroft",
+   "name": "Arapahoe - South Tap - Bancroft 115 kV Circuit 9335 Uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Arapahoe",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South Tap",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bancroft",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.8,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "CO Rule 3627 2026 App. F: Planned, 6.8 mi, ISD 2029 (year only); CPCN granted by Decision R26-0001, Proceeding 24A-0560E.",
+   "docket": "24A-0560E",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-9332-arapahoe-gray-street",
+   "name": "Arapahoe - Air Liquide Tap - South - Gray Street 115 kV Circuit 9332 Uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Arapahoe",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Gray Street",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "CO Rule 3627 2026 App. F: Planned, ISD 2030 (year only), length N/A; CPCN granted by Decision R26-0001, Proceeding 24A-0560E.",
+   "docket": "24A-0560E",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-9542-cherokee-sub-a",
+   "name": "Cherokee - New Substation A 115 kV Circuit 9542 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Cherokee",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "New Substation A",
+     "state": "CO",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.85,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "CO Rule 3627 2026 App. F: Planned, 5.85 mi, ISD 2030 (year only); CPCN granted by Decision R26-0001, Proceeding 24A-0560E.",
+   "docket": "24A-0560E",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-9546-cherokee-mapleton-sub-a",
+   "name": "Cherokee - Mapleton - New Substation A 115 kV Circuit 9546 Uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Cherokee",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mapleton",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "New Substation A",
+     "state": "CO",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "CO Rule 3627 2026 App. F: Planned, 3 mi, ISD 2030 (year only); CPCN granted by Decision R26-0001, Proceeding 24A-0560E.",
+   "docket": "24A-0560E",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-9549-cherokee-conoco-sub-a",
+   "name": "Cherokee - Conoco - New Substation A 115 kV Circuit 9549 Uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Cherokee",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Conoco",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "New Substation A",
+     "state": "CO",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.7,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "CO Rule 3627 2026 App. F: Planned, 3.7 mi, ISD 2030 (year only); CPCN granted by Decision R26-0001, Proceeding 24A-0560E.",
+   "docket": "24A-0560E",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-cherokee-sub-a-new",
+   "name": "Cherokee - New Substation A 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Cherokee",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "New Substation A",
+     "state": "CO",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 3.1,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "CO Rule 3627 2026 App. F: Planned, 3.1 mi new 115 kV line, ISD 2030 (year only); CPCN granted by Decision R26-0001, Proceeding 24A-0560E.",
+   "docket": "24A-0560E",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-9955-leetsdale-harrison",
+   "name": "Leetsdale - Harrison 115 kV Circuit 9955 Uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Leetsdale",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Harrison",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.3,
+   "in_service": "2031-12",
+   "stage": "approved",
+   "stage_basis": "CO Rule 3627 2026 App. F: Planned, 3.3 mi, ISD 2031 (year only); CPCN granted by Decision R26-0001, Proceeding 24A-0560E.",
+   "docket": "24A-0560E",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-climax-robinson-rack-gilman",
+   "name": "Climax - Robinson Rack - Gilman 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Climax",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Robinson Rack",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Gilman",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 18.8,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "CO Rule 3627 2026 plan Table 1 (#60): ISD 2029 (year only), CPCN NR; TPPL: rebuild existing 115 kV circuit, 18.8 mi.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-9188-climax-summit",
+   "name": "Climax - Summit 115 kV Circuit 9188 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Climax",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Summit",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 21.7,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Planned, ISD 2027 (year only), 21.7 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-9812-smeltertown-poncha",
+   "name": "Smeltertown - Poncha West 115 kV Circuit 9812 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Poncha West",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Smeltertown",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 30.3,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Planned, ISD 2027 (year only), 30.3 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-eldorado-valmont-ralston",
+   "name": "Eldorado - Valmont - Ralston 115 kV Circuits 9046/9054/9688 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Eldorado",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Valmont",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ralston",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 41.4,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Planned, ISD 2028 (year only), 41.4 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-glenwood-rifle",
+   "name": "Glenwood Springs - Mitchell Creek - New Castle - Rifle 69 kV to 115 kV Conversion",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Glenwood Springs",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mitchell Creek",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "New Castle",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rifle",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 26,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CO Rule 3627 2026 App. F: Conceptual, 26 mi, ISD TBD, upgrade of Glenwood Springs-Rifle 69 kV to 115 kV.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-carbondale-crystal",
+   "name": "Carbondale - Crystal 115 kV Transmission",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Carbondale",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Crystal",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CO Rule 3627 2026 App. F: Conceptual, ISD TBD, length TBD. Source does not say whether it is a new line or a rebuild; listed as new line.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/appendix-f-public-service-projects-2.pdf",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-soda-lakes-bancroft",
+   "name": "Soda Lakes - Allison - Kendrick - Bancroft 115 kV Circuit 8024 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Soda Lakes",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Allison",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Kendrick",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bancroft",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CO Rule 3627 2026 plan, Public Service SB07-100 underway & conceptual projects: rebuild Circuit 8024 Soda Lakes-Allison-Kendrick-Bancroft 115 kV; no date.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-slv-alamosa",
+   "name": "San Luis Valley - Alamosa Terminal 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "San Luis Valley",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Alamosa Terminal",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CO Rule 3627 2026 plan: conceptual San Luis Valley reliability upgrade carried from the 2024 plan, still being evaluated in CCPG SLV subcommittee; no date.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-psco-slv-9431",
+   "name": "San Luis Valley 115 kV Circuit 9431 Uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Xcel Energy (Public Service Co. of Colorado)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "San Luis Valley",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Circuit 9431 far end (not named)",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CO Rule 3627 2026 plan: conceptual San Luis Valley reliability upgrade (Circuit 9431 uprate), still under evaluation; no date. Far terminal not named in source.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bhce-skala-canon-city",
+   "name": "Skala - Cañon City 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Black Hills Colorado Electric",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Skala",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cañon City",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 11 mi; part of West Station-Cañon West 115 kV rebuild. CO Rule 3627 2026 plan says these West Station-West Canon rebuilds were completed in 2025.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bhce-canon-city-hogback",
+   "name": "Cañon City - Hogback 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Black Hills Colorado Electric",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Cañon City",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hogback",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 4 mi; part of West Station-Cañon West 115 kV rebuild. CO Rule 3627 2026 plan says these West Station-West Canon rebuilds were completed in 2025.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bhce-hogback-canon-west",
+   "name": "Hogback - Cañon West 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Black Hills Colorado Electric",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Hogback",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cañon West",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 4 mi; part of West Station-Cañon West 115 kV rebuild. CO Rule 3627 2026 plan says these West Station-West Canon rebuilds were completed in 2025.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bhce-west-station-portland",
+   "name": "West Station - Portland 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Black Hills Colorado Electric",
+   "market": "West",
+   "ends": [
+    {
+     "name": "West Station",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Portland",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 20,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "CO Rule 3627 2026 plan Table 1: last portion of West Station-Canon West 115 kV rebuild, ISD 2026 (year only), CPCN not required (C23-0810); TPPL: 20 mi, Planned.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-bhce-nyberg-la-junta-bypass",
+   "name": "Nyberg - La Junta 115 kV Line (Boone Bypass)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Black Hills Colorado Electric",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Nyberg",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "La Junta",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2025 (year only), line now goes Nyberg-La Junta without connecting to Boone; CO Rule 3627 2026 plan lists it as completed since the 2024 plan.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bhce-airport-industrial-baculite",
+   "name": "Airport Industrial - Baculite Mesa 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Black Hills Colorado Electric",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Airport Industrial",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Baculite Mesa",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CO Rule 3627 2026 plan, Black Hills SB07-100 conclusions: BHCT-G19/G21/G38 LGI studies need higher rating via terminal upgrades and advanced-conductor reconductor; no date.",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-csu-kelker-south-plant",
+   "name": "Kelker - South Plant 115 kV Line (New) (Central System Improvements)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CO",
+   "utility": "Colorado Springs Utilities",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Kelker",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South Plant",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 6,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "CO Rule 3627 2026 plan Table 8: Central System Improvements, new Kelker-South Plant 115 kV line, ISD 2027 (year only); TPPL: 6 mi (2026).",
+   "docket": "",
+   "sources": [
+    "https://tristate.coop/wp-content/uploads/2026/08/2026-combined-10-year-report.pdf",
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-csu-kelker-central-bluff",
+   "name": "Kelker - Central Bluffs 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Colorado Springs Utilities",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Kelker",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Central Bluffs",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026; row last updated Feb 2024): Planned, 115 kV line reconductor, 5 mi, ISD 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-csu-kelker-rock-island",
+   "name": "Kelker - Rock Island 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Colorado Springs Utilities",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Kelker",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rock Island",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026; row last updated Feb 2024): Planned, 115 kV line reconductor, 3 mi, ISD 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-csu-north-plant-central-bluff",
+   "name": "North Plant - Central Bluffs 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Colorado Springs Utilities",
+   "market": "West",
+   "ends": [
+    {
+     "name": "North Plant",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Central Bluffs",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026; row last updated Feb 2024): Planned, 115 kV line reconductor, 3 mi, ISD 2026 (year only).",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-csu-cottonwood-kettle-creek",
+   "name": "Cottonwood - Kettle Creek 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Colorado Springs Utilities",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Cottonwood",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Kettle Creek",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.5,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026; row last updated Feb 2024): Planned, 115 kV line reconductor, 1.5 mi, ISD 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-prpa-drake-timberline",
+   "name": "Drake - Timberline 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "CO",
+   "utility": "Platte River Power Authority",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Drake",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Timberline",
+     "state": "CO",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026; row from Feb 2022): Planned, ISD 2027 (year only); replace several foundations and structures.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-bison-orchard-valley",
+   "name": "Bison - Orchard Valley 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Bison",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Orchard Valley",
+     "state": "WY",
+     "county": "Laramie",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 5,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 5 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-orchard-valley-king-ranch",
+   "name": "Orchard Valley - King Ranch 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Orchard Valley",
+     "state": "WY",
+     "county": "Laramie",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "King Ranch",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 6,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 6 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-bison-west-cheyenne",
+   "name": "Bison - West Cheyenne 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Bison",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Cheyenne",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 12,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 12 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-allison-draw-campstool",
+   "name": "Allison Draw - Campstool 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Allison Draw",
+     "state": "WY",
+     "county": "Laramie",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Campstool",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 5,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 5 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-allison-draw-cpgs",
+   "name": "Allison Draw - Cheyenne Prairie Generating Station 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Allison Draw",
+     "state": "WY",
+     "county": "Laramie",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cheyenne Prairie Generating Station",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 3,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 3 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-happy-jack-north-range-2",
+   "name": "Happy Jack - North Range #2 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Happy Jack",
+     "state": "WY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Range",
+     "state": "WY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0.5,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Planned, ISD 2026 (year only), 0.5 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-sweetgrass-bison-3-4",
+   "name": "Sweetgrass - Bison #3 and #4 115 kV Double Circuit Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Sweetgrass",
+     "state": "WY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bison",
+     "state": "WY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Planned, ISD 2027 (year only), 2 mi double circuit.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-wapa-tucson-oracle",
+   "name": "Tucson - Oracle 115 kV Line Rebuild/Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AZ",
+   "utility": "WAPA Desert Southwest",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Tucson",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Oracle",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 25.4,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026; row from Feb 2024): Planned, ISD 2026 (year only), 25.4 mi; replace wood H-frames and 4/0 Cu with 954 ACSR.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-srp-miami-pinto-valley",
+   "name": "Miami - Pinto Valley 115 kV Line Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AZ",
+   "utility": "Salt River Project",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Miami",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pinto Valley",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.1,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026; row from Jan 2024): Planned, ISD 2026 (year only), 8.1 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-srp-silver-king-tailings",
+   "name": "Oak Flat - Silver King 115 kV Loop to Tailings Switchyard (New Double Circuit)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Salt River Project",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Silver King",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Oak Flat",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tailings Switchyard",
+     "state": "AZ",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 14,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Conceptual, ISD TBD, ~14 mi double circuit from the Oak Flat-Silver King 115 kV line to new Tailings Switchyard; SRP has no CEC yet.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-srp-superior-silver-king-reroute",
+   "name": "Superior - Silver King 115 kV Line Reroute",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Salt River Project",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Superior",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Silver King",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 1.25,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Conceptual, ISD TBD, 1.25-mi new alignment.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-aepco-saguaro-adonis",
+   "name": "Saguaro - Adonis 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Arizona Electric Power Cooperative",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Saguaro (APS)",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Adonis",
+     "state": "AZ",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 8.35,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 8.35 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-aepco-adonis-marana",
+   "name": "Adonis - Marana 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Arizona Electric Power Cooperative",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Adonis",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Marana",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 8,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2025 (year only), 8 mi.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-aepco-marana-loop",
+   "name": "ED-5 - Rattlesnake 115 kV Loop-in at Marana (WAPA line)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Arizona Electric Power Cooperative",
+   "market": "West",
+   "ends": [
+    {
+     "name": "ED-5",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Marana",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rattlesnake",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Marana Substation Rebuild, Under Construction, ISD 2026 (year only), loops in WAPA ED-5-Rattlesnake 115 kV and removes the tap.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-aepco-apache-redington",
+   "name": "Apache-Hayden 115 kV Line Tap - Redington (San Manuel) 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AZ",
+   "utility": "Arizona Electric Power Cooperative",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Apache-Hayden 115 kV line",
+     "state": "AZ",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Redington (at APS San Manuel)",
+     "state": "AZ",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 4.5,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "WestConnect TPPL (Oct 2026): Planned, ISD 2027 (year only), 4.5-mile 115 kV line to new Redington switching station.",
+   "docket": "",
+   "sources": [
+    "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-redwood",
+   "name": "Comstock Meadows - Redwood 120 kV Line (New) (Project Sutro)",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Comstock Meadows",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Redwood",
+     "state": "NV",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-11",
+   "stage": "built",
+   "stage_basis": "NV Energy 2026 WECC APR: new 120 kV line out of Comstock Meadows to new Redwood 120 kV substation (TRIC); Phase 1 energized November 2024.",
+   "docket": "",
+   "sources": [
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/NVE%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-tric-newton",
+   "name": "Tracy - Patrick / Tracy - Newton / Tracy - Pah Rah / Pah Rah - Newton 120 kV Partial Rebuilds (TRIC - Newton)",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Tracy",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Newton",
+     "state": "NV",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pah Rah",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Patrick",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-07",
+   "stage": "planned",
+   "stage_basis": "NV Energy 2026 WECC APR: Newton 120 kV switching station with rebuilds of portions of these four 120 kV lines; ISD pushed to July 2026; completion not confirmed.",
+   "docket": "",
+   "sources": [
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/NVE%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-bordertown-california",
+   "name": "Bordertown - California 120 kV Line (New)",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Bordertown",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "California",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 12,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "approved",
+   "stage_basis": "NV Energy 2026 IRP Vol. 9 approved-projects table (as of Feb 2026): Docket 19-05003, Active, ISD 6/1/2028; 2026 WECC APR says 12-mile line expected by April 2030.",
+   "docket": "19-05003",
+   "sources": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-9.pdf",
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/NVE%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-west-tracy-wild-horse",
+   "name": "West Tracy - Wild Horse 120 kV Line (New)",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "West Tracy",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wild Horse",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 6,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "NV Energy 2026 WECC APR: new 6-mile 120 kV line, expected ISD June 2030.",
+   "docket": "",
+   "sources": [
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/NVE%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-lazy5-fold",
+   "name": "North Redrock - Lazy 5 - Sugarloaf 120 kV Line Fold (Lazy 5 Substation)",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "North Redrock",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lazy 5",
+     "state": "NV",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sugarloaf",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-01",
+   "stage": "planned",
+   "stage_basis": "NV Energy 2026 WECC APR: new Lazy 5 120 kV substation requires a line fold of the North Redrock-Sugarloaf 120 kV line; ISD January 2029.",
+   "docket": "",
+   "sources": [
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/NVE%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-103-pah-rah-spanish-springs",
+   "name": "Pah Rah - Spanish Springs 120 kV Line #103 Reconductor",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Pah Rah",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Spanish Springs",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "proposed",
+   "stage_basis": "NV Energy 2026 IRP (PUCN Docket 26-05007, filed May 2026, decision pending): approval requested to reconductor #103 120 kV between Pah Rah and Spanish Springs, ISD 2029 (year only).",
+   "docket": "26-05007",
+   "sources": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-9.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-129-glendale-valley-road",
+   "name": "Glendale - Valley Road 120 kV Line #129 Reconductor",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Glendale",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Valley Road",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2030-12",
+   "stage": "proposed",
+   "stage_basis": "NV Energy 2026 IRP (Docket 26-05007, pending): Trego Grid BESS network upgrade, reconductor #129 five miles, ISD 2030 (year only).",
+   "docket": "26-05007",
+   "sources": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-9.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-118-eagle-ngpp",
+   "name": "Eagle - NGPP 120 kV Line #118 Rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Eagle",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "NGPP",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "proposed",
+   "stage_basis": "NV Energy 2026 IRP (Docket 26-05007, pending): Valmy geothermal portfolio network upgrades include rebuild of #118 Eagle-NGPP 120 kV with 1026 ACCC, ISD 2030 (year only).",
+   "docket": "26-05007",
+   "sources": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-2.pdf",
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-9.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-lemmon-valley-lazy5",
+   "name": "Lemmon Valley - Lazy 5 120 kV Line (New)",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Lemmon Valley",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lazy 5",
+     "state": "NV",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NV Energy 2026 IRP Vol. 9: contingent facility for Trego Grid BESS, required by 2026 NERC TPL CAP 5; no ISD given.",
+   "docket": "26-05007",
+   "sources": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-9.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-nve-valley-road-north-valley",
+   "name": "Valley Road - North Valley Road 120 kV Line Reconductor",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "NV",
+   "utility": "NV Energy (Sierra Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Valley Road",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Valley Road",
+     "state": "NV",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NV Energy 2026 IRP Vol. 9: contingent facility (Sierra Solar Phase 1 network upgrade); no ISD given.",
+   "docket": "26-05007",
+   "sources": [
+    "https://www.nvenergy.com/publish/content/dam/nvenergy/brochures_arch/about-nvenergy/rates-regulatory/recent-regulatory-filings/2026-irp/NPC-SPPC-Volume-9.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bpa-shelton-fairmount",
+   "name": "Shelton - Fairmount #1 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "WA",
+   "utility": "Bonneville Power Administration",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Shelton",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Fairmount",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "BPA 2025 Transmission Plan: full rebuild to 100 C MOT, tentatively expected 2029 (year only), bundle P00695.",
+   "docket": "",
+   "sources": [
+    "https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bpa-aberdeen-satsop-cosmopolis",
+   "name": "Aberdeen - Aberdeen Tap to Satsop Park - Cosmopolis 115 kV Line Upgrade",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "WA",
+   "utility": "Bonneville Power Administration",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Aberdeen",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Aberdeen Tap",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Satsop Park",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cosmopolis",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.06,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "BPA 2025 Transmission Plan: rebuild Aberdeen Tap-Structure 1/3 section (0.06 mi), expected energization 2028 (year only), P03506.",
+   "docket": "",
+   "sources": [
+    "https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bpa-forest-grove-mcminnville",
+   "name": "Forest Grove - McMinnville 115 kV Line Upgrade and Loop-in at Carlton",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "OR",
+   "utility": "Bonneville Power Administration",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Forest Grove",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Carlton",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "McMinnville",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "BPA 2025 Transmission Plan: Forest Grove-McMinnville 115 kV upgrade (P03469) and Carlton Upgrades looping the line into Carlton 115 kV bus, both expected 2026 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bpa-alvey-dillard-tap",
+   "name": "Alvey - Dillard Tap 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "OR",
+   "utility": "Bonneville Power Administration",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Alvey",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dillard Tap",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.3,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "BPA 2025 Transmission Plan: rebuild first 3.3 mi of Alvey-Eugene 115 kV, expected 2028 (year only), P04286.",
+   "docket": "",
+   "sources": [
+    "https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bpa-richland-stevens-drive",
+   "name": "Richland - Stevens Drive 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WA",
+   "utility": "Bonneville Power Administration",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Richland",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Stevens Drive",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 3,
+   "miles_upgraded": 0,
+   "in_service": "2027-05",
+   "stage": "planned",
+   "stage_basis": "BPA 2025 Transmission Plan: new 3-mile 115 kV line, expected energization Spring 2027 (May used), P02365.",
+   "docket": "",
+   "sources": [
+    "https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bpa-webber-canyon-badger-canyon",
+   "name": "Webber Canyon - Badger Canyon 115 kV Line (New) (South Tri-Cities Reinforcement)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WA",
+   "utility": "Bonneville Power Administration",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Webber Canyon",
+     "state": "WA",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Badger Canyon",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 17,
+   "miles_upgraded": 0,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "BPA 2025 Transmission Plan: new Webber Canyon 500/115 kV sub and 17 mi of 115 kV to Badger Canyon, expected Spring 2028 (May used; project table says 2027), P04691.",
+   "docket": "",
+   "sources": [
+    "https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf",
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BPA%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bpa-sacajawea-ice-harbor-franklin",
+   "name": "Sacajawea - Ice Harbor-Franklin #1 115 kV Tap Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WA",
+   "utility": "Bonneville Power Administration",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Sacajawea",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ice Harbor - Franklin #1 115 kV line",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0.5,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "BPA 2025 Transmission Plan: proposed half-mile line creating 3-terminal line; 2025 TPL corrective action; date TBD.",
+   "docket": "",
+   "sources": [
+    "https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bpa-targhee-reconductor",
+   "name": "Targhee - Swan Valley and Targhee - Drummond 115 kV Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ID",
+   "utility": "Bonneville Power Administration",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Targhee",
+     "state": "ID",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Swan Valley",
+     "state": "ID",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Drummond",
+     "state": "ID",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "BPA 2025 Transmission Plan: new Targhee 115 kV sub (replacing Targhee Tap) and reconductor of both lines; date TBD.",
+   "docket": "",
+   "sources": [
+    "https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-bpa-big-eddy-the-dalles",
+   "name": "Big Eddy - The Dalles 115 kV Line Rebuild (NWCPUD)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "OR",
+   "utility": "Bonneville Power Administration",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Big Eddy",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "The Dalles",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "BPA 2025 Transmission Plan: under study with Northern Wasco PUD to rebuild a 115 kV line BPA leases; date TBD.",
+   "docket": "",
+   "sources": [
+    "https://www.bpa.gov/-/media/Aep/transmission/attachment-k/2025-BPA-Transmission-Plan_Final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-ava-carlin-bay-ogara",
+   "name": "O'Gara - Carlin Bay 115 kV Line (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ID",
+   "utility": "Avista",
+   "market": "West",
+   "ends": [
+    {
+     "name": "O'Gara",
+     "state": "ID",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Carlin Bay",
+     "state": "ID",
+     "county": "Kootenai",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 13.7,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "proposed",
+   "stage_basis": "Idaho PUC Case AVU-E-26-10: CPCN applied July 9, 2026 (~13 mi), order requested by Dec 1, 2026; Avista page: ~13.7 mi; Avista 2027 IRP TAC (Oct 7, 2026) lists Carlin Bay & O'Gara 115 kV for 2031 (year only); NorthernGrid 2026-27 scope lists it as uncommitted.",
+   "docket": "AVU-E-26-10",
+   "sources": [
+    "https://puc.idaho.gov/Fileroom/PublicFiles/ELEC/AVU/AVUE2610/OrdNotc/20260831Notice_of_Application_Order_No_37151.pdf",
+    "https://www.myavista.com/about-us/construction-services/transmissions-services/carlin-bay-ogara-transmission-line",
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2027/2027-irp-td-tac-presentations-final.pdf",
+    "https://www.northerngrid.net/private-media/documents/NG_Study_Scope_2026_2027_yAcCvCa.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-ava-melville",
+   "name": "Airway Heights - Craig Road - Russel Road - Melville 115 kV Line (New) and Airway Heights - Garden Springs Partial Rebuild",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WA",
+   "utility": "Avista",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Airway Heights",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Craig Road",
+     "state": "WA",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Russel Road",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Melville",
+     "state": "WA",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "Avista 2025-26 System Assessment (ERT 100, 134): Budgeted; new line from Airway Heights to Melville via Russel Road and Craig Road, rebuild sections of Airway Heights-Garden Springs 115 kV; 2027 IRP TAC: Melville 115 kV 2030 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/dpag/20252026-avista-system-assessmentredactedva.pdf",
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2027/2027-irp-td-tac-presentations-final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-ava-north-spokane",
+   "name": "North Spokane 115 kV Reinforcement: Boulder - Irvin #1 Loop into Trentwood; Nine Mile - Five Mile - Westside Loop; Bell - Five Mile and Five Mile - Francis & Cedar 115 kV (New)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WA",
+   "utility": "Avista",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Boulder",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Trentwood (BPA)",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Five Mile",
+     "state": "WA",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Bell (BPA)",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Francis & Cedar",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Nine Mile",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Westside",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 6,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "Avista 2025-26 System Assessment (ERT 158): Budgeted; loop-ins plus ~3 + 1.5 + 1.5 mi of new 115 kV line; 2027 IRP TAC lists North Spokane 115 kV for 2029 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/dpag/20252026-avista-system-assessmentredactedva.pdf",
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2027/2027-irp-td-tac-presentations-final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-ava-garden-springs-115",
+   "name": "Airway Heights - Sunset and Sunset - Westside 115 kV Termination into Garden Springs",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WA",
+   "utility": "Avista",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Airway Heights",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Garden Springs",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sunset",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Westside",
+     "state": "WA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "in construction",
+   "stage_basis": "Avista 2025-26 System Assessment (ERT 131): Construction; new 115 kV Garden Springs station terminating Airway Heights-Sunset and Sunset-Westside lines; 2027 IRP TAC: Garden Springs 230/115 kV 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/dpag/20252026-avista-system-assessmentredactedva.pdf",
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2027/2027-irp-td-tac-presentations-final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-ava-metro-post-street",
+   "name": "Metro - Post Street 115 kV Underground Lines (doubling) and Overhead Line Terminations (Metro Station Rebuild)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WA",
+   "utility": "Avista",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Metro",
+     "state": "WA",
+     "county": "Spokane",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Post Street",
+     "state": "WA",
+     "county": "Spokane",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "in construction",
+   "stage_basis": "Avista 2025-26 System Assessment: Metro Station rebuild under construction, terminating two overhead 115 kV lines and doubling 115 kV underground connections to Post Street; planned ISD 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/dpag/20252026-avista-system-assessmentredactedva.pdf",
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2027/2027-irp-td-tac-presentations-final.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-ava-lewiston-bryden-canyon",
+   "name": "Bryden Canyon 115 kV Ring Bus Lines to North Lewiston, Dry Creek and Lolo (Lewiston 115 kV Mitigation)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ID",
+   "utility": "Avista",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Bryden Canyon",
+     "state": "ID",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Lewiston",
+     "state": "ID",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dry Creek",
+     "state": "ID",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lolo",
+     "state": "ID",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "Avista 2025-26 System Assessment (ERT 165): Budgeted; new Bryden Canyon station with 115 kV ring bus creating lines to North Lewiston, Dry Creek and Lolo; 2027 IRP TAC: Lewiston Mitigation 115 kV 2031 (year only). Line mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/dpag/20252026-avista-system-assessmentredactedva.pdf",
+    "https://www.myavista.com/-/media/myavista/content-documents/about-us/our-company/irp-documents/2027/2027-irp-td-tac-presentations-final.pdf",
+    "https://www.northerngrid.net/private-media/documents/NG_Study_Scope_2026_2027_yAcCvCa.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pse-fredonia-loop",
+   "name": "March Point - Sedro Woolley #2 115 kV Loop-in at Fredonia",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WA",
+   "utility": "Puget Sound Energy",
+   "market": "West",
+   "ends": [
+    {
+     "name": "March Point",
+     "state": "WA",
+     "county": "Skagit",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Fredonia",
+     "state": "WA",
+     "county": "Skagit",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sedro Woolley",
+     "state": "WA",
+     "county": "Skagit",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "PSE 2026 WECC APR: to accommodate the Mount Vernon BESS (signed IA), the March Point-Sedro Woolley #2 115 kV line will be looped in and out of Fredonia; planned operating date 2028 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/PSE%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pge-harborton-canyon",
+   "name": "Harborton - Canyon 115 kV Lines Reconductor (Harborton Reliability Project Phase 3)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "OR",
+   "utility": "Portland General Electric",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Harborton",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Canyon",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-04",
+   "stage": "planned",
+   "stage_basis": "PGE 2026 WECC APR: Harborton Reliability Project Phase 3, estimated release to operations April 2031, includes reconductoring the 115 kV lines from Harborton to Canyon and reconfiguring Bethany-area 115 kV.",
+   "docket": "",
+   "sources": [
+    "https://www.wecc.org/sites/default/files/documents/progress_report/2026/PGE%202026%20APR.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pac-ochoco-loop",
+   "name": "Redmond - Houston Lake 115 kV Loop-in at Ochoco",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "OR",
+   "utility": "PacifiCorp",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Redmond",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ochoco",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Houston Lake",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-05",
+   "stage": "planned",
+   "stage_basis": "PacifiCorp Local Transmission System Plan 2024-2025 (Q4 draft), Ochoco 230-115 kV Capacity Increase: preliminary planning, ISD 5/15/2031; Redmond-Houston Lake 115 kV looped into new Ochoco 115 kV ring bus (Prineville, OR).",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pac-conser-tap",
+   "name": "Murder Creek - Conser Road 115 kV Reconductor and Conser Tap Three-Terminal Reconfiguration",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "OR",
+   "utility": "PacifiCorp",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Murder Creek",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Conser Road",
+     "state": "OR",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Conser Tap",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Fry",
+     "state": "OR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.3,
+   "in_service": "2024-09",
+   "stage": "planned",
+   "stage_basis": "PacifiCorp LTSP 2024-2025 (Q4 draft): design in progress, proposed ISD 9/15/2024 (as listed; energization not confirmed); closes normally open Conser Tap-Conser Road section and reconductors 0.3 mi.",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf"
+   ]
+  }
+ ]
+}

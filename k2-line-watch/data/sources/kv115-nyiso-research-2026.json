@@ -1,0 +1,2304 @@
+{
+ "source": "Line Watch 115 kV sweep, New York State (Dec 8, 2026): NYISO 2026 Gold Book Table VII (all rows re-read for 115 kV), National Grid 2025 LTP and Aug 2026 incremental LTP, Central Hudson 2025/2026 LTPs, NYSEG/RG&E CLCPA Phase 1 and 2 status reports, NY DPS Article VII case table and 2026 PSC orders/notices for 115 kV cases, National Grid Upstate Upgrade and project pages (search excerpts)",
+ "checked": "2026-12-08",
+ "swept": [
+  "NYISO 2026 Gold Book Table VII Proposed Transmission Facilities (as of Mar 15, 2026), all rows re-read for 115-137 kV lines: https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+  "National Grid 2025 Local Transmission Plan (Oct 30, 2025), all project tables: https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+  "National Grid Incremental LTP 2026 (Aug 20, 2026): https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+  "Central Hudson Local Transmission Plan April 2026: https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+  "Central Hudson Local Transmission Plan April 2025 (NYISO copy): https://www.nyiso.com/documents/20142/50731925/07_Local%20Transmission%20Plan-2025%20April%20update.pdf/",
+  "NY DPS Active Article VII Cases Table, Sept 2025 (all 115 kV cases): https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf",
+  "NY DPS Article VII Major Transmission Facilities page (active and approved cases): https://dps.ny.gov/article-vii-major-electric-and-gas-transmission-facilities",
+  "NYSEG CLCPA Phase 1 status report (June 2026): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90F0039F-0000-CD36-A014-5EC8E02FE13C%7D&DocTitle=NYSEG%20Phase%201%20Status%20Report",
+  "NYSEG/RG&E CLCPA Phase 2 status report (June 2026): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+  "PSC orders/notices 2026 for 115 kV cases 25-T-0049, 25-T-0184, 25-T-0195, 25-T-0178, 23-T-0660, 25-T-0235, 25-T-0152, 25-T-0262, 24-T-0677, 24-T-0710, 25-T-0080, 25-T-0238, 25-T-0236, 21-T-0574, 20-T-0103 (DMM documents found by search): https://documents.dps.ny.gov/public/MatterManagement/CaseMaster.aspx",
+  "NMPC reply comments on CLCPA Phase 2 (Aug 2026, certificate list): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90C825A0-0000-C33D-B80F-092ECABABD1A%7D&DocTitle=NMPC%20Reply%20Comments%20re%20CLCPA%20Phase%202%20CWIP%20Petition",
+  "National Grid Upstate Upgrade hub pages (read via search-engine excerpts only; direct fetch blocked): https://upstateupgrade.nationalgrid.com/project-hub",
+  "National Grid North Watertown-Indian River project page and Jan 2026 newsletter: https://www.nationalgridus.com/media/construction-projects/pdfs/ny/indian-river-lyme/nationalgrid_uu_newsletter_nwir_january_2026.pdf",
+  "Avangrid (NYSEG/RG&E) 2025 Local Transmission Plan (read via search-engine excerpts only; direct fetch failed): https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025",
+  "Malone Transmission Rebuild project site: https://www.malonetransmissionrebuild.com/",
+  "Canisteo Wind 115 kV transmission facility EM&CP (Case 19-T-0041): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B804510A0-0000-CA19-B6E9-4C77BF0CA5FC%7D&DocTitle=01_CWE_EMCP%20Phase%201%20SCE_Narrative"
+ ],
+ "blocked": [
+  "https://upstateupgrade.nationalgrid.com/: HTTP 403 Cloudflare 'Just a moment' challenge to curl; not bypassed (page content seen only as search-engine excerpts)",
+  "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025: connection reset / empty reply to curl (HTTP/2 and HTTP/1.1); not bypassed (content seen only as search-engine excerpts)",
+  "https://www.cenhud.com/globalassets/pdf/my-energy/ferc-open-access-documents/local-transmission-plan-2025-april-update.pdf: HTTP 404 to curl (used NYISO copy and the April 2026 LTP instead)",
+  "https://documents.dps.ny.gov/public/MatterManagement/CaseMaster.aspx: case filing lists load by script, not readable with curl; individual case documents were found by search instead"
+ ],
+ "left_out": {
+  "kv115-ny-chge-saugerties-north-catskill": "Saugerties - North Catskill rebuild (12.5 mi, Case 17-T-0816): built to 115 kV design but operated at 69 kV (Central Hudson LTP Apr 2026, completed Mar 2026; Gold Book shows 69 kV operating)",
+  "kv115-ny-chge-north-catskill-coxsackie": "North Catskill - Coxsackie rebuild (8.6 mi, June 2029): built for 115 kV but operated at 69 kV",
+  "kv115-ny-chge-pleasant-valley-rhinebeck": "Pleasant Valley - East Park - Staatsburg - Rhinebeck rebuild (20.7 mi, Dec 2031): built for 115 kV but operated at 69 kV",
+  "kv115-ny-ngrid-schoharie-rotterdam": "Rotterdam - Schoharie / Schenectady International - Rotterdam 18/4 (0.93 mi, S 2027): operated at 69 kV, 115 kV design",
+  "kv115-ny-chge-modena-kerhonkson": "Modena - Galeville - Kerhonkson 69-to-115 kV conversion: Central Hudson LTP says Completed but gives no in-service date",
+  "kv115-ny-canisteo-wind-115": "Canisteo Wind 15.3-mi 115 kV gen-tie to Bennett (Case 19-T-0041): certificate 2022 and EM&CP Phase 1 Aug 2026, but no in-service date found (approved projects need a date)",
+  "kv115-ny-ngrid-moons-falconer": "Moons - Falconer 175/176 rebuild: moved to 10/2039 in National Grid incremental LTP Aug 2026 (outside window)",
+  "kv115-ny-ngrid-greenbush-station-lines": "Greenbush station rebuild with two new 115 kV lines to old site: 06/2032 per NG incremental LTP Aug 2026 (outside window)",
+  "kv115-ny-ngrid-gardenville-dunkirk-south": "Gardenville - Dunkirk 141/142 south section: Non-Firm, 2035 (outside window)",
+  "kv115-ny-ngrid-lockport-batavia-107-108": "Lockport - Batavia 107/108 rebuilds: Non-Firm concept, 2035 (outside window)",
+  "kv115-ny-ngrid-packard-gardenville": "Packard/Niagara/Erie St - Gardenville reconfigurations and Brockport taps: W 2033 (outside window)",
+  "kv115-ny-ngrid-2032plus": "Rome-Oneida, Oneida-Porter (CGPP, 2032), Elbridge-Geres Lock, Spier Falls-Mohican, Warrensburg-Scofield Rd, Sunnyside loop, Rotterdam-Menands, Eastover, Quaker-Sleight Rd, Curtis St-Teall: all 2032 or later (outside window)",
+  "kv115-ny-ngrid-spier-queensbury": "Spier - Queensbury 5/17 rebuild (3.5 mi, 11/2029): voltage not stated in sources read",
+  "kv115-ny-ngrid-ticonderoga-bald-mountain-taps": "ELP Ticonderoga Solar Line 2 tap and Bald Mountain Solar tap of LN309: voltage not stated",
+  "kv115-ny-ngrid-industrial-taps": "Industrial customer 115 kV line extensions (Genesee, in service 05/2025; Niagara taps 185/186 concept 06/2028) and EV rest-stop Pembroke taps: ends/voltage not identified",
+  "kv115-ny-ngrid-switch-only": "Clay-Dewitt switch, Geres Lock-Solvay switch, S Oswego-Indeck-LHH remote-control switches, Curtis St-Teall switches, Flat Rock 200 ft conductor, Pannell-Geneva road crossings, Dunkirk-Falconer tower/clearance work, Colton-Dennison station connections, Browns Falls-Taylorville terminal work: switch/station/maintenance work, not line projects",
+  "kv115-ny-substations": "New/rebuilt substations (Maiden Lane, Duer St/East Ave, Tar Hill, Staplin Creek, Beaver River, Gulf Rd, Saltsman Rd, Ames Road 345/115, Golah, Lockport, Robinson Rd/Hinman Rd reroutes, Fraser/Delhi consolidation, Watercure/Hillside reroutes, Oakdale/Westover, Jennison Line 919 in-out, Coddington, Bath, Etna): stand-alone substation work; their line rebuilds are listed separately where Table VII gives them",
+  "kv115-ny-nyseg-line-932-bennett-andover": "Line 932 Bennett - Andover power-flow device and in-kind structure replacements (in service May 2026): asset-condition structure work, not a rebuild/reconductor",
+  "kv115-ny-nypa-mr3": "NYPA Moses-St. Lawrence - Reynolds MR3 115 kV line back to service (S 2027): return of an existing line to service, no construction described",
+  "kv115-ny-ngrid-clay-wetzel-ratings": "Gold Book Clay - Wetzel 3.7 mi 'ratings change only' row: ratings change; the 2,000-ft new radial line from the LTP is listed instead",
+  "kv115-ny-high-voltage": "230 kV and up (NYSEG Lines 67/68/69/72, Smart Path Connect, Propel NY etc.) and all LIPA/Con Ed/O&R 138 kV rows: already covered at 138 kV+"
+ },
+ "projects": [
+  {
+   "key": "kv115-ny-ngrid-gardenville-dunkirk-north",
+   "name": "Gardenville - North Angola 115 kV Lines 141/142 Rebuild (Gardenville-Dunkirk, north section)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Gardenville",
+     "state": "NY",
+     "county": "Erie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North Angola",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 20,
+   "in_service": "2025-02",
+   "stage": "built",
+   "stage_basis": "National Grid 2025 LTP (Oct 2025): Gardenville-Dunkirk 141/142 Rebuild (North), rebuild 115 kV Gardenville to North Angola (~20 mi), Article VII complete, In-Service 02/2025. The south section (North Angola-Dunkirk) is non-firm for 2035 and is left out.",
+   "docket": "18-T-0561",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf"
+   ]
+  },
+  {
+   "key": "kv115-ny-ngrid-indian-river-north-watertown",
+   "name": "Indian River - North Watertown 115 kV Line 12 (new line)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Indian River",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county from National Grid project page (Town of Le Ray, Jefferson County)"
+    },
+    {
+     "name": "North Watertown",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": true,
+     "location_basis": "no coordinates; county from National Grid project page (new substation, Town of Brownville)"
+    }
+   ],
+   "miles_new": 9.5,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "National Grid NWIR newsletter (Jan 2026): the new ~9-mile 115 kV line between Indian River and the new North Watertown substation was energized in December 2025 (project page: 9.5 miles); Gold Book Table VII listed it as an 8.6-mile new 115 kV circuit for S 2026 and the 2025 LTP as Under Construction, 03/2026.",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/construction-projects/pdfs/ny/indian-river-lyme/nationalgrid_uu_newsletter_nwir_january_2026.pdf",
+    "https://www.nationalgridus.com/construction-projects/Community-Projects/North-Watertown-Indian-River-Project/About",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "GB26-p154"
+  },
+  {
+   "key": "kv115-ny-ngrid-clay-wetzel-road",
+   "name": "Clay - Wetzel Road 115 kV radial line (~2,000 ft, from LHH-Clay Tap 7)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Clay",
+     "state": "NY",
+     "county": "Onondaga",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Wetzel Road",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0.4,
+   "miles_upgraded": 0,
+   "in_service": "2025-04",
+   "stage": "built",
+   "stage_basis": "National Grid 2025 LTP: Clay-Wetzel Resiliency - install breaker at Clay and build ~2000 ft of 115 kV for a radial line to Wetzel Rd from Clay using LHH-Clay (Wetzel) Tap 7, In-Service 04/2025 (Gold Book lists Clay-Wetzel 3.7 mi, ratings change, In-Service 2025). Miles_new is 2,000 ft rounded.",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p154"
+  },
+  {
+   "key": "kv115-ny-ngrid-rge-farmington-station-168-loop",
+   "name": "Farmington (RG&E Station 168) 115 kV loop-in of National Grid Lines 2 and 4/4A",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk) / RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 168 (Farmington)",
+     "state": "NY",
+     "county": "Ontario",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match (Farmington)"
+    },
+    {
+     "name": "National Grid Lines 2 and 4/4A (loop-in point)",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "National Grid 2025 LTP: Farmington Sta 168 (Avangrid) Interconnection - remove existing taps from Lines 7 and 4/4A and loop Lines 2 and 4/4A in and out to create four new lines, Under Construction, 11/2025; Gold Book Table VII (Mar 2026) lists Farmington topology and Station 168 115 kV sectionalizing as In-Service 2025 (year only) and the Avangrid 2025 LTP lists Station 168 Area Reinforcement as Complete.",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025"
+   ],
+   "caiso_id": "GB26-p154/p157"
+  },
+  {
+   "key": "kv115-ny-ngrid-south-oswego-tar-hill",
+   "name": "South Oswego - Lighthouse Hill (Tar Hill) 115 kV Rebuild (27 mi double circuit + 2 mi single circuit)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "South Oswego",
+     "state": "NY",
+     "county": "Oswego",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (City of Oswego)"
+    },
+    {
+     "name": "Tar Hill (replaces Lighthouse Hill)",
+     "state": "NY",
+     "county": "Oswego",
+     "new": true,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Albion)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 28.6,
+   "in_service": "2029-06",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII: rebuild 27 mi double circuit and 2 mi single circuit 115 kV, S 2029 (S = June, W = December, the month convention used for Gold Book seasons); PSC granted the Article VII certificate Feb 12, 2026 and approved the Part 2 (line) EM&CP Nov 20, 2026; construction needs a notice to proceed. National Grid LTP 2025 lists 05/2029. Project also builds the new Duer Street and Maiden Lane substations.",
+   "docket": "25-T-0049",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BE052FAA1-0000-C024-9DB1-CE67BFB3E85E%7D&DocTitle=Order%20Approving%20Part%202%20Environmental%20Management%20and%20Construction%20Plan%20Subject%20to%20Conditions",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90C825A0-0000-C33D-B80F-092ECABABD1A%7D&DocTitle=NMPC%20Reply%20Comments%20re%20CLCPA%20Phase%202%20CWIP%20Petition",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://dps.ny.gov/news/psc-advances-multiple-transmission-projects-support-grid-reliability-and-climate-goals"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-lighthouse-hill-clay-7",
+   "name": "Lighthouse Hill (Tar Hill) - Clay 115 kV Line 7 Rebuild as two single circuits",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Lighthouse Hill",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Clay",
+     "state": "NY",
+     "county": "Onondaga",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Clay)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 27,
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII: rebuild 27 mi of bussed single circuit as two single circuits, W 2028 (S = June, W = December, the month convention used for Gold Book seasons); part of the Black River-Clay Article VII case (60.9 mi), certificate July 17, 2026, line EM&CP approved Nov 20, 2026 (construction start Spring 2027 per Upstate Upgrade page). LTP 2025: 08/2028.",
+   "docket": "25-T-0184",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB05FFAA1-0000-C610-B2D9-363EBA60E22C%7D&DocTitle=Order%20Approving%20the%20Environmental%20Management%20and%20Construction%20Plan%20for%20the%20Black%20River-Clay%20115kV%20Transmission%20Rebuild%20Subject%20to%20Conditions",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://upstateupgrade.nationalgrid.com/project-hub/black-river-clay"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-black-river-lighthouse-hill",
+   "name": "Black River - Lighthouse Hill 115 kV corridor Rebuild (Lines 5, 6, 8 via Middle Road/Staplin Creek)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Black River",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of LeRay)"
+    },
+    {
+     "name": "Middle Road / Staplin Creek (new)",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": true,
+     "location_basis": "no coordinates; county from Article VII case description (new Staplin Creek Substation, Town of Rutland)"
+    },
+    {
+     "name": "Lighthouse Hill",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 35.6,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII rows Black River-Lighthouse Hill (45.15 mi), Middle Road-Lighthouse Hill (30.66 mi) and Black River-Middle Road (4.89 mi), rebuild as single circuit, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: rebuild the 35.6-mi double-circuit corridor as two single-circuit lines, 12/2029. Part of Black River-Clay Article VII case: certificate July 17, 2026, line EM&CP approved Nov 20, 2026.",
+   "docket": "25-T-0184",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB05FFAA1-0000-C610-B2D9-363EBA60E22C%7D&DocTitle=Order%20Approving%20the%20Environmental%20Management%20and%20Construction%20Plan%20for%20the%20Black%20River-Clay%20115kV%20Transmission%20Rebuild%20Subject%20to%20Conditions",
+    "https://upstateupgrade.nationalgrid.com/project-hub/black-river-clay"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-black-river-beaver-river",
+   "name": "Black River - Beaver River (Taylorville) 115 kV Rebuild (Lines 1, 2, 8 as two single circuits)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Black River",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of LeRay)"
+    },
+    {
+     "name": "Beaver River (new; replaces Taylorville)",
+     "state": "NY",
+     "county": "Lewis",
+     "new": true,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Croghan)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 27.44,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII: Black River-Taylorville 26.1 mi double circuit rebuilt as 2 single circuits, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); Article VII certificate July 17, 2026 (27.44 mi) and Part 1 EM&CP approved Oct 19, 2026; Upstate Upgrade page: construction start Fall 2026, end Winter 2030.",
+   "docket": "25-T-0195",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B704055A1-0000-CD14-8A9B-5D4CA93679D0%7D&DocTitle=Order%20Approving%20Environmental%20Management%20and%20Construction%20Plan%20Subject%20to%20Conditions",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90C825A0-0000-C33D-B80F-092ECABABD1A%7D&DocTitle=NMPC%20Reply%20Comments%20re%20CLCPA%20Phase%202%20CWIP%20Petition",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://upstateupgrade.nationalgrid.com/project-hub/black-river-beaver-river"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-beaver-river-boonville",
+   "name": "Beaver River (Taylorville) - Boonville 115 kV Lines 5/6 Rebuild as two single circuits",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Beaver River (new; replaces Taylorville)",
+     "state": "NY",
+     "county": "Lewis",
+     "new": true,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Croghan)"
+    },
+    {
+     "name": "Boonville (Gulf Road, new)",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 33.9,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII: Taylorville-Boonville #5/#6 double circuit rebuilt as two single circuits (33.9 mi), W 2029 (S = June, W = December, the month convention used for Gold Book seasons); part of Beaver River-Porter Article VII case (60.32 mi), certificate adopted July 2026, line EM&CP approved Nov 19, 2026 session (Upstate Upgrade: construction end Winter 2030).",
+   "docket": "25-T-0178",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90C825A0-0000-C33D-B80F-092ECABABD1A%7D&DocTitle=NMPC%20Reply%20Comments%20re%20CLCPA%20Phase%202%20CWIP%20Petition",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={906B38A2-0000-C42B-8629-4C84DA1798C6}&DocTitle=Beaver%20River%20-%20Porter%20401%20WQC",
+    "https://dps.ny.gov/news/psc-advances-multiple-transmission-projects-support-grid-reliability-and-climate-goals",
+    "https://upstateupgrade.nationalgrid.com/project-hub/beaver-river-porter",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-boonville-porter",
+   "name": "Boonville - Porter 115 kV Lines 1/2 Rebuild as two single circuits",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Boonville (Gulf Road, new)",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Porter",
+     "state": "NY",
+     "county": "Oneida",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Marcy)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 27,
+   "in_service": "2029-06",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII: Boonville-Porter #1/#2 double circuit rebuilt as two single circuits, 27 mi, S 2028; National Grid incremental LTP (Aug 2026) moves ISD to 06/2029. Part of Beaver River-Porter Article VII case 25-T-0178 (certificate July 2026; line EM&CP approved Nov 2026).",
+   "docket": "25-T-0178",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90C825A0-0000-C33D-B80F-092ECABABD1A%7D&DocTitle=NMPC%20Reply%20Comments%20re%20CLCPA%20Phase%202%20CWIP%20Petition",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={906B38A2-0000-C42B-8629-4C84DA1798C6}&DocTitle=Beaver%20River%20-%20Porter%20401%20WQC",
+    "https://upstateupgrade.nationalgrid.com/project-hub/beaver-river-porter"
+   ],
+   "caiso_id": "GB26-p154"
+  },
+  {
+   "key": "kv115-ny-ngrid-colton-nicholville-3",
+   "name": "Colton - Nicholville (Malone) 115 kV Line 3 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Colton",
+     "state": "NY",
+     "county": "St. Lawrence",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Pierrepont)"
+    },
+    {
+     "name": "Nicholville",
+     "state": "NY",
+     "county": "St. Lawrence",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Lawrence)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 18.3,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII: Colton-Malone rebuild 18.3 mi between Colton and Nicholville, S 2028; National Grid incremental LTP (Aug 2026): 12/2027; NMPC reply comments (Aug 2026) state the PSC has issued the Article VII certificate.",
+   "docket": "24-T-0373",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90C825A0-0000-C33D-B80F-092ECABABD1A%7D&DocTitle=NMPC%20Reply%20Comments%20re%20CLCPA%20Phase%202%20CWIP%20Petition",
+    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-coffeen-lyme-junction",
+   "name": "Coffeen - Lyme Junction (North Watertown) 115 kV Line 4 section Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Coffeen",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county from Upstate Upgrade Coffeen projects page (Jefferson County)"
+    },
+    {
+     "name": "Lyme Junction (North Watertown)",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county from Upstate Upgrade Coffeen projects page"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.4,
+   "in_service": "2027-06",
+   "stage": "in construction",
+   "stage_basis": "Gold Book Table VII: rebuild the 7.4-mi single-circuit section of Thousand Islands-Coffeen #4 from Coffeen to Lyme junction, S 2027 (S = June, W = December, the month convention used for Gold Book seasons); Upstate Upgrade Coffeen page: Coffeen-North Watertown segment Part 102 permit approved Mar 27, 2026 and construction started Spring 2026. LTP 2025: 02/2027.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://upstateupgrade.nationalgrid.com/project-hub/coffeen-projects",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-coffeen-black-river-3",
+   "name": "Coffeen - Black River 115 kV Line 3 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Coffeen",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county from Upstate Upgrade Coffeen projects page"
+    },
+    {
+     "name": "Black River",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case descriptions (Town of LeRay)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.5,
+   "in_service": "2028-06",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: rebuild the 7.5-mi single circuit Coffeen-Black River LN3, S 2028 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: Article VII not required, Planned 04/2028; Upstate Upgrade page: Part 102 permit for this segment still to be filed.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://upstateupgrade.nationalgrid.com/project-hub/coffeen-projects"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-coffeen-east-watertown-5",
+   "name": "Coffeen - East Watertown (Staplin Creek) 115 kV Line 5 sections Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Coffeen",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county from Upstate Upgrade Coffeen projects page"
+    },
+    {
+     "name": "East Watertown (Staplin Creek)",
+     "state": "NY",
+     "county": "Jefferson",
+     "new": false,
+     "location_basis": "no coordinates; county from Upstate Upgrade Coffeen projects page"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.5,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: rebuild the 7.5-mi single circuit and 2.0-mi double circuit sections of Coffeen-Lighthouse Hill-Black River #5, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: Article VII not required, Planned 09/2029; Upstate Upgrade page: Coffeen-Staplin Creek permit still to be filed.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://upstateupgrade.nationalgrid.com/project-hub/coffeen-projects"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-inghams-rotterdam",
+   "name": "Inghams - Meco - Stoner - Maple Ave - Rotterdam 115 kV corridor Rebuild (Lines 9, 10, 12, 15, 22)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Inghams",
+     "state": "NY",
+     "county": "Herkimer",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Manheim)"
+    },
+    {
+     "name": "Rotterdam",
+     "state": "NY",
+     "county": "Schenectady",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Rotterdam)"
+    },
+    {
+     "name": "Meco",
+     "state": "NY",
+     "county": "Fulton",
+     "new": false,
+     "location_basis": "no coordinates; county from Upstate Upgrade hub (Meco, Gloversville, Fulton County)"
+    },
+    {
+     "name": "Saltsman Road (new)",
+     "state": "NY",
+     "county": "Fulton",
+     "new": true,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Ephratah)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 50.72,
+   "in_service": "2029-12",
+   "stage": "in construction",
+   "stage_basis": "Gold Book Table VII rows Meco-Maple Ave (15.71 mi), Maple Ave-Rotterdam (15.08), Inghams-Stoner (23.8), Stoner-Rotterdam (23.12), rebuild 115 kV DCT, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); Article VII certificate May 15, 2026; Upstate Upgrade page: construction of segment 6 (Inghams-St. Johnsville) began June 8, 2026, completion Winter 2029-2030; EM&CP Part 1 schedule shows in-service Dec 2029-Mar 2030.",
+   "docket": "25-T-0262",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://upstateupgrade.nationalgrid.com/project-hub/inghams-rotterdam",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B40D788A1-0000-C337-87CC-C0ACE83345F9%7D&DocTitle=NG%20(Inghams)%20EM%26CP%20Part%201%20-%20Narrative",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-inghams-marshville",
+   "name": "Inghams - Marshville 115 kV Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Inghams",
+     "state": "NY",
+     "county": "Herkimer",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Manheim)"
+    },
+    {
+     "name": "Marshville",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 17,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: rebuild 115 kV, 17 mi (CLCPA), S 2027 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: Firm, Article VII Required, Planned 05/2027.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-lockport-batavia-112",
+   "name": "Lockport - Batavia 115 kV Line 112 Rebuild (Lockport - Oakfield)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Lockport",
+     "state": "NY",
+     "county": "Niagara",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Batavia (rebuild ends at Oakfield)",
+     "state": "NY",
+     "county": "Genesee",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case table (Niagara and Genesee Counties)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 21.7,
+   "in_service": "2029-03",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII: rebuild 115 kV Lockport to Oakfield (~22 mi), W 2028; Article VII certificate issued Sept 24, 2024 (DPS table Sept 2025: Approved - Construction Not Yet Commenced); National Grid incremental LTP (Aug 2026): Planned 03/2029.",
+   "docket": "22-T-0654",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf",
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-se-batavia-golah-119",
+   "name": "Southeast Batavia - Golah 115 kV Line 119 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Southeast Batavia",
+     "state": "NY",
+     "county": "Genesee",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case (rebuild starts near North LeRoy, Genesee County)"
+    },
+    {
+     "name": "Golah",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Rush)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 16.3,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "Article VII certificate May 2026 (Upstate Upgrade page; EM&CP filed Aug 26, 2026; construction 2027-2030); National Grid incremental LTP (Aug 2026): Planned 12/2029; Gold Book Table VII: rebuild ~16 mi, W 2029.",
+   "docket": "25-T-0152",
+   "sources": [
+    "https://upstateupgrade.nationalgrid.com/project-hub/southeast-batavia-golah",
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-mortimer-golah-110",
+   "name": "Mortimer - Golah 115 kV Line 110 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Mortimer",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Brighton)"
+    },
+    {
+     "name": "Golah (new)",
+     "state": "NY",
+     "county": "Monroe",
+     "new": true,
+     "location_basis": "no coordinates; county from Article VII case description (new Golah Substation, Town of Rush)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.7,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: rebuild ~10 mi of 115 kV, W 2028; National Grid incremental LTP (Aug 2026): 12/2029; Article VII Joint Proposal filed Nov 16, 2026, certificate not yet issued.",
+   "docket": "25-T-0235",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BC0420FA2-0000-CD1A-9066-8F7216056FCA%7D&DocTitle=Notice%20of%20Joint%20Proposal%20and%20Opportunity%20for%20Public%20Comment"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-mortimer-golah-109",
+   "name": "Mortimer - Golah Line 109 Rebuild and conversion from 69 kV to 115 kV",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Mortimer",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Brighton)"
+    },
+    {
+     "name": "Golah (new)",
+     "state": "NY",
+     "county": "Monroe",
+     "new": true,
+     "location_basis": "no coordinates; county from Article VII case description (Town of Rush)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.6,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: rebuild 69 kV 109 line to 115 kV (9.6 mi), W 2028 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: Planned 05/2028; Article VII Joint Proposal (filed Nov 16, 2026) covers reconstruction/relocation of Line 109 and its upgrade from 69 kV to 115 kV; no certificate yet.",
+   "docket": "25-T-0235",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BC0420FA2-0000-CD1A-9066-8F7216056FCA%7D&DocTitle=Notice%20of%20Joint%20Proposal%20and%20Opportunity%20for%20Public%20Comment"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-mortimer-pannell-24-25",
+   "name": "Mortimer - Pannell 115 kV Lines 24/25 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Mortimer",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from PSC order (Town of Brighton)"
+    },
+    {
+     "name": "Pannell",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from PSC order (Town of Perinton)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 16,
+   "in_service": "2031-01",
+   "stage": "approved",
+   "stage_basis": "PSC order Oct 16, 2026 adopted the Joint Proposal and granted a conditional Article VII certificate to rebuild Lines 24/25 (~16 mi, Monroe County); National Grid incremental LTP (Aug 2026): Planned 01/2031; Gold Book Table VII: reconductor 15.7 mi, W 2030.",
+   "docket": "23-T-0660",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B008845A1-0000-CA22-B5B3-239446BD7432%7D&DocTitle=Order%20Adopting%20Terms%20of%20a%20Joint%20Proposal",
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-ngrid-dunkirk-laona",
+   "name": "Dunkirk - Laona 115 kV Lines 161/162 Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Dunkirk",
+     "state": "NY",
+     "county": "Chautauqua",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Laona",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2027-09",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: reconductor approximately 5 mi (CLCPA), W 2026; National Grid incremental LTP (Aug 2026): Firm, Planned 09/2027.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746"
+   ],
+   "caiso_id": "GB26-p154"
+  },
+  {
+   "key": "kv115-ny-ngrid-packard-walck-huntley",
+   "name": "Packard - Huntley #130 and Walck - Huntley #133 115 kV Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Packard",
+     "state": "NY",
+     "county": "Niagara",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Walck",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Huntley",
+     "state": "NY",
+     "county": "Erie",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.2,
+   "in_service": "2028-09",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: reconductor Walck-Huntley #133 and Packard-Huntley #130 (9.1 mi), S 2027; National Grid incremental LTP (Aug 2026): reconductor 9.2 mi of DCT 130/133, Planned 09/2028.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-huntley-lockport-taps",
+   "name": "Huntley - Lockport 115 kV Lines 36/37 Ayer Road taps Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Huntley",
+     "state": "NY",
+     "county": "Erie",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Lockport",
+     "state": "NY",
+     "county": "Niagara",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.2,
+   "in_service": "2028-03",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: rebuild 1.2 mi of two single-circuit taps on Huntley-Lockport 36/37 at Ayer Rd, W 2028; National Grid incremental LTP (Aug 2026): Huntley-Lockport 36/37 Resiliency (move Ayer Rd taps), Planned 03/2028.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-cortland-clarks-corners",
+   "name": "Cortland - Clarks Corners 115 kV Line 716 partial Reconductor (0.2 mi)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Cortland",
+     "state": "NY",
+     "county": "Cortland",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Clarks Corners",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.2,
+   "in_service": "2028-03",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: replace 0.2 mi of line 1(716), S 2028; LTP 2025: reconductor ~0.2 mi to match rest of line, Firm, Planned 03/2028.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-huntley-gardenville-38-39",
+   "name": "Huntley - Gardenville 115 kV Lines 38/39 Refurbishment",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Huntley",
+     "state": "NY",
+     "county": "Erie",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Gardenville",
+     "state": "NY",
+     "county": "Erie",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 23.4,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII (firm plan): refurbish 23.4 mi double circuit Huntley-Gardenville 38/39, S 2030 (S = June, W = December, the month convention used for Gold Book seasons); not found in the National Grid LTP tables read.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p155"
+  },
+  {
+   "key": "kv115-ny-ngrid-cicero-taps",
+   "name": "Clay - Dewitt #3 and Clay - Teall #10 115 kV taps to new Cicero substation",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Clay",
+     "state": "NY",
+     "county": "Onondaga",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Cicero (new distribution substation)",
+     "state": "NY",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Dewitt / Teall",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-10",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII: 115 kV taps to new distribution station from Clay-Dewitt (15.4 mi line) and Clay-Teall (11.7 mi line), W 2030; LTP 2025: Cicero Substation, line taps from Clay-Dewitt #3 and Clay-Teall #10, Article VII required, Planned 10/2030. Tap length not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-ngrid-state-campus-cables",
+   "name": "State Campus - Menands (Line 15) and State Campus - Woodlawn (Line 12) 115 kV underground cable replacement",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "State Campus",
+     "state": "NY",
+     "county": "Albany",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Menands",
+     "state": "NY",
+     "county": "Albany",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Woodlawn",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.5,
+   "in_service": "2030-01",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII non-firm plan: replace 0.25 mi of UG cable on each of lines #15 and #12, S 2030; LTP 2025: Non-Firm, Planned 01/2030.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-ngrid-coeymans-creek-port",
+   "name": "Coeymans Creek - Port of Coeymans 115 kV line (new, ~2.5 mi, Q1646)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Coeymans Creek Station (new)",
+     "state": "NY",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Port of Coeymans (customer load)",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 2.5,
+   "miles_upgraded": 0,
+   "in_service": "2027-01",
+   "stage": "planned",
+   "stage_basis": "National Grid 2025 LTP: bisect New Scotland-Alps #2 with a new 345 kV Coeymans Creek station and build a new 115 kV line ~2.5 mi to the Port of Coeymans for a 50 MW load; Non-Firm, SIS complete (Q1646), Article VII required, Planned 01/2027. Not in Gold Book Table VII.",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ],
+   "caiso_id": "Q1646"
+  },
+  {
+   "key": "kv115-ny-ngrid-greenbush-knickerbocker",
+   "name": "Greenbush - Schodack - Valkin 115 kV Lines 13/14/15 partial Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Greenbush",
+     "state": "NY",
+     "county": "Rensselaer",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Schodack",
+     "state": "NY",
+     "county": "Rensselaer",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Valkin",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-05",
+   "stage": "proposed",
+   "stage_basis": "National Grid 2025 LTP: Greenbush-Knickerbocker 13/14/15 DCT Rebuild - rebuild parts of Greenbush-Hudson #15, Greenbush-Schodack #13 and Schodack-Valkin #14 115 kV; Non-Firm, Concept, Article VII required, 05/2031. Length not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ]
+  },
+  {
+   "key": "kv115-ny-chge-sturgeon-pool-kerhonkson",
+   "name": "Sturgeon Pool - High Falls - Kerhonkson line conversion from 69 kV to 115 kV",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Sturgeon Pool",
+     "state": "NY",
+     "county": "Ulster",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "High Falls",
+     "state": "NY",
+     "county": "Ulster",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "Kerhonkson",
+     "state": "NY",
+     "county": "Ulster",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 15.7,
+   "in_service": "2027-05",
+   "stage": "in construction",
+   "stage_basis": "Central Hudson LTP (Apr 2026): line construction largely complete, Article VII approved, ISD moved from Mar 2026 to May 2027; Gold Book Table VII: St. Pool-High Falls (5.7 mi) and High Falls-Kerhonkson (10.0 mi) convert to 115 kV operation, S 2026.",
+   "docket": "",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyiso.com/documents/20142/50731925/07_Local%20Transmission%20Plan-2025%20April%20update.pdf/"
+   ],
+   "caiso_id": "GB26-p153"
+  },
+  {
+   "key": "kv115-ny-chge-spackenkill-knapps-corners",
+   "name": "Spackenkill - Knapps Corners 115 kV Rebuild/Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Knapps Corners",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "Spackenkill",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.4,
+   "in_service": "2027-07",
+   "stage": "planned",
+   "stage_basis": "Central Hudson LTP (Apr 2026): Rebuild 115 kV Spackenkill-Knapps Corners, In Design, Part 102 required, July 2027; Gold Book Table VII: 2.4-mi line rebuild/reconductor, W 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p153"
+  },
+  {
+   "key": "kv115-ny-chge-north-catskill-churchtown",
+   "name": "North Catskill - Churchtown 115 kV Rebuild (Central Hudson portion)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "North Catskill",
+     "state": "NY",
+     "county": "Greene",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "Churchtown",
+     "state": "NY",
+     "county": "Columbia",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.9,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "Central Hudson LTP (Apr 2026): In Design, Part 102 required, ISD moved from June 2028 to December 2029; Gold Book Table VII: rebuild of CHG&E's 2.9-mi portion, W 2029.",
+   "docket": "",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p153"
+  },
+  {
+   "key": "kv115-ny-chge-pleasant-valley-inwood",
+   "name": "Pleasant Valley - Inwood Avenue 115 kV Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Pleasant Valley",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "Inwood Avenue",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.0,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "Central Hudson LTP (Apr 2026): Non-Firm, In Design, Article VII required (with the 69 kV Pleasant Valley-Rhinebeck project), December 2031; Gold Book Table VII non-firm: 5.0-mi line rebuild, W 2031.",
+   "docket": "",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p157"
+  },
+  {
+   "key": "kv115-ny-nyseg-north-waverly-east-sayre",
+   "name": "North Waverly - East Sayre 115 kV Reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY, PA",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "North Waverly",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "East Sayre",
+     "state": "PA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.0,
+   "in_service": "2026-06",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII (firm, Mar 2026): reconductor existing line with 795 ACSR Drake, 3.0 mi, S 2026 (S = June, W = December, the month convention used for Gold Book seasons); no later status found. East Sayre is across the line in Pennsylvania (PJM); the NY/PA split of the 3 miles is not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-945-clarks-corners-loop",
+   "name": "Etna - Clarks Corners - Willet 115 kV Line 945 loop into expanded Clarks Corners",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Etna",
+     "state": "NY",
+     "county": "Tompkins",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Clarks Corners",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Willet",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "in construction",
+   "stage_basis": "Gold Book Table VII: route existing 115 kV Line 945 in-out of new bay positions at Clarks Corners (Etna-Clarks Corners 14.9 mi, Clarks Corners-Willet 10.4 mi line sections), S 2027 (S = June, W = December, the month convention used for Gold Book seasons); NYSEG Phase 1 status report (June 2026): Clarks Corners upgrades ISD 2027, construction began (below-grade substation work) after acceptance of the ITP Article VII amendment.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90F0039F-0000-CD36-A014-5EC8E02FE13C%7D&DocTitle=NYSEG%20Phase%201%20Status%20Report"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-711",
+   "name": "West Erie - Sullivan Park 115 kV Line 711 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "West Erie",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Sullivan Park",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG CLCPA Phase 2 status report (June 2026): Line 711 Full Rebuild, projected ISD 2028 (year only), detailed engineering 70%; Gold Book Table VII: rebuild 3 mi with 2156 Bluebird ACSR, S 2029.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-712",
+   "name": "Sullivan Park - Stoney Ridge 115 kV Line 712 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Sullivan Park",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Stoney Ridge",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case table (Stoney Ridge Substation, Town of Campbell)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG CLCPA Phase 2 status report (June 2026): Line 712 Full Rebuild, projected ISD 2028 (year only); Gold Book Table VII: rebuild 6 mi, S 2029.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-949-jennison-fraser",
+   "name": "Jennison - Sydney Tap - Fraser 115 kV Line 949 Rebuild (Jennison Transmission Solution)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Jennison (relocated)",
+     "state": "NY",
+     "county": "Chenango",
+     "new": true,
+     "location_basis": "no coordinates; county from PSC EM&CP order (Town of Bainbridge)"
+    },
+    {
+     "name": "Sydney Tap",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Fraser",
+     "state": "NY",
+     "county": "Delaware",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 26.5,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "NYSEG Phase 1 status report (June 2026): Line 949 Full Rebuild, ISD 2029 (year only), Article VII certificate received (PSC order Nov 7, 2025); EM&CP approved Oct 19, 2026; DPS limited notice to proceed (Nov 2026) authorizes construction of Line 949 Segment A from Nov 30, 2026. Gold Book Table VII: reconductor Fraser-Sydney Tap 20.0 mi and Sydney Tap-Jennison 6.5 mi, S 2029.",
+   "docket": "24-T-0677",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90F0039F-0000-CD36-A014-5EC8E02FE13C%7D&DocTitle=NYSEG%20Phase%201%20Status%20Report",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BD01C55A1-0000-C152-82CE-AFAB3DDABE89%7D&DocTitle=Order%20Approving%20Environmental%20Management%20and%20Construction%20Plan",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B70A1F5A1-0000-CD1F-9965-4BB97A620FB2%7D&DocTitle=JTS%20LNTP%20002",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-946-jennison-east-norwich",
+   "name": "Jennison - East Norwich 115 kV Line 946 Rebuild (Jennison Transmission Solution)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Jennison (relocated)",
+     "state": "NY",
+     "county": "Chenango",
+     "new": true,
+     "location_basis": "no coordinates; county from PSC EM&CP order (Town of Bainbridge)"
+    },
+    {
+     "name": "East Norwich",
+     "state": "NY",
+     "county": "Chenango",
+     "new": false,
+     "location_basis": "no coordinates; county from PSC EM&CP order (Town of Norwich)"
+    },
+    {
+     "name": "North Pond",
+     "state": "NY",
+     "county": "Chenango",
+     "new": false,
+     "location_basis": "no coordinates; county from PSC EM&CP order (Town of Guilford)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 20.0,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "NYSEG Phase 1 status report (June 2026): Line 946 Full Rebuild, ISD 2029 (year only), certificate received; PSC approved the JTS EM&CP Oct 19, 2026. Gold Book Table VII: reconductor L946 Jennison-East Norwich 20.0 mi, S 2030.",
+   "docket": "24-T-0677",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90F0039F-0000-CD36-A014-5EC8E02FE13C%7D&DocTitle=NYSEG%20Phase%201%20Status%20Report",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BD01C55A1-0000-C152-82CE-AFAB3DDABE89%7D&DocTitle=Order%20Approving%20Environmental%20Management%20and%20Construction%20Plan",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-982-flair",
+   "name": "Montour Falls - Coddington 115 kV Line 982 Rebuild (Finger Lakes Area Infrastructure Reliability)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Montour Falls",
+     "state": "NY",
+     "county": "Schuyler",
+     "new": false,
+     "location_basis": "no coordinates; county from FLAIR EM&CP (Town of Montour)"
+    },
+    {
+     "name": "Coddington",
+     "state": "NY",
+     "county": "Tompkins",
+     "new": false,
+     "location_basis": "no coordinates; county from FLAIR EM&CP (Town of Ithaca)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 20.7,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "PSC granted the Article VII certificate Aug 14, 2026 (EM&CP filed Oct 2026); NYSEG Phase 1 status report (June 2026): ISD 2030 (year only). Gold Book Table VII: rebuild 21.5 mi, W 2029.",
+   "docket": "24-T-0710",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B803201A0-0000-C05F-B029-816AAC2D4C48%7D&DocTitle=Order%20Granting%20Certificate%20of%20Environmental%20Compatibility%20and%20Public%20Need%2C%20with%20Conditions",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30D221A1-0000-C111-8B60-E156E74FCE02%7D",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90F0039F-0000-CD36-A014-5EC8E02FE13C%7D&DocTitle=NYSEG%20Phase%201%20Status%20Report",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-962-star-west",
+   "name": "Hillside - South Owego 115 kV Line 962 Rebuild and partial reroute (STAR West)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Hillside",
+     "state": "NY",
+     "county": "Chemung",
+     "new": false,
+     "location_basis": "no coordinates; county from PSC order (City of Elmira)"
+    },
+    {
+     "name": "South Owego",
+     "state": "NY",
+     "county": "Tioga",
+     "new": false,
+     "location_basis": "no coordinates; county from PSC order (Town of Owego)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 35,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "PSC order Nov 20, 2026 adopted the Joint Proposal and granted a conditional certificate to rebuild and partially reroute Line 962 (~35 mi); NYSEG Phase 1 status report: ISD 2030 (year only). Gold Book Table VII: rebuild Line 962 (45.6 mi listed), W 2030.",
+   "docket": "25-T-0080",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={0041FAA1-0000-CD14-A7D7-5C49A5E44C05}&DocTitle=Order%20Adopting%20Terms%20of%20a%20Joint%20Proposal",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90F0039F-0000-CD36-A014-5EC8E02FE13C%7D&DocTitle=NYSEG%20Phase%201%20Status%20Report",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-961-star-east",
+   "name": "South Owego - Goudey/Oakdale 115 kV Line 961 Rebuild and partial reroute, with Line 940/937 portions (STAR East)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "South Owego",
+     "state": "NY",
+     "county": "Tioga",
+     "new": false,
+     "location_basis": "no coordinates; county from Joint Proposal notice (Town of Owego)"
+    },
+    {
+     "name": "Goudey / Oakdale (expanded)",
+     "state": "NY",
+     "county": "Broome",
+     "new": false,
+     "location_basis": "no coordinates; county from Joint Proposal notice (Town of Union)"
+    }
+   ],
+   "miles_new": 2,
+   "miles_upgraded": 26,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "Joint Proposal filed Aug 28, 2026 (PSC notice Sept 22, 2026): rebuild/partial reroute of Line 961 (~20 mi), ~6 mi of Line 940 (2 mi on new ROW double-circuited with 961) and 1,500 ft of Line 937; no certificate found yet. NYSEG Phase 1 status report: ISD 2030 (year only). Gold Book Table VII: South Owego-Oakdale 18.0 mi, W 2030.",
+   "docket": "25-T-0238",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30DCCAA0-0000-CC14-9F71-74369FA5330C%7D&DocTitle=Notice%20of%20Joint%20Proposal%20and%20Opportunity%20for%20Public%20Comment",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90F0039F-0000-CD36-A014-5EC8E02FE13C%7D&DocTitle=NYSEG%20Phase%201%20Status%20Report",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p156"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-910-malone",
+   "name": "Willis - Malone 115 kV Line 910 Rebuild (Malone Transmission Rebuild)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Willis",
+     "state": "NY",
+     "county": "Franklin",
+     "new": false,
+     "location_basis": "no coordinates; county from Malone project page (Franklin County)"
+    },
+    {
+     "name": "Malone",
+     "state": "NY",
+     "county": "Franklin",
+     "new": false,
+     "location_basis": "no coordinates; county from Malone project page (Franklin County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.0,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "PSC order Oct 16, 2026 granted the Article VII certificate; NYSEG Phase 2 status report (June 2026): ISD 2029 (year only); project site: construction start est. Q1 2027, ISD est. Q1 2031; Gold Book Table VII: W 2031.",
+   "docket": "25-T-0236",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BA08945A1-0000-C547-9541-DE2562E231D2%7D&DocTitle=Order%20Adopting%20the%20Terms%20of%20a%20Joint%20Proposal%20and%20Granting%20Certificate%20of%20Environmental%20Compatibility%20and%20Public%20Need",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.malonetransmissionrebuild.com/",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p157"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-935",
+   "name": "Hickling - Caton 115 kV Line 935 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Hickling",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Caton",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.0,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 935 Full Rebuild, ISD 2029 (year only), Article VIII application exhibits in development; Gold Book Table VII non-firm: rebuild 9 mi with 2156 Bluebird, W 2029.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-934",
+   "name": "South Perry - Meyer 115 kV Line 934 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "South Perry",
+     "state": "NY",
+     "county": "Wyoming",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Meyer",
+     "state": "NY",
+     "county": "Livingston",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 19.0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 934 Full Rebuild, ISD 2030 (year only), Article VII settlement underway; Gold Book Table VII non-firm: rebuild 19 mi with 795 Drake, S 2030.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-978",
+   "name": "Montour Falls - Watercure 115 kV Line 978 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Montour Falls",
+     "state": "NY",
+     "county": "Schuyler",
+     "new": false,
+     "location_basis": "no coordinates; county from FLAIR EM&CP (Town of Montour)"
+    },
+    {
+     "name": "Watercure",
+     "state": "NY",
+     "county": "Chemung",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 23.9,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 978 Full Rebuild, projected ISD 2030 (year only; was 2031); Gold Book Table VII non-firm: rebuild double-circuit line 978 with 1192 ACSR, 23.9 mi, S 2031.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-963",
+   "name": "Montour Falls - Watercure 115 kV Line 963 Partial Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Montour Falls",
+     "state": "NY",
+     "county": "Schuyler",
+     "new": false,
+     "location_basis": "no coordinates; county from FLAIR EM&CP (Town of Montour)"
+    },
+    {
+     "name": "Watercure",
+     "state": "NY",
+     "county": "Chemung",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 17.2,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 963 Partial Rebuild, projected ISD 2030 (year only); Gold Book Table VII non-firm: rebuild double-circuit 115 kV line 963 with 1590 Falcon, 17.2 mi, W 2031.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-724",
+   "name": "Meyer - Eelpot 115 kV Line 724 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Meyer",
+     "state": "NY",
+     "county": "Livingston",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Eelpot",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 15.0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 724 Full Rebuild, projected ISD 2030 (year only), Article VIII and EM&CP development; Gold Book Table VII non-firm: W 2031.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-722",
+   "name": "Eelpot - Flat Street 115 kV Line 722 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Eelpot",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Flat Street",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 23.0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 722 Full Rebuild, projected ISD 2030 (year only); Gold Book Table VII non-firm: 23 mi, W 2031.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-968",
+   "name": "Flat Street - Greenidge 115 kV Line 968 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Flat Street",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Greenidge",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.0,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 968 Full Rebuild, projected ISD 2029 (year only), Part 102 permitting; Gold Book Table VII non-firm: 5 mi, W 2031.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-953",
+   "name": "Bennett - Spencer Hill 115 kV Line 953 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Bennett",
+     "state": "NY",
+     "county": "Steuben",
+     "new": false,
+     "location_basis": "no coordinates; county from Canisteo Wind EM&CP (Bennett Substation, Town of Hornellsville, Steuben County)"
+    },
+    {
+     "name": "Spencer Hill",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 953 Full Rebuild, ISD 2028 (year only), Article VII amendment filed; Gold Book Table VII non-firm: 5 mi, W 2031.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-723",
+   "name": "Bath - Spencer Hill 115 kV Line 723 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Bath",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Spencer Hill",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 15.0,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 723 Full Rebuild, ISD 2029 (year only), Article VII amendment filed; Gold Book Table VII non-firm: rebuild 15 mi with bundled 795 Drake, W 2031.",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-nyseg-line-965",
+   "name": "Bath - Montour Falls 115 kV Line 965 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Bath",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Montour Falls",
+     "state": "NY",
+     "county": "Schuyler",
+     "new": false,
+     "location_basis": "no coordinates; county from FLAIR EM&CP (Town of Montour)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 22.0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG Phase 2 status report (June 2026): Line 965 Full Rebuild, ISD 2030 (year only), Article VII application in progress; Gold Book Table VII non-firm: 22 mi, W 2031 (line bisected by Q617 into Lines 965 and 753).",
+   "docket": "",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-rge-line-949-rtpe",
+   "name": "Station 418 - Station 48 115 kV Line 949 (new line, Rochester Transmission Project Enhancement)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 418",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case table (Gates, Rochester; Monroe County)"
+    },
+    {
+     "name": "Station 48",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from Article VII case table"
+    }
+   ],
+   "miles_new": 6.7,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "in construction",
+   "stage_basis": "Avangrid 2025 LTP (Dec 2025): build a new 115 kV line (6.7 mi) Station 48 to Station 418, Under Construction, ISD 2028 (year only); RG&E limited notice-to-proceed requests (May 2026 NTP, Sept 2026 request) for construction segments; Gold Book Table VII: new 7.6-mi 115 kV line, W 2028.",
+   "docket": "20-T-0103",
+   "sources": [
+    "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B0094CAA0-0000-C41E-8E88-CA833910E4D3%7D",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf"
+   ],
+   "caiso_id": "GB26-p157"
+  },
+  {
+   "key": "kv115-ny-rge-mcrp-418-7",
+   "name": "Station 418 - Station 7 115 kV Rebuild/Reconductor (Monroe County Reliability Project; Lines 945, 946, 947, 917)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 418",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from PSC order (Monroe County)"
+    },
+    {
+     "name": "Station 7",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from PSC order (Monroe County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 22.5,
+   "in_service": "2031-06",
+   "stage": "approved",
+   "stage_basis": "PSC order Sept 18, 2026 granted the Article VII certificate to replace four existing 115 kV lines over ~22.5 mi from Station 418 to Station 7; Gold Book Table VII: S 2031 (S = June, W = December, the month convention used for Gold Book seasons); Avangrid 2025 LTP: Planned 2031.",
+   "docket": "21-T-0574",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={D058B5A0-0000-C33B-9E5B-DFFA329056B7}&DocTitle=Order%20Adopting%20Terms%20of%20Joint%20Proposal%20and%20Granting%20Certificate%20of%20Environmental%20Compatibility%20and%20Public%20Need",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025"
+   ],
+   "caiso_id": "GB26-p157"
+  },
+  {
+   "key": "kv115-ny-rge-line-906",
+   "name": "Station 82 - Station 128 115 kV Line 906 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 82",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Station 128",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 30.0,
+   "in_service": "2031-06",
+   "stage": "planned",
+   "stage_basis": "Gold Book Table VII non-firm: rebuild the existing 30-mi 115 kV line #906 with 1590 Falcon (CLCPA), S 2031 (S = June, W = December, the month convention used for Gold Book seasons); NYSEG/RG&E Phase 2 status report (June 2026): ISD 2031, Article VIII process.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B10F6039F-0000-C136-A2BD-A96A60F76B98%7D"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-rge-lines-942-943",
+   "name": "Station 33 - Station 251 115 kV Lines 942/943 Upgrade",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Station 33",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Station 251",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "proposed",
+   "stage_basis": "Gold Book Table VII non-firm: line upgrades 942 and 943 (400 MVA), S 2030 (S = June, W = December, the month convention used for Gold Book seasons); the Avangrid 2025 LTP (Dec 2025) lists them as On Hold, so stage is proposed. Length not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025"
+   ],
+   "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-rge-lines-901-902",
+   "name": "Mortimer - Station 251 - Station 82 115 kV Lines 901/902 Upgrade",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "RG&E",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Mortimer",
+     "state": "NY",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "no coordinates; county from HIFLD substation name match"
+    },
+    {
+     "name": "Station 251",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    },
+    {
+     "name": "Station 82",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in sources read"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "proposed",
+   "stage_basis": "Gold Book Table VII non-firm: Line 901 (Mortimer-Station 251) and Line 902 (Station 82-Station 251) upgrades, S 2030; the Avangrid 2025 LTP lists them as On Hold, so stage is proposed. Length not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025"
+   ],
+   "caiso_id": "GB26-p158"
+  }
+ ]
+}

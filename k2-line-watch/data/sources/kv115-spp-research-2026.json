@@ -1,0 +1,3226 @@
+{
+ "source": "Line Watch 115 kV sweep, SPP and ERCOT (Dec 8, 2026): SPP 2026 ITP report Table 1.1 and Board approval, 2026 STEP and Q4 2026 project tracking, SPS PUCT 25.83 construction report and PUCT dockets, Xcel planning presentation, ERCOT RPG/EIR (LP&L West Loop), KCC order, Evergy, Midwest Energy and LES project pages, SD PUC 10-year plans, and news",
+ "checked": "2026-12-08",
+ "swept": [
+  "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (all 115 kV rows): https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+  "SPP press release, Board approves 2026 ITP (Nov 17, 2026): https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/",
+  "SPP 2026 STEP Appendix 1 (115 kV rows): https://www.spp.org/documents/76727/2026%20spp%20transmission%20expansion%20(step)%20plan.zip",
+  "SPP Q4 2026 Quarterly Project Tracking Appendix 1 (all 115 kV rows): https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx",
+  "SPS PUCT 25.83 monthly construction progress report, Aug 2025 (Project 57477): https://interchange.puc.texas.gov/Documents/57477_222_1532500.ZIP",
+  "PUCT Interchange docket search, electric dockets mentioning 115 kV (control numbers 50000+): https://interchange.puc.texas.gov/search/dockets/",
+  "PUCT Docket 60561 (SPS T53 Tap - Claude 115 kV): https://interchange.puc.texas.gov/search/filings/?ControlNumber=60561",
+  "PUCT Docket 59739 (SPS Kingsmill - Grapevine 115 kV): https://interchange.puc.texas.gov/search/filings/?ControlNumber=59739",
+  "Xcel Energy TX/NM sub-regional planning meeting, Oct 2023: https://www.ieca-us.org/wp-content/uploads/Xcel-Energy-Texas-and-New-Mexico-Sub-Regional-Transmission-Planning-Meeting-October-2023-Presentation.pdf",
+  "ERCOT EIR, LP&L West Loop (25RPG037), Oct 2026: https://www.ercot.com/files/docs/2026/10/19/5.-EIR-LPL-West-Loop-Project-Recommendation-RPG_October_2026_FINAL.pdf",
+  "Evergy transmission projects page: https://www.evergy.com/partner-with-us/transmission-projects",
+  "Evergy Manhattan (North Manhattan - Zion) page: https://www.evergy.com/partner-with-us/transmission-projects/north-manhattan-zion",
+  "KCC Docket 27-EKCE-0154-COC order: https://shareus11.springcm.com/DownloadDocuments.ashx?aid=35150&oUid=30987afe-167b-49a7-9927-839754364bdb&pslUid=3d4ffa54-43d2-f111-bfe4-88e9a488e69f&pdf=True",
+  "Midwest Energy news, bid opportunities and 2025 annual report: https://www.mwenergy.com/community/bid-opportunities",
+  "City of Lincoln CIP 2024-30, LES section: https://www.lincoln.ne.gov/files/sharedassets/public/v/1/planning/long-range-planning/cip/2024-30/lincoln-electric-system-2024-cip-final-version.pdf",
+  "LES 2025 annual report: https://www.les.com/sites/default/files/Board%20Meeting%20Items/2026/7D%20-%202025%20Annual%20Report.pdf",
+  "SD PUC utility 10-year plans 2026: https://puc.sd.gov/10utilityyearplan/default.aspx",
+  "NPPD project pages (Aurora - Central City, Ainsworth - Bassett, Norfolk - Stanton North): https://www.nppd.com/",
+  "Atchison County Commission minutes summary, Nov 10, 2026: https://citizenportal.ai/articles/12548383/commission-discusses-evergys-13-mile-transmission-line-route-to-cyclone-substation-letters-sent-to-affected-property-owners"
+ ],
+ "blocked": [
+  "https://www.evergy.com/partner-with-us/transmission-projects (direct fetch): human-verification captcha; used search-engine excerpts of Evergy pages instead",
+  "https://estar.kcc.ks.gov/ (Evergy transmission delivery-change workshop PDF): connection reset twice",
+  "https://www.xcelenergy.com/ transmission planning page: JavaScript-only; newer (2024-2026) SPS sub-regional planning presentations could not be retrieved",
+  "Parallel web search: free-tier rate limit reached near the end of the sweep, which cut short the large-load news check"
+ ],
+ "left_out": {
+  "spp-159565": "Kingsmill - Grapevine 115 kV (PUCT 59739): already loaded; newer info: settled CCN, Notice of Approval 9/16/2026, 13.6-15.8 mi in Gray County",
+  "spp-170935": "Knoll - North Hays 115 kV rebuild: already loaded; Midwest Energy bid (due 12/17/2026) for a 2-mile N. Hays - Knoll rebuild is probably the same work",
+  "spp-170298": "Sanderson - Pioneer 115 kV: already loaded; the 2026 ITP also lists a separate Pioneer Collector - Sanderson 115 kV new line for 6/1/2035 (outside window)",
+  "kv115-spp-itp-2035-items": "2026 ITP 115 kV lines with projected ISD 2033-2045 (outside window): Chaves Co - Urton rebuild (NTC, 2035), Dollarhide - Jal, Drinkard Tap - Hobbs West, East St - West Emporia, Hillsboro - Moundridge rebuild, Ellsworth - Great Bend/Russell, Antelope - Creighton, Alda - Sub A, Gothenburg - Jeffrey, Grand Island - Loup City, Monolith Tap - Sterling, McCool - York SW, Bristol - Groton - Aberdeen, Bryant - Hayti, Hanlon - Salem, MOS-MRTZ - Wentworth - Moody County, Culbertson - Williston 7, Irv Simmons - Pierre, Bismarck - Ward, Pioneer Collector - Sanderson, LES 128th & Adams - 84th & Leighton and 70th & Bluff - 84th & Bluff, Carlisle - Quincy, Bush - NW Intg, Coulter - Puckett West, Graham - Grassland, Hale Co - Tuco, Milwaukee - Quincy, Plains Int - Yoakum, Allred Tap - Ink Basin, Outpost - Arnot - Hillside - Coulter, Manhattan - Randall Co, ACRANCH - Sanger SW, IMC #1 Tap - Intrepid West Tap",
+  "kv115-spp-sps-frankford-quincy-u22": "SPS U22 Frankford - Quincy terminal upgrade with line rebuild, energized 3/6/2025: mostly terminal work and possibly the same circuit as loaded spp-159391 (Frankford - Quaker, built 2025-03)",
+  "kv115-spp-sps-mcdowell-dumas-19th-u36": "SPS McDowell - Dumas 19th 115 kV line-out U-36 (structure replacement, 10/1/2024): part of a substation project; unclear whether it is a new line segment",
+  "kv115-spp-sps-twist-u51-u54": "SPS Twist 115 kV line work in the 25.83 report: same work as loaded spp-144207/144208",
+  "kv115-spp-sps-battle-axe-zia-hills": "Battle Axe - Zia Hills #1 115 kV (6-mile double-circuit, customer funded, ISD Dec 2024 per Oct 2023 plan): no energization date found",
+  "kv115-spp-sps-jackrabbit-t64": "SPS T64 extension to Jackrabbit substation (May 2025 per Oct 2023 plan): no energization date or length found",
+  "kv115-spp-sps-distribution-taps": "SPS distribution-substation taps in the Oct 2023 plan (Ashby V64, DI08, 1st Street, Palindrome W88, Percy V26, Wolverine T28, Zama W95, Tercio W79, Aztec W72, Hornet T53 cut-in): no lengths or confirmed dates",
+  "kv115-spp-sps-cunningham-gen-tie": "Cunningham 230/115 kV double-circuit gen-tie (NM PRC 24-00144-UT): built to 230 kV design",
+  "kv115-spp-gi-in-service-undated": "SPP Q4 2026 tracking GI rows marked 'In Service' with missing or contradictory dates (MWE Montrose - Strandahl rebuild and Strandahl - Black Tail tap, SEPC Great Bend area rebuilds 170500-170504, NWE Groton - Aberdeen 25.75-mi rebuild, WAPA Summit - Bristol 32.56-mi rebuild, SPS T14 tap for GEN-2018-004)",
+  "kv115-spp-evergy-desoto-waverly-clearview": "Evergy De Soto 95th & Waverly - Clearview 3.4-mi rebuild (2024): voltage conflicts between sources (115 kV vs 345 kV)",
+  "kv115-spp-evergy-other": "Evergy Mossman - WSU, Riverside, Free State: voltage or dates not stated; Topeka (2022) and Walnut - Cheyenne 46 mi (built before window)",
+  "kv115-spp-les-north-bluff": "LES North Bluff 115 kV service for the Google data center (substation energized Sept 2025): no line miles or line scope given",
+  "kv115-spp-hanlon-lakeview": "VT Hanlon - Lakeview conversion: in service 2010",
+  "kv115-spp-emmet-hope-north": "Emmet - Hope North 115 kV: closing a normally-open point, no construction",
+  "kv115-spp-allen-lubbock-south-11501": "Allen - Lubbock South (UID 11501): withdrawn",
+  "kv115-spp-walkemeyer-harbinger": "Walkemeyer - Harbinger 115 kV rebuild (SPP ERAS facility study): details not confirmed in time"
+ },
+ "projects": [
+  {
+   "key": "kv115-spp-itp-29th-eveningside-29th-gage",
+   "name": "29th & Eveningside Junction - 29th & Gage 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "KS",
+   "utility": "Evergy Kansas Central (EKC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "29th & Eveningside Junction",
+     "state": "KS",
+     "county": "Shawnee",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "29th & Gage",
+     "state": "KS",
+     "county": "Shawnee",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-indian-hills-17th-fairlawn-29th-eveningside",
+   "name": "Indian Hills - 17th & Fairlawn - 29th & Eveningside Junction 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "KS",
+   "utility": "Evergy Kansas Central (EKC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Indian Hills",
+     "state": "KS",
+     "county": "Shawnee",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "17th & Fairlawn",
+     "state": "KS",
+     "county": "Shawnee",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "29th & Eveningside Junction",
+     "state": "KS",
+     "county": "Shawnee",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-hillsboro-moundridge-new",
+   "name": "Hillsboro - Moundridge 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Evergy Kansas Central (EKC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Hillsboro",
+     "state": "KS",
+     "county": "Marion",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Moundridge",
+     "state": "KS",
+     "county": "McPherson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table. (A separate Hillsboro - Moundridge rebuild is dated 2035 and left out.)",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-north-street-salina-main",
+   "name": "North Street - Salina Main 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "KS",
+   "utility": "Evergy Kansas Central (EKC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "North Street",
+     "state": "KS",
+     "county": "Saline",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Salina Main",
+     "state": "KS",
+     "county": "Saline",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table. SPP Q4 2026 project tracking also lists a 1.62-mile North St - Salina Main 115 kV rebuild (UID 158564) as a generator-interconnection upgrade.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-cyclone-walnut-street",
+   "name": "Cyclone - Walnut Street 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Evergy Kansas Central (EKC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Walnut Street (Atchison)",
+     "state": "KS",
+     "county": "Atchison",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cyclone (Wathena)",
+     "state": "KS",
+     "county": "Doniphan",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 13,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2028 (zonal planning criteria project); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table. Evergy's transmission projects page describes 13 miles of 115 kV between Walnut (Atchison) and Cyclone (Wathena); Atchison County Commission minutes (Nov 10, 2026) note Evergy is constructing the line and has sent letters to landowners on the final route.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/",
+    "https://www.evergy.com/partner-with-us/transmission-projects",
+    "https://citizenportal.ai/articles/12548383/commission-discusses-evergys-13-mile-transmission-line-route-to-cyclone-substation-letters-sent-to-affected-property-owners"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-knoll-saline",
+   "name": "Knoll - Saline 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Midwest Energy (MIDW)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Knoll",
+     "state": "KS",
+     "county": "Ellis",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Saline",
+     "state": "KS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-ross-beach-rptap102",
+   "name": "Ross Beach - RPTAP102 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "KS",
+   "utility": "Midwest Energy (MIDW)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Ross Beach",
+     "state": "KS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "RPTAP102",
+     "state": "KS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-n-kinsley-spearville-wind",
+   "name": "N. Kinsley - Spearville Wind Farm 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Midwest Energy / Sunflower (MIDW/SEPC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "North Kinsley",
+     "state": "KS",
+     "county": "Edwards",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Spearville Wind Farm",
+     "state": "KS",
+     "county": "Ford",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-herndon-red-willow",
+   "name": "Herndon - Red Willow 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS, NE",
+   "utility": "NPPD / Sunflower (NPPD/SEPC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Herndon",
+     "state": "KS",
+     "county": "Rawlins",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Red Willow",
+     "state": "NE",
+     "county": "Red Willow",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-ainsworth-calamus-thedford",
+   "name": "Ainsworth Wind - Calamus - Thedford 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Ainsworth Wind",
+     "state": "NE",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Calamus",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Thedford",
+     "state": "NE",
+     "county": "Thomas",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-alliance-snake-creek",
+   "name": "Alliance - Snake Creek 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "NPPD / Tri-State (NPPD/TSGT)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Alliance",
+     "state": "NE",
+     "county": "Box Butte",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Snake Creek",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-axtell-kearney",
+   "name": "Axtell - Kearney 115 kV Double-Circuit New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Axtell",
+     "state": "NE",
+     "county": "Kearney",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Kearney",
+     "state": "NE",
+     "county": "Buffalo",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-axtell-tower",
+   "name": "Axtell - Tower 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Axtell",
+     "state": "NE",
+     "county": "Kearney",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tower",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 12/1/2031 (bundled with Axtell - Pauline 345 kV). Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-beatrice-beatrice-power-station",
+   "name": "Beatrice - Beatrice Power Station 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Beatrice",
+     "state": "NE",
+     "county": "Gage",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Beatrice Power Station",
+     "state": "NE",
+     "county": "Gage",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 12/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-beverly-red-willow",
+   "name": "Beverly - Red Willow 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Beverly",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Red Willow",
+     "state": "NE",
+     "county": "Red Willow",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-ogallala-ogallala",
+   "name": "Ogallala - Ogallala 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "NPPD / Tri-State (NPPD/TSGT)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Ogallala (NPPD)",
+     "state": "NE",
+     "county": "Keith",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ogallala (Tri-State)",
+     "state": "NE",
+     "county": "Keith",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030 (bundled with Canaday - Red Willow 230 kV). Miles not given in the table. A separate Ogallala (Tri-State) - Ogallala (NPPD) 115 kV line energized Dec 2023 is already in Line Watch; this ITP item is an additional new line.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-central-city-grand-island",
+   "name": "Central City - Grand Island 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Central City",
+     "state": "NE",
+     "county": "Merrick",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Grand Island",
+     "state": "NE",
+     "county": "Hall",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-columbus-east-david-city",
+   "name": "Columbus East - David City 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Columbus East",
+     "state": "NE",
+     "county": "Platte",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "David City",
+     "state": "NE",
+     "county": "Butler",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-crete-monolith-tap",
+   "name": "Crete - Monolith Tap 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Crete",
+     "state": "NE",
+     "county": "Saline",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Monolith Tap",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-grand-prairie-north-oneill",
+   "name": "Grand Prairie - North O'Neill 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "NPPD / WAPA",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Grand Prairie (new)",
+     "state": "NE",
+     "county": "Holt",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "North O'Neill (new)",
+     "state": "NE",
+     "county": "Holt",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/1/2030 (with new Grand Prairie and North O'Neill 115 kV substations and a Grand Prairie 345/115 kV transformer); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-johnson-2-westminster",
+   "name": "Johnson 2 - Westminster 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Johnson 2",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Westminster",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-n-norfolk-norfolk",
+   "name": "N. Norfolk - Norfolk 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "North Norfolk",
+     "state": "NE",
+     "county": "Madison",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Norfolk",
+     "state": "NE",
+     "county": "Madison",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 12/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-aberdeen-aberdeen-jct",
+   "name": "Aberdeen - Aberdeen Jct. 115 kV New Line and Line Rebuild",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "SD",
+   "utility": "NorthWestern Energy (NWE)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Aberdeen",
+     "state": "SD",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Aberdeen Junction",
+     "state": "SD",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table. The item pairs a new line with a rebuild of the existing Aberdeen - Aberdeen Jct. 115 kV line.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-aurora-aurora-industrial",
+   "name": "Aurora - Aurora Industrial 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "SD",
+   "utility": "East River / WAPA (EREC/WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Aurora",
+     "state": "SD",
+     "county": "Brookings",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Aurora Industrial",
+     "state": "SD",
+     "county": "Brookings",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-brookings-white",
+   "name": "Brookings - White 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "SD",
+   "utility": "Western Area Power Administration (WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Brookings",
+     "state": "SD",
+     "county": "Brookings",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "White",
+     "state": "SD",
+     "county": "Brookings",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 12/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-huron-huron-tap",
+   "name": "Huron - Huron Tap 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "SD",
+   "utility": "NorthWestern Energy / WAPA",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Huron",
+     "state": "SD",
+     "county": "Beadle",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Huron Tap",
+     "state": "SD",
+     "county": "Beadle",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2029; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-pelican-watertown",
+   "name": "Pelican - Watertown 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "SD",
+   "utility": "Missouri River Energy Services / WAPA",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Pelican",
+     "state": "SD",
+     "county": "Codington",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Watertown",
+     "state": "SD",
+     "county": "Codington",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-witten-witten",
+   "name": "Witten - Witten 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "SD",
+   "utility": "Missouri River Energy Services (MRES)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Witten",
+     "state": "SD",
+     "county": "Tripp",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Witten (second station)",
+     "state": "SD",
+     "county": "Tripp",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-groton-ferney-tap-energize",
+   "name": "Energize Groton - Ferney Tap 115 kV Line",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "SD",
+   "utility": "East River / WAPA (EREC/WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Groton",
+     "state": "SD",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ferney Tap",
+     "state": "SD",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/31/2028 (zonal planning criteria bundle); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-ferney-warner-mansfield-faulk-conversion",
+   "name": "Ferney - Warner - Mansfield - Faulk County 115 kV Voltage Conversion",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "SD",
+   "utility": "East River / WAPA (EREC/WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Ferney",
+     "state": "SD",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Warner",
+     "state": "SD",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mansfield",
+     "state": "SD",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Faulk County",
+     "state": "SD",
+     "county": "Faulk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/31/2028 (zonal planning criteria bundle); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-ipswich-faulk-county",
+   "name": "Ipswich - Faulk County 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "SD",
+   "utility": "East River / WAPA (EREC/WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Ipswich",
+     "state": "SD",
+     "county": "Edmunds",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Faulk County",
+     "state": "SD",
+     "county": "Faulk",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/31/2028 (zonal planning criteria bundle); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-ipswich-richmond",
+   "name": "Rebuild/Energize Ipswich - Richmond 115 kV Line",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "SD",
+   "utility": "East River / WAPA (EREC/WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Ipswich",
+     "state": "SD",
+     "county": "Edmunds",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Richmond",
+     "state": "SD",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/31/2028 (zonal planning criteria bundle); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-arnegard-lonesome-creek",
+   "name": "Arnegard - Lonesome Creek 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Basin Electric / Mountrail-Williams (BEPC/MKEC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Arnegard",
+     "state": "ND",
+     "county": "McKenzie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lonesome Creek",
+     "state": "ND",
+     "county": "McKenzie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030 (need date 12/1/2027). Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-banks-garden-creek",
+   "name": "Banks - Garden Creek 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "Basin Electric Power Cooperative (BEPC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Banks",
+     "state": "ND",
+     "county": "McKenzie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Garden Creek",
+     "state": "ND",
+     "county": "McKenzie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030 (with Garden Creek 345/115 kV transformer); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-bismarck-circle-k",
+   "name": "Bismarck - Circle K 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "Central Power Electric Cooperative (CPEC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Bismarck",
+     "state": "ND",
+     "county": "Burleigh",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Circle K",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-bismarck-cpec-e-bismarck",
+   "name": "Bismarck - CPEC E Bismarck 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "CPEC / WAPA",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Bismarck",
+     "state": "ND",
+     "county": "Burleigh",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "CPEC East Bismarck",
+     "state": "ND",
+     "county": "Burleigh",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-kildeer-roundup",
+   "name": "Kildeer - Roundup 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Basin Electric / WAPA (BEPC/WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Killdeer",
+     "state": "ND",
+     "county": "Dunn",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Roundup",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030 (with Roundup 345/115 kV transformer); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-logan-mallard",
+   "name": "Logan - Mallard 115 kV New Line and Line Rebuild",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Basin Electric / Xcel (BEPC/XEL)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Logan",
+     "state": "ND",
+     "county": "Ward",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mallard",
+     "state": "ND",
+     "county": "Ward",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-logan-sw-minot",
+   "name": "Logan - SW Minot 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Basin Electric / CPEC (BEPC/CPEC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Logan",
+     "state": "ND",
+     "county": "Ward",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Southwest Minot",
+     "state": "ND",
+     "county": "Ward",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-fairview-williston-7",
+   "name": "Fairview - Williston 7 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MT, ND",
+   "utility": "Western Area Power Administration (WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Fairview",
+     "state": "MT",
+     "county": "Richland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Williston",
+     "state": "ND",
+     "county": "Williams",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-dawson-county-lewis-clark",
+   "name": "Dawson County - Lewis & Clark 115 kV Line Rebuild and New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MT",
+   "utility": "Montana-Dakota Utilities / WAPA (MDU/WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Dawson County",
+     "state": "MT",
+     "county": "Dawson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lewis & Clark",
+     "state": "MT",
+     "county": "Richland",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-amarillo-south-farmers",
+   "name": "Amarillo South - Farmers 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Amarillo South",
+     "state": "TX",
+     "county": "Randall",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Farmers",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-kingsmill-tyng-tap",
+   "name": "Kingsmill - Tyng 115 kV Line Tap",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Kingsmill",
+     "state": "TX",
+     "county": "Gray",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tyng",
+     "state": "TX",
+     "county": "Gray",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030 (bundled with Beckham Co - Potter Co 345 kV line tap); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-dallam-xit-dalhart",
+   "name": "Dallam Co. - XIT Interchange - Dalhart 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Dallam County",
+     "state": "TX",
+     "county": "Dallam",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "XIT Interchange",
+     "state": "TX",
+     "county": "Dallam",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dalhart",
+     "state": "TX",
+     "county": "Dallam",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-dawn-panda",
+   "name": "Dawn - Panda 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Dawn",
+     "state": "TX",
+     "county": "Deaf Smith",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Panda",
+     "state": "TX",
+     "county": "Deaf Smith",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-floyd-tuco",
+   "name": "Floyd Co - Tuco 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Floyd County",
+     "state": "TX",
+     "county": "Floyd",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tuco",
+     "state": "TX",
+     "county": "Hale",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-hereford-tierra-blanca",
+   "name": "Hereford - Tierra Blanca 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Hereford",
+     "state": "TX",
+     "county": "Deaf Smith",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tierra Blanca",
+     "state": "TX",
+     "county": "Deaf Smith",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-highland-park-nichols",
+   "name": "Highland Park - Highland Tap - Asarco Tap - Nichols 115 kV Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Highland Park",
+     "state": "TX",
+     "county": "Potter",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Nichols",
+     "state": "TX",
+     "county": "Potter",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-highland-tap-newhart",
+   "name": "Highland Tap - Newhart 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Highland Tap",
+     "state": "TX",
+     "county": "Potter",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Newhart",
+     "state": "TX",
+     "county": "Swisher",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030 (bundled with a Highland Tap - Newhart 230 kV new line). Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-hitchland-y-road",
+   "name": "Hitchland - Y Road 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Hitchland",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Y Road",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030 (need date 6/1/2027). Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-south-georgia-western",
+   "name": "South Georgia Intg. - Western 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "South Georgia Interchange",
+     "state": "TX",
+     "county": "Randall",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Western",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-01",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 1/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-chevron-dagle-medanos",
+   "name": "Chevron Dagle - Medanos 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Chevron Dagle",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Medanos",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/1/2029 ($110.1M southeast New Mexico rebuild bundle); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-battle-axe-ponderosa-custer-mtn",
+   "name": "Battle Axe - Ponderosa - Custer Mtn 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Battle Axe",
+     "state": "NM",
+     "county": "Eddy",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ponderosa",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Custer Mountain",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/1/2029 ($110.1M southeast New Mexico rebuild bundle); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-potash-jct-lynch-tap",
+   "name": "Potash Junction - PCA - Big Eddy - Quahada - Lea National - Enron Tap - Lynch Tap 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Potash Junction",
+     "state": "NM",
+     "county": "Eddy",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lynch Tap",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/1/2029 ($110.1M southeast New Mexico rebuild bundle); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-custer-mtn-ponderosa",
+   "name": "Custer Mtn - Ponderosa 115 kV Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Custer Mountain",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ponderosa",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-sendero-black-river-tap",
+   "name": "Sendero - Black River 115 kV Line Tap",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Sendero",
+     "state": "NM",
+     "county": "Eddy",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Black River",
+     "state": "NM",
+     "county": "Eddy",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2030 (bundled with China Draw - North Loving 345 kV line tap); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-xto-di8-imc1-tap",
+   "name": "XTO_DI8_TP3 - IMC #1 Tap 115 kV Line Tap",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "XTO DI8 Tap",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "IMC #1 Tap",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030 (bundled with Zama - Sand Dunes 345 kV line tap). Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-maddox-monument-tap",
+   "name": "Maddox - Monument Tap 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Maddox",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Monument Tap",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-norton-rptap48-pleasant-hill",
+   "name": "Norton - RPTAP48 - Pleasant Hill 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Norton",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Pleasant Hill",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio (Board-approved Nov 17, 2026) with no NTC this cycle; projected in-service 6/1/2030. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-sage-brush-weaver-road",
+   "name": "Sage Brush - Weaver Road 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Sage Brush",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Weaver Road (new)",
+     "state": "NM",
+     "county": "Lea",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/1/2030 (part of the $487.7M Sage Brush / XTO Tap 345 kV southeast New Mexico bundle, which adds a new Weaver Road 115 kV substation); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table. County is inferred from the Lea County 345 kV stations in the same bundle.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-road-runner-sage-brush",
+   "name": "Road Runner - Sage Brush 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Road Runner",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sage Brush",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/1/2030 (part of the $487.7M Sage Brush / XTO Tap 345 kV southeast New Mexico bundle, which adds a new Weaver Road 115 kV substation); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table. County is inferred from the Lea County 345 kV stations in the same bundle.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-pearl-sage-brush",
+   "name": "Pearl - Sage Brush 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Pearl",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sage Brush",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/1/2030 (part of the $487.7M Sage Brush / XTO Tap 345 kV southeast New Mexico bundle, which adds a new Weaver Road 115 kV substation); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table. County is inferred from the Lea County 345 kV stations in the same bundle.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-cardinal-weaver-road",
+   "name": "Cardinal - Weaver Road 115 kV New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Cardinal",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Weaver Road (new)",
+     "state": "NM",
+     "county": "Lea",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/1/2030 (part of the $487.7M Sage Brush / XTO Tap 345 kV southeast New Mexico bundle, which adds a new Weaver Road 115 kV substation); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table. County is inferred from the Lea County 345 kV stations in the same bundle.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-lea-road-ward-tap",
+   "name": "Lea Road - Ward 115 kV Line Tap",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Lea Road",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ward",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 12/1/2030 (part of the Sage Brush / XTO Tap 345 kV bundle); SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-itp-locust-grove-moonlight-tap",
+   "name": "Locust Grove - Moonlight Tap 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "OK",
+   "utility": "AEP (Public Service Company of Oklahoma)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Locust Grove",
+     "state": "OK",
+     "county": "Mayes",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Moonlight Tap",
+     "state": "OK",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-06",
+   "stage": "approved",
+   "stage_basis": "SPP 2026 ITP & CPP Transition Assessment report v0.4, Table 1.1 recommended portfolio, NTC determination 'NTC', projected in-service 6/1/2029; SPP Board approved the 2026 ITP Nov 17, 2026 and authorized NTC letters for select projects. Miles not given in the table.",
+   "docket": "SPP 2026 ITP",
+   "sources": [
+    "https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+    "https://www.spp.org/news-list/spp-board-approves-2026-integrated-transmission-plan/"
+   ]
+  },
+  {
+   "key": "kv115-spp-crane-creek-satterthwaite",
+   "name": "Crane Creek - Satterthwaite 115 kV Ckt 1 New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Mountrail-Williams Electric Cooperative (MWE)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Crane Creek",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Satterthwaite",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 12.6,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220809 (2024 ITP); Q4 2026 tracking 'On Schedule', ISD 12/31/2027; 12.6 miles.",
+   "docket": "SPP NTC 220809",
+   "sources": [
+    "https://www.spp.org/documents/76727/2026%20spp%20transmission%20expansion%20(step)%20plan.zip",
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+   ]
+  },
+  {
+   "key": "kv115-spp-madison-se-lake-county",
+   "name": "Madison SE - Lake County 115 kV Ckt 1 New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "SD",
+   "utility": "East River Electric Power Cooperative (EREC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Madison SE",
+     "state": "SD",
+     "county": "Lake",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lake County",
+     "state": "SD",
+     "county": "Lake",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 3,
+   "miles_upgraded": 0,
+   "in_service": "2026-06",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220904; Q4 2026 tracking status 'NTC - Commitment Window', ISD 6/1/2026 (not reported complete); 3 miles.",
+   "docket": "SPP NTC 220904",
+   "sources": [
+    "https://www.spp.org/documents/76727/2026%20spp%20transmission%20expansion%20(step)%20plan.zip",
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+   ]
+  },
+  {
+   "key": "kv115-spp-lincoln-county-beresford-sioux-falls-tap",
+   "name": "Beresford - Sioux Falls 115 kV line tap into Lincoln County",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "SD",
+   "utility": "WAPA / East River (EREC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Beresford - Sioux Falls 115 kV line",
+     "state": "SD",
+     "county": "Lincoln",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lincoln County",
+     "state": "SD",
+     "county": "Lincoln",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 1,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220923; in-and-out tap of about 1 mile; ISD 6/30/2028 per SPP project tracking.",
+   "docket": "SPP NTC 220923",
+   "sources": [
+    "https://www.spp.org/documents/76727/2026%20spp%20transmission%20expansion%20(step)%20plan.zip",
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+   ]
+  },
+  {
+   "key": "kv115-spp-eudora-township-atlantic-tap",
+   "name": "Eudora Township - Atlantic 115 kV Tap",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Evergy Kansas Central (EKC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Eudora Township",
+     "state": "KS",
+     "county": "Douglas",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Atlantic",
+     "state": "KS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-05",
+   "stage": "built",
+   "stage_basis": "SPP NTC 220791; Q4 2026 tracking status 'Complete', in service 5/16/2025. Miles not given.",
+   "docket": "SPP NTC 220791",
+   "sources": [
+    "https://www.spp.org/documents/76727/2026%20spp%20transmission%20expansion%20(step)%20plan.zip",
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+   ]
+  },
+  {
+   "key": "kv115-spp-gavins-point-yankton-jct-rebuild",
+   "name": "Gavins Point - Yankton Junction 115 kV Ckt 1 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NE, SD",
+   "utility": "Western Area Power Administration (WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Gavins Point",
+     "state": "NE",
+     "county": "Cedar",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Yankton Junction",
+     "state": "SD",
+     "county": "Yankton",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2027-04",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220989 issued 2/2/2026; Q4 2026 tracking ISD 4/1/2027; 4 miles.",
+   "docket": "SPP NTC 220989",
+   "sources": [
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+   ]
+  },
+  {
+   "key": "kv115-spp-ren-williston-rebuild",
+   "name": "Ren - Williston 115 kV Ckt 1 Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "Basin Electric Power Cooperative (BEPC)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Ren",
+     "state": "ND",
+     "county": "Williams",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Williston",
+     "state": "ND",
+     "county": "Williams",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.7,
+   "in_service": "2028-05",
+   "stage": "planned",
+   "stage_basis": "2024 ITP upgrade; Q4 2026 tracking NTC 220999 status 'Pending NTC/NTC-C', ISD 5/12/2028; 8.7 miles.",
+   "docket": "SPP NTC 220999 (pending)",
+   "sources": [
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+   ]
+  },
+  {
+   "key": "kv115-spp-north-hays-chetolah-creek",
+   "name": "North Hays - Chetolah Creek 115 kV Ckt 1 New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Midwest Energy (MIDW)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "North Hays",
+     "state": "KS",
+     "county": "Ellis",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Chetolah Creek",
+     "state": "KS",
+     "county": "Ellis",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 8,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220992 issued 2/11/2026 (2025 ITP); Q4 2026 tracking 'Delay - Mitigation', ISD 6/1/2028; 8 miles. Midwest Energy's Nov 2026 RFP for about 10 miles of new 115 kV in Ellis County is probably this line.",
+   "docket": "SPP NTC 220992",
+   "sources": [
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx",
+    "https://www.mwenergy.com/community/bid-opportunities"
+   ]
+  },
+  {
+   "key": "kv115-spp-groton-south-groton-ckt2",
+   "name": "Groton South - Groton 115 kV Ckt 2 New Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "SD",
+   "utility": "Western Area Power Administration (WAPA)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Groton South",
+     "state": "SD",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Groton",
+     "state": "SD",
+     "county": "Brown",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0.1,
+   "miles_upgraded": 0,
+   "in_service": "2028-11",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 220802; Q4 2026 tracking 'Delay - Mitigation', ISD 11/1/2028; 0.1 mile.",
+   "docket": "SPP NTC 220802",
+   "sources": [
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+   ]
+  },
+  {
+   "key": "kv115-spp-sps-t53-tap-claude",
+   "name": "T53 Tap to Claude 115 kV Transmission Line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "T53 line tap",
+     "state": "TX",
+     "county": "Carson",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Claude",
+     "state": "TX",
+     "county": "Armstrong",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "SPS asked the PUCT for a docket number on 12/4/2026 for a CCN amendment for this line in Armstrong and Carson counties; no application details yet.",
+   "docket": "PUCT 60561",
+   "sources": [
+    "https://interchange.puc.texas.gov/search/filings/?ControlNumber=60561",
+    "https://interchange.puc.texas.gov/Documents/60561_1_1707061.PDF"
+   ]
+  },
+  {
+   "key": "kv115-spp-sps-t58-deaf-smith-6-friona-rural",
+   "name": "T58 Deaf Smith #6 - Friona Rural 115 kV Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Deaf Smith #6",
+     "state": "TX",
+     "county": "Deaf Smith",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Friona Rural",
+     "state": "TX",
+     "county": "Parmer",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 18.9,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "SPS 25.83 monthly construction report (Aug 2025) shows the T58 rebuild (NTC) segment energized 12/20/2024. Length ~18.9 miles from Xcel's Oct 2023 sub-regional planning presentation.",
+   "docket": "PUCT Project 57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_222_1532500.ZIP",
+    "https://www.ieca-us.org/wp-content/uploads/Xcel-Energy-Texas-and-New-Mexico-Sub-Regional-Transmission-Planning-Meeting-October-2023-Presentation.pdf"
+   ]
+  },
+  {
+   "key": "kv115-spp-sps-t58-friona-rural-cargill",
+   "name": "T58 Friona Rural - Cargill 115 kV Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Friona Rural",
+     "state": "TX",
+     "county": "Parmer",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cargill",
+     "state": "TX",
+     "county": "Parmer",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.15,
+   "in_service": "2025-02",
+   "stage": "built",
+   "stage_basis": "SPS 25.83 monthly construction report (Aug 2025): multiple-structure replacement on 115 kV T58 Friona Rural - Cargill energized 2/7/2025. Length ~1.15 miles from Xcel's Oct 2023 presentation.",
+   "docket": "PUCT Project 57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_222_1532500.ZIP",
+    "https://www.ieca-us.org/wp-content/uploads/Xcel-Energy-Texas-and-New-Mexico-Sub-Regional-Transmission-Planning-Meeting-October-2023-Presentation.pdf"
+   ]
+  },
+  {
+   "key": "kv115-spp-sps-flatland-switching-station-loop-ins",
+   "name": "Flatland 115 kV Switching Station line loop-ins (U71-U75: Terry Co, Seagraves, Diamondback, Sulfur Springs #1 and #2)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Flatland Switching Station (new)",
+     "state": "TX",
+     "county": "Terry",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Terry County",
+     "state": "TX",
+     "county": "Terry",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Seagraves",
+     "state": "TX",
+     "county": "Gaines",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sulfur Springs",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-01",
+   "stage": "approved",
+   "stage_basis": "SPS 25.83 report (Aug 2025) lists five 115 kV line segments into the new Flatland switching station (interconnection for GEN-2017-187), 0% complete, construction start 10/6/2025, with estimated energization 11/21/2025 to 1/27/2026; switching station estimated 2/13/2026. Actual energization not confirmed. Miles not given.",
+   "docket": "PUCT Project 57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_222_1532500.ZIP",
+    "https://www.ieca-us.org/wp-content/uploads/Xcel-Energy-Texas-and-New-Mexico-Sub-Regional-Transmission-Planning-Meeting-October-2023-Presentation.pdf"
+   ]
+  },
+  {
+   "key": "kv115-spp-sps-plant-x-u76-rebuild",
+   "name": "U76 Plant X #3 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Plant X",
+     "state": "TX",
+     "county": "Lamb",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Plant X #3 station",
+     "state": "TX",
+     "county": "Lamb",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-11",
+   "stage": "in construction",
+   "stage_basis": "SPS 25.83 report (Aug 2025): 'Transmission Line Rebuild', started 6/3/2025, 98% complete, estimated energization 11/26/2025 (Plant X Solar). Completion not confirmed; miles not given.",
+   "docket": "PUCT Project 57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_222_1532500.ZIP"
+   ]
+  },
+  {
+   "key": "kv115-spp-sps-arnot-u24-tap-extension",
+   "name": "Arnot U24 115 kV Line Tap Extension",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "U24 line",
+     "state": "TX",
+     "county": "Potter",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Arnot Substation",
+     "state": "TX",
+     "county": "Potter",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-10",
+   "stage": "built",
+   "stage_basis": "SPS 25.83 report (Aug 2025): Arnot U24 'Line Tap Extension' started 7/29/2024 and energized 10/3/2024. Miles not given.",
+   "docket": "PUCT Project 57477",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_222_1532500.ZIP"
+   ]
+  },
+  {
+   "key": "kv115-tx-lpl-yellow-house-canyon-mcdonald",
+   "name": "Yellow House Canyon - McDonald 115 kV New Line (LP&L West Loop)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Lubbock Power & Light",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Yellow House Canyon",
+     "state": "TX",
+     "county": "Lubbock",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "McDonald",
+     "state": "TX",
+     "county": "Lubbock",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 7.5,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "proposed",
+   "stage_basis": "ERCOT independent review (Oct 2026, 25RPG037) recommends Option 5 of LP&L's West Loop Project (~$129.2M, expected ISD Dec 2030); needs Tier 1 ERCOT Board endorsement and a CCN for 16.9 miles of new ROW. About 7.5 miles.",
+   "docket": "ERCOT RPG 25RPG037",
+   "sources": [
+    "https://www.ercot.com/files/docs/2026/10/19/5.-EIR-LPL-West-Loop-Project-Recommendation-RPG_October_2026_FINAL.pdf"
+   ]
+  },
+  {
+   "key": "kv115-tx-lpl-mcdonald-chalker",
+   "name": "McDonald - Chalker 115 kV New Line (LP&L West Loop)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "TX",
+   "utility": "Lubbock Power & Light",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "McDonald",
+     "state": "TX",
+     "county": "Lubbock",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Chalker",
+     "state": "TX",
+     "county": "Lubbock",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 6.0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "proposed",
+   "stage_basis": "ERCOT independent review (Oct 2026, 25RPG037) recommends Option 5 of LP&L's West Loop Project (~$129.2M, expected ISD Dec 2030); needs Tier 1 ERCOT Board endorsement and a CCN for 16.9 miles of new ROW. About 6.0 miles.",
+   "docket": "ERCOT RPG 25RPG037",
+   "sources": [
+    "https://www.ercot.com/files/docs/2026/10/19/5.-EIR-LPL-West-Loop-Project-Recommendation-RPG_October_2026_FINAL.pdf"
+   ]
+  },
+  {
+   "key": "kv115-tx-lpl-west-loop-115kv-rebuilds",
+   "name": "LP&L West Loop 115 kV line rebuilds (incl. Dunbar - Hydra and Holly - Dunbar)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Lubbock Power & Light",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Holly",
+     "state": "TX",
+     "county": "Lubbock",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dunbar",
+     "state": "TX",
+     "county": "Lubbock",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hydra",
+     "state": "TX",
+     "county": "Lubbock",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.9,
+   "in_service": "2030-12",
+   "stage": "proposed",
+   "stage_basis": "ERCOT independent review (Oct 2026, 25RPG037) recommends Option 5 of LP&L's West Loop Project (~$129.2M, expected ISD Dec 2030); needs Tier 1 ERCOT Board endorsement and a CCN for 16.9 miles of new ROW. Option 5 rebuilds about 11.9 circuit-miles of existing 115 kV, including Dunbar - Hydra (3.7 mi) and Holly - Dunbar (2.9 mi).",
+   "docket": "ERCOT RPG 25RPG037",
+   "sources": [
+    "https://www.ercot.com/files/docs/2026/10/19/5.-EIR-LPL-West-Loop-Project-Recommendation-RPG_October_2026_FINAL.pdf"
+   ]
+  },
+  {
+   "key": "kv115-spp-evergy-north-manhattan-zion",
+   "name": "North Manhattan - Zion 115 kV New Line (Manhattan phase 1)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Evergy Kansas Central",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "North Manhattan",
+     "state": "KS",
+     "county": "Riley",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Zion",
+     "state": "KS",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 8.75,
+   "miles_upgraded": 0,
+   "in_service": "2026-06",
+   "stage": "approved",
+   "stage_basis": "KCC Docket 27-EKCE-0154-COC: transmission right-of-way certificate order 10/27/2026 for 8.75 miles. Evergy's project page gave a June 2026 ISD for phase 1, which predates the order and has likely slipped.",
+   "docket": "KCC 27-EKCE-0154-COC",
+   "sources": [
+    "https://shareus11.springcm.com/DownloadDocuments.ashx?aid=35150&oUid=30987afe-167b-49a7-9927-839754364bdb&pslUid=3d4ffa54-43d2-f111-bfe4-88e9a488e69f&pdf=True",
+    "https://www.evergy.com/partner-with-us/transmission-projects/north-manhattan-zion"
+   ]
+  },
+  {
+   "key": "kv115-spp-evergy-zion-old-post",
+   "name": "Zion - Old Post 115 kV New Line (Manhattan phase 2)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Evergy Kansas Central",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Zion",
+     "state": "KS",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Old Post (Wamego)",
+     "state": "KS",
+     "county": "Pottawatomie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 10,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "Evergy is routing phase 2 of its ~37-mile Manhattan 115 kV program (landowner notification map published); about 10 miles per Industrial Info. No KCC order seen; Evergy says the whole program finishes by 2027.",
+   "docket": "",
+   "sources": [
+    "https://www.evergy.com/partner-with-us/transmission-projects/north-manhattan-zion",
+    "https://www.evergy.com/-/media/documents/partnering-with-us/transmission-projects/zion-old-post-landowner-notification-map.pdf",
+    "https://www.industrialinfo.com/news/article/evergy-pushes-for-stronger-td-in-new-five-year-spending-plan--329040"
+   ]
+  },
+  {
+   "key": "kv115-spp-evergy-old-post-south-alma",
+   "name": "Old Post - South Alma 115 kV New Line (Manhattan phase 3)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "KS",
+   "utility": "Evergy Kansas Central",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Old Post (Wamego)",
+     "state": "KS",
+     "county": "Pottawatomie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South Alma",
+     "state": "KS",
+     "county": "Wabaunsee",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "Evergy project page: phase 3 construction scheduled to begin 2026, in service by June 2027. Industrial Info gives ~30 miles, which does not fit Evergy's ~37-mile program total, so miles are left at 0.",
+   "docket": "",
+   "sources": [
+    "https://www.evergy.com/partner-with-us/transmission-projects/north-manhattan-zion",
+    "https://www.industrialinfo.com/news/article/evergy-pushes-for-stronger-td-in-new-five-year-spending-plan--329040"
+   ]
+  },
+  {
+   "key": "kv115-spp-midwest-ness-city-nekoma-rebuild",
+   "name": "Ness City - Nekoma 115 kV Rebuild (Midwest Energy GRIP)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "KS",
+   "utility": "Midwest Energy",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Ness City",
+     "state": "KS",
+     "county": "Ness",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Nekoma",
+     "state": "KS",
+     "county": "Rush",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 25,
+   "in_service": "2026-05",
+   "stage": "built",
+   "stage_basis": "Midwest Energy said construction on the 25-mile rebuild began 1/5/2026; its 2025 annual report (published May 2026) describes it as completed. Month is approximate (completed by May 2026).",
+   "docket": "",
+   "sources": [
+    "https://www.mwenergy.com/news/view/transmission-upgrade-projects-begin-in-ness-county",
+    "https://www.mwenergy.com/assets/uploads/pages/2025_Annual_Report_FINAL_Compressed.pdf"
+   ]
+  },
+  {
+   "key": "kv115-spp-midwest-colby-atwood-rebuild",
+   "name": "Colby - Atwood 115 kV Rebuild (Midwest Energy GRIP)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "KS",
+   "utility": "Midwest Energy",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Colby",
+     "state": "KS",
+     "county": "Thomas",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Atwood",
+     "state": "KS",
+     "county": "Rawlins",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 27,
+   "in_service": "2029-09",
+   "stage": "planned",
+   "stage_basis": "Part of Midwest Energy's DOE GRIP program to rebuild 150 miles of 115 kV in seven NW Kansas counties by Sep 2029; 27-mile Colby - Atwood segment due to start fall 2026. ISD is the program end date.",
+   "docket": "",
+   "sources": [
+    "https://www.mwenergy.com/news/view/transmission-upgrade-projects-begin-in-ness-county",
+    "https://www.mwenergy.com/assets/uploads/pages/2025_Annual_Report_FINAL_Compressed.pdf"
+   ]
+  },
+  {
+   "key": "kv115-spp-les-56th-q-everett-5660-rebuild",
+   "name": "56th & Q - Everett 115 kV Line 5660 Rebuild (56th Street Reliability Project)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Lincoln Electric System",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "56th & Q",
+     "state": "NE",
+     "county": "Lancaster",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Everett",
+     "state": "NE",
+     "county": "Lancaster",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.4,
+   "in_service": "2025-04",
+   "stage": "built",
+   "stage_basis": "LES 2024-30 CIP lists a 1.4-mile rebuild of 115 kV line 5660; LES's 2025 annual report says the 56th Street Reliability Project was completed in April 2025.",
+   "docket": "",
+   "sources": [
+    "https://www.lincoln.ne.gov/files/sharedassets/public/v/1/planning/long-range-planning/cip/2024-30/lincoln-electric-system-2024-cip-final-version.pdf",
+    "https://www.les.com/sites/default/files/Board%20Meeting%20Items/2026/7D%20-%202025%20Annual%20Report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-spp-les-6th-pioneers-20th-pioneers-1800b",
+   "name": "6th & Pioneers - 20th & Pioneers 115 kV Line 1800B Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Lincoln Electric System",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "6th & Pioneers",
+     "state": "NE",
+     "county": "Lancaster",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "20th & Pioneers",
+     "state": "NE",
+     "county": "Lancaster",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.2,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "LES 2024-30 capital improvement program: 1.2-mile rebuild, estimated completion 12/31/2028.",
+   "docket": "",
+   "sources": [
+    "https://www.lincoln.ne.gov/files/sharedassets/public/v/1/planning/long-range-planning/cip/2024-30/lincoln-electric-system-2024-cip-final-version.pdf"
+   ]
+  }
+ ]
+}

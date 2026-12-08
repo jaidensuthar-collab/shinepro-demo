@@ -1,0 +1,4085 @@
+{
+ "source": "K2 Line Watch MISO 115-137 kV research (MTEP21-24 open projects and state cases), Dec 2026",
+ "checked": "2026-12-08",
+ "swept": [
+  "MISO MTEP22 Appendix A new projects xlsx (all 115-137 kV facility rows read): https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx",
+  "MISO MTEP22 Appendix A-3 previously approved projects not yet in service (all 115/120 kV rows read): https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+  "MISO MTEP23 Appendix A new projects xlsx (all 115-137 kV facility rows read): https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+  "MISO MTEP23 Board executive summary / Appendix A PDF: https://cdn.misoenergy.org/20231207%20Board%20of%20Directors%20Item%2009a%20MTEP23%20Executive%20Summary%20Appendix%20A%20Appendix%20F631059.pdf",
+  "MISO MTEP24 Board executive summary / Appendix A PDF (final approved list; 115/120 kV rows read): https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+  "MISO MTEP24 draft Appendix A data pull (5/15/2024): https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+  "MISO MTEP In Service Project List 1/15/2025 (all 115/120 kV rows since Dec 2023 read): https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx",
+  "MISO MTEP26 ESPM ITCT proposed reliability projects (Sept 3, 2026): https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf",
+  "MN PUC transmission-lines listing and project pages 21-141, 22-235, 23-410, 24-132, 24-263, 24-427, 25-269, 26-181, 26-182, 26-337, 23-170: https://puc.eip.mn.gov/transmission-lines",
+  "OTP SD Ten-Year Plan 2026: https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+  "OTP ND Ten-Year Plan (ND PSC 26-0256): https://www.psc.nd.gov/webdocs/case/26-0256/001-010.pdf",
+  "MDU ND Ten-Year Plan (ND PSC 26-0250): https://www.psc.nd.gov/webdocs/case/26-0250/001-010.pdf",
+  "PSCW North Central Wisconsin Reliability Project case page: https://psc.wi.gov/Pages/CommissionActions/CasePages/NorthCentral.aspx",
+  "Xcel Energy transmission project pages (River Falls - Hudson, Emerald, Ashland - Ironwood, Northwest Maple Grove): https://xcelenergytransmission.com/projects/",
+  "ITC Coventry - Hager project page and Shrine project / MPSC U-22274: https://www.itc-holdings.com/projects/coventry-to-hager-120kv-rebuild/",
+  "Entergy Mississippi, Louisiana and Arkansas transmission project pages and Dumas - Reed blog: https://www.entergymississippi.com/transmission",
+  "LPSC filing (testimony, Mar 2026) on Entergy Louisiana rebuilds: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=AUl4qI5mSHA%3D",
+  "Iowa Utilities Commission franchise news/search (no 115 kV new-line cases found)"
+ ],
+ "blocked": [
+  "www.misoenergy.org MTEP planning pages: Cloudflare 'Just a moment' challenge (HTTP 403)",
+  "MISO MTEP Appendix A Status Report xlsx (cdn.misoenergy.org ...Status%20Report575959.xlsx): HTTP 403 / fetch timeout",
+  "MISO MTEP26 draft Appendix A xlsx (cdn.misoenergy.org ...Draft791708.xlsx): HTTP 403 / fetch timeout",
+  "MISO MTEP26 Report draft zip (cdn.misoenergy.org ...Draft784746.zip): HTTP 403"
+ ],
+ "left_out": {
+  "kv115-miso-enrico-fermi-toll-road-shoal": "MTEP18 14007 shows M4 (in service) but with ISD 2026-04-01 on the 1/15/2025 list; contradictory, no energization date.",
+  "kv115-miso-hetland-lake-preston-brookings": "MTEP23 23806 (OTP, SD, 9.5 + 45 mi, ISD 2024-12) is absent from OTP's 2026 SD ten-year plan; status unclear.",
+  "kv115-miso-cormorant-pelican-rapids-uprate": "MTEP22 21825 (GRE uprate, ISD 2024-06) may overlap with MTEP25 Tamarac rows already loaded; not on in-service list.",
+  "kv115-miso-otp-uprates-23148": "MTEP22 23148 uprates (Canby - Granite Falls, Hoot Lake - Fergus Falls) had ISDs mid-2023, before the window.",
+  "kv115-miso-heartland-lakes": "MN PUC 26-181 (4.3 mi, Hubbard County) is likely the MTEP25 Heartland - Hubbard row already loaded.",
+  "kv115-miso-cedar-lake-reroute": "MN PUC 23-170: built to 115 kV standards but operated at 69 kV.",
+  "kv115-miso-gen-ties": "Generator/BESS 115 kV gen-ties (MN PUC 26-347 Monarch, 26-313 Hoot Lake BESS, 23-423 Benton Solar) are not network lines.",
+  "kv115-miso-relocations": "Relocations only: ITC 20845 Apache - Seneca, 24115 Mack - Northeast, 24393 Alfred/Essex - St. Antoine, 24466 Cody - Nolan, 20325 Custer - Monroe; MDU 23596 Glenham, 23634 Wishek - Linton NW.",
+  "kv115-miso-substation-taps": "Substation-centric taps with no line work stated: MTEP24 10001 Voltaire, 16289 Bemidji, 50094 Northstar, 50101 Hodges; MTEP18 14056 Parkers Prairie.",
+  "kv115-miso-golden-meadow-barataria": "MTEP24 25413 is a retirement.",
+  "kv115-miso-poplar-oil-field": "MTEP22 20946 MDU line is in Montana (outside this region).",
+  "kv115-miso-misc-mtep": "Vague or trivial: MP 21766 126 Line asset renewal, XEL 21845 Riverside - Main Street structures, ATC 22587 'in development', ITC 24072 Alfred - Frisbie 0.01 mi, MDU 21894 Tioga - Ray 0 mi, GRE 23849 storm structures, XEL 23501 HPFF pumping, ITC 21958/22014/23976 pole-top switches.",
+  "kv115-miso-pickens-south-canton": "Entergy MS Pickens - South Canton rebuild is 230 kV (MTEP24 25438).",
+  "kv115-miso-bayfield-loop": "XEL WI 8149 Bayfield Loop new line is 69 kV.",
+  "kv115-miso-cleveland-sheas-lake": "ITCM 25345 operated at 69 kV.",
+  "kv115-miso-not-in-board-pdf": "ITC 25219 Sunbird - Colorado and AECC 50135 Lewisville West are in the June 2024 draft but not in the Board-approved MTEP24 list.",
+  "kv115-miso-otp-nd-extenda-life": "OTP ND plan lists 115 kV Extenda-Life/rebuild candidates (Fairmount - Traverse, Harvey - Balta, Wahpeton - Fairmount) with no dates or commitment.",
+  "kv115-miso-entergy-texas": "Entergy Texas plans found were 138/230/500 kV; no 115 kV."
+ },
+ "projects": [
+  {
+   "key": "kv115-miso-chemolite-inver-hills-0859",
+   "name": "Line 0859 Chemolite - Inver Hills 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Chemolite",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Inver Hills",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.9,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP23 project 23467 as M4 - Project in Service with ISD 2024-12-31. MTEP23 facility row: reconductor/rebuild 6.9 mi Chemolite - Inver Hills (Str 16).",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23467"
+  },
+  {
+   "key": "kv115-miso-morris-grant-county-east-fergus-falls",
+   "name": "Morris - Grant County - East Fergus Falls 115 kV uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Missouri River Energy Services",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Morris",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Fergus Falls",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-07",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP23 project 23919 as M4 - Project in Service with ISD 2024-07-11. Two uprated sections via Grant County; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23919"
+  },
+  {
+   "key": "kv115-miso-west-shakopee-loop",
+   "name": "West Shakopee in-and-out on Scott County - Dean Lake 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Scott County",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dean Lake",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP22 project 21892 as M4 - Project in Service with ISD 2023-12-12. Tap/loop of the Scott County - Dean Lake 115 kV line into West Shakopee; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx",
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "21892"
+  },
+  {
+   "key": "kv115-miso-indianola-cleveland-cut-in",
+   "name": "Indianola - Cleveland 115 kV cut-in (J1294)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Indianola",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cleveland",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-04",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP22 project 23519 as M4 - Project in Service with ISD 2024-04-08. Generator-interconnection cut-in of the existing line; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "23519"
+  },
+  {
+   "key": "kv115-miso-south-dayton-loop",
+   "name": "South Dayton 115 kV in-and-out on Xcel line 5522",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "South Dayton",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Xcel 115 kV line 5522",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-02",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP22 project 21829 as M4 - Project in Service with ISD 2024-02-05. Mostly a substation; included as a loop-in. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "21829"
+  },
+  {
+   "key": "kv115-miso-selma-south-tap",
+   "name": "Selma South tap of Monticello - Reed 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AR",
+   "utility": "Arkansas Electric Cooperative Corp.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Monticello - Reed 115 kV line",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Selma South",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-04",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP21 project 20161 as M4 - Project in Service with ISD 2024-04-01. Substation plus tap; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "20161"
+  },
+  {
+   "key": "kv115-miso-stone-pool-temple",
+   "name": "Stone Pool - Temple 120 kV underground line",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Stone Pool",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Temple",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 1.25,
+   "miles_upgraded": 0,
+   "in_service": "2024-03",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP20 project 17998 as M4 - Project in Service with ISD 2024-03-08. Approx. 1.25 mi new underground circuit.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "17998"
+  },
+  {
+   "key": "kv115-miso-fond-du-lac-thomson-8-line",
+   "name": "8 Line Fond du Lac - Thomson 115 kV relocate and rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Minnesota Power",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Fond du Lac",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Thomson",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP20 project 18060 as M4 - Project in Service with ISD 2023-12-31. Listed ISD is Dec 31, 2023. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "18060"
+  },
+  {
+   "key": "kv115-miso-hemphill-hunters-creek-sag",
+   "name": "Hemphill - Hunters Creek 120 kV sag remediation",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Michigan Electric Transmission Co. (ITC)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Hemphill",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hunters Creek",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP20 project 18200 as M4 - Project in Service with ISD 2023-12-31. Listed ISD is Dec 31, 2023.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "18200"
+  },
+  {
+   "key": "kv115-miso-sigma-cut-in-bismarck-lenox",
+   "name": "Sigma cut-in of Bismarck - Lenox 120 kV",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Bismarck",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lenox",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP19 project 16644 as M4 - Project in Service with ISD 2024-12-06. Loop-in to Sigma station; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "16644"
+  },
+  {
+   "key": "kv115-miso-bismarck-golf-sag",
+   "name": "Bismarck - Golf 120 kV sag remediation",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Bismarck",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Golf",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-03",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP19 project 15881 as M4 - Project in Service with ISD 2024-03-01.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "15881"
+  },
+  {
+   "key": "kv115-miso-lr-gaines-8th-woodrow",
+   "name": "LR Gaines - LR 8th & Woodrow 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "Entergy Arkansas",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "LR Gaines",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "LR 8th & Woodrow",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.2,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP19 project 13613 as M4 - Project in Service with ISD 2024-12-01. About 2.2 mi rebuilt.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "13613"
+  },
+  {
+   "key": "kv115-miso-arizona-scottsdale-rebuild",
+   "name": "Arizona - Scottsdale 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Arizona",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Scottsdale",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP19 project 15864 as M4 - Project in Service with ISD 2024-12-05. About 1 mi rebuilt.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "15864"
+  },
+  {
+   "key": "kv115-miso-morton-cut-in-douglass-visteon",
+   "name": "Morton cut-in of Douglass - Visteon 120 kV",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Douglass",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Visteon",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-06",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP19 project 14924 as M4 - Project in Service with ISD 2024-06-07. Loop-in to Morton station; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "14924"
+  },
+  {
+   "key": "kv115-miso-gramer-loop-jewel-st-clair",
+   "name": "Gramer 120 kV double-circuit loop of Jewel - St. Clair #2",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Jewel",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "St. Clair",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP19 project 15704 as M4 - Project in Service with ISD 2024-12-16. About 2 mi new double-circuit loop to Gramer.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "15704"
+  },
+  {
+   "key": "kv115-miso-itta-bena-half-mile",
+   "name": "Itta Bena - Half Mile 115 kV radial line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy (South Mississippi Electric)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Itta Bena",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Half Mile",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-05",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP19 project 15624 as M4 - Project in Service with ISD 2024-05-01. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "15624"
+  },
+  {
+   "key": "kv115-miso-mountain-springs-ward-conversion",
+   "name": "Mountain Springs - Ward 69 to 115 kV conversion",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "Arkansas Electric Cooperative Corp.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Mountain Springs",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ward",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-06",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP18 project 14445 as M4 - Project in Service with ISD 2024-06-01. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "14445"
+  },
+  {
+   "key": "kv115-miso-snowden-park-cut-in",
+   "name": "Snowden Park cut-in of Greenbrook - Plum Point 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Greenbrook",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Plum Point",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP18 project 13908 as M4 - Project in Service with ISD 2023-12-31. About 2 mi loop. Listed ISD is Dec 31, 2023.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "13908"
+  },
+  {
+   "key": "kv115-miso-shaw-sardis-vimy-ridge",
+   "name": "Shaw - Sardis (Vimy Ridge) 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AR",
+   "utility": "Arkansas Electric Cooperative Corp.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Shaw",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sardis",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 15,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP18 project 10203 as M4 - Project in Service with ISD 2023-12-01. About 15 mi new line.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "10203"
+  },
+  {
+   "key": "kv115-miso-whiting-custer-rebuild",
+   "name": "Whiting - Custer 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Michigan Electric Transmission Co. (ITC)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Whiting",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Custer",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-06",
+   "stage": "built",
+   "stage_basis": "MISO MTEP In Service Project List (1/15/2025) shows MTEP17 project 9864 as M4 - Project in Service with ISD 2024-06-01. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx"
+   ],
+   "mtep_id": "9864"
+  },
+  {
+   "key": "kv115-miso-coventry-hager",
+   "name": "Coventry - Hager 120 kV projects (rebuild and Nitro/Hines connections)",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Coventry",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hager",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 1.35,
+   "miles_upgraded": 6.4,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "ITC project page says the work was completed in Q4 2025 (quarter only, month set to 12): about 6.4 mi rebuilt, about 0.75 mi new to Nitro and 0.6 mi new Hager - Hines, in Washtenaw and Wayne counties. In MTEP21 Appendix A (A-3 list, ISD 2024-12-31).",
+   "docket": "",
+   "sources": [
+    "https://www.itc-holdings.com/projects/coventry-to-hager-120kv-rebuild/",
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "21206"
+  },
+  {
+   "key": "kv115-miso-dumas-reed-rebuild",
+   "name": "Dumas - Reed 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "Entergy Arkansas",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Dumas",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Reed",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13.9,
+   "in_service": "",
+   "stage": "built",
+   "stage_basis": "Entergy blog post dated Feb 12, 2026 says the 13.9-mile Dumas - Reed rebuild is complete; the energization date is not stated. MTEP project 19911 (MTEP23 Appendix A, ISD 2025-06-01).",
+   "docket": "",
+   "sources": [
+    "https://www.entergy.com/blog/dumas-to-reed-transmission-project-boosts-reliability-in-major-win-for-customers",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "19911"
+  },
+  {
+   "key": "kv115-miso-milbank-big-stone-phase1",
+   "name": "Milbank Area Reliability Project phase 1: Big Stone - new Milbank 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "SD",
+   "utility": "Otter Tail Power Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Big Stone",
+     "state": "SD",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Milbank 115/12.5 kV substation",
+     "state": "SD",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 12.5,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "built",
+   "stage_basis": "OTP SD Ten-Year Plan 2026 says phase 1 (about 12.5 mi Big Stone - new Milbank substation) was completed in December 2024. MTEP23 project 23936.",
+   "docket": "",
+   "sources": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23936"
+  },
+  {
+   "key": "kv115-miso-duluth-loop",
+   "name": "Duluth Loop 115 kV project (Haines Road - Ridgeview - Hilltop and rebuilds)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Minnesota Power",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Hilltop",
+     "state": "MN",
+     "county": "St. Louis",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Haines Road",
+     "state": "MN",
+     "county": "St. Louis",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ridgeview",
+     "state": "MN",
+     "county": "St. Louis",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 11.0,
+   "miles_upgraded": 13.7,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "MN PUC docket 21-141: route permit order April 3, 2023 (about 14 mi new 115 kV); monthly route-permit construction reports are filed through Aug 2026. MTEP22 facility rows: Haines Road - Ridgeview 4.2 mi new, Hilltop - Haines Road 6.8 mi new + 3.3 upgraded, Swan Lake Rd - Ridgeview 2.9 rebuild, Arrowhead - Swan Lake 7.5 rebuild; ISD 2026-12-31.",
+   "docket": "MN PUC 21-141",
+   "sources": [
+    "https://puc.eip.mn.gov/web/project/14652",
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "17868"
+  },
+  {
+   "key": "kv115-miso-hibbing-virginia-25-line",
+   "name": "25 Line Hibbing - Virginia 115 kV rebuild and uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Minnesota Power",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Hibbing",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Virginia",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. MTEP22 rows: 2.5 mi Hibbing - Virginia segment rebuild and 2.5 mi Hibbing - 44 Line Tap rebuild; related MTEP20 project 15593 (25 Line upgrade, ISD 2025-12-31). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx",
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "21605"
+  },
+  {
+   "key": "kv115-miso-mesaba-junction-babbitt",
+   "name": "Mesaba Junction - Babbitt 115 kV (137 Line extension)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Minnesota Power",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Mesaba Junction",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Babbitt",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 8,
+   "miles_upgraded": 0,
+   "in_service": "2025-03",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2025-03-31. About 8 mi new. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "21686"
+  },
+  {
+   "key": "kv115-miso-two-islands-line-entrances",
+   "name": "Two Islands switching station 115 kV line entrances",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Minnesota Power",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Two Islands",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "existing 115 kV lines",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 1,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2024-12-31. About 1 mi new line entrances. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "20074"
+  },
+  {
+   "key": "kv115-miso-buffalo-alice-rebuild",
+   "name": "Buffalo - Alice 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "Otter Tail Power Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Buffalo",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Alice",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7,
+   "in_service": "2024-11",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2024-11-01. About 7 mi rebuild; MTEP22 status M4 pre-construction. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "20385"
+  },
+  {
+   "key": "kv115-miso-east-winstonville-tap",
+   "name": "East Winstonville tap of Delta SES - Shelby 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "East Winstonville",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Delta SES - Shelby 115 kV line",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-07",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2024-07-01. Mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "22345"
+  },
+  {
+   "key": "kv115-miso-greenville-se-greenville-rebuild",
+   "name": "Greenville - SE Greenville 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Greenville",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "SE Greenville",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-03",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2024-03-13. Mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "23387"
+  },
+  {
+   "key": "kv115-miso-kentucky-luzon-uprate",
+   "name": "Kentucky - Luzon 120 kV uprate",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Kentucky",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Luzon",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "15875"
+  },
+  {
+   "key": "kv115-miso-corktown-waterman-reconductor",
+   "name": "Corktown - Waterman 120 kV reconductor",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Corktown",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Waterman",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.7,
+   "in_service": "2024-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "17999"
+  },
+  {
+   "key": "kv115-miso-cato-waterman-reconductor",
+   "name": "Cato - Waterman 120 kV reconductor",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Cato",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Waterman",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.43,
+   "in_service": "2026-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2026-06-01. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+   ],
+   "mtep_id": "21745"
+  },
+  {
+   "key": "kv115-miso-ft-redwood-rawhide",
+   "name": "Ft Redwood - Rawhide 115 kV and Redwood - Ft Redwood rebuild",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy (South Mississippi Electric)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Ft Redwood",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rawhide",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2026-06-01. Also rebuild Redwood - Ft Redwood; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23786"
+  },
+  {
+   "key": "kv115-miso-devils-lake-northeast-tap",
+   "name": "Northeast Devils Lake 115 kV tap line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Otter Tail Power Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Devils Lake East - Sweetwater 115 kV line (new tap)",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Northeast Devils Lake 115/12.5 kV substation",
+     "state": "ND",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "approved",
+   "stage_basis": "MTEP23 Appendix A project 23896 (ISD 2026-12-31); OTP ND Ten-Year Plan 2026 says about 2 mi of new 115 kV with completion expected in 2026 (year only).",
+   "docket": "ND PSC 26-0256 (ten-year plan)",
+   "sources": [
+    "https://www.psc.nd.gov/webdocs/case/26-0256/001-010.pdf",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23896"
+  },
+  {
+   "key": "kv115-miso-milbank-big-stone-marietta-phase2",
+   "name": "Milbank Area Reliability Project phase 2: Milbank - Big Stone - Marietta line switching station",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "SD",
+   "utility": "Otter Tail Power Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Milbank 115/12.5 kV substation",
+     "state": "SD",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "New switching station on Big Stone - Marietta 115 kV",
+     "state": "SD",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 15,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "OTP SD Ten-Year Plan 2026 says OTP is constructing phase 2 (about 15 mi) with completion expected at the end of 2026 (year only). MTEP23 project 23936 (ISD 2026-12-31).",
+   "docket": "",
+   "sources": [
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23936"
+  },
+  {
+   "key": "kv115-miso-silver-creek-tap",
+   "name": "Silver Creek 115 kV tap line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy (South Mississippi Electric)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Silver Creek",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "existing 115 kV line",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. Mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23941"
+  },
+  {
+   "key": "kv115-miso-pontiac-sunbird-2",
+   "name": "Pontiac - Sunbird 120 kV second circuit",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Pontiac",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sunbird",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2.67,
+   "miles_upgraded": 2.67,
+   "in_service": "2025-05",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2025-05-31. 2.67 mi new plus 2.67 mi rebuild; also Bloomfield - Sunbird 0.1 mi uprate. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "24593"
+  },
+  {
+   "key": "kv115-miso-boyne-golf-new-sub",
+   "name": "Boyne - Golf 120 kV cut into new substation",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Boyne",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Golf",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-03",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2027-03-31. Line uprates and reroute into a new 120 kV substation; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "22847"
+  },
+  {
+   "key": "kv115-miso-beck-stephens-sag",
+   "name": "Beck - Stephens 120 kV sag remediation",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Beck",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Stephens",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2026-12-31. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23697"
+  },
+  {
+   "key": "kv115-miso-horn-trenton-channel-sag",
+   "name": "Horn - Trenton Channel 120 kV sag remediation",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Horn",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Trenton Channel",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2026-12-31. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20231207%20Board%20of%20Directors%20Item%2009a%20MTEP23%20Executive%20Summary%20Appendix%20A%20Appendix%20F631059.pdf"
+   ],
+   "mtep_id": "21725"
+  },
+  {
+   "key": "kv115-miso-badoura-dog-lake-40-line",
+   "name": "40 Line Badoura - Dog Lake 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Minnesota Power",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Badoura",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Dog Lake",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 35,
+   "in_service": "2024-12",
+   "stage": "in construction",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-12-31. MTEP23 plan status was 'Under Construction'. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "22909"
+  },
+  {
+   "key": "kv115-miso-north-star-steel-battle-creek",
+   "name": "North Star Steel - Battle Creek 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "North Star Steel",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Battle Creek",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.4,
+   "in_service": "2023-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2023-12-15. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23458"
+  },
+  {
+   "key": "kv115-miso-red-rock-battle-creek",
+   "name": "Red Rock - Battle Creek 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Red Rock",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Battle Creek",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.4,
+   "in_service": "2023-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2023-12-15. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23473"
+  },
+  {
+   "key": "kv115-miso-empire-rosemount-0822",
+   "name": "Line 0822 Empire - Rosemount 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Empire",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Rosemount",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7,
+   "in_service": "2024-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-12-31. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23476"
+  },
+  {
+   "key": "kv115-miso-cherry-creek-west-sioux-falls",
+   "name": "Cherry Creek - Great Plains - West Sioux Falls 115 kV reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "SD",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Cherry Creek",
+     "state": "SD",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West Sioux Falls",
+     "state": "SD",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3,
+   "in_service": "2024-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. About 2 + 1 mi. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "23508"
+  },
+  {
+   "key": "kv115-miso-brainerd-riverton-uprate",
+   "name": "Brainerd - Riverton 115 kV thermal upgrade",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Minnesota Power",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Brainerd",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Riverton",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "22885"
+  },
+  {
+   "key": "kv115-miso-tommys-turnpike-b106",
+   "name": "Tommy's Turnpike 115 kV double-circuit extension from Whiting Ave - Okray (B-106)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WI",
+   "utility": "American Transmission Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Whiting Ave - Okray 115 kV line",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tommy's Turnpike",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0.3,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. About 0.3 mi. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20231207%20Board%20of%20Directors%20Item%2009a%20MTEP23%20Executive%20Summary%20Appendix%20A%20Appendix%20F631059.pdf"
+   ],
+   "mtep_id": "24475"
+  },
+  {
+   "key": "kv115-miso-tunica-lula-dundee-cut-in",
+   "name": "Dundee cut-in of Tunica - Lula 115 kV (J1440)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Tunica",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lula",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-05",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-05-01. Generator-interconnection cut-in; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20231207%20Board%20of%20Directors%20Item%2009a%20MTEP23%20Executive%20Summary%20Appendix%20A%20Appendix%20F631059.pdf"
+   ],
+   "mtep_id": "23518"
+  },
+  {
+   "key": "kv115-miso-pilot-knob-burnsville",
+   "name": "Pilot Knob - Burnsville 69 to 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Pilot Knob",
+     "state": "MN",
+     "county": "Dakota",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Burnsville",
+     "state": "MN",
+     "county": "Dakota",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.75,
+   "in_service": "2027-05",
+   "stage": "in construction",
+   "stage_basis": "MN PUC docket 23-410 route permit issued Dec 27, 2024 (8.75 mi: Pilot Knob - Deerwood 2.1, Deerwood - River Hills 3.2, River Hills - Burnsville 3.4); construction reports filed through July 2026. MTEP23 project 23921 ISD 2027-05.",
+   "docket": "MN PUC 23-410",
+   "sources": [
+    "https://puc.eip.mn.gov/web/project/15299",
+    "https://puc.eip.mn.gov/sites/default/files/2025-05/PermitOrder_12-27-24.pdf"
+   ],
+   "mtep_id": "23921"
+  },
+  {
+   "key": "kv115-miso-laketown",
+   "name": "Laketown 115 kV double-circuit line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Existing GRE 115 kV line",
+     "state": "MN",
+     "county": "Carver",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Laketown Township substation (MVEC)",
+     "state": "MN",
+     "county": "Carver",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 4.3,
+   "miles_upgraded": 0,
+   "in_service": "2028-09",
+   "stage": "approved",
+   "stage_basis": "MN PUC docket 24-132 route permit issued March 12, 2026 (about 4.3 mi double circuit). MTEP23 project 23763 ISD 2028-09.",
+   "docket": "MN PUC 24-132",
+   "sources": [
+    "https://puc.eip.mn.gov/web/project/15657"
+   ],
+   "mtep_id": "23763"
+  },
+  {
+   "key": "kv115-miso-brock-elm",
+   "name": "Brock - Elm 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Brock",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Elm",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.0,
+   "in_service": "2023-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2023-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15868"
+  },
+  {
+   "key": "kv115-miso-scottsdale-willow-run",
+   "name": "Scottsdale - Willow Run 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Scottsdale",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Willow Run",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.4,
+   "in_service": "2023-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2023-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15888"
+  },
+  {
+   "key": "kv115-miso-airport-tulsa-sag",
+   "name": "Airport - Tulsa 120 kV sag remediation",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Airport",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tulsa",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2023-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "18198"
+  },
+  {
+   "key": "kv115-miso-hunters-creek-stratford-sag",
+   "name": "Hunters Creek - Stratford 120 kV sag remediation",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Hunters Creek",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Stratford",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2023-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "18201"
+  },
+  {
+   "key": "kv115-miso-adams-burns-2",
+   "name": "Adams - Burns 2 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Adams",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Burns 2",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.3,
+   "in_service": "2024-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15862"
+  },
+  {
+   "key": "kv115-miso-hood-lily",
+   "name": "Hood - Lily 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Hood",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lily",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.6,
+   "in_service": "2024-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "18179"
+  },
+  {
+   "key": "kv115-miso-skylark-sloan-redrun",
+   "name": "Skylark - Sloan 120 kV cut into Redrun and Sterling - Mustang 2 rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Skylark",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sloan",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.6,
+   "in_service": "2024-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2024-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "16020"
+  },
+  {
+   "key": "kv115-miso-bismarck-stephens-2",
+   "name": "Bismarck - Stephens #2 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Bismarck",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Stephens",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.61,
+   "in_service": "2024-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2024-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15883"
+  },
+  {
+   "key": "kv115-miso-newburgh-peru",
+   "name": "Newburgh - Peru (Newburgh - Sport 2) 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Newburgh",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sport 2",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.2,
+   "in_service": "2024-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2024-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15866"
+  },
+  {
+   "key": "kv115-miso-cato-corktown-ug",
+   "name": "Cato - Corktown 120 kV underground cable",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Cato",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Corktown",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0.85,
+   "miles_upgraded": 0,
+   "in_service": "2025-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP21 Appendix A (approved by the MISO Board) with expected ISD 2025-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "20167"
+  },
+  {
+   "key": "kv115-miso-van-dyke-sloan",
+   "name": "Van Dyke 2 - Sloan 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Van Dyke 2",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sloan",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.6,
+   "in_service": "2025-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2025-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "18175"
+  },
+  {
+   "key": "kv115-miso-hancock-lily",
+   "name": "Hancock - Lily 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Hancock",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lily",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2,
+   "in_service": "2025-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2025-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "18178"
+  },
+  {
+   "key": "kv115-miso-lincoln-northeast-northwest",
+   "name": "Lincoln - Northeast - Northwest 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Lincoln",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Northwest",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 10.4,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). 3.3 mi underground plus 7.1 mi overhead rebuilt. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "16023"
+  },
+  {
+   "key": "kv115-miso-navarre-river-rouge",
+   "name": "Navarre - River Rouge 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Navarre",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "River Rouge",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.9,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15880"
+  },
+  {
+   "key": "kv115-miso-pontiac-walton",
+   "name": "Pontiac - Walton 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Pontiac",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Walton",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.8,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15890"
+  },
+  {
+   "key": "kv115-miso-wayne-newburgh-1",
+   "name": "Wayne - Newburgh #1 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Wayne",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Newburgh",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.7,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15900"
+  },
+  {
+   "key": "kv115-miso-sunset-quaker",
+   "name": "Sunset - Quaker 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Sunset",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Quaker",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.259,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "16015"
+  },
+  {
+   "key": "kv115-miso-red-run-logan-sloan",
+   "name": "Red Run - Logan 2 - Sloan 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Red Run",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sloan",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.8,
+   "in_service": "2026-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2026-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "18184"
+  },
+  {
+   "key": "kv115-miso-navarre-ain-ironton",
+   "name": "Navarre - A-I-N - Ironton 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Navarre",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ironton",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7.7,
+   "in_service": "2026-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2026-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15865"
+  },
+  {
+   "key": "kv115-miso-juliet-loop-adams-fitz",
+   "name": "Juliet 120 kV loop-in of Adams - Fitz",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Adams",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Fitz",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2027-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). New Juliet substation looping in the Adams - Fitz circuit; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15776"
+  },
+  {
+   "key": "kv115-miso-east-brandon-dp",
+   "name": "Rankin - East Brandon 115 kV delivery point line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Rankin",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Brandon",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2023-11",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2023-11-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). New line from Rankin substation to East Brandon delivery point; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15625"
+  },
+  {
+   "key": "kv115-miso-brandon-area-loop",
+   "name": "Brandon Area Loop: South Brandon tap - East Brandon 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "South Brandon tap (East Whitfield - South Brandon L540A)",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "East Brandon",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-02",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2024-02-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "17086"
+  },
+  {
+   "key": "kv115-miso-woodville-loop",
+   "name": "Woodville Loop: Centreville - Woodville tap - Harper 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Centreville - Woodville 115 kV tap switching station",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Harper switching station",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-03",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2025-03-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15845"
+  },
+  {
+   "key": "kv115-miso-utica-jc-loop",
+   "name": "Utica JC Loop: L516 rebuild and tap line to Port Gibson 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "L516 tap (Utica - Utica JC)",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Port Gibson",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-07",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2025-07-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15847"
+  },
+  {
+   "key": "kv115-miso-jayess-loop",
+   "name": "Jayess Loop: Jayess GOAB - Little Creek GOAB 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Jayess GOAB",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Little Creek GOAB",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP21 Appendix A (approved by the MISO Board) with expected ISD 2026-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Includes rebuild of L523 (Norfield SS - Little Creek); mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15848"
+  },
+  {
+   "key": "kv115-miso-olive-oil-loop",
+   "name": "Olive Oil Loop 115 kV rebuilds and new tap line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Entergy Mississippi",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "L547 tap (Arlington GOAB - Arlington)",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "L576 tap (Magee Road SS - Olive Oil)",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-03",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP21 Appendix A (approved by the MISO Board) with expected ISD 2027-03-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Rebuild L546 and L547 and build a new 115 kV line between the two taps; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "15850"
+  },
+  {
+   "key": "kv115-miso-lake-providence-radial",
+   "name": "Lake Providence radial 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Existing 115 kV system",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lake Providence",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2024-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP16 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "9686"
+  },
+  {
+   "key": "kv115-miso-little-rock-phase-2",
+   "name": "Little Rock Enhanced Reliability Phase 2: LR 8th & Woodrow - LR Palm Street - LR West 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "Entergy Arkansas",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "LR 8th & Woodrow",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "LR West",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.8,
+   "in_service": "2025-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2025-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "13612"
+  },
+  {
+   "key": "kv115-miso-camden-south-camden-west",
+   "name": "Camden South - Camden West 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AR",
+   "utility": "Arkansas Electric Cooperative Corp.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Camden South",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Camden West",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 7,
+   "miles_upgraded": 0,
+   "in_service": "2024-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP15 Appendix A (approved by the MISO Board) with expected ISD 2024-12-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "8402"
+  },
+  {
+   "key": "kv115-miso-lawndale-bass-lake",
+   "name": "Lawndale tap - Lawndale #2 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Lawndale Tap (Bass Lake - Cedar Island)",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lawndale #2",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2,
+   "miles_upgraded": 0,
+   "in_service": "2024-11",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP15 Appendix A (approved by the MISO Board) with expected ISD 2024-11-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "7912"
+  },
+  {
+   "key": "kv115-miso-marion-old-settlers-2",
+   "name": "Marion - Old Settlers 115 kV circuit #2",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "IA",
+   "utility": "ITC Midwest",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Marion",
+     "state": "IA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Old Settlers",
+     "state": "IA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP21 Appendix A (approved by the MISO Board) with expected ISD 2026-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Energize the second circuit already on the Marion - Old Settlers structures (Cedar Rapids area). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "19928"
+  },
+  {
+   "key": "kv115-miso-beulah-mandan-coyote",
+   "name": "Beulah - Mandan 115 kV rebuild and new segment to Coyote",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "Montana-Dakota Utilities",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Beulah",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Mandan",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2026-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not mentioned in MDU's 2026 ND ten-year plan (ND PSC 26-0250). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://www.psc.nd.gov/webdocs/case/26-0250/001-010.pdf"
+   ],
+   "mtep_id": "15746"
+  },
+  {
+   "key": "kv115-miso-jim-falls-holcombe",
+   "name": "Jim Falls - Holcombe 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "Northern States Power Co.-Wisconsin (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Jim Falls",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Holcombe",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-03",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2027-03-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "18505"
+  },
+  {
+   "key": "kv115-miso-westwood-conversion",
+   "name": "Le Sauk - Westwood 1 - West St. Cloud 69 to 115 kV conversion (St. Joseph Area)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Le Sauk",
+     "state": "MN",
+     "county": "Stearns",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "West St. Cloud",
+     "state": "MN",
+     "county": "Stearns",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.2,
+   "in_service": "2025-02",
+   "stage": "approved",
+   "stage_basis": "MN PUC docket 22-235 route permit issued Oct 23, 2023 (about 3.2 mi rebuilt to 115 kV, Stearns County). MTEP20 project 17971 ISD 2025-02-28 (A-3 list). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "docket": "MN PUC 22-235",
+   "sources": [
+    "http://puc.eip.mn.gov/sites/default/files/2024-05/final_route_permit.pdf",
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "17971"
+  },
+  {
+   "key": "kv115-miso-appleton-benson",
+   "name": "Appleton - Benson 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Appleton substation",
+     "state": "MN",
+     "county": "Swift",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Benson Municipal",
+     "state": "MN",
+     "county": "Swift",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 9.7,
+   "miles_upgraded": 19.3,
+   "in_service": "2030-03",
+   "stage": "approved",
+   "stage_basis": "MN PUC docket 24-263: certificate of need and route permit order Feb 4, 2026. About 8.0 mi new, 1.7 mi new AG-BK line - Benson Municipal, 18.3 mi converted from 41.6 to 115 kV and about 1 mi rebuilt. Construction 2028, in service early 2030 (month set to 03 as 'early'). MTEP21 project 20148. Joint with OTP, MRES/WMMPA, Agralite, City of Benson.",
+   "docket": "MN PUC 24-263",
+   "sources": [
+    "https://puc.eip.mn.gov/web/project/16000",
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+   ],
+   "mtep_id": "20148"
+  },
+  {
+   "key": "kv115-miso-weston-morrison-ave-z52",
+   "name": "Weston - Morrison Ave 115 kV (Z-52) reconductor",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "American Transmission Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Weston",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Morrison Ave",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2026-06-01. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25160"
+  },
+  {
+   "key": "kv115-miso-grand-prairie-cut-in",
+   "name": "Grand Prairie cut-in of Devalls Bluff - Brinkley East 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AR",
+   "utility": "Entergy Arkansas",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Devalls Bluff",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Brinkley East",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-04",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-04-01. New substation cut into the existing line; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "50013"
+  },
+  {
+   "key": "kv115-miso-doylestown-cut-in",
+   "name": "Doylestown switching station cut-in of Hardin West SS - Sheridan 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AR",
+   "utility": "Entergy Arkansas",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Hardin West SS",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sheridan",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-05",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-05-01. Generator-interconnection (J1577/J1607) ring-bus cut-in; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "50035"
+  },
+  {
+   "key": "kv115-miso-frazier-pike-loop",
+   "name": "Frazier Pike 115 kV in-and-out line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AR",
+   "utility": "Entergy Arkansas",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Existing 115 kV line",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Frazier Pike",
+     "state": "AR",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0.5,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-12-01. About 0.5 mi in-and-out line in Little Rock.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25487"
+  },
+  {
+   "key": "kv115-miso-lakeville-second-tap",
+   "name": "Lakeville second radial 115 kV tap (double circuit)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Existing 115 kV line",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lakeville",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-09",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-09-30. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25405"
+  },
+  {
+   "key": "kv115-miso-bismarck-macomb",
+   "name": "Bismarck - Macomb 120 kV line",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Bismarck",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Macomb",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 6.7,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2028-06-01. About 6.7 mi: 3.9 mi of new conductor and 2.7 mi strung on vacant Lenox - Stephens structures.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "50060"
+  },
+  {
+   "key": "kv115-miso-portage-lake-cromwell-158",
+   "name": "158 Line Portage Lake - Cromwell 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Minnesota Power",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Portage Lake",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cromwell",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-03",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2027-03-31. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "23706"
+  },
+  {
+   "key": "kv115-miso-portage-lake-riverton-13",
+   "name": "13 Line Portage Lake - Riverton 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Minnesota Power",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Portage Lake",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Riverton",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-03",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2027-03-31. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "21767"
+  },
+  {
+   "key": "kv115-miso-river-falls-hudson",
+   "name": "St. Croix Valley upgrades / River Falls - Hudson Reliability Project (Junction Mill - South Hudson - Willow River 115 kV)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WI",
+   "utility": "Northern States Power Co.-Wisconsin (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Junction Mill",
+     "state": "WI",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "South Hudson",
+     "state": "WI",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Willow River",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-09",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A (Board Dec 12, 2024), project 25323, ISD 2029-09-30. Xcel's River Falls - Hudson project page (July 2026) says a CPCN filing with the PSCW in late 2026/early 2027 and construction 2028-29, so the state permit is not yet granted.",
+   "docket": "",
+   "sources": [
+    "https://xcelenergytransmission.com/projects/river-falls-to-hudson-reliability-project",
+    "https://cdn.xcelenergytransmission.com/wp-content/uploads/2026/07/Xcel-Energy-River-Falls-Hudson-July-20.pdf",
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf"
+   ],
+   "mtep_id": "25323"
+  },
+  {
+   "key": "kv115-miso-west-st-cloud-crossroads-0891",
+   "name": "Line 0891 West St. Cloud - Crossroads 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "West St. Cloud",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Crossroads",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.1,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-12-15.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25285"
+  },
+  {
+   "key": "kv115-miso-granite-city-crossroads-0890",
+   "name": "Line 0890 Granite City - Crossroads 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Granite City",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Crossroads",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.7,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-12-15.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25322"
+  },
+  {
+   "key": "kv115-miso-highbridge-miriam-park-0821",
+   "name": "Line 0821 Highbridge - Miriam Park 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Highbridge",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Miriam Park",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.3,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-12-31.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25289"
+  },
+  {
+   "key": "kv115-miso-umore-park-inver-grove",
+   "name": "Umore Park 115 kV loop-in and Umore Park - Inver Grove double circuit",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Umore Park",
+     "state": "MN",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Inver Grove",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 6,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-12-31. In-and-out tap of Rosemount - Empire 0822 plus about 6 mi new double-circuit line.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25507"
+  },
+  {
+   "key": "kv115-miso-inver-grove-inver-hills-5507",
+   "name": "Line 5507 Inver Grove - Inver Hills 115 kV double-circuit rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Inver Grove",
+     "state": "MN",
+     "county": "Dakota",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Inver Hills",
+     "state": "MN",
+     "county": "Dakota",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.2,
+   "in_service": "2025-12",
+   "stage": "proposed",
+   "stage_basis": "MTEP24 Appendix A project 25506 (ISD 2025-12-31; approved by MISO). MN PUC docket 26-337: route permit application filed for about 2 mi of Line 5507 in Dakota County, not yet decided.",
+   "docket": "MN PUC 26-337",
+   "sources": [
+    "https://puc.eip.mn.gov/web/project/26337",
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf"
+   ],
+   "mtep_id": "25506"
+  },
+  {
+   "key": "kv115-miso-county-line-dp",
+   "name": "County Line 115 kV delivery point tap of Olive Oil Loop",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy (South Mississippi Electric)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Olive Oil Loop line",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "County Line delivery point",
+     "state": "MS",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2026-12-01. New tap line; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25501"
+  },
+  {
+   "key": "kv115-miso-hermanville-dp",
+   "name": "Hermanville 115 kV delivery point tap of Utica Loop",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MS",
+   "utility": "Cooperative Energy (South Mississippi Electric)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Utica Loop line",
+     "state": "MS",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hermanville delivery point",
+     "state": "MS",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-11",
+   "stage": "approved",
+   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2028-11-01. New tap line; mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+   ],
+   "mtep_id": "25419"
+  },
+  {
+   "key": "kv115-miso-otto-tap",
+   "name": "Otto Tap 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Perham - Rush Lake 115 kV line",
+     "state": "MN",
+     "county": "Otter Tail",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Otto substation (LREC)",
+     "state": "MN",
+     "county": "Otter Tail",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2.9,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "approved",
+   "stage_basis": "MN PUC docket 25-269 route permit order Jan 9, 2026; about 2.9 mi; in service summer 2028 (month set to 06).",
+   "docket": "MN PUC 25-269",
+   "sources": [
+    "https://puc.eip.mn.gov/web/project/25269"
+   ]
+  },
+  {
+   "key": "kv115-miso-kimball",
+   "name": "Kimball 115 kV line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "New switch on GRE ME-BW 115 kV line",
+     "state": "MN",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Kimball substation (Meeker Energy)",
+     "state": "MN",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 4,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "MN PUC docket 26-182: route permit application filed Sep 28, 2026, not yet decided; about 4 mi.",
+   "docket": "MN PUC 26-182",
+   "sources": [
+    "https://puc.eip.mn.gov/web/project/26182"
+   ]
+  },
+  {
+   "key": "kv115-miso-northwest-maple-grove",
+   "name": "Northwest Maple Grove 115 kV double-circuit line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "MN",
+   "utility": "Northern States Power Co. (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "West Maple Grove substation",
+     "state": "MN",
+     "county": "Hennepin",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Existing 115 kV line west of Elm Creek",
+     "state": "MN",
+     "county": "Hennepin",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 2,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "MN PUC docket 24-427: route permit application filed March 6, 2026; draft permit issued and hearings in Sept 2026; no decision found.",
+   "docket": "MN PUC 24-427",
+   "sources": [
+    "https://puc.eip.mn.gov/web/project/24427",
+    "https://cdn.xcelenergytransmission.com/blobvizxe609304b0a5/wp-content/uploads/2026/03/Northwest-Maple-Grove-115kV-Route-Permit-App-PUBLIC.pdf"
+   ]
+  },
+  {
+   "key": "kv115-miso-pine-hilltop-ncwrp",
+   "name": "North Central Wisconsin Reliability Project: Pine - Hilltop 115 kV",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WI",
+   "utility": "American Transmission Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Pine",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Hilltop",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 17.7,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "PSCW docket 137-CE-216 final decision Aug 10, 2026; about 17.7 mi new 115 kV in Lincoln and Marathon counties; construction from April 2027, completion December 2028.",
+   "docket": "PSCW 137-CE-216",
+   "sources": [
+    "https://psc.wi.gov/Pages/CommissionActions/CasePages/NorthCentral.aspx"
+   ]
+  },
+  {
+   "key": "kv115-miso-emerald-rebuild",
+   "name": "Emerald substation 115 kV double-circuit rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "Northern States Power Co.-Wisconsin (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Emerald substation",
+     "state": "WI",
+     "county": "St. Croix",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Existing 161/115 kV double-circuit line",
+     "state": "WI",
+     "county": "St. Croix",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1,
+   "in_service": "2028-12",
+   "stage": "proposed",
+   "stage_basis": "Xcel project page: rebuild about 1 mi of 161/115 kV double circuit as 115/115 kV; Certificate of Authority application with PSCW; in service winter 2028 (month set to 12).",
+   "docket": "",
+   "sources": [
+    "https://www.xcelenergytransmission.com/projects/emerald-substation"
+   ]
+  },
+  {
+   "key": "kv115-miso-ashland-ironwood",
+   "name": "Ashland - Ironwood 115 kV rebuild and relocation (Gingles - Ironwood)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "Northern States Power Co.-Wisconsin (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Gingles",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Ironwood",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 35,
+   "in_service": "2028-12",
+   "stage": "in construction",
+   "stage_basis": "PSCW CPCN granted April 2022; Xcel says construction began Aug 2025 and its Nov 11, 2026 update shows work under way, completion 2028 (year only). About 35 mi in WI and MI.",
+   "docket": "",
+   "sources": [
+    "https://xcelenergytransmission.com/projects/ashland-ironwood-transmission-line-relocation",
+    "https://newsroom.xcelenergy.com/news/releases-20250804"
+   ]
+  },
+  {
+   "key": "kv115-miso-shrine",
+   "name": "Shrine project 120 kV double-circuit loop of Lenox - Stephens",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Lenox - Stephens 120 kV line",
+     "state": "MI",
+     "county": "Macomb",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Shrine substation",
+     "state": "MI",
+     "county": "Macomb",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 1,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "MPSC case U-22274 (Act 30 application) filed Nov 17, 2026; about 1 mi new double circuit; not yet decided.",
+   "docket": "MPSC U-22274",
+   "sources": [
+    "https://openmpsc.com/api/v1/cases/U-22274/filings/U-22274-0012/download",
+    "https://www.itcshrine.com/shrine-project-virtual-public-meeting"
+   ]
+  },
+  {
+   "key": "kv115-miso-st-antoine-waterman",
+   "name": "St. Antoine - Waterman 120 kV underground line",
+   "kv": 120,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "St. Antoine",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Waterman",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 5,
+   "miles_upgraded": 0,
+   "in_service": "2031-06",
+   "stage": "planned",
+   "stage_basis": "Presented at MISO MTEP26 East subregional planning meeting (Sept 3, 2026) as a proposed MTEP26 reliability project for Dec 2026 board approval; about 5 mi underground; ISD 2031-06-30.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf"
+   ]
+  },
+  {
+   "key": "kv115-miso-toll-road-vital",
+   "name": "Toll Road - Vital 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Toll Road",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Vital",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "Presented at MISO MTEP26 East subregional planning meeting (Sept 3, 2026) as a proposed MTEP26 reliability project (50851); not yet board approved; date and mileage not captured.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf"
+   ],
+   "mtep_id": "50851"
+  },
+  {
+   "key": "kv115-miso-delhi-tallulah",
+   "name": "Delhi - Tallulah 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Delhi",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Tallulah",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 20.8,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "MTEP23 Appendix A project 15654 (ISD 2026-12-01); Entergy Louisiana testimony filed at the LPSC in March 2026 describes the project as in progress.",
+   "docket": "",
+   "sources": [
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=AUl4qI5mSHA%3D",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "15654"
+  },
+  {
+   "key": "kv115-miso-winnsboro-gilbert",
+   "name": "Winnsboro - Gilbert 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Winnsboro",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Gilbert",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.6,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "MTEP23 Appendix A project 18236 (ISD 2026-12-01); Entergy Louisiana testimony filed at the LPSC in March 2026 describes the project as in progress.",
+   "docket": "",
+   "sources": [
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=AUl4qI5mSHA%3D",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "18236"
+  },
+  {
+   "key": "kv115-miso-gilbert-wisner",
+   "name": "Gilbert - Wisner 115 kV rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "Entergy Louisiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Gilbert",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Wisner",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2027-12",
+   "stage": "in construction",
+   "stage_basis": "MTEP23 Appendix A project 18247 (ISD 2027-12-15); Entergy Louisiana testimony filed at the LPSC in March 2026 describes the project as in progress.",
+   "docket": "",
+   "sources": [
+    "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=AUl4qI5mSHA%3D",
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+   ],
+   "mtep_id": "18247"
+  }
+ ]
+}
