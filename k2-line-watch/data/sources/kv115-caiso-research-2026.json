@@ -25,7 +25,19 @@
   "LADWP 2025-26 Power Infrastructure Plan: https://www.ladwp.com/sites/default/files/2026-06/2025-26%20Power%20Infrastructure%20Plan.pdf",
   "IID 2024 IRP CEC review: https://efiling.energy.ca.gov/GetDocument.aspx?DocumentContentId=102936&tn=265923",
   "Redding Electric Utility 2024 IRP: https://files.cityofredding.gov/Document%20Center/Departments/Redding%20Electric%20Utility/About%20REU/Integrated%20Resource%20Plan/City%20of%20Redding%20IRP%20Report%202024.pdf",
-  "Liberty CalPeco 2026 IEPR T-1 letter: https://efiling.energy.ca.gov/GetDocument.aspx?tn=273715"
+  "Liberty CalPeco 2026 IEPR T-1 letter: https://efiling.energy.ca.gov/GetDocument.aspx?tn=273715",
+  "CPUC staff comments on SCE June 2025 TPR cycle: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sce/cpuc-staff-comments-on-sce-june-2025-tpr-process-cycle.pdf",
+  "CPUC staff comments on SCE December 2025 TPR cycle: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sce/cpuc-staff-comments-on-sce-december-2025-tpr-process-cycle.pdf",
+  "SCE 2020-2021 TPP presentation (Brightline service): https://www.caiso.com/documents/scepresentation-2020-2021transmissionplanningprocess-nov172020.pdf",
+  "PG&E GO 131-E 2026 annual report workbook: https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/annual-reports/pge-go-131-e-annual-report-2026.xlsx",
+  "HIFLD Electric_Substations layer: https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0",
+  "Liberty 625/650 line upgrade page: https://california.libertyutilities.com/north-lake-tahoe/residential/news/625-650-line-upgrade.html",
+  "Liberty 2023 Risk Spending Accountability Report: http://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/risk-spending-accountability-reports/libertys-2023-risk-spending-accountability-report.pdf",
+  "Liberty 2025 GRC filing: https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M541/K092/541092182.PDF",
+  "IID 2026 capital plan (Aug 2026 board): https://www.iid.com/home/showpublisheddocument/23959/639231837771230000",
+  "MID FY27 capital budget (Sept 8 2026 board): https://mid.granicus.com/MetaViewer.php?clip_id=720&meta_id=45693&view_id=5",
+  "TID Sept 22 2026 board packet: https://swagit-attachments.granicus.com/uploads/video/agenda_file/401772/9-22_TIDWater_PowerBOD.pdf",
+  "LADWP 2025-26 Power Infrastructure Plan: only 230/500 kV line work listed"
  ],
  "blocked": [],
  "left_out": {
@@ -531,7 +543,7 @@
     {
      "name": "Pinedale Junction",
      "state": "CA",
-     "county": "",
+     "county": "Fresno",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -1801,7 +1813,7 @@
     {
      "name": "New switching station",
      "state": "CA",
-     "county": "",
+     "county": "San Benito",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
@@ -2247,14 +2259,14 @@
     {
      "name": "Morgan Hill - Llagas line (tap)",
      "state": "CA",
-     "county": "",
+     "county": "Santa Clara",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
     {
      "name": "Customer switching station",
      "state": "CA",
-     "county": "",
+     "county": "Santa Clara",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
@@ -2588,6 +2600,128 @@
    "docket": "",
    "sources": [
     "https://efiling.energy.ca.gov/GetDocument.aspx?DocumentContentId=88752&tn=253528"
+   ]
+  },
+  {
+   "key": "kv115-ca-brightline-rapid-ivanpah",
+   "name": "Rapid Switching Station - Ivanpah 115 kV Lines (New, two circuits) (Brightline West)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Ivanpah",
+     "state": "CA",
+     "county": "San Bernardino",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations IVANPAH (San Bernardino)",
+     "lat": 35.54436,
+     "lon": -115.4689
+    },
+    {
+     "name": "Rapid Switching Station",
+     "state": "CA",
+     "county": "San Bernardino",
+     "new": true,
+     "location_basis": "no coordinates; new ring-bus station ~3 mi from Ivanpah on BLM land"
+    }
+   ],
+   "miles_new": 6,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "SCE GO 131-E Q3 2026 report: Brightline West service needs three new 115 kV substations (Hesperia, Barstow, Ivanpah areas) and new 115 kV lines, advice letter expected 2027; CPUC TPR comments: no meaningful 2026 work due to customer delays. Scope (two diversely routed ~3-mi 115 kV lines) from SCE 2020 TPP presentation.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/sce-cpuc-q3-update-2026-1001.pdf",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sce/cpuc-staff-comments-on-sce-december-2025-tpr-process-cycle.pdf",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sce/cpuc-staff-comments-on-sce-june-2025-tpr-process-cycle.pdf",
+    "https://www.caiso.com/documents/scepresentation-2020-2021transmissionplanningprocess-nov172020.pdf"
+   ]
+  },
+  {
+   "key": "kv115-ca-brightline-accelerate-kramer-tortilla",
+   "name": "Kramer - Tortilla 115 kV Loop-in at Accelerate Switching Station (Brightline West, Barstow)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Southern California Edison",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Accelerate Switching Station",
+     "state": "CA",
+     "county": "San Bernardino",
+     "new": true,
+     "location_basis": "no coordinates; new BAAH switching station near Barstow"
+    },
+    {
+     "name": "Kramer",
+     "state": "CA",
+     "county": "San Bernardino",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations KRAMER (San Bernardino)",
+     "lat": 34.98914,
+     "lon": -117.5425
+    },
+    {
+     "name": "Tortilla",
+     "state": "CA",
+     "county": "San Bernardino",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations TORTILLA (Barstow, San Bernardino)",
+     "lat": 34.86319,
+     "lon": -117.03092
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "SCE GO 131-E Q3 2026 report: new 115 kV substation near Barstow for Brightline West, advice letter expected 2027; SCE 2020 TPP presentation: switching station looping in Kramer-Tortilla 115 kV. No mileage or ISD.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/sce-cpuc-q3-update-2026-1001.pdf",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sce/cpuc-staff-comments-on-sce-december-2025-tpr-process-cycle.pdf",
+    "https://www.caiso.com/documents/scepresentation-2020-2021transmissionplanningprocess-nov172020.pdf"
+   ]
+  },
+  {
+   "key": "kv115-ca-lockheed-lc24-2",
+   "name": "Lockheed #1 - Customer Substation 115 kV Line (New) (LC24-2)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "ends": [
+    {
+     "name": "Lockheed #1",
+     "state": "CA",
+     "county": "Santa Clara",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations LOCKHEED 1 (Sunnyvale, 115 kV)",
+     "lat": 37.40958,
+     "lon": -122.03186
+    },
+    {
+     "name": "Customer data center substation",
+     "state": "CA",
+     "county": "Santa Clara",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 1,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "PG&E GO 131-E Q3 2026 report (Sep 15 2026), T.0010873: ~1 mi single-circuit 115 kV (underground and overhead) from Lockheed #1 to new customer substation; status Engineering, construction start 10/01/26, NOC expected 2026 Q4, ISD 6/1/2027.",
+   "docket": "",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/pge-cpuc-q3-update-2026-0915.pdf"
    ]
   }
  ]

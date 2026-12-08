@@ -22,10 +22,36 @@
   "Idaho PUC Case AVU-E-26-10 notice (Carlin Bay-O'Gara 115 kV CPCN) and Avista project page: https://puc.idaho.gov/Fileroom/PublicFiles/ELEC/AVU/AVUE2610/OrdNotc/20260831Notice_of_Application_Order_No_37151.pdf",
   "PacifiCorp Local Transmission System Plan 2024-2025 Q4 draft (read through a fetch service; PACE and PACW project lists): https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf",
   "PNM filings: Rule 440 No. 1329 Mesa del Sol (25-00088-UT errata), Hakimian testimony in 345 kV CCN, Mid-State routing testimony, 2025 rate case T&D testimony: https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2025%20PNM%20Econ%20Dev/25-00088-UT%2020260114%20PNM_Notice_of_Errata.pdf ; https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2026%20PNM%20CCN%20345kv/Hakimian.pdf ; https://www.txnmenergy.com/~/media/Files/P/PNM-Resources/rates-and-filings/2026%20PNM%20MidState%20Transmission/Adam%20McClellan.pdf ; https://www.pnmresources.com/~/media/Files/P/PNM-Resources/rates-and-filings/2025%20Rate%20Request/08%20-%20Warner%20Transmission%20and%20Distribution.pdf",
-  "NorthWestern Energy 2026 Montana IRP (transmission sections, via search) - no specific 115 kV line projects found"
+  "NorthWestern Energy 2026 Montana IRP (transmission sections, via search) - no specific 115 kV line projects found",
+  "PacifiCorp 2025 IRP Volume I, ch. 4: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf",
+  "PacifiCorp 2027 IRP Volume I draft (Nov 30 2026), ch. 4: https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf",
+  "PacifiCorp transmission projects page: https://www.pacificorp.com/transmission/transmission-projects.html",
+  "OPUC UP 420 staff report (Knott-St. Johns 57 kV purchase): https://edocs.puc.state.or.us/efdocs/HAU/up420hau17556.pdf",
+  "OPUC UM 2371 BPA study excerpt (PAC St. Johns-Albina-Knott 115 kV): https://edocs.puc.state.or.us/efdocs/HAC/um2371hac336837113.pdf",
+  "City of Prineville CUP 2011 (Houston Lake-Ponderosa 115 kV): https://www.cityofprineville.com/sites/default/files/fileattachments/Planning%20Commission/meeting/packets/2228/cu-2011-101_application.pdf",
+  "City of Prineville CUP 2018 (Ochoco/Corral): https://www.cityofprineville.com/DocumentCenter/View/4499/Planning-Commission-Meeting-Packet-10-30-2018-Cu-2018-105-Application?bidId=",
+  "Wyoming PSC public notices (2025-2026; RMP and CLFP CPCNs): https://psc.wyo.gov/home/public-notices",
+  "WY PSC Docket 20003-278-EN-26 published notice: https://www.noticeregistry.com/wyoming/notice/public-hearing-cheyenne-67756",
+  "Cheyenne Light 2026 IRP: https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-Cheyenne-Light-Integrated-Resource-Plan.pdf",
+  "NorthWestern 2026 Montana IRP (transmission chapter): https://www2.northwesternenergy.com/docs/default-source/default-document-library/about-us/erp-irp/2026-mt-irp-public.pdf",
+  "Montana DEQ MFSA facility siting page: https://deq.mt.gov/energy/assistance",
+  "HIFLD Electric_Substations (NAME/STATE queries): https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0",
+  "EPE generator interconnection queue Nov 2026: https://www.epelectric.com/el-paso-electric/uploads/epe-interconnection-queue-active-1.pdf",
+  "EPE 2024 System Expansion Plan: https://www.epelectric.com/el-paso-electric/uploads/2024-epe-system-expansion-plan-2025-2034.pdf",
+  "EPE Eastside Loop Expansion page: https://www.epelectric.com/company/projects/eastside-loop-expansion-115-kv-transmission-line",
+  "CSU Central Bluffs substation page: https://www.csu.org/current-projects/central-bluffs-substation",
+  "CSU Utility Wise book 2026: https://www.csu.org/hubfs/Document-Library/Utility-Wise-Book.pdf?hsLang=en",
+  "Tri-State 2026 Colorado 10-year plan: https://tristate.coop/wp-content/uploads/legacy/PDF/TransmissionPlanningDocs/2026/2026%20Combined%2010-Year%20Report.pdf",
+  "Washoe County SUP package, Bordertown-California 120 kV: https://www.washoecounty.gov/csd/planning_and_development/board_commission/planning_commission/2024/Files/Exhibit%20E%20-%20NV%20Energy%20Line%201104%20WC%20SUP%20UPDATED%20Submittal%20Package.03.08.2024.pdf",
+  "NV Energy UEPA application, PUCN Apr 2026: https://puc-onbase.nv.gov/api/Document/AaEfFllbVUgYAF9hj7QQWD%C3%81dSKZL2fQsbUu2y7%C3%81la32acxCYKu1b746aa2SOqS0ZmQDRHV1SBkp3iybo33X5kGk%3D",
+  "BLM Lazy 5 approval: https://www.blm.gov/announcement/blm-approves-lazy-5-transmission-line",
+  "BPA South of Tri-Cities Final EA: https://www.bpa.gov/-/media/Aep/efw/nepa/active/south-of-tri-cities/SOTC-Final-EA-508-new.pdf",
+  "Nominatim (OpenStreetMap) searches for each unplaced end: https://nominatim.openstreetmap.org/"
  ],
  "blocked": [
-  "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf: direct curl fails TLS verification through the proxy; read only via an excerpt fetch service, so PacifiCorp lists may be incomplete"
+  "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf: direct curl fails TLS verification through the proxy; read only via an excerpt fetch service, so PacifiCorp lists may be incomplete",
+  "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf: retried with the proxy CA bundle (--cacert /root/.ccr/ca-bundle.crt); still fails TLS verification (curl 60) because the server chain ends at the private 'OATI WebCARES Root CA'; not bypassed. No copy found on pacificorp.com, WECC or a commission docket.",
+  "https://overpass-api.de/api/interpreter: connection reset through the proxy; used Nominatim instead"
  ],
  "left_out": {
   "epe-austin-marlow": "Austin - Marlow 115 kV rebuild (TPPL In-Service 2023, year only): cannot confirm energized Dec 2023 or later",
@@ -187,7 +213,7 @@
     {
      "name": "Wicked",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -263,7 +289,7 @@
     {
      "name": "Eastlake",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
@@ -324,14 +350,14 @@
     {
      "name": "Marvin (FE-6)",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": true,
      "location_basis": "no coordinates; county only"
     },
     {
      "name": "Triumph",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -386,7 +412,7 @@
     {
      "name": "Wicked",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
@@ -415,7 +441,7 @@
     {
      "name": "Marvin",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -553,7 +579,7 @@
     {
      "name": "Eastlake",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -608,7 +634,7 @@
     {
      "name": "Wicked",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
@@ -919,7 +945,7 @@
     {
      "name": "Tornillo",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
@@ -953,7 +979,7 @@
     {
      "name": "Tornillo",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
@@ -980,14 +1006,14 @@
     {
      "name": "Tornillo",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": true,
      "location_basis": "no coordinates; county only"
     },
     {
      "name": "Wicked",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
@@ -1119,9 +1145,11 @@
     {
      "name": "Airport",
      "state": "NM",
-     "county": "",
+     "county": "Do\u00f1a Ana",
      "new": true,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "HIFLD AIRPORT substation, Las Cruces, Do\u00f1a Ana County, 115 kV (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)",
+     "lat": 32.26886,
+     "lon": -106.93837
     },
     {
      "name": "Arroyo",
@@ -1589,7 +1617,7 @@
     {
      "name": "Main Switch",
      "state": "CO",
-     "county": "",
+     "county": "Montezuma",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
@@ -2413,7 +2441,7 @@
     {
      "name": "Alamosa Terminal",
      "state": "CO",
-     "county": "",
+     "county": "Alamosa",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
@@ -2579,9 +2607,11 @@
     {
      "name": "West Station",
      "state": "CO",
-     "county": "",
+     "county": "Pueblo",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "HIFLD WEST STATION substation, Pueblo County, 115/69 kV (Company Map) (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)",
+     "lat": 38.2928,
+     "lon": -104.68435
     },
     {
      "name": "Portland",
@@ -2683,9 +2713,11 @@
     {
      "name": "Kelker",
      "state": "CO",
-     "county": "",
+     "county": "El Paso",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "OSM landuse polygon 'Kelker Substation Expansion' (way 414862328), El Paso County; CSU Utility Wise book places Kelker Substation in southeast Colorado Springs (https://www.openstreetmap.org/way/414862328)",
+     "lat": 38.79416,
+     "lon": -104.7563
     },
     {
      "name": "South Plant",
@@ -2718,14 +2750,16 @@
     {
      "name": "Kelker",
      "state": "CO",
-     "county": "",
+     "county": "El Paso",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "OSM landuse polygon 'Kelker Substation Expansion' (way 414862328), El Paso County; CSU Utility Wise book places Kelker Substation in southeast Colorado Springs (https://www.openstreetmap.org/way/414862328)",
+     "lat": 38.79416,
+     "lon": -104.7563
     },
     {
      "name": "Central Bluffs",
      "state": "CO",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
@@ -2752,9 +2786,11 @@
     {
      "name": "Kelker",
      "state": "CO",
-     "county": "",
+     "county": "El Paso",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "OSM landuse polygon 'Kelker Substation Expansion' (way 414862328), El Paso County; CSU Utility Wise book places Kelker Substation in southeast Colorado Springs (https://www.openstreetmap.org/way/414862328)",
+     "lat": 38.79416,
+     "lon": -104.7563
     },
     {
      "name": "Rock Island",
@@ -2793,7 +2829,7 @@
     {
      "name": "Central Bluffs",
      "state": "CO",
-     "county": "",
+     "county": "El Paso",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
@@ -2902,11 +2938,12 @@
    ],
    "miles_new": 5,
    "miles_upgraded": 0,
-   "in_service": "2024-12",
+   "in_service": "2025-12",
    "stage": "built",
-   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 5 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "stage_basis": "Cheyenne Light 2026 IRP (Aug 2026), sec. 7.6.2.1: the 115 kV Ready Wyoming Expansion (Allison Draw-Campstool, Allison Draw-CPGS, Bison-Orchard Valley, Orchard Valley-King Ranch, Bison-West Cheyenne 115 kV lines) 'was completed in 2025' (year only); the Ready Wyoming Project as a whole was completed December 2025.",
    "docket": "",
    "sources": [
+    "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-Cheyenne-Light-Integrated-Resource-Plan.pdf",
     "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
     "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
    ]
@@ -2937,11 +2974,12 @@
    ],
    "miles_new": 6,
    "miles_upgraded": 0,
-   "in_service": "2024-12",
+   "in_service": "2025-12",
    "stage": "built",
-   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 6 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "stage_basis": "Cheyenne Light 2026 IRP (Aug 2026), sec. 7.6.2.1: the 115 kV Ready Wyoming Expansion (Allison Draw-Campstool, Allison Draw-CPGS, Bison-Orchard Valley, Orchard Valley-King Ranch, Bison-West Cheyenne 115 kV lines) 'was completed in 2025' (year only); the Ready Wyoming Project as a whole was completed December 2025.",
    "docket": "",
    "sources": [
+    "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-Cheyenne-Light-Integrated-Resource-Plan.pdf",
     "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
     "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
    ]
@@ -2972,11 +3010,12 @@
    ],
    "miles_new": 12,
    "miles_upgraded": 0,
-   "in_service": "2024-12",
+   "in_service": "2025-12",
    "stage": "built",
-   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 12 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "stage_basis": "Cheyenne Light 2026 IRP (Aug 2026), sec. 7.6.2.1: the 115 kV Ready Wyoming Expansion (Allison Draw-Campstool, Allison Draw-CPGS, Bison-Orchard Valley, Orchard Valley-King Ranch, Bison-West Cheyenne 115 kV lines) 'was completed in 2025' (year only); the Ready Wyoming Project as a whole was completed December 2025.",
    "docket": "",
    "sources": [
+    "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-Cheyenne-Light-Integrated-Resource-Plan.pdf",
     "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
     "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
    ]
@@ -3007,11 +3046,12 @@
    ],
    "miles_new": 5,
    "miles_upgraded": 0,
-   "in_service": "2024-12",
+   "in_service": "2025-12",
    "stage": "built",
-   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 5 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "stage_basis": "Cheyenne Light 2026 IRP (Aug 2026), sec. 7.6.2.1: the 115 kV Ready Wyoming Expansion (Allison Draw-Campstool, Allison Draw-CPGS, Bison-Orchard Valley, Orchard Valley-King Ranch, Bison-West Cheyenne 115 kV lines) 'was completed in 2025' (year only); the Ready Wyoming Project as a whole was completed December 2025.",
    "docket": "",
    "sources": [
+    "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-Cheyenne-Light-Integrated-Resource-Plan.pdf",
     "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
     "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
    ]
@@ -3042,11 +3082,12 @@
    ],
    "miles_new": 3,
    "miles_upgraded": 0,
-   "in_service": "2024-12",
+   "in_service": "2025-12",
    "stage": "built",
-   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service 2024 (year only), 3 mi; Black Hills 2026 WECC APR lists it among five new 115 kV lines of the Cheyenne-area project (Allison Draw and Orchard Valley new 115 kV subs). County from Cheyenne location in TPPL.",
+   "stage_basis": "Cheyenne Light 2026 IRP (Aug 2026), sec. 7.6.2.1: the 115 kV Ready Wyoming Expansion (Allison Draw-Campstool, Allison Draw-CPGS, Bison-Orchard Valley, Orchard Valley-King Ranch, Bison-West Cheyenne 115 kV lines) 'was completed in 2025' (year only); the Ready Wyoming Project as a whole was completed December 2025.",
    "docket": "",
    "sources": [
+    "https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/2026-Cheyenne-Light-Integrated-Resource-Plan.pdf",
     "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
     "https://www.wecc.org/sites/default/files/documents/progress_report/2026/BHC%202026%20APR.pdf"
    ]
@@ -3063,7 +3104,7 @@
     {
      "name": "Happy Jack",
      "state": "WY",
-     "county": "",
+     "county": "Laramie",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -3097,7 +3138,7 @@
     {
      "name": "Sweetgrass",
      "state": "WY",
-     "county": "",
+     "county": "Laramie",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -3417,7 +3458,7 @@
     {
      "name": "Comstock Meadows",
      "state": "NV",
-     "county": "",
+     "county": "Storey",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -3499,7 +3540,7 @@
     {
      "name": "Bordertown",
      "state": "NV",
-     "county": "",
+     "county": "Washoe",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -3575,7 +3616,7 @@
     {
      "name": "Lazy 5",
      "state": "NV",
-     "county": "",
+     "county": "Washoe",
      "new": true,
      "location_basis": "no coordinates; county only"
     },
@@ -3721,7 +3762,7 @@
     {
      "name": "Lazy 5",
      "state": "NV",
-     "county": "",
+     "county": "Washoe",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
@@ -3973,7 +4014,7 @@
     {
      "name": "Webber Canyon",
      "state": "WA",
-     "county": "",
+     "county": "Benton",
      "new": true,
      "location_basis": "no coordinates; county only"
     },
@@ -4042,9 +4083,11 @@
     {
      "name": "Targhee",
      "state": "ID",
-     "county": "",
+     "county": "Teton",
      "new": true,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "HIFLD TARGHEE substation, Driggs, Teton County, 115 kV (source BPA GIS) (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)",
+     "lat": 43.72251,
+     "lon": -111.11632
     },
     {
      "name": "Swan Valley",
@@ -4117,9 +4160,11 @@
     {
      "name": "O'Gara",
      "state": "ID",
-     "county": "",
+     "county": "Kootenai",
      "new": true,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "HIFLD O'GARA substation, Harrison, Kootenai County (source BPA GIS) (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)",
+     "lat": 47.39876,
+     "lon": -116.67389
     },
     {
      "name": "Carlin Bay",
@@ -4231,9 +4276,11 @@
     {
      "name": "Francis & Cedar",
      "state": "WA",
-     "county": "",
+     "county": "Spokane",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "HIFLD FRANCIS AND CEDAR substation, Spokane, 115 kV (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)",
+     "lat": 47.71572,
+     "lon": -117.43148
     },
     {
      "name": "Nine Mile",
@@ -4489,14 +4536,14 @@
     {
      "name": "Ochoco",
      "state": "OR",
-     "county": "",
+     "county": "Crook",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
     {
      "name": "Houston Lake",
      "state": "OR",
-     "county": "",
+     "county": "Crook",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
@@ -4557,6 +4604,253 @@
    "docket": "",
    "sources": [
     "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pac-st-johns-knott-albina-conversion",
+   "name": "St. Johns - Columbia - Knott - Albina 57/69 kV to 115 kV Conversion (Albina-Knott-St. Johns 115 kV)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "OR",
+   "utility": "PacifiCorp (Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "St. Johns",
+     "state": "OR",
+     "county": "Multnomah",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations ST. JOHNS (Portland, Multnomah; 230/57 kV, BPA)",
+     "lat": 45.61392,
+     "lon": -122.76482
+    },
+    {
+     "name": "Columbia",
+     "state": "OR",
+     "county": "Multnomah",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations COLUMBIA (Portland, Multnomah; 115/57 kV)",
+     "lat": 45.57994,
+     "lon": -122.66752
+    },
+    {
+     "name": "Knott",
+     "state": "OR",
+     "county": "Multnomah",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations KNOTT (Portland, Multnomah; 115/57 kV)",
+     "lat": 45.54142,
+     "lon": -122.66505
+    },
+    {
+     "name": "Albina",
+     "state": "OR",
+     "county": "Multnomah",
+     "new": false,
+     "location_basis": "no coordinates; Albina area of NE Portland (Multnomah)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "PacifiCorp 2025 IRP and 2027 draft IRP (Nov 30 2026) list under Planned Transmission System Improvements: convert BPA St. Johns-Columbia and PAC Columbia-Knott 57 kV lines and part of the idle 69 kV line north of Albina to 115 kV; no ISD given (a 2025 energization assumed in an OPUC UM 2371 study is stale). OPUC UP 420 (2022) approved PAC's purchase of the Knott-St. Johns 57 kV line for the new Albina-Knott-St. Johns 115 kV line.",
+   "docket": "OPUC UP 420",
+   "sources": [
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf",
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf",
+    "https://edocs.puc.state.or.us/efdocs/HAU/up420hau17556.pdf",
+    "https://edocs.puc.state.or.us/efdocs/HAC/um2371hac336837113.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pac-roberts-creek-green",
+   "name": "Roberts Creek - Green 115 kV Tie Line (New) (Roseburg area)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "OR",
+   "utility": "PacifiCorp (Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Roberts Creek",
+     "state": "OR",
+     "county": "Douglas",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations ROBERTS CREEK (Roseburg, Douglas; 115/69 kV)",
+     "lat": 43.12925,
+     "lon": -123.37171
+    },
+    {
+     "name": "Green",
+     "state": "OR",
+     "county": "Douglas",
+     "new": false,
+     "location_basis": "no coordinates; Roseburg area substation being converted to 115 kV"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "PacifiCorp 2025 IRP and 2027 draft IRP (Nov 2026), Planned Transmission System Improvements, Roseburg area: construct a new 115 kV tie from Roberts Creek to the converted Green substation; no ISD or mileage given.",
+   "docket": "",
+   "sources": [
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf",
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-pac-roseburg-lines-30-65-conversion",
+   "name": "Roseburg Lines 30 and 65 (incl. Dixonville - Southgate) 69 kV to 115 kV Conversion",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "OR",
+   "utility": "PacifiCorp (Pacific Power)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Dixonville",
+     "state": "OR",
+     "county": "Douglas",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations DIXONVILLE (Roseburg, Douglas; 115/69 kV)",
+     "lat": 43.20643,
+     "lon": -123.24061
+    },
+    {
+     "name": "Southgate",
+     "state": "OR",
+     "county": "Douglas",
+     "new": false,
+     "location_basis": "no coordinates; Roseburg area"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "PacifiCorp 2025 IRP and 2027 draft IRP (Nov 2026), Roseburg area: convert 69 kV Lines 30 and 65 to 115 kV with four distribution substations (Line 65 runs Dixonville-Southgate; Line 30 ends not stated); no ISD or mileage given.",
+   "docket": "",
+   "sources": [
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2027-irp/2027_IRP_Volume_I_Draft.pdf",
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/energy/integrated-resource-plan/2025-irp/2025_IRP_Vol_1.pdf"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-south-cheyenne-cpgs-archer-tie",
+   "name": "New South Cheyenne 230/115 kV Substation Tie to CPGS - Archer 115 kV Line (South Cheyenne Transmission Project)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "New 230/115 kV substation (South Cheyenne Transmission Project)",
+     "state": "WY",
+     "county": "Laramie",
+     "new": true,
+     "location_basis": "no coordinates; project in Laramie County per CPCN notice"
+    },
+    {
+     "name": "Cheyenne Prairie Generating Station (CPGS)",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Archer",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations ARCHER (Cheyenne, Laramie; 230/115 kV)",
+     "lat": 41.14525,
+     "lon": -104.64903
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "WY PSC notice Sep 11 2026, Docket 20003-278-EN-26 (Record 18235): CPCN application filed Sep 1 2026 for a new 230/115 kV substation connecting to the existing CPGS-Archer 115 kV line ('a new 115 kV transmission line'); construction from Q2 2027, first components in service by Q4 2027; this element's own date and length not stated.",
+   "docket": "20003-278-EN-26",
+   "sources": [
+    "https://psc.wyo.gov/home/public-notices",
+    "https://www.noticeregistry.com/wyoming/notice/public-hearing-cheyenne-67756"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-happy-jack-cheyenne-recond",
+   "name": "Happy Jack - Cheyenne 115 kV Line Reconductor and Uprate (WAPA line; South Cheyenne Transmission Project)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy); line owned by WAPA",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Happy Jack",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Cheyenne",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "HIFLD Electric_Substations CHEYENNE (Cheyenne, Laramie; 230/115 kV)",
+     "lat": 41.1123,
+     "lon": -104.81109
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "WY PSC notice Sep 11 2026, Docket 20003-278-EN-26: upgrade WAPA Happy Jack-Cheyenne 115 kV line to minimum 2000 A via substation equipment and reconductoring with 954 ACSS; application pending; first project components targeted Q4 2027, this element's date not stated.",
+   "docket": "20003-278-EN-26",
+   "sources": [
+    "https://psc.wyo.gov/home/public-notices",
+    "https://www.noticeregistry.com/wyoming/notice/public-hearing-cheyenne-67756"
+   ]
+  },
+  {
+   "key": "kv115-west-clfp-south-cheyenne-sweetgrass-recond",
+   "name": "South Cheyenne - Sweetgrass 115 kV Line Reconductor (South Cheyenne Transmission Project)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "WY",
+   "utility": "Cheyenne Light, Fuel and Power (Black Hills Energy)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "South Cheyenne",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sweetgrass",
+     "state": "WY",
+     "county": "Laramie",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "WY PSC notice Sep 11 2026, Docket 20003-278-EN-26: reconductor the South Cheyenne-Sweetgrass 115 kV line to 1026 ACCC; application pending; first project components targeted Q4 2027, this element's date not stated.",
+   "docket": "20003-278-EN-26",
+   "sources": [
+    "https://psc.wyo.gov/home/public-notices",
+    "https://www.noticeregistry.com/wyoming/notice/public-hearing-cheyenne-67756"
    ]
   }
  ]

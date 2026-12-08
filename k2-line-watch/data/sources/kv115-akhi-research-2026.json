@@ -1,8 +1,413 @@
 {
  "source": "Line Watch 115 kV gap fill, Alaska and Hawaii (Dec 8, 2026)",
  "checked": "2026-12-08",
- "swept": [],
+ "swept": [
+  "Girdwood to Indian Rebuild project site: https://girdwoodtoindianrebuild.com/",
+  "Chugach Ops Committee packet May 6 2026: https://www.chugachelectric.com/sites/default/files/meetings/document_packets/05%2006%2026%20Operations%20Committee%20Meeting%20Public%20Packet_2.pdf",
+  "Chugach Audit & Finance packet Dec 2 2026 (Q3 capital report): https://www.chugachelectric.com/sites/default/files/meetings/document_packets/12%2002%2026%20-%20Audit%20%26%20Finance%20Committee%20Meeting%20-%20Public%20Packet_0.pdf",
+  "ADEC public notice POA-2022-00526 (Girdwood-Indian): https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=209578",
+  "AEA BPMC SSQ transmission update Sep 2025: https://www.akenergyauthority.org/Portals/0/RailBeltEnergy/BPMC/2025/2025-09-19/8Biii-BPMC_SS-SQ_Transmission_update.pdf?ver=96waJvFZBTi9eTmv2ZrLlQ%3D%3D",
+  "AEA 2025 annual report: https://www.akenergyauthority.org/Portals/0/Who%20We%20Are/News%20Room/Publications%20and%20Resources/2026.03.01%202025%20AEA%20Annual%20Report%20-%20Web.pdf",
+  "AEA board packet July 21 2026: https://www.akenergyauthority.org/Portals/0/Who%20We%20Are/Governance/Board%20Meeting%20Schedule/20260721_BOARD-Packet1.pdf?ver=pQ9MF_oZmfQnttm6pla3TA%3D%3D",
+  "USFWS decision record, Kenai NWR transmission ROW: https://www.fws.gov/sites/default/files/documents/2026-01/decision-record-row-authorization-for-transmission-line-rebuild_pdfua-s.pdf",
+  "AEEC (Soldotna-Sterling) project site: https://www.aeecprojects.org/",
+  "MEA Fishhook to Pittman page: https://www.mea.coop/major-projects/fishhook-to-pittman-transmission-line-and-substation-siting-study",
+  "MEA capital improvement projects: https://www.mea.coop/major-projects/2024-capital-improvement-projects",
+  "Railbelt RSTP 2050, GVEA, Railbelt Transmission Organization (RCA U-25-028), RCA case search: no further 115 kV line projects with names/dates",
+  "HECO power delivery / IGP RFP Appendix H and KIUC 2025 WMP: no 115-137 kV lines in Hawaii"
+ ],
  "blocked": [],
  "left_out": {},
- "projects": []
+ "projects": [
+  {
+   "key": "kv115-akhi-chugach-girdwood-indian",
+   "name": "Girdwood - Indian 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Chugach Electric Association",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Indian",
+     "state": "AK",
+     "county": "Anchorage",
+     "new": false,
+     "location_basis": "coordinates from ADEC public notice POA-2022-00526 (project endpoints)",
+     "lat": 61.000456,
+     "lon": -149.499293
+    },
+    {
+     "name": "Girdwood",
+     "state": "AK",
+     "county": "Anchorage",
+     "new": false,
+     "location_basis": "coordinates from ADEC public notice POA-2022-00526 (project endpoints)",
+     "lat": 60.941448,
+     "lon": -149.171027
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12,
+   "in_service": "2026-02",
+   "stage": "built",
+   "stage_basis": "Project site: line (built to 230 kV standards, operated at 115 kV) to be re-energized Feb 2026, completion March 2026; Chugach Q2 2026 report: construction complete pending fiber; Q3 2026 report (Dec 2 2026 A&F packet): 100% physically complete, in closeout.",
+   "docket": "",
+   "sources": [
+    "https://girdwoodtoindianrebuild.com/",
+    "https://www.chugachelectric.com/sites/default/files/meetings/document_packets/12%2002%2026%20-%20Audit%20%26%20Finance%20Committee%20Meeting%20-%20Public%20Packet_0.pdf",
+    "https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=209578"
+   ]
+  },
+  {
+   "key": "kv115-akhi-chugach-daves-creek-summit-lake",
+   "name": "Daves Creek - Summit Lake 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Chugach Electric Association",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Daves Creek",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Summit Lake",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 10,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "Chugach Ops Committee packet May 6 2026: board authorization 5/27/2026 ($20.0M), construction RFB Dec 2026, completion end of 2027 (year only); Dec 2026 A&F packet repeats schedule.",
+   "docket": "",
+   "sources": [
+    "https://www.chugachelectric.com/sites/default/files/meetings/document_packets/05%2006%2026%20Operations%20Committee%20Meeting%20Public%20Packet_2.pdf",
+    "https://www.chugachelectric.com/sites/default/files/meetings/document_packets/12%2002%2026%20-%20Audit%20%26%20Finance%20Committee%20Meeting%20-%20Public%20Packet_0.pdf"
+   ]
+  },
+  {
+   "key": "kv115-akhi-chugach-tudor-jct-powerline-pass",
+   "name": "Tudor Junction - Powerline Pass 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Chugach Electric Association",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Tudor Junction",
+     "state": "AK",
+     "county": "Anchorage",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Powerline Pass",
+     "state": "AK",
+     "county": "Anchorage",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "Chugach May 6 2026 Ops packet transmission rebuild table: planned 2028 (year only), 11 mi; grant application in progress.",
+   "docket": "",
+   "sources": [
+    "https://www.chugachelectric.com/sites/default/files/meetings/document_packets/05%2006%2026%20Operations%20Committee%20Meeting%20Public%20Packet_2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-akhi-chugach-daves-creek-quartz-creek",
+   "name": "Daves Creek - Quartz Creek 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Chugach Electric Association",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Daves Creek",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Quartz Creek",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; Quartz Creek substation at Snug Harbor Rd, Cooper Landing"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "Chugach May 6 2026 Ops packet transmission rebuild table: planned 2029 (year only), 7 mi.",
+   "docket": "",
+   "sources": [
+    "https://www.chugachelectric.com/sites/default/files/meetings/document_packets/05%2006%2026%20Operations%20Committee%20Meeting%20Public%20Packet_2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-akhi-chugach-girdwood-ingram-creek",
+   "name": "Girdwood - Ingram Creek 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Chugach Electric Association",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Girdwood",
+     "state": "AK",
+     "county": "Anchorage",
+     "new": false,
+     "location_basis": "coordinates from ADEC public notice POA-2022-00526",
+     "lat": 60.941448,
+     "lon": -149.171027
+    },
+    {
+     "name": "Ingram Creek",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 15,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "Chugach May 6 2026 Ops packet transmission rebuild table: planned 2030 (year only), 15 mi.",
+   "docket": "",
+   "sources": [
+    "https://www.chugachelectric.com/sites/default/files/meetings/document_packets/05%2006%2026%20Operations%20Committee%20Meeting%20Public%20Packet_2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-akhi-aea-sq1-sterling-three-johns",
+   "name": "Sterling - Three Johns Road 115 kV Line Rebuild (Sterling - Quartz Creek Project 1)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Alaska Energy Authority (Railbelt Transmission GRIP)",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Sterling",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; Sterling substation, Jacobsen Ave, Sterling"
+    },
+    {
+     "name": "Three Johns Road",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8,
+   "in_service": "2025-02",
+   "stage": "built",
+   "stage_basis": "AEA BPMC memo Sep 19 2025 and AEA 2025 annual report: SQ Project 1 (8 mi, built to 230 kV) energized at 115 kV Feb 28, 2025.",
+   "docket": "",
+   "sources": [
+    "https://www.akenergyauthority.org/Portals/0/RailBeltEnergy/BPMC/2025/2025-09-19/8Biii-BPMC_SS-SQ_Transmission_update.pdf?ver=96waJvFZBTi9eTmv2ZrLlQ%3D%3D",
+    "https://www.akenergyauthority.org/Portals/0/Who%20We%20Are/News%20Room/Publications%20and%20Resources/2026.03.01%202025%20AEA%20Annual%20Report%20-%20Web.pdf"
+   ]
+  },
+  {
+   "key": "kv115-akhi-aea-sq2-three-johns-russian-river",
+   "name": "Three Johns Road - Russian River 115 kV Line Rebuild (Sterling - Quartz Creek Project 2, Kenai NWR)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Alaska Energy Authority (Railbelt Transmission GRIP)",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Three Johns Road",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Russian River",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; segment ends near the Russian River"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 17,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "USFWS Decision Record (Dec 2025) granted ROW through Kenai NWR; AEA July 21 2026 board memo: construction winter 2026/27, to be energized at 115 kV, 17-18 mi (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.fws.gov/sites/default/files/documents/2026-01/decision-record-row-authorization-for-transmission-line-rebuild_pdfua-s.pdf",
+    "https://www.akenergyauthority.org/Portals/0/Who%20We%20Are/Governance/Board%20Meeting%20Schedule/20260721_BOARD-Packet1.pdf?ver=pQ9MF_oZmfQnttm6pla3TA%3D%3D"
+   ]
+  },
+  {
+   "key": "kv115-akhi-aea-sq3-russian-river-quartz-creek",
+   "name": "Russian River - Quartz Creek 115 kV Line Rebuild (Sterling - Quartz Creek Project 3)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Alaska Energy Authority (Railbelt Transmission GRIP)",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Russian River",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; segment starts near the Russian River"
+    },
+    {
+     "name": "Quartz Creek",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; Quartz Creek substation at Snug Harbor Rd, Cooper Landing"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 13,
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "Federal ROW decision (USFWS Dec 2025) covers Projects 2-3; AEA July 2026 memo: winter 2027/28 construction; Chugach May 2026 table: 2028 (year only), 13-14 mi.",
+   "docket": "",
+   "sources": [
+    "https://www.fws.gov/sites/default/files/documents/2026-01/decision-record-row-authorization-for-transmission-line-rebuild_pdfua-s.pdf",
+    "https://www.akenergyauthority.org/Portals/0/Who%20We%20Are/Governance/Board%20Meeting%20Schedule/20260721_BOARD-Packet1.pdf?ver=pQ9MF_oZmfQnttm6pla3TA%3D%3D",
+    "https://www.chugachelectric.com/sites/default/files/meetings/document_packets/05%2006%2026%20Operations%20Committee%20Meeting%20Public%20Packet_2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-akhi-hea-soldotna-sterling",
+   "name": "Soldotna - Sterling 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Homer Electric Association / Alaska Energy Authority",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Soldotna",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sterling",
+     "state": "AK",
+     "county": "Kenai Peninsula",
+     "new": false,
+     "location_basis": "no coordinates; Sterling substation, Jacobsen Ave, Sterling"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "AEEC project site and AEA July 2026 memo: ~12 mi rebuild (230 kV double-circuit design substantially complete), postponed pending funding; Chugach May 2026 table: planned 2029 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.aeecprojects.org/",
+    "https://www.akenergyauthority.org/Portals/0/Who%20We%20Are/Governance/Board%20Meeting%20Schedule/20260721_BOARD-Packet1.pdf?ver=pQ9MF_oZmfQnttm6pla3TA%3D%3D",
+    "https://www.chugachelectric.com/sites/default/files/meetings/document_packets/05%2006%2026%20Operations%20Committee%20Meeting%20Public%20Packet_2.pdf"
+   ]
+  },
+  {
+   "key": "kv115-akhi-mea-mcrae-meadow-lakes",
+   "name": "McRae - Meadow Lakes 115 kV Line (New) (Fishhook to Pittman Phase 1)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AK",
+   "utility": "Matanuska Electric Association",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "McRae",
+     "state": "AK",
+     "county": "Matanuska-Susitna",
+     "new": false,
+     "location_basis": "no coordinates; McRae substation off Sylvan Road"
+    },
+    {
+     "name": "Meadow Lakes",
+     "state": "AK",
+     "county": "Matanuska-Susitna",
+     "new": true,
+     "location_basis": "no coordinates; new substation near Church Rd & Shampine Ln, Wasilla"
+    }
+   ],
+   "miles_new": 7,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "in construction",
+   "stage_basis": "MEA Fishhook-to-Pittman page (July 2026 update): ~7 mi single-circuit Phase 1 line complete; Meadow Lakes Substation construction late summer 2026 through 2027 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.mea.coop/major-projects/fishhook-to-pittman-transmission-line-and-substation-siting-study"
+   ]
+  },
+  {
+   "key": "kv115-akhi-mea-meadow-lakes-fishhook",
+   "name": "Meadow Lakes - Fishhook 115 kV Line (New) (Fishhook to Pittman later phases)",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AK",
+   "utility": "Matanuska Electric Association",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Meadow Lakes",
+     "state": "AK",
+     "county": "Matanuska-Susitna",
+     "new": true,
+     "location_basis": "no coordinates; new substation near Church Rd & Shampine Ln, Wasilla"
+    },
+    {
+     "name": "Fishhook",
+     "state": "AK",
+     "county": "Matanuska-Susitna",
+     "new": true,
+     "location_basis": "no coordinates; new substation, 7300 block E Heavenly Circle"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "MEA Fishhook-to-Pittman page: Phase III construction 2028, full project completion 2029 (year only); total project ~20-22 mi, later-phase mileage not split out.",
+   "docket": "",
+   "sources": [
+    "https://www.mea.coop/major-projects/fishhook-to-pittman-transmission-line-and-substation-siting-study",
+    "https://www.mea.coop/major-projects/2024-capital-improvement-projects"
+   ]
+  }
+ ]
 }
