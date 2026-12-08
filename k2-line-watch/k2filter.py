@@ -102,7 +102,7 @@ def explain(sig):
         return _capacity(sig, title, low, step)
     if any(word in low for word in NOT_NEW_CAPACITY):
         return None
-    if 0 < kv < 115:   # 115 kV+ since Dec 2026 (138 kV+ before)
+    if 0 < kv < 10:   # 10 kV+ since Dec 8 2026 (115 kV+ Dec 7, 138 kV+ before)
         return None
 
     out = {"project": "", "where": "", "what_happened": "", "stage": STAGES.get(step, ""),
@@ -185,7 +185,7 @@ def explain(sig):
         big = "765" in low or "billion" in low or re.search(r"\b(approv|endors|board|vote)", low)
         out["importance"] = "High" if big else "Medium"
     elif step == "4p":  # Army Corps permit record (any state)
-        if GEN_TIE.search(title) or (0 < kv < 115) or (kv == 0 and "substation" not in low and "switch" not in low):
+        if GEN_TIE.search(title) or (0 < kv < 10) or (kv == 0 and "substation" not in low and "switch" not in low):
             return None
         out["project"] = _short(title, 90)
         what = sig.get("note", "").split(";")[0] or "permit record"

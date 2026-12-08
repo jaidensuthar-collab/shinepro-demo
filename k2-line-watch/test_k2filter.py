@@ -39,10 +39,14 @@ class K2FilterTests(unittest.TestCase):
                                                    "Project", "Oncor", "345")))
         self.assertIsNone(explain(sig("3 utility", "Fair Oaks Ranch Communities Reliability Project", "CPS Energy")))
 
-    def test_115_kv_kept_69_kv_dropped(self):
-        # Richard (Dec 7 call): Line Watch covers 115 kV lines too; 69 kV stays out.
+    def test_10_kv_and_up_kept(self):
+        # Dec 8: the monitor matches the lines list (10 kV and up); 115 kV was the floor before.
         self.assertIsNotNone(explain(sig("4p", "Construct New 115 kV Transmission Line, Hale County", "Xcel Energy", "115")))
-        self.assertIsNone(explain(sig("4p", "Construct New 69 kV Transmission Line, Hale County", "Xcel Energy", "69")))
+        out = explain(sig("4p", "Construct New 69 kV Transmission Line, Hale County", "Xcel Energy", "69"))
+        self.assertIsNotNone(out)
+        self.assertEqual(out["importance"], "Medium")
+        # Work on an existing small line is still not new capacity.
+        self.assertIsNone(explain(sig("4p", "Rebuild 69 kV Transmission Line, Hale County", "Xcel Energy", "69")))
 
     def test_ercot_status_updates_dropped_scopes_kept(self):
         self.assertIsNone(explain(sig("2", "EIR Status Update TNMP Climax to Bells Area Project", "TNMP")))
