@@ -158,7 +158,7 @@
  },
  {
   "check": "Time window (2023-12 built to 2031-12 due) and stage names",
-  "checked": 5673,
+  "checked": 5845,
   "errors": [],
   "warnings": [
    "spp-170157 Medanos - Lynch 115 kV Ckt 1 New Line: built, but its source gives no finish date, so the 2023-12 start can't be checked",
@@ -168,12 +168,12 @@
    "spp-143453 Nashua - St. Joe 345kV GEN-2017-183 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-12 start can't be checked",
    "spp-143343 Stillwell - Clinton 161kV GEN-2017-108 Interconnection (TOIF) (KCPL): built, but its source gives no finish date, so the 2023-12 start can't be checked",
    "spp-143364 Abilene Energy Center - Northview 115kV GEN-2017-120 Interconnection (Non-Shared NU) (WERE): built, but its source gives no finish date, so the 2023-12 start can't be checked",
-   "863 lines have no in-service date yet, so the 2031-12 end can't be checked for them (West 218, PJM 201, SPP 178, MISO 89, ERCOT (Texas) 78, Southeast 59, CAISO 17, ISO-NE 13, NYISO 9, WECC 1)"
+   "867 lines have no in-service date yet, so the 2031-12 end can't be checked for them (West 218, PJM 201, SPP 178, MISO 89, ERCOT (Texas) 78, Southeast 63, CAISO 17, ISO-NE 13, NYISO 9, WECC 1)"
   ]
  },
  {
   "check": "Substation points are in their state and in the county the source lists",
-  "checked": 5281,
+  "checked": 5385,
   "errors": [],
   "warnings": [
    "substation Kammer: point is 5 miles outside Marshall County, the county its source lists",
@@ -246,18 +246,18 @@
    "substation Grizzly: point is 4 miles outside Alameda County, the county its source lists",
    "substation Milvon: point is 5 miles outside New Haven County, the county its source lists",
    "substation Shepaug: point is 3 miles outside New Haven County, the county its source lists",
-   "1088 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, spp-170054"
+   "1145 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, spp-170054"
   ]
  },
  {
   "check": "Substation status agrees between lines and substations",
-  "checked": 7187,
+  "checked": 7445,
   "errors": [],
   "warnings": []
  },
  {
   "check": "Downloads match the page (CSV, GeoJSON, KML, new-only layers)",
-  "checked": 22726,
+  "checked": 23375,
   "errors": [],
   "warnings": []
  },
@@ -766,7 +766,7 @@
  },
  {
   "check": "Texas and SPP sweep: researched lines have sources; corrections to official lists are deliberate",
-  "checked": 2392,
+  "checked": 2564,
   "errors": [],
   "warnings": [
    "tpit-102815 SandLake - North McCamey Transmission Line Addition: stage 'built' but ERCOT says 'Under Construction' (changed on purpose: Line Watch research: LCRA (July 2026) says the North McCamey-Sand Lake 345 kV line is complete and energized, and Oncor's Q2 2026 release says it placed its por)",
@@ -844,7 +844,7 @@
  },
  {
   "check": "U.S. only (every line and substation is in a U.S. state)",
-  "checked": 12860,
+  "checked": 13290,
   "errors": [],
   "warnings": [
    "pjms-pjm-east-marl-500-pa-portion MidAtlantic Resiliency Link 500 kV - Pennsylvania portions (502 Junction - WV border, Greene/Fayette): ends at the national border; only the U.S. part is listed",

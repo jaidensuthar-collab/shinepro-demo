@@ -35,7 +35,7 @@ k2-all-layer.geojson / k2-all-layer.kml  (start here)
   Per region, the same layer split: k2-texas-layer (all of Texas), k2-ercot-texas-layer,
   k2-spp-texas-layer (Panhandle, South Plains, Northeast Texas), k2-el-paso-layer, k2-oklahoma-layer,
   k2-miso-texas-layer (Entergy Texas) and k2-miso-layer (all MISO lines).
-  feature_type = line: one per new or upgraded line (138 kV and up) or new 345 kV+
+  feature_type = line: one per new or upgraded line (115 kV and up) or new 345 kV+
   substation project, built in the last 3 years or due in service within the next 5. stage is one of built (in service in the last 3 years), in construction,
   approved (route final or existing corridor, waiting to build), planned (approved, route or site
   not final) or proposed (not approved yet); stage_detail says why. builder is the utility.

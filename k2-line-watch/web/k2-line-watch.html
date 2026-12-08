@@ -873,7 +873,10 @@ section.feed h2, section.research h2 { font-family: var(--display); font-size: 2
   const STAG = { "new": ["new", "new"], "existing, expanding": ["exp", "existing, expanding"], "existing": ["", "existing"], "unconfirmed": ["unk", "unconfirmed"] };
   const TAP = { yes: ["yes", "tap"], maybe: ["maybe", "maybe"], no: ["no", "substation only"] };
   const STAGE_ORDER = Object.fromEntries(LIFE.map((l, i) => [l, i]));
-  fetch("data/texas-lines.json").then((r) => r.ok ? r.json() : null).then((d) => {
+  fetch("data/texas-lines.json").then((r) => r.ok ? r.json() : null)
+  .then((d) => d && !d.sites ? fetch(d.sites_file || "data/line-sites.json").then((r) => r.ok ? r.json() : {}).catch(() => ({}))
+    .then((s) => { d.sites = (s && s.sites) || []; return d; }) : d)   // the substations are in their own file
+  .then((d) => {
     if (!d) { $("linesstamp").textContent = "The Texas line list could not load. Reload the page to try again."; return; }
     LS.checks = d.checks || null; LS.regions = d.regions || {};
     LS.all = d.lines || []; LS.built = d.built || ""; LS.queue = d.queue_report || ""; LS.cutoff = d.cutoff || "";

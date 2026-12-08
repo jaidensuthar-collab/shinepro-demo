@@ -1142,12 +1142,20 @@ def map_check(sites):
 KML_SKIP = {"geometry_note", "check_link", "recommendation_reason", "tap_note", "status_reason", "location_basis", "stage_detail"}
 
 
-def write_kml(path, line_feats, site_feats, title="Texas"):
+# A layer still over 15 MB (the all-regions one, since 115 kV lines were added in Dec 2026) keeps only these fields;
+# its GeoJSON and CSV keep every field.
+KML_CORE = {"id", "kv", "stage", "in_service", "project_type", "from", "to", "county_from", "county_to", "state", "market", "builder",
+            "miles_new", "miles_upgraded", "docket", "recommended_next_step", "priority_score", "source", "queue_mw",
+            "county", "status", "max_kv", "work", "work_stage", "work_in_service", "line_count", "location_quality"}
+KML_MAX = 15_000_000
+
+
+def write_kml(path, line_feats, site_feats, title="Texas", core=False):
     from xml.sax.saxutils import escape
     def placemark(f, style):
         p, g = f["properties"], f["geometry"]
         data = "".join(f'<Data name="{escape(str(k))}"><value>{escape(str(v))}</value></Data>' for k, v in p.items()
-                       if v not in ("", None) and k not in KML_SKIP)
+                       if v not in ("", None) and k not in KML_SKIP and (not core or k in KML_CORE))
         if g["type"] == "LineString":
             shape = "<LineString><tessellate>1</tessellate><coordinates>" + " ".join(f"{a},{b},0" for a, b in g["coordinates"]) + "</coordinates></LineString>"
         else:
@@ -1166,7 +1174,10 @@ def write_kml(path, line_feats, site_feats, title="Texas"):
         folders.append(f"<Folder><name>Substations: {status} ({len(fs)})</name>" + "".join(placemark(f, "sub-" + status.replace(", ", "-")) for f in fs) + "</Folder>")
     with open(path, "w") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>K2 Line Watch: ' + escape(title) + '</name>'
-                "<description>Straight lines between end substations, not routes.</description>" + styles + "".join(folders) + "</Document></kml>")
+                "<description>Straight lines between end substations, not routes." + (" Short field list to fit the file limit: the GeoJSON and CSV have every field." if core else "")
+                + "</description>" + styles + "".join(folders) + "</Document></kml>")
+    if not core and os.path.getsize(path) > KML_MAX:
+        write_kml(path, line_feats, site_feats, title, core=True)
 
 
 def build(projects_src, tpit_path, queue_path=None):
@@ -1312,8 +1323,11 @@ def build(projects_src, tpit_path, queue_path=None):
     page_lines = [{**{k: v for k, v in x.items() if k not in ("route_status", "purpose")},
                    "description": x["description"].replace(x["lifecycle_basis"], "").strip(" .") if x.get("lifecycle_basis") else x["description"],
                    "endpoints": [slim(e) for e in x["endpoints"]]} for x in out]
-    json.dump({**meta, "lines": page_lines, "stations": stations, "sites": [slim(st) for st in sites]},
+    # The substations go in their own file (data/line-sites.json): with 115 kV lines the one file passed the 16 MB limit.
+    json.dump({**meta, "lines": page_lines, "stations": stations, "sites_file": "data/line-sites.json"},
               open(os.path.join(WEB, "data", "texas-lines.json"), "w"), separators=(",", ":"))
+    json.dump({"built": meta["built"], "sites": [slim(st) for st in sites]},
+              open(os.path.join(WEB, "data", "line-sites.json"), "w"), separators=(",", ":"))
 
     dcols = ["station", "county", "lat", "lon", "station_status", "lines", "line_names", "max_kv", "inr", "project", "developer", "fuel", "mw",
              "cod", "phase", "ia_signed", "construction_start", "connection", "poi"]
@@ -1344,5 +1358,5 @@ if __name__ == "__main__":
     q = [x for x in lines if x["queue"]["projects"]]
     print(len(q), "lines with queued projects;", sum(x["queue"]["projects"] > 0 for x in lines if x["recommended_next_step"] != "informational"), "excluding informational")
     print(Counter(e.get("in_place") for x in lines for e in x["endpoints"]))
-    sites = json.load(open(os.path.join(WEB, "data", "texas-lines.json")))["sites"]
+    sites = json.load(open(os.path.join(WEB, "data", "line-sites.json")))["sites"]
     print(len(sites), "substations", Counter(s["status"] for s in sites), Counter(s["confidence"] for s in sites))

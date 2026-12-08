@@ -452,7 +452,8 @@ def check_us_only(lines, sites, r):
 def main():
     path = os.path.join(WEB, "data", "texas-lines.json")
     d = json.load(open(path))
-    lines, sites = d["lines"], d["sites"]
+    lines = d["lines"]
+    sites = d.get("sites") or json.load(open(os.path.join(WEB, "data", "line-sites.json")))["sites"]   # own file since Dec 2026
     places = B.Places([])
     r = Report()
     check_tpit(lines, r)
