@@ -1110,16 +1110,16 @@
     {
      "name": "T_W1",
      "state": "NM",
-     "county": "",
+     "county": "Do\u00f1a Ana",
      "new": true,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "county from gap fill: Same T_W1 switching station on the Afton-Diablo 345 kV line, Do\u00f1a Ana County, NM. County only. (https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf)"
     },
     {
      "name": "Domenici (WS-3)",
      "state": "TX",
-     "county": "",
+     "county": "El Paso",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "county from gap fill: EPE 2027-2036 plan places Domenici (WS-3) in the 'West El Paso area'; EPE's west-side Texas load is in El Paso County. County only. (https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf)"
     }
    ],
    "miles_new": 5,
@@ -2679,16 +2679,18 @@
     {
      "name": "Airport Industrial",
      "state": "CO",
-     "county": "",
+     "county": "Pueblo",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "county from gap fill: Black Hills Colorado Electric 'Airport Industrial' plant (EIA plant 7995) is in Pueblo County at the Pueblo airport industrial park; substation of the same name. County only. (https://www.interconnection.fyi/eia/plant/7995)"
     },
     {
      "name": "Baculite Mesa",
      "state": "CO",
-     "county": "",
+     "county": "Pueblo",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "Black Hills Colorado Electric queue BHCT G50 POI 'Baculite Mesa Substation, Approximate Coordinates: 38.3188659, -104.5293260', Pueblo County (from interconnection.fyi copy of the queue); Black Hills 2030 Ready plan lists Baculite Mesa 115 kV in the Pueblo area (https://www.interconnection.fyi/project/black-hills-colorado-electric-bhct-g50)",
+     "lat": 38.3188659,
+     "lon": -104.529326
     }
    ],
    "miles_new": 0,
@@ -3431,9 +3433,11 @@
     {
      "name": "Redington (at APS San Manuel)",
      "state": "AZ",
-     "county": "",
+     "county": "Pinal",
      "new": true,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "End described as at APS San Manuel; HIFLD SAN MANUEL, AZ, Pinal, 115 kV (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)",
+     "lat": 32.61859773800006,
+     "lon": -110.62595715799995
     }
    ],
    "miles_new": 4.5,
@@ -4495,9 +4499,9 @@
     {
      "name": "Harborton",
      "state": "OR",
-     "county": "",
+     "county": "Multnomah",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "county from gap fill: ODOE Cascade Renewable Transmission exhibit: 'existing Portland General Electric (PGE) Harborton 230-kV AC substation, located in Portland, Multnomah County, Oregon' (https://www.oregon.gov/energy/facilities/Facilities%20library/2026-02-27-CRTAPPDoc01-01-pASC-Background-Information-Exhibit.pdf)"
     },
     {
      "name": "Canyon",

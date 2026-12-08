@@ -1503,16 +1503,16 @@
     {
      "name": "West Erie",
      "state": "NY",
-     "county": "",
+     "county": "Steuben",
      "new": false,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "county from gap fill: NYSEG Corning Valley Transmission Project Part 102 Report (Sep 2026): 'existing West Erie Substation in the Town of Erwin, Steuben County' (search excerpt) (https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={60F6B5A0-0000-C55D-8A7E-50C02298606F})"
     },
     {
      "name": "Sullivan Park",
      "state": "NY",
-     "county": "",
+     "county": "Steuben",
      "new": false,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "county from gap fill: NYSEG CVTP Part 102 Report drawings (Sep 2026): Line 711 'Sullivan Park S/S to West Erie S/S', Town of Erwin, Steuben County; site map shows Sullivan Park Substation in Erwin (search excerpt) (https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={20F6B5A0-0000-C474-9118-09540A5D8ADA})"
     }
    ],
    "miles_new": 0,
@@ -1814,9 +1814,9 @@
     {
      "name": "Hickling",
      "state": "NY",
-     "county": "",
+     "county": "Chemung",
      "new": false,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "county from gap fill: ORES notice for the Corning Regional Transmission Solution (Matter 26-02273, Nov 2026): Line 935 rebuild reroutes 2.2 mi to the proposed New Hickling Substation in the Town of Big Flats, Chemung County (the old Hickling site is being replaced; search excerpt) (https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B806FC7A1-0000-C22F-8F49-AD255F253FC0%7D)"
     },
     {
      "name": "Caton",

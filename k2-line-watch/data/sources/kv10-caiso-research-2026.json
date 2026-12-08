@@ -2499,6 +2499,146 @@
     "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sdge/july26sdgepublic--resolution-e5252-tpr-process-data.xlsx"
    ],
    "caiso_id": "2324-R-19"
+  },
+  {
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "project_type": "upgrade",
+   "miles_new": 0,
+   "docket": "",
+   "key": "kv10-west-g-pge-sneath-lane-half-moon-bay-60kv",
+   "name": "Sneath Lane - Half Moon Bay 60 kV Reconductor (conductor segment replacement)",
+   "kv": 60,
+   "ends": [
+    {
+     "name": "Sneath Lane",
+     "state": "CA",
+     "county": "San Mateo",
+     "new": false,
+     "location_basis": "HIFLD substation 'SNEATH LANE' (San Mateo) 37.62209, -122.44683"
+    },
+    {
+     "name": "Half Moon Bay",
+     "state": "CA",
+     "county": "San Mateo",
+     "new": false,
+     "location_basis": "no coordinates; county from TPR location field"
+    }
+   ],
+   "miles_upgraded": 0.37,
+   "in_service": "2026-12",
+   "stage": "approved",
+   "stage_basis": "PG&E TPR Nov 2026 spreadsheet (PO 5560584, T.Dot 'Sneath Lane-Half Moon Bay 60 kV Reconduc'): utility approval 2026, status Engineering >50% complete, construction start 2026-10-01, ISD 2026-12-04; 0.37 mi of high-risk conductor spans replaced with next larger conductor under the WMP conductor segment replacement program (Sneath Lane-Half Moon Bay slated for 12/31/2026).",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/public-pge-may-2026-tpr-project-spreadsheet.xlsx"
+   ]
+  },
+  {
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "project_type": "upgrade",
+   "miles_new": 0,
+   "docket": "",
+   "key": "kv10-west-g-pge-ignacio-alto-sausalito-60kv-segments",
+   "name": "Ignacio - Alto - Sausalito #1 and #2 60 kV Conductor Segment Replacement",
+   "kv": 60,
+   "ends": [
+    {
+     "name": "Ignacio",
+     "state": "CA",
+     "county": "Marin",
+     "new": false,
+     "location_basis": "HIFLD substation 'IGNACIO' (Marin) 38.07743, -122.54093"
+    },
+    {
+     "name": "Sausalito",
+     "state": "CA",
+     "county": "Marin",
+     "new": false,
+     "location_basis": "HIFLD substation 'SAUSALITO' (Marin) 37.86352, -122.49883"
+    }
+   ],
+   "miles_upgraded": 0.76,
+   "in_service": "2030-08",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR Nov 2026 spreadsheet (POs 5560582 ETL.7160, 0.517 mi, ISD 2029-03-13; 5560583 ETL.7170, 0.245 mi, ISD 2030-08-07; T.Dot 'Cond. Segment Replc ETL.7160 & ETL.7170'): scope is the Ignacio-Alto-Sausalito #1 and #2 60 kV lines; reconductor of high-risk spans in HFTD; status Engineering <50%, approval year TBD. Separate from the Ignacio Area Reinforcement Ignacio-Alto capacity reconductor (kv10-caiso-ignacio-alto-60kv).",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/public-pge-may-2026-tpr-project-spreadsheet.xlsx"
+   ]
+  },
+  {
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "project_type": "upgrade",
+   "miles_new": 0,
+   "docket": "",
+   "key": "kv10-west-g-pge-humboldt-maple-creek-60kv-segments",
+   "name": "Humboldt - Maple Creek 60 kV Conductor Segment Replacement",
+   "kv": 60,
+   "ends": [
+    {
+     "name": "Humboldt",
+     "state": "CA",
+     "county": "Humboldt",
+     "new": false,
+     "location_basis": "HIFLD substation 'HUMBOLDT' (Humboldt) 40.78251, -124.1124"
+    },
+    {
+     "name": "Maple Creek",
+     "state": "CA",
+     "county": "Humboldt",
+     "new": false,
+     "location_basis": "HIFLD substation 'MAPLE CREEK' (Humboldt) 40.76794, -123.87377"
+    }
+   ],
+   "miles_upgraded": 0.69,
+   "in_service": "2029-02",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR Nov 2026 spreadsheet (PO 5560581 'SEGMENT REPL: HUMBOLDT - MAPLE CREEK', T.Dot ETL.7130): 0.692 mi of high-risk conductor spans on the Humboldt-Maple Creek 60 kV line, construction start 2028-10-27, ISD 2029-02-09, Engineering <50%, approval year TBD.",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/public-pge-may-2026-tpr-project-spreadsheet.xlsx"
+   ]
+  },
+  {
+   "state": "CA",
+   "utility": "Pacific Gas and Electric",
+   "market": "CAISO",
+   "project_type": "upgrade",
+   "miles_new": 0,
+   "docket": "",
+   "key": "kv10-west-g-pge-fort-ross-gualala-60kv-segments",
+   "name": "Fort Ross - Gualala 60 kV Conductor Segment Replacement",
+   "kv": 60,
+   "ends": [
+    {
+     "name": "Fort Ross",
+     "state": "CA",
+     "county": "Sonoma",
+     "new": false,
+     "location_basis": "HIFLD substation 'FORT ROSS' (Sonoma) 38.53959, -123.22375"
+    },
+    {
+     "name": "Gualala",
+     "state": "CA",
+     "county": "Mendocino",
+     "new": false,
+     "location_basis": "HIFLD substation 'GUALALA' (Mendocino) 38.78617, -123.52211"
+    }
+   ],
+   "miles_upgraded": 1.63,
+   "in_service": "2028-07",
+   "stage": "planned",
+   "stage_basis": "PG&E TPR Nov 2026 spreadsheet (PO 5560585 'SEGMENT REPL: FORT ROSS GUALALA', T.Dot ETL.6980, 60 kV, 1.631 mi, Mendocino/Sonoma): construction start 2028-05-10, ISD 2028-07-14, Engineering <50%, approval year TBD (row description text repeats the Humboldt-Maple Creek wording; line identity from project name).",
+   "sources": [
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+    "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/public-pge-may-2026-tpr-project-spreadsheet.xlsx"
+   ]
   }
  ]
 }

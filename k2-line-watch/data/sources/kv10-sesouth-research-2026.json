@@ -187,18 +187,19 @@
     {
      "name": "JD Page (TEC)",
      "state": "FL",
-     "county": "",
+     "county": "Polk",
      "new": false,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "county from gap fill: Lakeland 2026 TYSP data response Schedule 10.1: JD Page is 1.15 mi from Lakeland's Hamilton substation on Hamilton Rd; Lakeland's service area is entirely in Polk County and Hamilton Rd lies well inside it (https://www.psc.state.fl.us/library/FILINGS/2026/02671-2026/02671-2026.pdf)"
     }
    ],
-   "miles_new": 0,
+   "miles_new": 1.15,
    "miles_upgraded": 0,
    "in_service": "2027-06",
    "stage": "planned",
-   "stage_basis": "Lakeland 2026 TYSP: Hamilton substation is planned to have an additional 69 kV line to TEC's JD Page substation, expected in service summer 2027; FRCC 2026 Form 13 lists LAK-TEC Hamilton - JD Page 69 kV, 06/2027 (length shown as 0).",
+   "stage_basis": "Lakeland 2026 TYSP: Hamilton substation to get an additional 69 kV line to TEC's JD Page substation, in service summer 2027. Lakeland's 2026 TYSP data response to FPSC, Schedule 10.1 (search excerpt): Hamilton S/S to JD Page (TEC) S/S, 1.15 mi, 69 kV, construction Jun-27.",
    "docket": "",
    "sources": [
+    "https://www.psc.state.fl.us/library/FILINGS/2026/02671-2026/02671-2026.pdf",
     "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
     "https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2026/FRCC_RLRP.pdf"
    ]
@@ -222,18 +223,19 @@
     {
      "name": "Varrea (TEC)",
      "state": "FL",
-     "county": "",
+     "county": "Hillsborough",
      "new": false,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "county from gap fill: Same TEC Varrea substation: built for the Varrea subdivision in Plant City, Hillsborough County (TECO MFR F-8; Walton Global master plan page) (https://walton.com/locations/varrea-master-plan)"
     }
    ],
-   "miles_new": 0,
+   "miles_new": 5.12,
    "miles_upgraded": 0,
    "in_service": "2028-06",
    "stage": "planned",
-   "stage_basis": "Lakeland 2026 TYSP: LE plans a new 69 kV interconnection with TEC, with construction of a new substation; the tie line will run from TEC's Varrea substation to LE's Sutton substation, in service by summer 2028. FRCC 2026 Form 13: LAK-TEC Sutton - Varrea 69 kV, 06/2028.",
+   "stage_basis": "Lakeland 2026 TYSP: new 69 kV tie from TEC's Varrea substation to LE's Sutton substation, in service summer 2028. Lakeland's 2026 TYSP data response to FPSC, Schedule 10.2 (search excerpt): Sutton S/S to Varrea (TEC) S/S, 5.12 mi, 69 kV, construction Jun-28.",
    "docket": "",
    "sources": [
+    "https://www.psc.state.fl.us/library/FILINGS/2026/02671-2026/02671-2026.pdf",
     "https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
     "https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2026/FRCC_RLRP.pdf"
    ]
@@ -372,7 +374,7 @@
    "miles_upgraded": 0.8,
    "in_service": "2025-06",
    "stage": "built",
-   "stage_basis": "Duke Energy project page (update Oct 2025): rebuilt and partially rerouted the 2.2-mile 69 kV line from Dona Vista to Eustis (0.8 mi in existing easement, 1.4 mi on new route); construction completed summer 2025 (season only; June used), cleanup into early 2026.",
+   "stage_basis": "Duke project page, full page fetched via Parallel web_fetch on Dec 8, 2026 (duke-energy.com refuses curl with 403; cached copy, page date not shown): rebuilt and partially rerouted the 2.2-mile 69 kV Dona Vista-Eustis line (1.4 mi new route); construction completed summer 2025.",
    "docket": "",
    "sources": [
     "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/eustis-transmission-line"
@@ -440,7 +442,7 @@
    "miles_upgraded": 0,
    "in_service": "2031-12",
    "stage": "planned",
-   "stage_basis": "Duke Energy project page (Apr 2026): route selected along N Spring Garden Ave (SR 15A); new double-circuit 69 kV line from new DeLand Industrial substation to DeLand substation; construction 2028-2031, completion 2031-2032 (year only; 2031 used).",
+   "stage_basis": "Duke project page, full page fetched via Parallel web_fetch on Dec 8, 2026 (duke-energy.com refuses curl with 403; cached copy, page date not shown): route selected Apr 2026 along N Spring Garden Ave (SR 15A); new double-circuit 69 kV line to new DeLand Industrial substation; completion 2031-2032 (2031-12 used).",
    "docket": "",
    "sources": [
     "https://www.duke-energy.com/Our-Company/Grid-Infrastructure/DeLand-Industrial"
@@ -561,9 +563,9 @@
     {
      "name": "Varrea",
      "state": "FL",
-     "county": "",
+     "county": "Hillsborough",
      "new": true,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "county from gap fill: TECO 2024 rate case MFR F-8: new Varrea 69/13 kV substation built to serve the planned Varrea subdivision; Walton Global: Varrea master plan is in Plant City, Hillsborough County (Charlie Taylor/Knights Griffin/Midway Rds) (https://www.tampaelectric.com/495932/siteassets/files/rates/2024/03_mfrs/32_mfr-schedule-f-vol-iii-f3-through-f9.pdf)"
     },
     {
      "name": "Circuit 66426 tap (Whitehurst - Wilderness)",
@@ -960,11 +962,12 @@
    ],
    "miles_new": 10,
    "miles_upgraded": 0,
-   "in_service": "2025-06",
-   "stage": "in construction",
-   "stage_basis": "Times-Courier (Dec 2024): poles being set for the ~10-mile Whitepath 46 kV sub-transmission line along Hwy 515 from East Ellijay to a new substation near Lucius Road, completion expected mid-2025; Amicalola EMC newsletter (Mar 2025) also says mid-2025. GTC fact sheet: ~10 mi from near Ellijay #2 to new Whitepath 46/25 kV substation. Energization not confirmed in sources read.",
+   "in_service": "2025-11",
+   "stage": "built",
+   "stage_basis": "Amicalola EMC notice (Nov 18, 2025): crews to energize the new substation at Lucius Rd/Cherry Log St on Hwy 515 on Nov 19, 2025 - the Whitepath substation fed by the ~10-mile 46 kV line from East Ellijay (Times-Courier, Dec 2024). Line taken as built Nov 2025.",
    "docket": "",
    "sources": [
+    "http://www.amicalolaemc.com/about-us/news/attention-community-members-traveling-in-the-lucius-rd-cherry-log-st-area-along-highway-515-on-wednesday-november-19-2025",
     "https://www.timescourier.com/local-newsletter/transmission-line-project-has-mid-2025-completion-date",
     "https://www.timescourier.com/local-newsletter/how-will-35m-highway-515-project-be-paid",
     "https://www.amicalolaemc.com/about-us/newsletter/2025/3%20March%202025.pdf",
@@ -1018,9 +1021,11 @@
     {
      "name": "Lloyd Shoals",
      "state": "GA",
-     "county": "",
+     "county": "Butts",
      "new": false,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "Georgia Power FERC relicensing documents: Lloyd Shoals substation (69 and 115 kV connections) sits at the west dam abutment beside the powerhouse in Butts County; coordinates are the dam's published lat/lon (within a few hundred metres) (https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/lloyd-shoals-dam/LS-Project-Location.pdf)",
+     "lat": 33.318,
+     "lon": -83.848
     },
     {
      "name": "Monticello",

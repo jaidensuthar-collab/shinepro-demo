@@ -20,7 +20,31 @@
   "Otter Tail Power SD Ten-Year Plan 2026 - https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
   "Otter Tail Power ND ten-year plan, ND PSC case 26-0256 - https://www.psc.nd.gov/webdocs/case/26-0256/001-010.pdf",
   "MDU ND ten-year plan, ND PSC case 26-0250",
-  "Xcel Energy SD ten-year plan 2026 (no 69 kV line content)"
+  "Xcel Energy SD ten-year plan 2026 (no 69 kV line content)",
+  "MISO MTEP Projects Under Evaluation workbook: https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+  "MISO CSPM3 Illinois deck: https://cdn.misoenergy.org/20260903%20CSPM%20Item%2004b%20Illinois779204.pdf",
+  "MISO WSPM3 ATC/DPC/NWEC/RPU deck: https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf",
+  "MISO WSPM2 ATC/DPC/NWEC/RPU deck (doc 761052, cdn.misoenergy.org)",
+  "MISO SSPM3 Louisiana deck (incl. 1803 Electric Cooperative): https://cdn.misoenergy.org/20260904%20SSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Project%20-%20LA%20UPDATED779432.pdf",
+  "MISO SSPM2 Arkansas, Mississippi and Texas decks (docs 761218, 761220, 761221, cdn.misoenergy.org)",
+  "MISO ESPM3 ITCT deck (doc 779169, cdn.misoenergy.org)",
+  "AEP Transmission Michigan (I&M) project pages: https://aeptransmission.com/michigan/ (NewBuffalo-Bridgman, BentonHarborRiverside, BentonHarbor, BentonHarborArea, FourFlag, NilesArea-Central, Kalamazoo-Vicksburg, buchanan-bridgman, HartfordMichigan, SouthCassCounty)",
+  "Xcel Ashland-Ironwood: https://xcelenergytransmission.com/projects/ashland-ironwood-transmission-line-relocation",
+  "PSCW Ashland-Ironwood case page: https://psc.wi.gov/Pages/CommissionActions/CasePages/AshlandIronwoodTransmissionLineRelocation.aspx",
+  "Ameren Knox County Connector fact sheet: https://www.ameren.com/-/media/files/our-company/transmission/knox-county/knox-project-fact-sheet.ashx",
+  "ITC Midwest Big Rock-Wheatland: https://www.bigrock-wheatland.com/",
+  "Consumers Energy 2026 Distribution System Plan (MPSC U-22277), search excerpts only: https://mi-psc.my.site.com/sfc/servlet.shepherd/version/download/068cs00002nZPmKAAW",
+  "Xcel Bayfield Loop (SD PUC EL21-025 filings; in service 2022, outside window): https://puc.sd.gov/commission/dockets/electric/2021/EL21-025/Attach1.pdf",
+  "Minnesota 2025 Biennial Transmission Projects Report (Minnesota Power): https://www.minnelectrans.com/documents/2025_Biennial_Report/AS_FILED_Biennial_Transmission_Projects_Report_10.31.25.pdf",
+  "MISO MTEP In Service Project List 1/15/2025 (re-checked; still the posted version): https://cdn.misoenergy.org/MTEP%20In%20Service%20Projects106330.xlsx",
+  "MISO MTEP Status Report Dashboard (projects through Q2 2026; summary only): https://cdn.misoenergy.org/MTEP%20Status%20Report%20Dashboard327160.pdf",
+  "ITC Midwest Partners in Business decks, Fall 2025 (North and South) and Spring/Fall 2026: https://www.itc-holdings.com/wp-content/uploads/2026/10/ITC-Midwest-Fall-PIB-2026-Presentation.pdf ; https://www.itc-holdings.com/wp-content/uploads/2025/10/PP-PRZ_ITCMW_FALL-2025-PIB_NORTH-AL_10.28.25-FINAL.pdf ; https://www.itc-holdings.com/wp-content/uploads/2026/04/ITC-Spring-PIB-2026-FINAL.pdf",
+  "Illinois DNR incidental take authorizations and conservation plans for Prairie Power lines (Kilbourne-Saidora #299, Saidora-Virginia #314): https://naturalheritage.illinois.gov/content/dam/soi/en/web/naturalheritage/permits/documents/ita-conservation-plans/itas/314-ita.pdf",
+  "Western Illinois Electrical Coop annual meeting reports 2025 and 2026: https://wiec.net/2026-annual-meeting/ ; https://wiec.net/2025-annual-meeting",
+  "Adams Electric Cooperative 2026 annual meeting release: https://adamselectric.coop/adams-electric-held-first-ever-annual-meeting-in-brown-county",
+  "Adams Electric Cooperative Adams Outlet annual reports Sept 2024, Sept 2025, Sept 2026: http://adamselectric.coop/wp-content/uploads/2025/08/2025_09Sept_AdamsOutletWEB.pdf",
+  "ITC Midwest Fall 2026 Partners in Business deck (2027 projected transfers to plant in service; 34.5 kV conversion area status): https://www.itc-holdings.com/wp-content/uploads/2026/10/ITC-Midwest-Fall-PIB-2026-Presentation.pdf",
+  "Line-end places: US Census 2024 Gazetteer places (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip), USGS GNIS records and Wikipedia community pages for western Illinois co-op substations (Disco, Powellton, Sutter, Denver, Bigneck, Bluff Springs, Colmar, Pisgah, Kellerville), Rosston IN and New Hartford IA"
  ],
  "blocked": [
   "www.misoenergy.org (Cloudflare bot block; not attempted, per instructions)",
@@ -28,7 +52,13 @@
   "Iowa Utilities Commission franchise e-filings (login required; skipped)",
   "SD PUC ten-year plan index page (HTTP 401)",
   "ATC 2026 10-Year Assessment zone project PDFs (HTTP 404)",
-  "Missouri River Energy Services SD ten-year plan PDF (HTTP 404)"
+  "Missouri River Energy Services SD ten-year plan PDF (HTTP 404)",
+  "https://cdn.misoenergy.org/20261102 PAC ... MTEP26 Appendix A Draft791708.xlsx: HTTP 403 AccessDenied (tried once with curl; Parallel fetch not permitted)",
+  "https://cdn.misoenergy.org/MTEP26 Report Draft784746.zip: HTTP 403 AccessDenied (tried once)",
+  "https://www.misoenergy.org: not touched (Cloudflare)",
+  "Iowa Utilities Commission e-filing: not touched (login)",
+  "Mississippi PSC ctsportal (WAF): not opened; Cooperative Energy filings seen only as search excerpts and already loaded from MTEP25",
+  "https://cdn.misoenergy.org/MTEP%20Appendix%20A%20Status%20Report575959.xlsx: HTTP 403 AccessDenied (CloudFront/S3) to curl; Parallel web_fetch timed out (live) and cache_miss (cached). This quarterly per-facility status file (through 1/29/2026) would settle most MTEP stale stages."
  ],
  "left_out": {
   "kimball-tap": "GRE Kimball tap/line: the MN Biennial Report and PUC docket 26-182 show it is now a 115 kV project.",
@@ -2383,9 +2413,9 @@
     {
      "name": "New Hartford",
      "state": "IA",
-     "county": "",
+     "county": "Butler",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: New Hartford, Iowa is a city in Butler County; the line runs to Butler and Shell Rock, both Butler County towns (https://en.wikipedia.org/wiki/New_Hartford,_Iowa)"
     },
     {
      "name": "Shell Rock",
@@ -2425,9 +2455,9 @@
     {
      "name": "New Hartford",
      "state": "IA",
-     "county": "",
+     "county": "Butler",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: New Hartford, Iowa is a city in Butler County; the line runs to Butler and Shell Rock, both Butler County towns (https://en.wikipedia.org/wiki/New_Hartford,_Iowa)"
     }
    ],
    "miles_new": 0,
@@ -2558,9 +2588,9 @@
     {
      "name": "Canton",
      "state": "IL",
-     "county": "",
+     "county": "Fulton",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Canton, the town the substation is named after (2024 Census Gazetteer place point inside Fulton County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     },
     {
      "name": "Wee-Ma-Tuk Tap",
@@ -2705,16 +2735,16 @@
     {
      "name": "Existing Pana Tap",
      "state": "IL",
-     "county": "",
+     "county": "Christian",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Pana, the town the substation is named after (2024 Census Gazetteer place point inside Christian County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     },
     {
      "name": "New Pana Tap",
      "state": "IL",
-     "county": "",
+     "county": "Christian",
      "new": true,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Pana, the town the substation is named after (2024 Census Gazetteer place point inside Christian County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     }
    ],
    "miles_new": 1.4,
@@ -2782,9 +2812,9 @@
     {
      "name": "New Herrick Tap",
      "state": "IL",
-     "county": "",
+     "county": "Shelby",
      "new": true,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Herrick, the town the substation is named after (2024 Census Gazetteer place point inside Shelby County); line is in Shelby Electric Cooperative (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     },
     {
      "name": "Lakewood",
@@ -3478,9 +3508,9 @@
     {
      "name": "Disco",
      "state": "IL",
-     "county": "",
+     "county": "Hancock",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Western Illinois Electrical Coop places the Disco substation just southwest of La Harpe; Disco is an unincorporated community in Hancock County (Wikipedia, GNIS 407231) (https://en.wikipedia.org/wiki/Disco,_Illinois)"
     },
     {
      "name": "Carthage",
@@ -3520,9 +3550,9 @@
     {
      "name": "Denver",
      "state": "IL",
-     "county": "",
+     "county": "Hancock",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Denver is an unincorporated community in Harmony Township, Hancock County, 8 miles south of Carthage (Wikipedia); Golden (Adams County) is the other end (https://en.wikipedia.org/wiki/Denver,_Illinois)"
     }
    ],
    "miles_new": 20,
@@ -3878,9 +3908,9 @@
     {
      "name": "Peever Jct.",
      "state": "SD",
-     "county": "",
+     "county": "Roberts",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Peever, the town the substation is named after (2024 Census Gazetteer place point inside Roberts County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     }
    ],
    "miles_new": 0,
@@ -3948,9 +3978,9 @@
     {
      "name": "Fordville Jct.",
      "state": "ND",
-     "county": "",
+     "county": "Walsh",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Fordville, the town the substation is named after (2024 Census Gazetteer place point inside Walsh County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     }
    ],
    "miles_new": 0,
@@ -4697,9 +4727,9 @@
     {
      "name": "Plainfield Junction",
      "state": "IA",
-     "county": "",
+     "county": "Bremer",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Plainfield, the town the substation is named after (2024 Census Gazetteer place point inside Bremer County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     }
    ],
    "miles_new": 0,
@@ -5019,9 +5049,9 @@
     {
      "name": "Mulliken Jct",
      "state": "MI",
-     "county": "",
+     "county": "Eaton",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Mulliken, the town the substation is named after (2024 Census Gazetteer place point inside Eaton County); Grand Ledge is also in Eaton County (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     },
     {
      "name": "Grand Ledge",
@@ -5354,11 +5384,12 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2023-12",
+   "in_service": "",
    "stage": "approved",
-   "stage_basis": "MTEP project 12344 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2023-12; it is not on the MTEP In Service list of 1/15/2025. MTEP17: convert the 34.5 kV system between Kalona and Iowa Junction to 69 kV operation with line conversion and breaker stations. The expected ISD (2023-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MTEP project 12344 (approved; MTEP17 conversion of the Kalona - Iowa Junction 34.5 kV system to 69 kV). Not done: ITC Midwest's Fall 2026 Partners in Business deck (Oct 2026) lists \"Iowa Junction - Kalona Koe - Frytown Conversion\" among Upcoming Area Projects for the Toledo - Belle Plaine - Williamsburg area (6% of conversions complete), and says the 34.5 kV conversions are to be completed by end of 2029, some beyond 2029. No firm in-service date.",
    "docket": "",
    "sources": [
+    "https://www.itc-holdings.com/wp-content/uploads/2026/10/ITC-Midwest-Fall-PIB-2026-Presentation.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "12344"
@@ -5389,11 +5420,12 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 19,
-   "in_service": "2023-12",
+   "in_service": "2027-12",
    "stage": "approved",
-   "stage_basis": "MTEP project 4102 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2023-12; it is not on the MTEP In Service list of 1/15/2025. MTEP13: rebuild the ~19-mile Columbus Jct - IBP Tap - Winfield Tap - Cairo REC - Newport 69 kV line to T2-4/0. The expected ISD (2023-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MTEP project 4102 (approved; MTEP13 rebuild of the ~19-mile Columbus Jct - Newport 69 kV line). Not done yet: ITC Midwest's Fall 2026 Partners in Business deck (Oct 2026) lists \"Columbus Jct-Newport 69 kV Rebuild\" ($28.0M) under Major Projected 2027 Transfers to Plant In Service. In-service is a projection, year only.",
    "docket": "",
    "sources": [
+    "https://www.itc-holdings.com/wp-content/uploads/2026/10/ITC-Midwest-Fall-PIB-2026-Presentation.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "4102"
@@ -5445,16 +5477,16 @@
     {
      "name": "Pisgah",
      "state": "IL",
-     "county": "",
+     "county": "Morgan",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Pisgah is an unincorporated community in Morgan County southeast of Jacksonville (Wikipedia), near Berlin in western Sangamon County (https://en.wikipedia.org/wiki/Pisgah,_Illinois)"
     },
     {
      "name": "Berlin",
      "state": "IL",
-     "county": "",
+     "county": "Sangamon",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Berlin, the town the substation is named after (2024 Census Gazetteer place point inside Sangamon County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     }
    ],
    "miles_new": 0,
@@ -5487,18 +5519,20 @@
     {
      "name": "Saidora",
      "state": "IL",
-     "county": "",
+     "county": "Mason",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Prairie Power's IDNR conservation plan gives the Saidora Substation address as 1861 N County Road 1040 E, Chandlerville, in Mason County (https://naturalheritage.illinois.gov/content/dam/soi/en/web/naturalheritage/permits/documents/ita-conservation-plans/conservation-plans/314-cp.pdf)"
     }
    ],
    "miles_new": 10,
    "miles_upgraded": 0,
-   "in_service": "2023-12",
+   "in_service": "2026-06",
    "stage": "approved",
-   "stage_basis": "MTEP project 18116 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2023-12; it is not on the MTEP In Service list of 1/15/2025. MTEP20: new ~10-mile 69 kV line in Menard Electric Cooperative. The expected ISD (2023-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MTEP project 18116 (approved). Prairie Power's IDNR conservation plan for the Kilbourne to Saidora 69 kV line (June 2025, 8.7 miles in Mason County) says construction was to begin Fall 2025 and be completed by mid-2026; IDNR granted the incidental take authorization after accepting the plan Aug 25, 2025. Completion is not confirmed, so it stays approved with the mid-2026 target.",
    "docket": "",
    "sources": [
+    "https://naturalheritage.illinois.gov/content/dam/soi/en/web/naturalheritage/permits/documents/ita-conservation-plans/conservation-plans/299-cp.pdf",
+    "https://naturalheritage.illinois.gov/content/dam/soi/en/web/naturalheritage/permits/documents/ita-conservation-plans/itas/299-ita.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "18116"
@@ -5522,9 +5556,9 @@
     {
      "name": "Bluff Springs",
      "state": "IL",
-     "county": "",
+     "county": "Cass",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Bluff Springs is an unincorporated community in Cass County (Wikipedia); Virginia and Arenzville, the other ends, are also Cass County towns (https://en.wikipedia.org/wiki/Bluff_Springs,_Illinois)"
     }
    ],
    "miles_new": 10,
@@ -5550,9 +5584,9 @@
     {
      "name": "Bluff Springs",
      "state": "IL",
-     "county": "",
+     "county": "Cass",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Bluff Springs is an unincorporated community in Cass County (Wikipedia); Virginia and Arenzville, the other ends, are also Cass County towns (https://en.wikipedia.org/wiki/Bluff_Springs,_Illinois)"
     },
     {
      "name": "Virginia",
@@ -5627,18 +5661,21 @@
     {
      "name": "Big Neck",
      "state": "IL",
-     "county": "",
+     "county": "Adams",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Bigneck (also Big Neck) is an unincorporated community in Keene Township, Adams County (Wikipedia); the MTEP text puts the line in Adams Electric Cooperative (https://en.wikipedia.org/wiki/Bigneck,_Illinois)"
     }
    ],
    "miles_new": 12,
    "miles_upgraded": 0,
-   "in_service": "2023-12",
-   "stage": "approved",
-   "stage_basis": "MTEP project 18163 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2023-12; it is not on the MTEP In Service list of 1/15/2025. MTEP20: new ~12-mile Ursa to Big Neck 69 kV line in Adams Electric Cooperative. The expected ISD (2023-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Built; year only. Adams Electric's Sept 2025 Adams Outlet said construction of the Ursa to Big Neck transmission line had begun and would be completed in 2025; its Sept 2026 annual report and annual-meeting release (Sept 16, 2026) say the Ursa - Big Neck transmission and underbuild project is completed and already giving reliability benefits. Exact energization month not stated.",
    "docket": "",
    "sources": [
+    "https://adamselectric.coop/adams-electric-held-first-ever-annual-meeting-in-brown-county",
+    "http://adamselectric.coop/wp-content/uploads/2025/08/2025_09Sept_AdamsOutletWEB.pdf",
+    "https://icc.illinois.gov/downloads/public/edocket/572119.PDF",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "18163"
@@ -5662,18 +5699,20 @@
     {
      "name": "Saidora",
      "state": "IL",
-     "county": "",
+     "county": "Mason",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Prairie Power's IDNR conservation plan gives the Saidora Substation address as 1861 N County Road 1040 E, Chandlerville, in Mason County (https://naturalheritage.illinois.gov/content/dam/soi/en/web/naturalheritage/permits/documents/ita-conservation-plans/conservation-plans/314-cp.pdf)"
     }
    ],
    "miles_new": 15,
    "miles_upgraded": 0,
-   "in_service": "2023-12",
+   "in_service": "2027-10",
    "stage": "approved",
-   "stage_basis": "MTEP project 18166 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2023-12; it is not on the MTEP In Service list of 1/15/2025. MTEP20: new ~15-mile 69 kV line in Menard Electric Cooperative. The expected ISD (2023-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MTEP project 18166 (approved). IDNR granted Prairie Power an incidental take authorization (signed Oct 2026) for the 16.6-mile Saidora - Virginia 69 kV line in Cass and Mason counties; the July 2026 conservation plan says PPI anticipates construction to begin November 2026 (Fall 2026) and be completed by Fall 2027 (month approximate).",
    "docket": "",
    "sources": [
+    "https://naturalheritage.illinois.gov/content/dam/soi/en/web/naturalheritage/permits/documents/ita-conservation-plans/itas/314-ita.pdf",
+    "https://naturalheritage.illinois.gov/content/dam/soi/en/web/naturalheritage/permits/documents/ita-conservation-plans/conservation-plans/314-cp.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "18166"
@@ -5844,11 +5883,13 @@
    ],
    "miles_new": 12,
    "miles_upgraded": 0,
-   "in_service": "2024-12",
-   "stage": "approved",
-   "stage_basis": "MTEP project 19848 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2024-12; it is not on the MTEP In Service list of 1/15/2025. MTEP21: new ~12-mile Camden to Rushville 69 kV line in Adams Electric Cooperative. The expected ISD (2024-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "in_service": "",
+   "stage": "in construction",
+   "stage_basis": "MTEP project 19848. Adams Electric Cooperative's 2026 annual meeting report (Sept 16, 2026) and its Sept 2026 Adams Outlet annual report say the Camden to Rushville transmission and underbuild project with Prairie Power is under construction. No completion date is given, so the passed 2024-12 MTEP date is dropped.",
    "docket": "",
    "sources": [
+    "https://adamselectric.coop/adams-electric-held-first-ever-annual-meeting-in-brown-county",
+    "http://adamselectric.coop/wp-content/uploads/2026/08/2026_09Sept_AdamsOutletWEB.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "19848"
@@ -5879,11 +5920,13 @@
    ],
    "miles_new": 13,
    "miles_upgraded": 0,
-   "in_service": "2024-12",
-   "stage": "approved",
-   "stage_basis": "MTEP project 19849 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2024-12; it is not on the MTEP In Service list of 1/15/2025. MTEP21: new ~13-mile Rushville to Sugar Grove 69 kV line. The expected ISD (2024-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "in_service": "",
+   "stage": "in construction",
+   "stage_basis": "MTEP project 19849. Adams Electric Cooperative's 2026 annual meeting report (Sept 16, 2026) and its Sept 2026 Adams Outlet annual report say the Rushville to Sugar Grove transmission and underbuild project with Prairie Power is under construction. No completion date is given, so the passed 2024-12 MTEP date is dropped.",
    "docket": "",
    "sources": [
+    "https://adamselectric.coop/adams-electric-held-first-ever-annual-meeting-in-brown-county",
+    "http://adamselectric.coop/wp-content/uploads/2026/08/2026_09Sept_AdamsOutletWEB.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "19849"
@@ -5907,9 +5950,9 @@
     {
      "name": "Mt. Sterling",
      "state": "IL",
-     "county": "",
+     "county": "Brown",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Mount Sterling, the town the substation is named after (2024 Census Gazetteer place point inside Brown County); Adams Electric Coop area line (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     }
    ],
    "miles_new": 9,
@@ -5935,16 +5978,16 @@
     {
      "name": "Mt. Sterling",
      "state": "IL",
-     "county": "",
+     "county": "Brown",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Mount Sterling, the town the substation is named after (2024 Census Gazetteer place point inside Brown County); Adams Electric Coop area line (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     },
     {
      "name": "Kellerville",
      "state": "IL",
-     "county": "",
+     "county": "Adams",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Kellerville is an unincorporated community in Concord Township, Adams County (USGS GNIS 411361); line is in Adams Electric Coop territory (https://edits.nationalmap.gov/apps/gaz-domestic/public/gaz-record/411361)"
     }
    ],
    "miles_new": 18,
@@ -5970,9 +6013,9 @@
     {
      "name": "Disco",
      "state": "IL",
-     "county": "",
+     "county": "Hancock",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Western Illinois Electrical Coop places the Disco substation just southwest of La Harpe; Disco is an unincorporated community in Hancock County (Wikipedia, GNIS 407231) (https://en.wikipedia.org/wiki/Disco,_Illinois)"
     },
     {
      "name": "Lomax",
@@ -5984,11 +6027,12 @@
    ],
    "miles_new": 15,
    "miles_upgraded": 0,
-   "in_service": "2024-12",
+   "in_service": "",
    "stage": "approved",
-   "stage_basis": "MTEP project 19932 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2024-12; it is not on the MTEP In Service list of 1/15/2025. MTEP21: new ~15-mile Disco to Lomax 69 kV line in Western Illinois Electric Cooperative. The expected ISD (2024-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MTEP project 19932 (approved). Western Illinois Electrical Coop's 2026 annual meeting report (June 2026) says the new Disco - Powellton and Disco - Lomax transmission lines 'will be starting this year, in the fourth quarter'. No completion date is given, so the 2024-12 MTEP date is dropped.",
    "docket": "",
    "sources": [
+    "https://wiec.net/2026-annual-meeting/",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "19932"
@@ -6005,25 +6049,27 @@
     {
      "name": "Disco",
      "state": "IL",
-     "county": "",
+     "county": "Hancock",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Western Illinois Electrical Coop places the Disco substation just southwest of La Harpe; Disco is an unincorporated community in Hancock County (Wikipedia, GNIS 407231) (https://en.wikipedia.org/wiki/Disco,_Illinois)"
     },
     {
      "name": "Powellton",
      "state": "IL",
-     "county": "",
+     "county": "Hancock",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Western Illinois Electrical Coop describes the substation north of Powellton; Powellton is in Sonora Township, Hancock County (Wikipedia) (https://en.wikipedia.org/wiki/Powellton,_Illinois)"
     }
    ],
    "miles_new": 12,
    "miles_upgraded": 0,
-   "in_service": "2024-12",
+   "in_service": "",
    "stage": "approved",
-   "stage_basis": "MTEP project 19933 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2024-12; it is not on the MTEP In Service list of 1/15/2025. MTEP21: new ~12-mile Disco to Powellton 69 kV line in Western Illinois Electric Cooperative. The expected ISD (2024-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MTEP project 19933 (approved). Western Illinois Electrical Coop's 2026 annual meeting report (June 2026) says the new Disco - Powellton and Disco - Lomax transmission lines 'will be starting this year, in the fourth quarter' (its 2025 report had said the Disco - Powellton line started in Q1 2025). No completion date is given, so the 2024-12 MTEP date is dropped.",
    "docket": "",
    "sources": [
+    "https://wiec.net/2026-annual-meeting/",
+    "https://wiec.net/2025-annual-meeting",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "19933"
@@ -6040,9 +6086,9 @@
     {
      "name": "Sutter",
      "state": "IL",
-     "county": "",
+     "county": "Hancock",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Sutter, Hancock County, IL (Wikipedia, GNIS 419436), 9 miles south of Hamilton; Ursa (Adams County) is the other end (https://en.wikipedia.org/wiki/Sutter,_Hancock_County,_Illinois)"
     },
     {
      "name": "Ursa",
@@ -6313,11 +6359,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2024-08",
+   "in_service": "2027-03",
    "stage": "approved",
-   "stage_basis": "MTEP project 15780 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2024-08; it is not on the MTEP In Service list of 1/15/2025. MTEP19: build new Lignite - Kincaid 60 kV line. The expected ISD (2024-08) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MDU testimony in ND PSC rate case PU-26-241 (filed Jun 2026): design began 2025, construction scheduled to begin fall 2026, completion expected March 2027; the new line connects Lignite directly toward Crosby and lets the Kincaid switching station retire. NDTA 2026 report: construction to begin summer 2026.",
    "docket": "",
    "sources": [
+    "https://www.psc.nd.gov/webdocs/case/26-0241/001-020.pdf",
+    "https://www.ndic.nd.gov/sites/default/files/documents/Transmission-Authority/Publications/Annual-Reports/TA-Annual-Report-July-1-2025-to-June-30-2026.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "15780"
@@ -6623,9 +6671,9 @@
     {
      "name": "Fulda Junction",
      "state": "MN",
-     "county": "",
+     "county": "Murray",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Fulda, the town the substation is named after (2024 Census Gazetteer place point inside Murray County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     },
     {
      "name": "Heron Lake",
@@ -7137,11 +7185,13 @@
    ],
    "miles_new": 6,
    "miles_upgraded": 0,
-   "in_service": "2025-12",
+   "in_service": "2026-12",
    "stage": "approved",
-   "stage_basis": "MTEP project 17729 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2025-12; it is not on the MTEP In Service list of 1/15/2025. MTEP20 Savanna - Argo Fay - York Area Rebuilds: ITC will build a new 69 kV line about 6 miles from York substation to Argo Fay substation. The expected ISD (2025-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MTEP project 17729 (approved; part of MTEP20 Savanna - Argo Fay - York Area Rebuilds: new ~6-mile York - Argo Fay 69 kV line). ITC Midwest's Fall 2025 Partners in Business deck (Oct 28, 2025) lists \"Savanna to Argo Fay to York Area Rebuild and Retirements\" ($21.2M) under Major Projected 2026 Transfers to Plant In Service; it is not among the 2027 transfers in the Fall 2026 deck. Completion not confirmed, so it stays approved; in-service is a projection, year only.",
    "docket": "",
    "sources": [
+    "https://www.itc-holdings.com/wp-content/uploads/2025/10/PP-PRZ_ITCMW_FALL-2025-PIB_NORTH-AL_10.28.25-FINAL.pdf",
+    "https://www.itc-holdings.com/wp-content/uploads/2026/10/ITC-Midwest-Fall-PIB-2026-Presentation.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "17729"
@@ -7172,11 +7222,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 7.75,
-   "in_service": "2025-12",
+   "in_service": "2026-12",
    "stage": "approved",
-   "stage_basis": "MTEP project 17730 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2025-12; it is not on the MTEP In Service list of 1/15/2025. MTEP20: rebuild about 7.75 miles of 34.5 kV to 69 kV standards from Savanna to Clay. The expected ISD (2025-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MTEP project 17730 (approved; part of MTEP20 Savanna - Argo Fay - York Area Rebuilds: rebuild of ~7.75 miles Savanna - Clay 34.5 kV to 69 kV). ITC Midwest's Fall 2025 Partners in Business deck (Oct 28, 2025) lists \"Savanna to Argo Fay to York Area Rebuild and Retirements\" ($21.2M) under Major Projected 2026 Transfers to Plant In Service; it is not among the 2027 transfers in the Fall 2026 deck. Completion not confirmed, so it stays approved; in-service is a projection, year only.",
    "docket": "",
    "sources": [
+    "https://www.itc-holdings.com/wp-content/uploads/2025/10/PP-PRZ_ITCMW_FALL-2025-PIB_NORTH-AL_10.28.25-FINAL.pdf",
+    "https://www.itc-holdings.com/wp-content/uploads/2026/10/ITC-Midwest-Fall-PIB-2026-Presentation.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "17730"
@@ -7207,11 +7259,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 1.66,
-   "in_service": "2025-12",
+   "in_service": "2026-12",
    "stage": "approved",
-   "stage_basis": "MTEP project 17731 is in MISO MTEP22 Appendix A-3 (previously approved, not yet in service) with expected ISD 2025-12; it is not on the MTEP In Service list of 1/15/2025. MTEP20: rebuild about 1.66 miles of the Savanna - Eaton 34.5 kV line to 69 kV standards. The expected ISD (2025-12) has passed but completion is not confirmed in the sources read, so it stays approved.",
+   "stage_basis": "MTEP project 17731 (approved; part of MTEP20 Savanna - Argo Fay - York Area Rebuilds: rebuild of ~1.66 miles Savanna - Eaton 34.5 kV to 69 kV). ITC Midwest's Fall 2025 Partners in Business deck (Oct 28, 2025) lists \"Savanna to Argo Fay to York Area Rebuild and Retirements\" ($21.2M) under Major Projected 2026 Transfers to Plant In Service; it is not among the 2027 transfers in the Fall 2026 deck. Completion not confirmed, so it stays approved; in-service is a projection, year only.",
    "docket": "",
    "sources": [
+    "https://www.itc-holdings.com/wp-content/uploads/2025/10/PP-PRZ_ITCMW_FALL-2025-PIB_NORTH-AL_10.28.25-FINAL.pdf",
+    "https://www.itc-holdings.com/wp-content/uploads/2026/10/ITC-Midwest-Fall-PIB-2026-Presentation.pdf",
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "17731"
@@ -7594,9 +7648,9 @@
     {
      "name": "Keswick",
      "state": "IA",
-     "county": "",
+     "county": "Keokuk",
      "new": true,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Keswick, the town the substation is named after (2024 Census Gazetteer place point inside Keokuk County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     }
    ],
    "miles_new": 0,
@@ -8405,9 +8459,9 @@
     {
      "name": "Lebanon",
      "state": "IN",
-     "county": "",
+     "county": "Boone",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Lebanon, the town the substation is named after (2024 Census Gazetteer place point inside Boone County); Thorntown is also in Boone County (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     }
    ],
    "miles_new": 0,
@@ -8883,9 +8937,9 @@
     {
      "name": "Rock Valley Town",
      "state": "IA",
-     "county": "",
+     "county": "Sioux",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Rock Valley, the town the substation is named after (2024 Census Gazetteer place point inside Sioux County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     },
     {
      "name": "Rock Valley Town Tap - NIPCO K218 line",
@@ -9288,9 +9342,9 @@
     {
      "name": "Winger Town",
      "state": "MN",
-     "county": "",
+     "county": "Polk",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Winger, the town the substation is named after (2024 Census Gazetteer place point inside Polk County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     }
    ],
    "miles_new": 0,
@@ -9641,16 +9695,16 @@
     {
      "name": "Plymouth Breaker Station",
      "state": "IL",
-     "county": "",
+     "county": "Hancock",
      "new": true,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: County of Plymouth, the town the substation is named after (2024 Census Gazetteer place point inside Hancock County) (https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip)"
     },
     {
      "name": "Colmar",
      "state": "IL",
-     "county": "",
+     "county": "McDonough",
      "new": false,
-     "location_basis": "no coordinates; county not stated in source"
+     "location_basis": "county from gap fill: Colmar is an unincorporated community in Lamoine Township, McDonough County (Wikipedia), next to Plymouth (https://en.wikipedia.org/wiki/Colmar,_Illinois)"
     }
    ],
    "miles_new": 0,
@@ -11881,6 +11935,1836 @@
     "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "50978"
+  },
+  {
+   "key": "kv10-miso-g-ppi-allen-tap-allen",
+   "name": "Allen Tap - Allen 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IL",
+   "utility": "Prairie Power, Inc.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Allen Tap",
+     "state": "IL",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Allen",
+     "state": "IL",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50800, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/2/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild with 556 ACSR. MISO's Sept 3 2026 Central SPM deck moved the ISD to 12/1/2029.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260903%20CSPM%20Item%2004b%20Illinois779204.pdf"
+   ],
+   "mtep_id": "50800"
+  },
+  {
+   "key": "kv10-miso-g-ppi-kampsville-carrollton",
+   "name": "Kampsville - Carrollton 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IL",
+   "utility": "Prairie Power, Inc.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Kampsville",
+     "state": "IL",
+     "county": "Calhoun",
+     "new": false,
+     "location_basis": "no coordinates; county from the village of Kampsville"
+    },
+    {
+     "name": "Carrollton",
+     "state": "IL",
+     "county": "Greene",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Carrollton"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50803, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/1/2028. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild with 336 ACSR.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260903%20CSPM%20Item%2004b%20Illinois779204.pdf"
+   ],
+   "mtep_id": "50803"
+  },
+  {
+   "key": "kv10-miso-g-ppi-winchester-wolf-run",
+   "name": "Winchester - Wolf Run 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IL",
+   "utility": "Prairie Power, Inc.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Winchester",
+     "state": "IL",
+     "county": "Scott",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Winchester"
+    },
+    {
+     "name": "Wolf Run",
+     "state": "IL",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50809, target MTEP26 Appendix A, status M2 - Appendix A Approved, expected ISD 12/1/2030. Appendix A approved through MISO's Expedited Project Review. Rebuild with 336 ACSR; also listed in the Sept 3 2026 Central SPM deck.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260903%20CSPM%20Item%2004b%20Illinois779204.pdf"
+   ],
+   "mtep_id": "50809"
+  },
+  {
+   "key": "kv10-miso-g-sige-oak-grove-gateway-y58",
+   "name": "Oak Grove - Gateway 69 kV Line Y58 (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "IN",
+   "utility": "CenterPoint Energy Indiana South (SIGECO)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Oak Grove",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Gateway",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 2.9,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50812, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. New 2.9-mile line on steel monopoles, 477 ACSR with OPGW.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50812"
+  },
+  {
+   "key": "kv10-miso-g-sige-east-industrial-heidelbach-y53",
+   "name": "East Industrial - Heidelbach 69 kV Line Y53 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IN",
+   "utility": "CenterPoint Energy Indiana South (SIGECO)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "East Industrial",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Heidelbach",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.64,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50814, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2029. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Replace wood poles with steel monopoles on the ~0.64-mile line; conductor transferred.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50814"
+  },
+  {
+   "key": "kv10-miso-g-nsp-bird-island-minnesota-valley",
+   "name": "Bird Island - Minnesota Valley 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Xcel Energy (Northern States Power-Minnesota)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Bird Island",
+     "state": "MN",
+     "county": "Renville",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Bird Island"
+    },
+    {
+     "name": "Minnesota Valley",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 37,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50854, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/1/2029. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild up to 37 miles of 69 kV line.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50854"
+  },
+  {
+   "key": "kv10-miso-g-nspw-eau-claire-truax",
+   "name": "Eau Claire - Truax 69 kV Line Segment Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "Xcel Energy (Northern States Power-Wisconsin)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Eau Claire",
+     "state": "WI",
+     "county": "Eau Claire",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Eau Claire"
+    },
+    {
+     "name": "Truax",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.5,
+   "in_service": "2027-04",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50856, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 4/30/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild a 1.5-mile segment and add OPGW.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50856"
+  },
+  {
+   "key": "kv10-miso-g-nspw-chain-of-lakes-boot-lake",
+   "name": "Chain of Lakes - Boot Lake 34.5 kV Line (new, Rest Lake - Presque Isle upgrades)",
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "WI",
+   "utility": "Xcel Energy (Northern States Power-Wisconsin)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Chain of Lakes",
+     "state": "WI",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Boot Lake",
+     "state": "WI",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-02",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50761, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 2/28/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. New Chain of Lakes 34.5 kV substation replaces Rest Lake; new Boot Lake substation for Presque Isle load; new 34.5 kV line between them. Miles not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50761"
+  },
+  {
+   "key": "kv10-miso-g-dei-willard-green-rocklane",
+   "name": "HE Willard Green Jct - HE Rocklane Jct 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IN",
+   "utility": "Duke Energy Indiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Willard Green Jct",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Rocklane Jct",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-03",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50850, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 3/1/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50850"
+  },
+  {
+   "key": "kv10-miso-g-dei-deedsville-wabash-west-6925",
+   "name": "Deedsville - Wabash West Jct 69 kV Line 6925 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IN",
+   "utility": "Duke Energy Indiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Deedsville",
+     "state": "IN",
+     "county": "Miami",
+     "new": false,
+     "location_basis": "no coordinates; county from the town of the same name"
+    },
+    {
+     "name": "Wabash West Jct",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50904, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/16/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50904"
+  },
+  {
+   "key": "kv10-miso-g-dei-wabash-lagro-6921",
+   "name": "Wabash - Lagro Jct 69 kV Line 6921 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IN",
+   "utility": "Duke Energy Indiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Wabash",
+     "state": "IN",
+     "county": "Wabash",
+     "new": false,
+     "location_basis": "no coordinates; county from the town of the same name"
+    },
+    {
+     "name": "Lagro Jct",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-10",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50905, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 10/28/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50905"
+  },
+  {
+   "key": "kv10-miso-g-dei-bringhurst-deer-creek-6988",
+   "name": "Bringhurst - Deer Creek Jct 69 kV Line 6988 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IN",
+   "utility": "Duke Energy Indiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Bringhurst",
+     "state": "IN",
+     "county": "Carroll",
+     "new": false,
+     "location_basis": "no coordinates; county from the town of the same name"
+    },
+    {
+     "name": "Deer Creek Jct",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50906, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 6/4/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50906"
+  },
+  {
+   "key": "kv10-miso-g-dei-battle-ground-tetc-61888",
+   "name": "Battle Ground - TETC Jct 69 kV Line 61888 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IN",
+   "utility": "Duke Energy Indiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Battle Ground",
+     "state": "IN",
+     "county": "Tippecanoe",
+     "new": false,
+     "location_basis": "no coordinates; county from the town of the same name"
+    },
+    {
+     "name": "TETC Jct",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-07",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50907, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 7/6/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50907"
+  },
+  {
+   "key": "kv10-miso-g-dei-tab-marshfield-6936",
+   "name": "Tab Jct - Marshfield 69 kV Line 6936 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IN",
+   "utility": "Duke Energy Indiana",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Tab Jct",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Marshfield",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50908, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/3/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50908"
+  },
+  {
+   "key": "kv10-miso-g-wpsc-cedar-springs-pierson",
+   "name": "Cedar Springs - Pierson Junction 69 kV Line Rebuild (138 kV standard)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Wolverine Power Supply Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Cedar Springs",
+     "state": "MI",
+     "county": "Kent",
+     "new": false,
+     "location_basis": "no coordinates; county from the community of the same name"
+    },
+    {
+     "name": "Pierson Junction",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 24.13,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50914, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 24.13 miles of 69 kV line with steel structures to 138 kV construction standard (MISO lists max kV 69; no conversion date given).",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50914"
+  },
+  {
+   "key": "kv10-miso-g-wpsc-grawn-lake-ann",
+   "name": "Grawn - Lake Ann 69 kV Line Rebuild (138 kV standard)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Wolverine Power Supply Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Grawn",
+     "state": "MI",
+     "county": "Grand Traverse",
+     "new": false,
+     "location_basis": "no coordinates; county from the community of the same name"
+    },
+    {
+     "name": "Lake Ann",
+     "state": "MI",
+     "county": "Benzie",
+     "new": false,
+     "location_basis": "no coordinates; county from the community of the same name"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12.48,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50915, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 12.48 miles of 69 kV line with steel structures to 138 kV construction standard (MISO lists max kV 69; no conversion date given).",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50915"
+  },
+  {
+   "key": "kv10-miso-g-wpsc-fountain-tap",
+   "name": "Fountain Tap 69 kV Radial Line Rebuild (138 kV standard)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Wolverine Power Supply Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Fountain Tap",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Fountain Tap radial end (substation not named)",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.88,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50916, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 5.88 miles of 69 kV line with steel structures to 138 kV construction standard (MISO lists max kV 69; no conversion date given). Radial tap; MISO does not name the far-end substation.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50916"
+  },
+  {
+   "key": "kv10-miso-g-wpsc-weare-crystal-valley",
+   "name": "Weare - Crystal Valley Junction 69 kV Line Rebuild (138 kV standard)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Wolverine Power Supply Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Weare",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Crystal Valley Junction",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.75,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50917, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 4.75 miles of 69 kV line with steel structures to 138 kV construction standard (MISO lists max kV 69; no conversion date given).",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50917"
+  },
+  {
+   "key": "kv10-miso-g-wpsc-riverton-tap",
+   "name": "Riverton Tap 69 kV Radial Line Rebuild (138 kV standard)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Wolverine Power Supply Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Riverton Tap",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Riverton Tap radial end (substation not named)",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.33,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50918, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 6.33 miles of 69 kV line with steel structures to 138 kV construction standard (MISO lists max kV 69; no conversion date given). Radial tap; MISO does not name the far-end substation.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50918"
+  },
+  {
+   "key": "kv10-miso-g-wpsc-victory-victory-jct",
+   "name": "Victory - Victory Junction 69 kV Line Rebuild (138 kV standard)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Wolverine Power Supply Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Victory",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Victory Junction",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.95,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50919, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 4.95 miles of 69 kV line with steel structures to 138 kV construction standard (MISO lists max kV 69; no conversion date given).",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50919"
+  },
+  {
+   "key": "kv10-miso-g-wpsc-stevenson-tap",
+   "name": "Stevenson Tap 69 kV Radial Line Rebuild (138 kV standard)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Wolverine Power Supply Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Stevenson Tap",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Stevenson Tap radial end (substation not named)",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.39,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50920, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 11.39 miles of 69 kV line with steel structures to 138 kV construction standard (MISO lists max kV 69; no conversion date given). Radial tap; MISO does not name the far-end substation.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50920"
+  },
+  {
+   "key": "kv10-miso-g-gre-circle-lake-faribault",
+   "name": "Circle Lake - Faribault 69 kV Line (SW-FC) Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Circle Lake",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Faribault",
+     "state": "MN",
+     "county": "Rice",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Faribault"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7,
+   "in_service": "2031-11",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50925, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 11/4/2031. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild SW-FC line from Circle Lake sub to Faribault sub (~7 miles) plus a 0.03-mile SW-FAT segment.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50925"
+  },
+  {
+   "key": "kv10-miso-g-gre-spicer-tap-willmar",
+   "name": "Spicer Tap - Willmar 69 kV Line (SH) Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Spicer Tap (SS306)",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Willmar",
+     "state": "MN",
+     "county": "Kandiyohi",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Willmar"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12.3,
+   "in_service": "2031-11",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50988, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 11/10/2031. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild SH line from SS306 to the SHX line, segments 4, 7 and 8 (~12.3 miles).",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50988"
+  },
+  {
+   "key": "kv10-miso-g-gre-dassel-tap",
+   "name": "Dassel Tap 69 kV Line (ME-DAT) Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "ME line tap (Xcel structure)",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Dassel",
+     "state": "MN",
+     "county": "Meeker",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Dassel"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.75,
+   "in_service": "2030-01",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50993, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 1/21/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild ME-DAT line from the Xcel structure to the Dassel substation (~0.75 miles).",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50993"
+  },
+  {
+   "key": "kv10-miso-g-gre-thompson-lake-remmele",
+   "name": "Thompson Lake - Remmele Tap 69 kV Line (EW) Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Great River Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Thompson Lake",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Remmele Tap",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.42,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51050, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild the 6.42-mile 266 ACSR portion to 477 ACSS; designed for a future 69/115 kV double circuit.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "51050"
+  },
+  {
+   "key": "kv10-miso-g-dpc-caledonia-harmony-n53",
+   "name": "Caledonia - Harmony 69 kV Line N53 Partial Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Dairyland Power Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Caledonia",
+     "state": "MN",
+     "county": "Houston",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Caledonia"
+    },
+    {
+     "name": "Harmony",
+     "state": "MN",
+     "county": "Fillmore",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Harmony"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 1.02,
+   "in_service": "2031-07",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50983, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 7/24/2031. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 1.02 miles between Caledonia and Harmony on N53, 4/0 ACSR to 477 ACSR.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf"
+   ],
+   "mtep_id": "50983"
+  },
+  {
+   "key": "kv10-miso-g-dpc-leland-forest-city-n43",
+   "name": "Leland - Forest City 69 kV Line N43 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IA",
+   "utility": "Dairyland Power Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Leland",
+     "state": "IA",
+     "county": "Winnebago",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Leland (MISO lists the project in IA)"
+    },
+    {
+     "name": "Forest City",
+     "state": "IA",
+     "county": "Winnebago",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Forest City"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.2,
+   "in_service": "2030-09",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50999, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 9/3/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 4.2 miles on N43.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf"
+   ],
+   "mtep_id": "50999"
+  },
+  {
+   "key": "kv10-miso-g-dpc-leland-twin-lakes-n40",
+   "name": "Leland - Twin Lakes 69 kV Line N40 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IA, MN",
+   "utility": "Dairyland Power Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Leland",
+     "state": "IA",
+     "county": "Winnebago",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Leland"
+    },
+    {
+     "name": "Twin Lakes",
+     "state": "MN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; MISO lists the project in IA and MN; DPC Twin Lakes substation is on the Twin Lakes - Freeborn line (MN Biennial Report 2019); county not confirmed"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 18.75,
+   "in_service": "2029-11",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51003, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 11/16/2029. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 18.75 miles on N40.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf"
+   ],
+   "mtep_id": "51003"
+  },
+  {
+   "key": "kv10-miso-g-dpc-loyal-t-corners-n45",
+   "name": "Loyal - T-Corners 69 kV Line N45 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "Dairyland Power Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Loyal",
+     "state": "WI",
+     "county": "Clark",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Loyal"
+    },
+    {
+     "name": "T-Corners",
+     "state": "WI",
+     "county": "Clark",
+     "new": false,
+     "location_basis": "HIFLD substation T CORNERS, Clark County, 115/69 kV (44.91043, -90.33491)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 16.93,
+   "in_service": "2029-02",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51008, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 2/9/2029. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 16.93 miles between DPC Loyal and Xcel T-Corners, 4/0 and 1/0 ACSR to 477 ACSR.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf"
+   ],
+   "mtep_id": "51008"
+  },
+  {
+   "key": "kv10-miso-g-dpc-oakdale-babcock-n55",
+   "name": "Oakdale - Babcock 69 kV Line N55 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "Dairyland Power Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Oakdale",
+     "state": "WI",
+     "county": "Monroe",
+     "new": false,
+     "location_basis": "HIFLD substation DPC OAKDALE, Monroe County (43.93109, -90.3951)"
+    },
+    {
+     "name": "Babcock",
+     "state": "WI",
+     "county": "Wood",
+     "new": false,
+     "location_basis": "no coordinates; county from the community of Babcock"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 32.6,
+   "in_service": "2030-11",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51009, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 11/15/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 32.6 miles, 1/0 ACSR to 477 ACSR.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf"
+   ],
+   "mtep_id": "51009"
+  },
+  {
+   "key": "kv10-miso-g-dpc-decorah-nordness-n8",
+   "name": "Decorah - Nordness 69 kV Line N8 Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IA",
+   "utility": "Dairyland Power Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Decorah",
+     "state": "IA",
+     "county": "Winneshiek",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Decorah"
+    },
+    {
+     "name": "Nordness",
+     "state": "IA",
+     "county": "Winneshiek",
+     "new": false,
+     "location_basis": "no coordinates; county from the community of Nordness"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.59,
+   "in_service": "2030-10",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51012, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 10/22/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 2.59 miles between ITC Decorah and DPC Nordness, 336 ACSR to 477 ACSR.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf"
+   ],
+   "mtep_id": "51012"
+  },
+  {
+   "key": "kv10-miso-g-dpc-bell-center-gays-mills",
+   "name": "Bell Center - Gays Mills 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "Dairyland Power Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Bell Center",
+     "state": "WI",
+     "county": "Crawford",
+     "new": false,
+     "location_basis": "HIFLD substation DPC BELL CENTER, Crawford County (43.28692, -90.82432)"
+    },
+    {
+     "name": "Gays Mills",
+     "state": "WI",
+     "county": "Crawford",
+     "new": false,
+     "location_basis": "no coordinates; county from the village of Gays Mills"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.45,
+   "in_service": "2027-07",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51013, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 7/20/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 6.45 miles; retire 12.49 miles between Gays Mills and DPC line N-107.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf"
+   ],
+   "mtep_id": "51013"
+  },
+  {
+   "key": "kv10-miso-g-otp-sanborn-fingal-reroute",
+   "name": "Sanborn - Fingal Jct 41.6 kV Line Reroute (Hobart Lake)",
+   "kv": 41.6,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "Otter Tail Power Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Sanborn",
+     "state": "ND",
+     "county": "Barnes",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Sanborn"
+    },
+    {
+     "name": "Fingal Jct",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50991, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Reroute 41.6 kV line between Sanborn and Fingal Jct.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50991"
+  },
+  {
+   "key": "kv10-miso-g-otp-wilton-bemidji",
+   "name": "Wilton - Bemidji 41.6 kV Line Rebuild",
+   "kv": 41.6,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Otter Tail Power Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Wilton",
+     "state": "MN",
+     "county": "Beltrami",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Wilton"
+    },
+    {
+     "name": "Bemidji",
+     "state": "MN",
+     "county": "Beltrami",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Bemidji"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50996, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2026. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild 41.6 kV line between Wilton and Bemidji.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50996"
+  },
+  {
+   "key": "kv10-miso-g-mdu-halliday-killdeer",
+   "name": "Halliday - Killdeer 41.6 kV Line Rebuild",
+   "kv": 41.6,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "Montana-Dakota Utilities",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Halliday",
+     "state": "ND",
+     "county": "Dunn",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Halliday"
+    },
+    {
+     "name": "Killdeer",
+     "state": "ND",
+     "county": "Dunn",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Killdeer"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51074 'Halliday Sub-Killdeer Rebuild', target MTEP26 Appendix B (not yet recommended for approval), status M1 - Proposed, ISD 12/31/2028.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "51074"
+  },
+  {
+   "key": "kv10-miso-g-mpc-bemidji-hospital-puposky",
+   "name": "Bemidji Hospital OTP Tap - Puposky Switch 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Minnkota Power Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Bemidji Hospital OTP Tap",
+     "state": "MN",
+     "county": "Beltrami",
+     "new": false,
+     "location_basis": "no coordinates; Bemidji is in Beltrami County"
+    },
+    {
+     "name": "Puposky Switch",
+     "state": "MN",
+     "county": "Beltrami",
+     "new": false,
+     "location_basis": "no coordinates; Puposky is in Beltrami County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12.7,
+   "in_service": "2026-07",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51319, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 7/1/2026. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. 12.7-mile rebuild for age and condition. The listed ISD has passed and the workbook still shows M1 - Proposed; completion not confirmed.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "51319"
+  },
+  {
+   "key": "kv10-miso-g-he-morgan-county-mooresville",
+   "name": "Morgan County - Mooresville Tap 69 kV Line (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "IN",
+   "utility": "Hoosier Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Morgan County",
+     "state": "IN",
+     "county": "Morgan",
+     "new": true,
+     "location_basis": "no coordinates; new station named for Morgan County"
+    },
+    {
+     "name": "Mooresville Tap",
+     "state": "IN",
+     "county": "Morgan",
+     "new": false,
+     "location_basis": "no coordinates; Mooresville is in Morgan County"
+    }
+   ],
+   "miles_new": 3.65,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "approved",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51088, target MTEP26 Appendix A, status M2 - Appendix A Approved, expected ISD 12/1/2030. Appendix A approved through MISO's Expedited Project Review. New 345/69 kV Morgan County station on the Thompson - Petersburg 345 kV line and a new 3.65-mile 69 kV line to HE Mooresville tap.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "51088"
+  },
+  {
+   "key": "kv10-miso-g-he-jennings-waynesville",
+   "name": "Jennings County - Waynesville 69 kV Line (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "IN",
+   "utility": "Hoosier Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Jennings County",
+     "state": "IN",
+     "county": "Jennings",
+     "new": true,
+     "location_basis": "no coordinates; new station named for Jennings County"
+    },
+    {
+     "name": "Waynesville",
+     "state": "IN",
+     "county": "Bartholomew",
+     "new": false,
+     "location_basis": "no coordinates; county from the town of Waynesville"
+    }
+   ],
+   "miles_new": 17.9,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "approved",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51089, target MTEP26 Appendix A, status M2 - Appendix A Approved, expected ISD 12/1/2028. Appendix A approved through MISO's Expedited Project Review. New 161/69 kV Jennings station on the Lawrence - Napoleon 161 kV line near Selmier Junction and a new 17.9-mile 69 kV line to Waynesville.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "51089"
+  },
+  {
+   "key": "kv10-miso-g-he-milroy-pioneer",
+   "name": "Milroy - Pioneer 69 kV Line (new, Hackman Phase 2)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "IN",
+   "utility": "Hoosier Energy",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Milroy",
+     "state": "IN",
+     "county": "Rush",
+     "new": false,
+     "location_basis": "no coordinates; county from the town of Milroy"
+    },
+    {
+     "name": "Pioneer",
+     "state": "IN",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51308, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 6/1/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Part of the Hackman Phase 2 load addition: expand Milroy with a new Rush County 345 kV station and build a new 69 kV line from Milroy to Hoosier Pioneer substation. Miles not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "51308"
+  },
+  {
+   "key": "kv10-miso-g-cmmpa-blue-earth-north-ne",
+   "name": "Blue Earth North - Blue Earth NE 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MN",
+   "utility": "Central Minnesota Municipal Power Agency (Blue Earth Light & Water)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Blue Earth North",
+     "state": "MN",
+     "county": "Faribault",
+     "new": false,
+     "location_basis": "no coordinates; Blue Earth is in Faribault County"
+    },
+    {
+     "name": "Blue Earth NE",
+     "state": "MN",
+     "county": "Faribault",
+     "new": false,
+     "location_basis": "no coordinates; Blue Earth is in Faribault County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-11",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51300, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 11/30/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Part of Blue Earth load-driven upgrades for 103 MW of new load; the same project adds new Industrial Park - West and NE - Industrial Park lines whose voltage is not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "51300"
+  },
+  {
+   "key": "kv10-miso-g-atc-pearl-ave-12th-ave-i61",
+   "name": "Pearl Ave - 12th Ave 69 kV Line I-61 Partial Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "American Transmission Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Pearl Ave",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "12th Ave",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50638, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2030. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild about 5 miles between Pearl Ave and 12th Ave for age and condition, with OPGW on I-61 and Q-43.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf"
+   ],
+   "mtep_id": "50638"
+  },
+  {
+   "key": "kv10-miso-g-itcm-kingston-taps",
+   "name": "Kingston Substation 69 kV Line Taps (new)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "IA",
+   "utility": "ITC Midwest",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Kingston",
+     "state": "IA",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Emerald Isle - Beverly line",
+     "state": "IA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 50943, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 12/31/2027. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. New IPL Kingston substation replaces Harrison; it first connects at 34.5 kV and moves to 69 kV with the Emerald Isle - Beverly 69 kV conversion; new line taps in T2-4/0 ACSR. The tapped line is inferred from that description.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx"
+   ],
+   "mtep_id": "50943"
+  },
+  {
+   "key": "kv10-miso-g-im-newbuffalo-bridgman",
+   "name": "New Buffalo - Three Oaks - Lakeside - Bridgman 69 kV line rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Indiana Michigan Power (AEP)",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "New Buffalo",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "HIFLD substations: NEW BUFFALO, Berrien County, 69 kV"
+    },
+    {
+     "name": "Three Oaks",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "county of the town of Three Oaks (substation off Hickory Street)"
+    },
+    {
+     "name": "Lakeside",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "county of the Lakeside community (substation off West East Road)"
+    },
+    {
+     "name": "Bridgman",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "county of the city of Bridgman (substation off Red Arrow Highway)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 21,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "AEP Transmission project page (opened Dec 8 2026): rebuild about 21 miles of 69 kV line (New Buffalo-Three Oaks ~7 mi, Three Oaks-Lakeside ~6 mi, Lakeside-Bridgman ~8 mi); 'current project plans call for construction to begin fall 2026 and end spring 2029' (month approximate). Start of construction not confirmed, so planned. Indiana Michigan Power's Michigan system is in PJM, not MISO; market set to PJM. Not found in pjm-upgrades.json or kv10-pjm-ercot-research-2026.json (AEP supplemental project).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/michigan/NewBuffalo-Bridgman/"
+   ]
+  },
+  {
+   "key": "kv10-miso-g-im-bentonharbor-riverside",
+   "name": "Riverside - Benton Harbor Water Works 34.5 kV line rebuild to 69 kV standards",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Indiana Michigan Power (AEP)",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "Riverside",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "HIFLD substations: RIVERSIDE, Berrien County"
+    },
+    {
+     "name": "Benton Harbor Water Works",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "in Benton Harbor, Berrien County, per project page"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4,
+   "in_service": "2028-03",
+   "stage": "planned",
+   "stage_basis": "AEP Transmission 'Benton Harbor-Riverside Transmission Improvements' page (opened Dec 8 2026): upgrades about 4 miles of 34.5 kV line from vintage 34.5 kV to modern 69 kV standards; construction to begin early 2027, all facilities in service by early 2028 (month approximate). Operating voltage after rebuild not stated, so kv kept at 34.5. Indiana Michigan Power's Michigan system is in PJM, not MISO; market set to PJM. Not found in pjm-upgrades.json or kv10-pjm-ercot-research-2026.json (AEP supplemental project).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/michigan/BentonHarborRiverside"
+   ]
+  },
+  {
+   "key": "kv10-miso-g-im-bentonharbor-fairplain",
+   "name": "Benton Harbor - Fair Plain 34.5 kV line update to 69 kV standards (Pearl Street - Hickory Creek)",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Indiana Michigan Power (AEP)",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "Pearl Street",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "Benton Harbor area substation per project page; Berrien County"
+    },
+    {
+     "name": "Hickory Creek",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "substation near St. Joseph per AEP Benton Harbor Area page; Berrien County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 7,
+   "in_service": "2027-05",
+   "stage": "in construction",
+   "stage_basis": "AEP Transmission 'Benton Harbor-Fair Plain' page (opened Dec 8 2026): updating approximately 7 miles of 34.5 kV line to 69 kV standards and upgrading Pearl Street Substation; Fall 2026 update says the project is in active construction, focused on the segment from Pearl Street Station toward Hickory Creek Station; completion scheduled spring 2027 (month approximate). Ends taken from that segment description; operating voltage after rebuild not stated. Indiana Michigan Power's Michigan system is in PJM, not MISO; market set to PJM. Not found in pjm-upgrades.json or kv10-pjm-ercot-research-2026.json (AEP supplemental project).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/michigan/BentonHarbor/index.php"
+   ]
+  },
+  {
+   "key": "kv10-miso-g-im-fourflag",
+   "name": "Pokagon - Lake Street - FourFlag 69 kV line rebuild (FourFlag Transmission Line Project)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Indiana Michigan Power (AEP)",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "Pokagon",
+     "state": "MI",
+     "county": "Cass",
+     "new": false,
+     "location_basis": "HIFLD substations: POKAGON, Cass County"
+    },
+    {
+     "name": "Lake Street",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "Niles-area substation off Lake Street; Niles Central page puts the project in Berrien and Cass counties"
+    },
+    {
+     "name": "FourFlag",
+     "state": "MI",
+     "county": "Berrien",
+     "new": true,
+     "location_basis": "new substation off South 3rd Street, Niles; Berrien County (Niles city)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8,
+   "in_service": "2028-08",
+   "stage": "planned",
+   "stage_basis": "AEP Transmission FourFlag page (opened Dec 8 2026): rebuild about 5 miles Pokagon-Lake Street and about 3 miles Lake Street-FourFlag; Spring 2026 update: construction expected to begin early 2028 and conclude later that summer (month approximate). Voltage not stated on that page; the Niles Central page calls Lake Street and FourFlag 69 kV substations, and PJM b2257 lists a Pokagon 69 kV circuit, so 69 kV is inferred. Indiana Michigan Power's Michigan system is in PJM, not MISO; market set to PJM. Not found in pjm-upgrades.json or kv10-pjm-ercot-research-2026.json (AEP supplemental project).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/michigan/FourFlag/",
+    "https://aeptransmission.com/michigan/NilesArea-Central/"
+   ]
+  },
+  {
+   "key": "kv10-miso-g-im-niles-central-fourflag-tap",
+   "name": "Niles Central: new 69 kV line to FourFlag Substation",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "MI",
+   "utility": "Indiana Michigan Power (AEP)",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "FourFlag",
+     "state": "MI",
+     "county": "Berrien",
+     "new": true,
+     "location_basis": "new 69 kV substation off South 3rd Street, Niles; Berrien County"
+    },
+    {
+     "name": "existing 69 kV line (connection point not named)",
+     "state": "MI",
+     "county": "Berrien",
+     "new": false,
+     "location_basis": "Niles area; source does not name the connection point"
+    }
+   ],
+   "miles_new": 0.5,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "AEP Transmission Niles Central page (opened Dec 8 2026): building the 69 kV FourFlag Substation and about a half-mile of 69 kV line to connect it to the power system, retiring about 2.5 miles of 34.5 kV line; Early 2026 update: vegetation clearing to prepare for construction began in January. No in-service date given, so planned. Indiana Michigan Power's Michigan system is in PJM, not MISO; market set to PJM. Not found in pjm-upgrades.json or kv10-pjm-ercot-research-2026.json (AEP supplemental project).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/michigan/NilesArea-Central/"
+   ]
+  },
+  {
+   "key": "kv10-miso-g-im-hartford-bangor-southhaven",
+   "name": "Hartford - Bangor - South Haven 69 kV line rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "Indiana Michigan Power (AEP)",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "Hartford",
+     "state": "MI",
+     "county": "Van Buren",
+     "new": false,
+     "location_basis": "HIFLD substations: HARTFORD, Van Buren County"
+    },
+    {
+     "name": "Bangor",
+     "state": "MI",
+     "county": "Van Buren",
+     "new": false,
+     "location_basis": "substation off West Arlington Street, Bangor; Van Buren County"
+    },
+    {
+     "name": "South Haven",
+     "state": "MI",
+     "county": "Van Buren",
+     "new": false,
+     "location_basis": "HIFLD substations: SOUTH HAVEN, Van Buren County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 18,
+   "in_service": "2026-12",
+   "stage": "built",
+   "stage_basis": "AEP Transmission Hartford Area Improvements page (opened Dec 8 2026): rebuilding approximately 18 miles of 69 kV line between Hartford, Bangor and South Haven (the 15-mile 138 kV Benton Harbor-Hartford part is out of scope); Fall 2026 update: construction is complete and right-of-way restoration is underway. Energization month not stated: year only (2026-12). Indiana Michigan Power's Michigan system is in PJM, not MISO; market set to PJM. Not found in pjm-upgrades.json or kv10-pjm-ercot-research-2026.json (AEP supplemental project).",
+   "docket": "",
+   "sources": [
+    "https://aeptransmission.com/michigan/HartfordMichigan"
+   ]
+  },
+  {
+   "key": "kv10-miso-g-ameren-knox-county-connector",
+   "name": "Knox County Connector: Sandburg - Oneida-area collector 69 kV line rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IL",
+   "utility": "Ameren Illinois",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Sandburg",
+     "state": "IL",
+     "county": "Knox",
+     "new": false,
+     "location_basis": "HIFLD substations: SANDBURG, Knox County"
+    },
+    {
+     "name": "Oneida-area collector station (proposed point of interconnection)",
+     "state": "IL",
+     "county": "Knox",
+     "new": true,
+     "location_basis": "near Oneida, Knox County, per Ameren fact sheet"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11,
+   "in_service": "2026-05",
+   "stage": "approved",
+   "stage_basis": "Ameren fact sheet (Oct 2024): rebuild of the existing 69 kV line from Sandburg Substation near Galesburg to a future collector station near Oneida, about 11 miles, mostly double-circuit with a new 138 kV circuit, rerouted west of Wataga; construction spring 2025, in service spring 2026 (month approximate). Hanson Inc. project page (2026) quotes Ameren saying the ICC certificate was obtained. Construction or energization not confirmed in any source opened; the spring 2026 date has passed, so the stage needs a check.",
+   "docket": "",
+   "sources": [
+    "https://www.ameren.com/-/media/files/our-company/transmission/knox-county/knox-project-fact-sheet.ashx",
+    "https://www.hanson-inc.com/our-work/knox-county-connector"
+   ]
+  },
+  {
+   "key": "kv10-miso-g-xcel-ashland-ironwood-88kv",
+   "name": "Ashland - Ironwood 88 kV line (W3351) rebuild and relocation (Gingles - Ironwood)",
+   "kv": 88,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "Northern States Power Co.-Wisconsin (Xcel Energy)",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Gingles",
+     "state": "WI",
+     "county": "Ashland",
+     "new": false,
+     "location_basis": "HIFLD substations: GINGLES, Ashland County"
+    },
+    {
+     "name": "Ironwood",
+     "state": "MI",
+     "county": "Gogebic",
+     "new": false,
+     "location_basis": "HIFLD substations: IRONWOOD, Gogebic County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 35,
+   "in_service": "2028-12",
+   "stage": "in construction",
+   "stage_basis": "Xcel Energy project page (updated Nov 11 2026): relocating and rebuilding two ~35-mile lines (88 kV and 115 kV) between Gingles and Ironwood; preliminary 2-mile 88 kV rebuild in Hurley/Ironwood energized Dec 19 2025; Mellen-Morse, Morse-Upson and Upson-Iron Belt sections complete; Iron Belt-Hurley under way; full completion expected 2028 (year only). PSCW CPCN April 15 2022. The 115 kV circuit is in kv115-miso-research-2026.json (kv115-miso-ashland-ironwood); this entry covers only the 88 kV line. DATCP AIS says 34.5 kV W3606/W3607 are also relocated or rebuilt (ends not stated, not entered).",
+   "docket": "PSCW 4220-CE-183",
+   "sources": [
+    "https://xcelenergytransmission.com/projects/ashland-ironwood-transmission-line-relocation",
+    "https://newsroom.xcelenergy.com/news/releases-20250804",
+    "https://datcp.wi.gov/Pages/Programs_Services/AISElectricProjects.aspx",
+    "https://psc.wi.gov/Pages/CommissionActions/CasePages/AshlandIronwoodTransmissionLineRelocation.aspx"
+   ]
+  },
+  {
+   "key": "kv10-miso-g-itcm-bigrock-wheatland",
+   "name": "Big Rock - Wheatland 34.5 kV line rebuild to 69 kV standards",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "IA",
+   "utility": "ITC Midwest",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Big Rock (future Alliant substation)",
+     "state": "IA",
+     "county": "Scott",
+     "new": true,
+     "location_basis": "future Alliant substation west of Big Rock near Dixon, Scott County, per ITC project profile"
+    },
+    {
+     "name": "existing ITC Midwest 69 kV-capable line near Highway 30, Wheatland",
+     "state": "IA",
+     "county": "Clinton",
+     "new": false,
+     "location_basis": "Wheatland, Clinton County, per ITC project profile"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5,
+   "in_service": "2030-09",
+   "stage": "proposed",
+   "stage_basis": "ITC Midwest project site (opened Dec 8 2026): rebuild an existing 34.5 kV line to 69 kV standards, about 5 miles (4.25 mi Clinton County, 0.39 mi Scott County) from Alliant's future Big Rock Substation to ITC's existing 69 kV-capable line in Wheatland; public information meetings Sept 23 2026; if approved by the Iowa Utilities Commission, construction Q1 2030 to Q3 2030 (month approximate). Franchise not yet granted, so proposed. Part of ITC's 34.5-to-69 kV conversion program.",
+   "docket": "",
+   "sources": [
+    "https://www.bigrock-wheatland.com/",
+    "https://www.bigrock-wheatland.com/wp-content/uploads/2026/09/Big-Rock-Wheatland-Project-Profile-Clinton-County-9.23.26-FINAL.pdf"
+   ]
   }
+ ],
+ "workarounds": [
+  "MTEP26 draft Appendix A (AccessDenied) -> MISO 'MTEP Projects Under Evaluation' workbook + SPM2/SPM3 decks on cdn.misoenergy.org (opened)",
+  "1803 Electric Cooperative projects in MISO decks -> SSPM3 LA deck + Under Evaluation workbook (opened; only DeRidder-Ludington 69 kV rebuild qualified)",
+  "MTEP26 Report draft zip -> still blocked",
+  "Mississippi PSC (WAF) -> Cooperative Energy 2025 annual report and search excerpts; nothing new beyond MTEP25",
+  "Iowa IUC (login) -> ITC Midwest project sites (Big Rock-Wheatland added; Big Rock-Dixon, Dixon-Walcott already loaded)",
+  "Indiana Michigan Power Michigan (not in MISO lists) -> AEP Transmission project pages (6 projects, market PJM)",
+  "MISO MTEP Appendix A Status Report xlsx -> still blocked; used utility/co-op sources instead (ITC Midwest Partners in Business decks, IDNR incidental-take filings for Prairie Power lines, PPI member co-op annual reports)"
  ]
 }

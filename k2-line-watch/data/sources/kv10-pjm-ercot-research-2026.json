@@ -10,9 +10,30 @@
   "FirstEnergy newsroom (PA 34.5 kV work): https://www.firstenergycorp.com/newsroom/",
   "SMECO transmission upgrade page: https://www.smeco.coop/transmission-upgrade/",
   "AES Ohio New Knoxville fact sheet: https://www.aes-ohio.com/sites/aesohio/files/2025-10/AES-Ohio-New-Knoxville-Fact-Sheet.pdf",
-  "Web searches: ODEC, Allegheny Electric Co-op, Buckeye, Hoosier, EKPC, PA/OH/VA co-op 69 kV, ComEd 34 kV, BGE/Pepco 69 kV, municipal utilities (Dover, Danville)"
+  "Web searches: ODEC, Allegheny Electric Co-op, Buckeye, Hoosier, EKPC, PA/OH/VA co-op 69 kV, ComEd 34 kV, BGE/Pepco 69 kV, municipal utilities (Dover, Danville)",
+  "ERCOT TPIT October 2026 (sub-115 kV rows vs loaded list): https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx",
+  "PUCT Project 57477 filings list (CY2025 25.83 reports, last Interchange filings through July 2025): https://interchange.puc.texas.gov/search/filings/?UtilityType=A&ControlNumber=57477",
+  "PUCT 57477 AEP Texas July 2025 interim report (Matador-Muleta still 12/5/2025, 0%): https://interchange.puc.texas.gov/Documents/57477_194_1516743.ZIP",
+  "PUCT 57477 TNMP revised June 2025 report (Ranger-Thurber, Monarch: start dates only): https://interchange.puc.texas.gov/search/filings/?ControlNumber=57477",
+  "PUCT 56006 LCRA Nov 2024 report (Doss-Headwaters finish 6/30/2026): https://interchange.puc.texas.gov/Documents/56006_350_1442712.PDF",
+  "PUCT Project 59164 (CY2026 reports) closing memo: https://interchange.puc.texas.gov/search/filings/?ControlNumber=59164",
+  "CPS Energy July 2025 MTCPR (138/345 kV only), Denton Sep 2025 MCPR (138 kV), Garland June 2025 report (69->138 kV conversions only): PUCT 57477 filings",
+  "Austin Energy April 2026 transmission presentation (69 kV being converted to 138 kV): https://www.austinenergy.com",
+  "BTU project updates (Cooks Point-Steele Store, voltage not stated): https://btutilities.com",
+  "GEUS FY2025 ACFR (generic transmission line upgrade, no ends): https://www.geus.org",
+  "PA PUC Letter of Notification orders 2024-2026 (TEK Park 69 kV, A-2026-3062204, already loaded as pjm-s3556.1): https://www.puc.pa.gov/docket/A-2026-3062204",
+  "OPSB 2024-2026 LONs/construction notices for 69 kV (Van Wert-Haviland and Hanging Rock-Razzler are 138 kV conversions; Fort Wayne-Hicksville, Snyder-Stryker, Ayersville-Sand Ridge already in PJM data): https://opsb.ohio.gov",
+  "MD PSC CPCN list and DNR PPRP Projects Under Review (Blue Crab 69 kV gen-tie): https://dnr.maryland.gov/pprp/Pages/Projects-Under-Review.aspx",
+  "ICC Docket 25-0383 ComEd grid plan reconciliation (34 kV items are programs, e.g. 34kV CR L13349 Sterling/Rock Falls, no line ends): https://icc.illinois.gov/docket/P2025-0383/documents/371812/files/651942.pdf",
+  "Adams Electric Cooperative 2025 annual report (no qualifying lines): https://www.adamsec.coop",
+  "City of Dover FY2024 electric engineer's report (no named 69 kV projects): https://www.cityofdover.com",
+  "AEP Transmission Fort Wayne-Hicksville and East Cambridge-Newcomerstown project pages (already in PJM data): https://www.aeptransmission.com",
+  "USGS GNIS DomesticNames populated places (15 states) and HIFLD substations (local copies) for unplaced ends"
  ],
- "blocked": [],
+ "blocked": [
+  "https://reports.puc.texas.gov (PUCT Compliance Reporting Portal, where 25.83 construction reports have been filed since July 2025): JavaScript app behind a login; Parallel web_fetch returned only the sign-in page",
+  "https://geo.fcc.gov/api/census/area (county lookup): Access Denied; used local county polygons instead"
+ ],
  "left_out": {
   "kv10-pjm-aes-ohio-botkins-st-marys": "AES Ohio Botkins - St. Marys 69 kV with New Knoxville tap (spring 2029): already loaded",
   "kv10-pjm-pepco-downtown-resupply": "Pepco Downtown Resupply/Champlain 34/69 kV feeder replacements: no named line ends or dates found",
@@ -334,11 +355,12 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 5,
-   "in_service": "2026-05",
+   "in_service": "2026-12",
    "stage": "in construction",
-   "stage_basis": "PUCT 16 TAC 25.83 construction progress report (Project 57477), June 2025: rebuild Italy Sub - Milford Exxon Tap section, 5 mi; projected completion 5/15/2026, not yet energized at the report date.",
+   "stage_basis": "ERCOT TPIT October 2026 (TPIT 66218B, 'Rebuild the Milford-Italy 69 kV Line') projects in-service 12/15/2026, slipped from 5/2026; still listed as Planned in TPIT, so stage left as in construction from the earlier PUCT report.",
    "docket": "57477",
    "sources": [
+    "https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx",
     "https://interchange.puc.texas.gov/Documents/57477_181_1508185.ZIP"
    ]
   },
@@ -1210,6 +1232,354 @@
     "https://www.puc.pa.gov/media/3961/2026_dlc_summer_readiness_report.pdf",
     "https://newsroom.duquesnelight.com/duquesne-light-companys-new-substation-ready-to-power-up-downtown-pittsburgh"
    ]
+  },
+  {
+   "key": "kv10-ercot-g-oncor-lamar-clarksville",
+   "name": "Oncor Lamar Blossom Switch - Clarksville 69 kV rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Lamar Blossom Switch",
+     "state": "TX",
+     "county": "Lamar",
+     "new": false,
+     "location_basis": "TPIT county field"
+    },
+    {
+     "name": "Clarksville",
+     "state": "TX",
+     "county": "Red River",
+     "new": false,
+     "location_basis": "TPIT county field"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": null,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "ERCOT TPIT October 2026 lists the project (TPIT 68681) as Planned with projected in-service 12/2027.",
+   "docket": "ERCOT TPIT 68681",
+   "sources": [
+    "https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-ercot-g-aeptn-ballinger-santa-anna",
+   "name": "AEP Texas North Ballinger - Santa Anna 69 kV rebuild and taps",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP Texas",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Ballinger",
+     "state": "TX",
+     "county": "Runnels",
+     "new": false,
+     "location_basis": "TPIT county field"
+    },
+    {
+     "name": "Santa Anna",
+     "state": "TX",
+     "county": "Coleman",
+     "new": false,
+     "location_basis": "TPIT county field"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": null,
+   "in_service": "2029-03",
+   "stage": "planned",
+   "stage_basis": "ERCOT TPIT October 2026 lists the project (TPIT 70630, RPG 22RPG028) as Planned with projected in-service 3/2029.",
+   "docket": "ERCOT TPIT 70630; 22RPG028",
+   "sources": [
+    "https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-ercot-g-aeptn-clairmont-sun-oil-tap",
+   "name": "AEP Texas North Clairmont - Sun Clairmont (Sun Oil Tap) 69 kV rehab",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "AEP Texas",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Clairmont",
+     "state": "TX",
+     "county": "Kent",
+     "new": false,
+     "location_basis": "TPIT county field"
+    },
+    {
+     "name": "Sun Clairmont (Sun Oil Tap)",
+     "state": "TX",
+     "county": "Kent",
+     "new": false,
+     "location_basis": "TPIT county field"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": null,
+   "in_service": "2028-01",
+   "stage": "planned",
+   "stage_basis": "ERCOT TPIT October 2026 lists the project (TPIT 70673) as Planned with projected in-service 1/2028.",
+   "docket": "ERCOT TPIT 70673",
+   "sources": [
+    "https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-ercot-g-lcra-eagle-lake-el-campo",
+   "name": "LCRA TSC Eagle Lake - El Campo (T548) 69 kV overhaul",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "LCRA Transmission Services",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Eagle Lake",
+     "state": "TX",
+     "county": "Colorado",
+     "new": false,
+     "location_basis": "TPIT county field"
+    },
+    {
+     "name": "El Campo",
+     "state": "TX",
+     "county": "Wharton",
+     "new": false,
+     "location_basis": "TPIT county field"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 38.2,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "ERCOT TPIT October 2026 lists the project (TPIT 99913) as Planned with projected in-service 5/2029; 38.2 mi including taps, structures built 138 kV capable, operated at 69 kV.",
+   "docket": "ERCOT TPIT 99913",
+   "sources": [
+    "https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-ercot-g-lcra-altair-eagle-lake",
+   "name": "LCRA TSC Altair - Eagle Lake (T547) 69 kV overhaul",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "LCRA Transmission Services",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Altair",
+     "state": "TX",
+     "county": "Colorado",
+     "new": false,
+     "location_basis": "TPIT county field"
+    },
+    {
+     "name": "Eagle Lake",
+     "state": "TX",
+     "county": "Colorado",
+     "new": false,
+     "location_basis": "TPIT county field"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.4,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "ERCOT TPIT October 2026 lists the project (TPIT 99908) as Planned with projected in-service 6/2029; 11.4 mi.",
+   "docket": "ERCOT TPIT 99908",
+   "sources": [
+    "https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-ercot-g-oncor-echols-athens",
+   "name": "Oncor Echols - Athens 69 kV line upgrade",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Oncor",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Echols",
+     "state": "TX",
+     "county": "Henderson",
+     "new": false,
+     "location_basis": "TPIT county field"
+    },
+    {
+     "name": "Athens",
+     "state": "TX",
+     "county": "Henderson",
+     "new": false,
+     "location_basis": "TPIT county field"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 6.5,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "ERCOT TPIT October 2026 (TPIT 66289B, part of Tyler-Athens 138 kV conversion, 22RPG015) gives an actual in-service date of 12/15/2025 for the 6.5 mi Echols-Athens 69 kV upgrade.",
+   "docket": "ERCOT TPIT 66289B; 22RPG015",
+   "sources": [
+    "https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-ercot-g-stec-sargent-franklins-camp",
+   "name": "STEC Sargent - Franklins Camp 69 kV upgrade",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "South Texas Electric Cooperative",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Sargent",
+     "state": "TX",
+     "county": "Matagorda",
+     "new": false,
+     "location_basis": "Sargent, TX is in Matagorda County (TPIT gives no county)"
+    },
+    {
+     "name": "Franklins Camp",
+     "state": "TX",
+     "county": "",
+     "new": false,
+     "location_basis": "not found"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": null,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "ERCOT TPIT October 2026 lists the project (TPIT 102867) as Planned with projected in-service 12/2027.",
+   "docket": "ERCOT TPIT 102867",
+   "sources": [
+    "https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-ercot-g-stec-aloe-warburton",
+   "name": "STEC Aloe - Warburton 69 kV upgrade",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "South Texas Electric Cooperative",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Aloe",
+     "state": "TX",
+     "county": "Victoria",
+     "new": false,
+     "location_basis": "TPIT county field"
+    },
+    {
+     "name": "Warburton",
+     "state": "TX",
+     "county": "Victoria",
+     "new": false,
+     "location_basis": "TPIT county field"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": null,
+   "in_service": "2030-05",
+   "stage": "proposed",
+   "stage_basis": "ERCOT TPIT October 2026 lists the project (TPIT 102873) as Concept with projected in-service 5/2030; treated as proposed.",
+   "docket": "ERCOT TPIT 102873",
+   "sources": [
+    "https://www.ercot.com/files/docs/2022/03/02/ERCOT-October-TPIT-No-Cost-100126.xlsx"
+   ]
+  },
+  {
+   "key": "kv10-ercot-g-lcra-doss-headwaters",
+   "name": "LCRA TSC Doss - Headwaters (T508) 69 kV overhaul",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "LCRA Transmission Services",
+   "market": "ERCOT",
+   "ends": [
+    {
+     "name": "Doss",
+     "state": "TX",
+     "county": "Gillespie",
+     "new": false,
+     "location_basis": "LCRA monthly construction progress report"
+    },
+    {
+     "name": "Headwaters",
+     "state": "TX",
+     "county": "Gillespie",
+     "new": false,
+     "location_basis": "LCRA monthly construction progress report"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 14.2,
+   "in_service": "2026-06",
+   "stage": "in construction",
+   "stage_basis": "LCRA's Nov 2024 PUCT 16 TAC 25.83 construction progress report (Project 56006 item 350) shows construction started 10/1/2023 with finish 6/30/2026; ERCOT TPIT Oct 2025 (row 70192) projected 6/30/2026. The row is gone from the July and Oct 2026 TPIT and no completion report was found (PUCT reports moved to the login-only CRP), so it stays in construction with the last published finish date. LCRA FY2026 capital plan spending ($19.7M of $29.5M) is from a search excerpt only.",
+   "docket": "PUCT Project 56006; ERCOT TPIT 70192",
+   "sources": [
+    "https://interchange.puc.texas.gov/Documents/56006_350_1442712.PDF",
+    "https://www.lcra.org/download/lcra-fy-2026-business-and-capital-plans/?wpdmdl=30320"
+   ]
+  },
+  {
+   "key": "kv10-pjm-g-md-blue-crab-gen-tie",
+   "name": "Maryland Blue Crab Solar 69 kV gen-tie and tap to Vienna - Airey line",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "MD",
+   "utility": "Maryland Blue Crab Solar & Storage LLC / Delmarva Power",
+   "market": "PJM",
+   "ends": [
+    {
+     "name": "MD Blue Crab Substation",
+     "state": "MD",
+     "county": "Dorchester",
+     "new": true,
+     "location_basis": "PPRP fact sheet: Linkwood, Dorchester County"
+    },
+    {
+     "name": "Vienna - Airey 69 kV line (DPL utility substation tap)",
+     "state": "MD",
+     "county": "Dorchester",
+     "new": true,
+     "location_basis": "PPRP fact sheet"
+    }
+   ],
+   "miles_new": 1.8,
+   "miles_upgraded": null,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "MD PSC CPCN Case 9782 (filed Feb 2025) is pending; DNR PPRP 'Projects Under Review' (updated Nov 3, 2026) says the procedural schedule is stayed. PPRP fact sheet: 1.7 mi underground 69 kV gen-tie to a new DPL substation, then an overhead direct tap (~500 ft) to the existing Vienna-Airey 69 kV line. No firm in-service date.",
+   "docket": "MD PSC Case 9782; PJM AF2-358/AG1-450",
+   "sources": [
+    "https://dnr.maryland.gov/pprp/Documents/Case-9782-Blue-Crab-Fact-Sheet-2-2-26-Final.pdf",
+    "https://dnr.maryland.gov/pprp/Pages/Projects-Under-Review.aspx",
+    "https://webpscxb.psc.state.md.us/DMS/case/9782"
+   ]
   }
+ ],
+ "workarounds": [
+  "PUCT 25.83 construction progress reports (CRP, login) -> ERCOT TPIT Oct 2026 plus the last Interchange filings in Projects 57477/56006; CRP itself still blocked",
+  "Undated TNMP rebuilds -> TNMP June 2025 revised report on Interchange gives start dates only; no finish dates found, so no update",
+  "LCRA Doss-Headwaters (no finish date) -> LCRA Nov 2024 report on Interchange (56006) and TPIT Oct 2025 give 6/30/2026"
  ]
 }

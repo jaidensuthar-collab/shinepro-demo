@@ -583,6 +583,180 @@
     "https://www.vermontspc.com/sites/default/files/2024-08/24%20Jun%2021%20GT%20minutes_draft_0.pdf",
     "https://puc.vermont.gov/event/puc-case-no-22-3085-pet-scheduling-conference-green-mountain-power-corporation-certificate"
    ]
+  },
+  {
+   "key": "kv10-ne-g-gu-325-buddington-sub-base",
+   "name": "Buddington Substation - Sub-Base Metering Station 35 kV 325 Line Reconductor",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "CT",
+   "utility": "Groton Utilities (CTMEEC)",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "Buddington Substation",
+     "state": "CT",
+     "county": "New London",
+     "new": false,
+     "location_basis": "no coordinates; county only (Groton Utilities service area, Groton CT)"
+    },
+    {
+     "name": "Sub-Base Metering Station",
+     "state": "CT",
+     "county": "New London",
+     "new": false,
+     "location_basis": "no coordinates; county only (metering station serving the Naval Submarine Base, Groton CT)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CTMEEC 2026 Local System Plan (TOPAC, Nov 16, 2026) lists Groton Utilities' 325 Line Re-conductor, replacing and upgrading the 325 Line overhead 35 kV poles and conductors from the Buddington Substation getaway to the Sub-Base metering station, status Proposed; no in-service date or length given.",
+   "docket": "",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/a5.0_ctmeec_2026_lsp.pdf"
+   ]
+  },
+  {
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "docket": "MPUC 2025-00276",
+   "key": "kv10-ne-g-cmp-s180-raven-farm-prides-corner",
+   "name": "CMP Section 180 34.5 kV Line Rebuild, Raven Farm - Prides Corner",
+   "ends": [
+    {
+     "name": "Raven Farm Substation",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; petition places Raven Farm Substation in Cumberland, ME (Cumberland County)"
+    },
+    {
+     "name": "Prides Corner Substation",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; county only (CMP Greater Portland area, Cumberland County)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 10.5,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "CMP CPCN petition for the Greater Portland Transmission Upgrades Phase 1 (MPUC Docket 2025-00276, filed Sept 16, 2025) includes rebuilding 34.5 kV Section 180 in its existing ROW for 10.5 mi from Raven Farm to Prides Corner ($38.85M). The case is pending (hearing Dec 2, 2026; decision expected 2027 per Falmouth staff memo of Oct 8, 2026); no in-service date given for this section.",
+   "sources": [
+    "https://www.falmouthme.org/DocumentCenter/View/2328/Attachment-to-CMP-Letter-to-Council-10302026--CMP-Petition-REDACTED-PDF",
+    "https://play.champds.com/ATT/falmouthme/2026-10/58cf31ce41862a5fcfb30aa4fcaa98b15f98d000.pdf"
+   ]
+  },
+  {
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "docket": "MPUC 2025-00276",
+   "key": "kv10-ne-g-cmp-s180a-tap-east-deering",
+   "name": "CMP Section 180A 34.5 kV Line Rebuild, Section 180A Tap - East Deering",
+   "ends": [
+    {
+     "name": "Section 180A Tap (on Section 180)",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; county only (CMP Greater Portland area, Cumberland County)"
+    },
+    {
+     "name": "East Deering Substation",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; East Deering Substation in Portland, Cumberland County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.0,
+   "in_service": "2031-12",
+   "stage": "proposed",
+   "stage_basis": "CMP CPCN petition (MPUC 2025-00276, Sept 2025, pending) includes rebuilding 34.5 kV Section 180A for 4 mi from the Section 180A tap to East Deering Substation ($13.78M); Avangrid 2026 LSP (Nov 16, 2026) lists the Section 180A rebuild as Concept with projected ISD 2031 (year only).",
+   "sources": [
+    "https://www.falmouthme.org/DocumentCenter/View/2328/Attachment-to-CMP-Letter-to-Council-10302026--CMP-Petition-REDACTED-PDF",
+    "https://www.iso-ne.com/static-assets/documents/100041/a8.0_avangrid_2026_lsp.pdf"
+   ]
+  },
+  {
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "docket": "MPUC 2025-00276",
+   "key": "kv10-ne-g-cmp-s198-elm-street-raven-farm",
+   "name": "CMP Section 198 34.5 kV Line Reroute, Elm Street - Raven Farm",
+   "ends": [
+    {
+     "name": "Elm Street Substation",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; petition says the Elm Street substation in Yarmouth (Cumberland County) will be demolished"
+    },
+    {
+     "name": "Raven Farm Substation",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; Raven Farm Substation in Cumberland, ME (Cumberland County)"
+    }
+   ],
+   "miles_new": 0.44,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "proposed",
+   "stage_basis": "CMP CPCN petition (MPUC 2025-00276, Sept 2025, pending): Section 198 will extend about 2,300 ft from the existing Elm Street Substation to Raven Farm Substation along the Section 180 ROW on steel monopoles ($2.10M). Avangrid 2026 LSP lists the Section 198 reroute as Concept, ISD 2031 (year only).",
+   "sources": [
+    "https://www.falmouthme.org/DocumentCenter/View/2328/Attachment-to-CMP-Letter-to-Council-10302026--CMP-Petition-REDACTED-PDF",
+    "https://www.iso-ne.com/static-assets/documents/100041/a8.0_avangrid_2026_lsp.pdf"
+   ]
+  },
+  {
+   "kv": 34.5,
+   "project_type": "new line",
+   "state": "ME",
+   "utility": "Central Maine Power",
+   "market": "ISO-NE",
+   "docket": "MPUC 2025-00276",
+   "key": "kv10-ne-g-cmp-s102-104-raven-farm",
+   "name": "CMP Sections 102/104 34.5 kV Double-Circuit Reroute into Raven Farm Substation",
+   "ends": [
+    {
+     "name": "Elm Street Substation (existing terminal)",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; Elm Street substation in Yarmouth, Cumberland County, to be retired"
+    },
+    {
+     "name": "Raven Farm Substation",
+     "state": "ME",
+     "county": "Cumberland",
+     "new": false,
+     "location_basis": "no coordinates; Raven Farm Substation in Cumberland, ME (Cumberland County)"
+    }
+   ],
+   "miles_new": 0.33,
+   "miles_upgraded": 0,
+   "in_service": "2031-12",
+   "stage": "proposed",
+   "stage_basis": "CMP CPCN petition (MPUC 2025-00276, Sept 2025, pending): Sections 102/104 will be rerouted to Raven Farm Substation because of the Elm Street Substation removal, about 1,750 ft of double-circuit steel monopoles on CMP property ($3.08M). Avangrid 2026 LSP lists it as Concept, ISD 2031 (year only).",
+   "sources": [
+    "https://www.falmouthme.org/DocumentCenter/View/2328/Attachment-to-CMP-Letter-to-Council-10302026--CMP-Petition-REDACTED-PDF",
+    "https://www.iso-ne.com/static-assets/documents/100041/a8.0_avangrid_2026_lsp.pdf"
+   ]
   }
  ]
 }

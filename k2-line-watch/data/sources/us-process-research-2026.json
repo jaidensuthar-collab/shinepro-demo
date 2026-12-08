@@ -1,6 +1,6 @@
 {
  "source": "Line Watch nationwide state-process sweep (Nov 16, 2026): every state's line siting / certificate case list (2023-2026), utilities' project and open-house pages, large-load and generator hookups, and news (U.S. only)",
- "checked": "2026-11-16",
+ "checked": "2026-12-08",
  "swept": [
   "ACC open meeting highlights Dec 2024 - Nov 2026 (CEC approvals): https://www.azcc.gov/news/home/2026/11/09/november-4--2026-open-meeting-highlights",
   "AECI transmission page and Turney Energy Center page (no line voltages published): https://www.aeci.org/transmission",
@@ -113,7 +113,7 @@
   "MN 2025 Biennial Transmission Projects Report: https://www.minnelectrans.com/documents/2025_Biennial_Report/AS_FILED_Biennial_Transmission_Projects_Report_10.31.25.pdf",
   "MN Commerce EERA legacy transmission project search: https://apps.commerce.state.mn.us/eera/project-search.xhtml?ELECTRICPOWERTRANSMISSION&tags=TRANSMISSION",
   "MN PUC Energy Infrastructure Permitting project list (all TL/CN dockets incl. 22-132 through 26-337): https://puc.eip.mn.gov/projects?items_per_page=All",
-  "MN PUC Tranche 2.1 projects page (PowerOn Midwest 25-117, Gopher to Badger 26-156, Bison-Alexandria 25-116, Maple River-Cuyuna 25-109, ISA 25-112 — all in-service 2032-2034, out of window): https://puc.eip.mn.gov/node/35801",
+  "MN PUC Tranche 2.1 projects page (PowerOn Midwest 25-117, Gopher to Badger 26-156, Bison-Alexandria 25-116, Maple River-Cuyuna 25-109, ISA 25-112 \u2014 all in-service 2032-2034, out of window): https://puc.eip.mn.gov/node/35801",
   "MO PSC EA-2024-0302 (ATXI FDIM + Maywood-Mississippi River Crossing) docket - https://efis.psc.mo.gov/Case/Display/86962",
   "MO PSC EA-2025-0087 (ATXI DZTM, Denny-Zachary-Thomas Hill-Maywood) docket - https://efis.psc.mo.gov/Case/Display/90142",
   "MO PSC EA-2025-0222 (ATXI Grand Tower 138 kV) docket - https://efis.psc.mo.gov/Case/Display/93493",
@@ -298,7 +298,7 @@
    "docket": "ORES 23-02992",
    "caiso_id": "",
    "sources": [
-    "https://cordeliopower.com/wp-content/uploads/2026/04/Flat-Creek-Final-Siting-Permit-–-April-2026.pdf",
+    "https://cordeliopower.com/wp-content/uploads/2026/04/Flat-Creek-Final-Siting-Permit-\u2013-April-2026.pdf",
     "https://cordeliopower.com/wp-content/uploads/2025/02/21_FCS_Ex-21_Electric-System-Effects-and-Interconnection.pdf"
    ]
   },
@@ -3836,7 +3836,7 @@
      "new": true,
      "lat": 38.7135,
      "lon": -121.4774,
-     "location_basis": "CEQAnet project coordinates (38°42'48.6\"N 121°28'38.7\"W)"
+     "location_basis": "CEQAnet project coordinates (38\u00b042'48.6\"N 121\u00b028'38.7\"W)"
     }
    ],
    "miles_new": 0,
@@ -3867,7 +3867,7 @@
      "new": true,
      "lat": 38.4903,
      "lon": -121.4708,
-     "location_basis": "CEQAnet project coordinates (38°29'24.9\"N 121°28'15.02\"W)"
+     "location_basis": "CEQAnet project coordinates (38\u00b029'24.9\"N 121\u00b028'15.02\"W)"
     }
    ],
    "miles_new": 0,
@@ -4740,7 +4740,7 @@
     {
      "name": "Afton North (upgraded)",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": true
     },
     {
@@ -4775,13 +4775,13 @@
     {
      "name": "Black Mountain Project (near La Mesa)",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": true
     },
     {
      "name": "Existing EPE 345 kV line (in-and-out)",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": false
     }
    ],
@@ -4808,7 +4808,7 @@
     {
      "name": "Vado",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": true
     }
    ],
@@ -4835,7 +4835,7 @@
     {
      "name": "Afton North",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": true
     }
    ],
@@ -4862,13 +4862,13 @@
     {
      "name": "Afton",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": false
     },
     {
      "name": "Afton North",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": true
     }
    ],
@@ -4895,13 +4895,13 @@
     {
      "name": "Afton North",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": true
     },
     {
      "name": "Vado",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": true
     }
    ],
@@ -4961,8 +4961,9 @@
     {
      "name": "T_W1",
      "state": "NM",
-     "county": "",
-     "new": true
+     "county": "Do\u00f1a Ana",
+     "new": true,
+     "location_basis": "county from gap fill: T_W1 splits the Afton-Diablo 345 kV line; Afton (near La Mesa) and Diablo (Santa Teresa) and the line between them lie in Do\u00f1a Ana County, NM. County only. (https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf)"
     }
    ],
    "miles_new": 0,
@@ -4994,13 +4995,13 @@
     {
      "name": "Afton",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": false
     },
     {
      "name": "Diablo",
      "state": "NM",
-     "county": "Doña Ana",
+     "county": "Do\u00f1a Ana",
      "new": false
     }
    ],
@@ -5041,7 +5042,7 @@
    "miles_upgraded": 0,
    "in_service": "2027",
    "stage": "planned",
-   "stage_basis": "Tri-State's 2026 WECC Annual Progress Report: two structure replacements to raise the Pegs-Ambrosia 230 kV line's maximum operating temperature from 50°C to 100°C (446 MVA) for a 200 MW solar generator; status planned, in service 2027.",
+   "stage_basis": "Tri-State's 2026 WECC Annual Progress Report: two structure replacements to raise the Pegs-Ambrosia 230 kV line's maximum operating temperature from 50\u00b0C to 100\u00b0C (446 MVA) for a 200 MW solar generator; status planned, in service 2027.",
    "docket": "",
    "caiso_id": "",
    "sources": [

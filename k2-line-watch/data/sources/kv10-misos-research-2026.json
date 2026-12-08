@@ -1157,6 +1157,42 @@
     "https://www.lus.org/wp-content/uploads/2026/05/2025-CER-Final-Report.pdf",
     "https://lus.org/projects/moss-street-substation/"
    ]
+  },
+  {
+   "key": "kv10-miso-g-1803-deridder-ludington",
+   "name": "DeRidder - Ludington 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "LA",
+   "utility": "1803 Electric Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "DeRidder",
+     "state": "LA",
+     "county": "Beauregard",
+     "new": false,
+     "location_basis": "no coordinates; parish from the city of DeRidder"
+    },
+    {
+     "name": "Ludington",
+     "state": "LA",
+     "county": "Beauregard",
+     "new": false,
+     "location_basis": "no coordinates; parish from the community of Ludington"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-06",
+   "stage": "planned",
+   "stage_basis": "MISO 'MTEP Projects Under Evaluation' workbook (downloaded Dec 8 2026) lists MTEP 51069, target MTEP26 Appendix A, status M1 - Proposed, expected ISD 6/1/2028. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; Board approval (Dec 2026) not confirmed in an accessible source, so planned. Rebuild with 795 ACSR and OPGW; listed in the Sept 4 2026 South SPM Louisiana deck.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/MTEP%20Projects%20Under%20Evaluation368757.xlsx",
+    "https://cdn.misoenergy.org/20260904%20SSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Project%20-%20LA%20UPDATED779432.pdf"
+   ],
+   "mtep_id": "51069"
   }
  ]
 }

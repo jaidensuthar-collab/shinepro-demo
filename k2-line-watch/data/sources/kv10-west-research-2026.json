@@ -23,7 +23,47 @@
   "NorthWestern Energy 2024 MT rate-case transmission testimony (search excerpts): https://northwesternenergy.com/docs/default-source/default-document-library/billing-and-payment/rates-and-tariffs/montana/2024-montana-rate-review/cashell-direct-testimony.pdf",
   "PNM 2027 rate review T&D testimony and 20-year transmission outlook (search excerpts; no named sub-115 kV line projects): https://www.pnm.com/documents/d/pnm.com/pnm_20-year-transmission-outlook_92025",
   "Utah, Montana/Wyoming and New Mexico co-op/muni searches (search excerpts: Midway CUP, Hurricane City IFFP, UAMPS TSA, Flathead Electric news): https://www.midwaycityut.gov/wp-content/uploads/2023/06/PC-7-11-2023-Item-4-CUP-Rocky-Mountain-Power-Judge-Transmission-Line.pdf",
-  "Earlier K2 west, AK/HI and kV115 research files (leads only): /home/user/shinepro-demo/k2-line-watch/data/sources/"
+  "Earlier K2 west, AK/HI and kV115 research files (leads only): /home/user/shinepro-demo/k2-line-watch/data/sources/",
+  "PacifiCorp Attachment K Local Transmission System Plan 2024-2025 Q8 Final (Dec 18, 2025) and Q4 Draft, opened via Parallel web_fetch (no 10-114 kV line projects; Third West-Morton Court converts 46 kV to 138 kV, Pilot Butte area converts Bend 69 kV to 115 kV, Roundup and Walla Walla are transformer work): https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q8_Final.pdf",
+  "Rocky Mountain Power 2025 WMP Cost and Compliance Report, Appendix B completed projects (Utah PSC, June 1, 2026): https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/wildfire-mitigation/utah/UT_2025_Wildland_Fire_Cost_Compliance_Report.pdf",
+  "Rocky Mountain Power 2024-year WMP Cost and Compliance Report, docket 25-035-38 (no project list): https://www.pacificorp.com/content/dam/pcorp/documents/en/rockymountainpower/rates-regulation/utah/filings/docket-25-035-38/25-035-38_WMP_Cost_and_Compliance_Report.pdf",
+  "Rocky Mountain Power 2027-2029 Utah WMP, re-grepped for kV rows (only Park City-Judge 46 kV below 115 kV): https://pscdocs.utah.gov/electric/26docs/2603535/346353UTWldfrMtgtnPln202720298-6-2026.pdf",
+  "Midway City CUP packets, Judge-Midway 46 kV rebuild (2023-2024): https://www.midwaycityut.gov/wp-content/uploads/2024/05/8-Council-20240521-Regular-RMP-Info-for-Meeting.pdf",
+  "RMP Park City system resiliency page: https://www.rockymountainpower.net/outages-safety/wildfire-safety/reducing-risks/park-city.html",
+  "2025 PSE Plan (Attachment K, Dec 16, 2025), opened via Parallel web_fetch (OATI host); Electron Heights-Krain Corner, Greenwater Tap and White River-Krain Corner are 55 to 115 kV conversions: https://www.oasis.oati.com/woa/docs/PSEI/PSEIdocs/PSE_Plan_2025_Final.pdf",
+  "Snohomish PUD system improvements pages (Getchell, Clearview-Paradise, Everett-Delta, Stimson-Sills Corner are all 115 kV): https://www.snopud.com/community-environment/our-energy-future/reliability/system-improvements/",
+  "Avista 2025-2026 System Assessment (115 kV and up; Kooskia 34 kV is transformer work): https://www.myavista.com/-/media/myavista/content-documents/about-us/dpag/20252026-avista-system-assessmentredactedva.pdf",
+  "Black Hills Power 2026-2035 SD Energy Facility Plan (no proposed transmission facilities listed) and BHCE 2025 Rule 3206 report (115 kV and transformer work): https://puc.sd.gov/commission/commissionaction/10yearplan/BHE2026.pdf",
+  "TEP 2026 IRP App. H and Midtown Reliability Project (138 kV replacing 46 kV; no new 46 kV lines): https://docs.tep.com/wp-content/uploads/TEP-2026-IRP-Report.pdf",
+  "NorthWestern 2026 Montana IRP ch. 6 and 2024 rate-case testimony (no new named 50/69 kV line projects in window): https://www2.northwesternenergy.com/docs/default-source/default-document-library/about-us/erp-irp/2026-mt-irp-public.pdf",
+  "Idaho Power 2026 New Construction Budget report to OPUC (RE 35); Emmett-Warm Lake is a 69 to 138 kV rebuild, others 138 kV+: https://edocs.puc.state.or.us/efdocs/HAQ/re35haq344959112.pdf",
+  "Idaho Power Valley County CUP narratives (Stibnite: Lake Fork-Cascade-Warm Lake 69 kV raised to 138 kV, conversion): https://twistcms-shared.s3.us-west-2.amazonaws.com/meetings/110/attachments/1577.pdf",
+  "Rocky Mountain Power 2026-2028 Wyoming WMP sec. 6.4 (distribution rebuilds only): https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/wildfire-mitigation/wyoming/2026-2028_WY_Wildfire_Mitigation_Plan.pdf",
+  "WAPA Glendo-Lusk Rural Tap 69 to 115 kV upgrade (sam.gov; conversion to 115 kV): https://sam.gov/opp/7579b6a96efe481583168dcc5cef6734/view",
+  "Hawaiian Electric 2026-27 Wildfire Mitigation Plan sec. 4.4.3 (named 69/46 kV hardening lines, scope 'combinations of upgrades up to full rebuild', 12 circuit miles by 2029; not added: scope not stated as rebuild/reconductor): https://www.hawaiianelectric.com/documents/safety_and_outages/wildfire_safety/2026-2027_Wildfire_Mitigation_Plan.pdf",
+  "Hawaiian Electric IGP Action Plan 2026 annual update (South Maui 69 kV reconductor SPARK application; ends not named): https://www.hawaiianelectric.com/a/16558",
+  "HPUC Docket 2025-0436 public hearing notice (Pu'uloa Solar 70 ft 46 kV extension): https://calendar.ehawaii.gov/calendar/attachment/111287759/2025-0436.NOTICE_OF_PUBLIC_HEARING.pdf",
+  "HEI 2024 10-K (Waena switchyard 69 kV line extensions in service Oct 25, 2023, before window): https://www.sec.gov/Archives/edgar/data/354707/000035470725000013/he-20241231.htm",
+  "AEA Statewide Railbelt Energy Vision (Feb 2026; GVEA 69 kV upgrades conceptual, no named lines/dates), AEA April 2026 grant release (GVEA 69/138 kV pole program; MEA Eklutna 115 kV): https://www.akenergyauthority.org/Portals/0/Home/2026.02.19%20AEA%20Statewide%20Railbelt%20Energy%20Vision%20%28Optimized%20Final%29.pdf",
+  "AVEC House Energy Committee presentation Feb 2026 (Shungnak-Kobuk intertie replacement, voltage not stated): https://www.akleg.gov/basis/get_documents.asp?docid=9305",
+  "Copper Valley Electric Roadbelt Intertie analysis June 2026 (not pursued): https://www.cvea.org/uploads/railbelt-intertie-final-1.pdf",
+  "Chugach 2026-2030 and 2025-2029 Title 21 Undergrounding Plans: https://www.chugachelectric.com/system/files/Engineering/2026-2030%20Title%2021%20CEA%20Undergrounding%20Plan%20FINAL.pdf",
+  "AEA 2050 Railbelt Strategic Transmission Plan (Feb 26, 2026): https://www.akenergyauthority.org/Portals/0/Home/2026.02.26%20AEA%202050%20RSTP%20(Final).pdf",
+  "MEA 2024 capital improvement projects (distribution rebuilds; Fishhook-Pittman 115 kV): https://www.mea.coop/major-projects/2024-capital-improvement-projects",
+  "CPUC TPR PG&E May 2026 project spreadsheet (diffed against Nov 2026; 4 conductor-segment line projects not in research file): https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/public-pge-may-2026-tpr-project-spreadsheet.xlsx",
+  "CPUC TPR PG&E Nov 2026 project spreadsheet (re-read for segment replacements): https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/pge/transmissionprojectreviewtpr-process_other-doc_pge_20261102_892806atch15_892821-(1).xlsx",
+  "CPUC TPR SCE Jun 2026 spreadsheet (only 55/33 kV Control-Silver Peak and Casa Diablo rows below 115 kV; SCE 66 kV is CPUC-jurisdictional): https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/transmission-project-review-process/sce/public-sce-june-2026-tpr-project-spreadsheet.xlsx",
+  "SCE GO 131-E quarterly updates Q1-Q3 2026 (66 kV: Rector-Riverway No. 2, Gorman-Kern River, Saugus-Santa Susana, Ave K 66 kV relocation - all already in research or relocation): https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/infrastructure/ceqa-permitting/quarterly-general-order-131-e-reports/sce-cpuc-q3-update-2026-1001.pdf",
+  "SMUD Jackson Bulk Substation NOD (0.7 mi new 69 kV + 5.35 mi 12-to-69 kV conversion; energization Dec 2032, outside window): https://ceqanet.lci.ca.gov/2026050302",
+  "SMUD Pocket Substation Rebuild MND (substation, tie-ins only): https://ceqanet.lci.ca.gov/2026080691",
+  "SMUD 2025 budget book (69 kV feeder ties unnamed/two-ended not stated): https://www.smud.org/-/media/Documents/Corporate/About-Us/Company-Information/Reports-and-Documents/2025/SMUD-2025-Budget-Book.ashx",
+  "LADWP 2025-26 Power Infrastructure Plan (34.5 kV breakers/substations, no named lines): https://www.ladwp.com/sites/default/files/2026-06/2025-26%20Power%20Infrastructure%20Plan.pdf",
+  "IID 92-kV CA Line Upgrade CEQAnet (MND/NOD, ISD Apr 2026): https://ceqanet.lci.ca.gov/2025060807",
+  "IID/Indio Avenue 42 Substation completion news (Oct 20, 2026; transformer bank only, line status not stated): https://kesq.com/news/2026/10/20/indio-iid-complete-major-substation-expansion-to-support-citys-growing-energy-needs",
+  "PUCT EPE monthly construction progress reports May/Jun 2025: https://interchange.puc.texas.gov/Documents/57477_180_1508111.PDF",
+  "EPE System Expansion Plan 2027-2036 (Jun 2026): https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
+  "WestConnect 2026-27 Study Plan (EPE sub-115 kV list): https://doc.westconnect.com/Documents.aspx?NID=21608&dl=1",
+  "PGE OPUC RE18 capital report Mar 2026 (South Milliken 57 kV already in research): https://edocs.puc.state.or.us/efdocs/HAQ/re18haq344889112.pdf"
  ],
  "blocked": [
   "https://www.oasis.oati.com/woa/docs/PPW/PPWdocs/PacifiCorp_Local_Transmission_System_Plan_2024-2025_Q4_Draft_Report.pdf: TLS failure against a private OATI root CA in the prior K2 sweep; not re-attempted, not bypassed"
@@ -289,10 +329,12 @@
    "ends": [
     {
      "name": "Rio Grande",
-     "state": "TX",
-     "county": "",
+     "state": "NM",
+     "county": "Do\u00f1a Ana",
      "new": false,
-     "location_basis": "no coordinates; county not stated"
+     "location_basis": "EPE's Rio Grande substation is at the Rio Grande Power Station, 3501 Doniphan, Sunland Park, NM (EPE IRP: local generation connects to the HV system 'at ... Rio Grande in Sunland Park, New Mexico'); coordinates are the EIA-860 plant point. The (TX) label in the unplaced file is wrong: the plant site was deeded to New Mexico. (https://www.epelectric.com/files/24-00260-UT-2025-09-02-EPE-Integrated-Resource-Plan-Report.pdf)",
+     "lat": 31.8047,
+     "lon": -106.5472
     },
     {
      "name": "Sunset",
@@ -304,9 +346,11 @@
    ],
    "miles_upgraded": 5,
    "in_service": "2026-05",
-   "stage": "planned",
-   "stage_basis": "EPE 2026 SEP Table 3 lists Rio Grande-Sunset 69 kV Lines 5500/5600 rebuild/reconductor with planned/actual ISD May 2026; TPPL (Oct 2026) still shows Planned, 5 mi. Completion not confirmed.",
+   "stage": "in construction",
+   "stage_basis": "PUCT monthly transmission construction progress reports (Project 57477, May and June 2025) list TL101 Rio Grande-Sunset 69 kV (two lines) and Rio Grande-Sunset North 115 kV rebuild with construction start 07/31/2019, 20% complete, no energized date, comment 'El Paso Electric and UT System negotiating location of structures'. EPE 2027-2036 System Expansion Plan (June 2026) Table 3 still shows May-26 as planned/actual ISD without confirming completion; the 2025-2034 plan warned work may run into 2027. No source found confirming energization.",
    "sources": [
+    "https://interchange.puc.texas.gov/Documents/57477_180_1508111.PDF",
+    "https://interchange.puc.texas.gov/Documents/57477_139_1498962.PDF",
     "https://www.epelectric.com/el-paso-electric/uploads/2026_epe_system_expansion_plan_2027-2036.pdf",
     "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1"
    ],
@@ -1253,6 +1297,354 @@
     "https://pscdocs.utah.gov/electric/26docs/2603535/346353UTWldfrMtgtnPln202720298-6-2026.pdf"
    ],
    "miles_new": 0
+  },
+  {
+   "key": "kv10-west-g-rmp-parowan-brian-head",
+   "name": "Parowan - Brian Head 69 kV Line Rebuild (wildfire)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "UT",
+   "utility": "Rocky Mountain Power (PacifiCorp)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Parowan",
+     "state": "UT",
+     "county": "Iron",
+     "new": false,
+     "location_basis": "HIFLD substations layer (county)"
+    },
+    {
+     "name": "Brian Head",
+     "state": "UT",
+     "county": "Iron",
+     "new": false,
+     "location_basis": "town of Brian Head, Iron County; no coordinates"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Rocky Mountain Power 2025 WMP Cost and Compliance Report (filed Utah PSC June 1, 2026), Appendix B Table B-1 'Projects Completed in 2025 with Costs Greater Than $1M' lists 'FHCA - Parowan-Brian Head 69kV Rebuild'; completion year only (2025), month not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/wildfire-mitigation/utah/UT_2025_Wildland_Fire_Cost_Compliance_Report.pdf"
+   ]
+  },
+  {
+   "key": "kv10-west-g-rmp-silver-creek-kamas",
+   "name": "Silver Creek - Kamas 46 kV Line Rebuild (wildfire)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "UT",
+   "utility": "Rocky Mountain Power (PacifiCorp)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Silver Creek",
+     "state": "UT",
+     "county": "Summit",
+     "new": false,
+     "location_basis": "Silver Creek area near Park City, Summit County; no coordinates"
+    },
+    {
+     "name": "Kamas",
+     "state": "UT",
+     "county": "Summit",
+     "new": false,
+     "location_basis": "town of Kamas, Summit County; no coordinates"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Rocky Mountain Power 2025 WMP Cost and Compliance Report (filed Utah PSC June 1, 2026), Appendix B Table B-1 'Projects Completed in 2025 with Costs Greater Than $1M' lists 'Silver Creek-Kamas 46 kV Rbld for Wildfr'; completion year only (2025), month not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/wildfire-mitigation/utah/UT_2025_Wildland_Fire_Cost_Compliance_Report.pdf"
+   ]
+  },
+  {
+   "key": "kv10-west-g-rmp-north-bench-northeast",
+   "name": "North Bench - Northeast 46 kV Line Rebuild (wildfire)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "UT",
+   "utility": "Rocky Mountain Power (PacifiCorp)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "North Bench",
+     "state": "UT",
+     "county": "Salt Lake",
+     "new": false,
+     "location_basis": "HIFLD substations layer (county)"
+    },
+    {
+     "name": "Northeast",
+     "state": "UT",
+     "county": "Salt Lake",
+     "new": false,
+     "location_basis": "HIFLD substations layer (county)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Rocky Mountain Power 2025 WMP Cost and Compliance Report (filed Utah PSC June 1, 2026), Appendix B Table B-1 'Projects Completed in 2025 with Costs Greater Than $1M' lists 'N Bench-Northeast 46kV Rbld for Wildfire'; completion year only (2025), month not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/wildfire-mitigation/utah/UT_2025_Wildland_Fire_Cost_Compliance_Report.pdf"
+   ]
+  },
+  {
+   "key": "kv10-west-g-rmp-el-monte-eden",
+   "name": "El Monte - Eden 46 kV Line Rebuild (wildfire)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "UT",
+   "utility": "Rocky Mountain Power (PacifiCorp)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "El Monte",
+     "state": "UT",
+     "county": "Weber",
+     "new": false,
+     "location_basis": "El Monte area at mouth of Ogden Canyon, Weber County; no coordinates"
+    },
+    {
+     "name": "Eden",
+     "state": "UT",
+     "county": "Weber",
+     "new": false,
+     "location_basis": "HIFLD substations layer (county)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "Rocky Mountain Power 2025 WMP Cost and Compliance Report (filed Utah PSC June 1, 2026), Appendix B Table B-1 'Projects Completed in 2025 with Costs Greater Than $1M' lists 'El Monte-Eden 46kV Rebuild for Wildfire'; completion year only (2025), month not stated.",
+   "docket": "",
+   "sources": [
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/wildfire-mitigation/utah/UT_2025_Wildland_Fire_Cost_Compliance_Report.pdf"
+   ]
+  },
+  {
+   "key": "kv10-west-g-rmp-judge-midway",
+   "name": "Judge - Midway 46 kV Line Rebuild (wildfire, 138 kV framing)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "UT",
+   "utility": "Rocky Mountain Power (PacifiCorp)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Judge",
+     "state": "UT",
+     "county": "Summit",
+     "new": false,
+     "location_basis": "Judge substation in Park City per RMP CUP application; Summit County"
+    },
+    {
+     "name": "Midway",
+     "state": "UT",
+     "county": "Wasatch",
+     "new": false,
+     "location_basis": "HIFLD substations layer (county)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 9.24,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "RMP 2025 WMP Cost and Compliance Report (June 1, 2026) Appendix B Table B-1 lists 'Judge - Midway 46kV Rebuild for Wildfire' as completed in 2025 (year only); RMP Park City page says Judge to Midway is complete. Midway City CUP packets (2023-24) give 9.24 mi pole-for-pole rebuild, operated at 46 kV on 138 kV framing.",
+   "docket": "",
+   "sources": [
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/wildfire-mitigation/utah/UT_2025_Wildland_Fire_Cost_Compliance_Report.pdf",
+    "https://www.midwaycityut.gov/wp-content/uploads/2024/05/8-Council-20240521-Regular-RMP-Info-for-Meeting.pdf",
+    "https://www.rockymountainpower.net/outages-safety/wildfire-safety/reducing-risks/park-city.html"
+   ]
+  },
+  {
+   "key": "kv10-west-g-rmp-park-city-judge-rebuild",
+   "name": "Park City - Judge 46 kV Transmission Line Rebuild (wildfire)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "UT",
+   "utility": "Rocky Mountain Power (PacifiCorp)",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Park City",
+     "state": "UT",
+     "county": "Summit",
+     "new": false,
+     "location_basis": "Park City, Summit County; no coordinates"
+    },
+    {
+     "name": "Judge",
+     "state": "UT",
+     "county": "Summit",
+     "new": false,
+     "location_basis": "Judge substation in Park City per RMP CUP application; Summit County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "RMP 2025 WMP Cost and Compliance Report (June 1, 2026) Appendix B Table B-1 lists 'Park City - Judge 46kV Rbld for Wildfire' as completed in 2025 (year only). This is the transmission rebuild; the separate 3.5 mi underbuilt-distribution undergrounding (PKC12/JUD11, 2027) is kv10-west-rmp-park-city-judge.",
+   "docket": "",
+   "sources": [
+    "https://www.pacificorp.com/content/dam/pcorp/documents/en/pacificorp/wildfire-mitigation/utah/UT_2025_Wildland_Fire_Cost_Compliance_Report.pdf"
+   ]
+  },
+  {
+   "key": "kv10-west-g-pse-kendall-nooksack",
+   "name": "Kendall - Nooksack 55 kV Line Conversion to 34.5 kV (East Whatcom 55 kV Conversion and Reliability Project)",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "WA",
+   "utility": "Puget Sound Energy",
+   "market": "West",
+   "ends": [
+    {
+     "name": "Kendall",
+     "state": "WA",
+     "county": "Whatcom",
+     "new": false,
+     "location_basis": "no coordinates; county from PSE Plan (East Whatcom)"
+    },
+    {
+     "name": "Nooksack",
+     "state": "WA",
+     "county": "Whatcom",
+     "new": false,
+     "location_basis": "no coordinates; county from PSE Plan (East Whatcom)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "2025 PSE Plan (Attachment K, Dec 16, 2025), Northern Region project 6: Kendall - Nooksack 55 kV will be converted to 34.5 kV, serving Glacier and Nooksack substations; estimated date of operation 2030 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.oasis.oati.com/woa/docs/PSEI/PSEIdocs/PSE_Plan_2025_Final.pdf"
+   ]
+  },
+  {
+   "key": "kv10-west-g-heco-wahiawa-waimano-koa-ridge",
+   "name": "Wahiawa - Waimano 46 kV Overhead Line Relocation (Koa Ridge)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "HI",
+   "utility": "Hawaiian Electric",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Wahiawa",
+     "state": "HI",
+     "county": "Honolulu",
+     "new": false,
+     "location_basis": "no coordinates; Oahu (City and County of Honolulu)"
+    },
+    {
+     "name": "Waimano",
+     "state": "HI",
+     "county": "Honolulu",
+     "new": false,
+     "location_basis": "no coordinates; Oahu (City and County of Honolulu)"
+    }
+   ],
+   "miles_new": 1.5,
+   "miles_upgraded": 0,
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "Hawaiian Electric project page: PUC Decision and Order No. 40058 (July 5, 2023, Docket 2022-0141) approved relocating ~8,000 circuit ft of the Wahiawa-Waimano 46 kV line onto 13 new steel 138 kV structures with 46 kV underbuild plus 3 new 46 kV poles; 'On December 15, 2023, the Koa Ridge overhead line relocation project was completed.' Relocation of a line segment (~1.5 mi).",
+   "docket": "2022-0141",
+   "sources": [
+    "https://www.hawaiianelectric.com/about-us/our-vision-and-commitment/investing-in-the-future/koa-ridge-46kv-overhead-line-relocation-project",
+    "https://www.hawaiianelectric.com/documents/about_us/our_vision_and_commitment/20220711_application_koa_ridge_relocation.pdf"
+   ]
+  },
+  {
+   "key": "kv10-west-g-chugach-debarr-anchorage-34kv",
+   "name": "Debarr - Anchorage 34.5 kV Line Undergrounding (east Anchorage 34.5 kV loop rebuild)",
+   "kv": 34.5,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Chugach Electric Association",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Debarr",
+     "state": "AK",
+     "county": "Anchorage",
+     "new": false,
+     "location_basis": "no coordinates; Municipality of Anchorage"
+    },
+    {
+     "name": "Anchorage",
+     "state": "AK",
+     "county": "Anchorage",
+     "new": false,
+     "location_basis": "no coordinates; Municipality of Anchorage"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "Chugach 2026-2030 Title 21 Undergrounding Plan (Apr 2026), project A-1 '35kV: Debarr Sub to Anchorage Sub': the 1950s section of Chugach's 34.5 kV loop from Anchorage Substation to Debarr Substation goes underground; $8.0M budgeted 2026 ($5.0M) and 2027 ($3.0M); completion taken as 2027 (year only, last budget year). The 2025-2029 plan had it in 2025-2026.",
+   "docket": "",
+   "sources": [
+    "https://www.chugachelectric.com/system/files/Engineering/2026-2030%20Title%2021%20CEA%20Undergrounding%20Plan%20FINAL.pdf",
+    "http://www.chugachelectric.com/system/files/Engineering/2025-2029%20Title%2021%20-%20CEA%20Undergrounding%20Plan%20FINAL.pdf"
+   ]
+  },
+  {
+   "key": "kv10-west-g-gvea-fort-wainwright-carney-69kv",
+   "name": "Fort Wainwright - Carney 69 kV Lines Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "AK",
+   "utility": "Golden Valley Electric Association",
+   "market": "Alaska and Hawaii",
+   "ends": [
+    {
+     "name": "Fort Wainwright",
+     "state": "AK",
+     "county": "Fairbanks North Star",
+     "new": false,
+     "location_basis": "no coordinates; Fairbanks North Star Borough"
+    },
+    {
+     "name": "Carney",
+     "state": "AK",
+     "county": "Fairbanks North Star",
+     "new": false,
+     "location_basis": "no coordinates; Fairbanks North Star Borough (GVEA Fairbanks sub-transmission)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "AEA 2050 Railbelt Strategic Transmission Plan (Feb 26, 2026) sec. 3.4.3, low-priority project 'Reconductor Fort Wainright to Carney 69 kV Lines' under Improve Fairbanks-area Sub-Transmission System; no date given (tied to high load growth).",
+   "docket": "",
+   "sources": [
+    "https://www.akenergyauthority.org/Portals/0/Home/2026.02.26%20AEA%202050%20RSTP%20(Final).pdf"
+   ]
   }
+ ],
+ "workarounds": [
+  "oasis.oati.com PacifiCorp LTSP (TLS failure, private OATI CA) -> opened with Parallel web_fetch; both the 2024-2025 Q4 draft and Q8 final read; no sub-115 kV line projects listed",
+  "oasis.oati.com PSE 2025 Plan (PSEI docs, same OATI private-CA TLS issue) -> read with Parallel web_fetch; one sub-115 kV project (Kendall-Nooksack 55 to 34.5 kV) added"
  ]
 }

@@ -1,6 +1,6 @@
 {
  "source": "Line Watch second nationwide sweep, new kinds of sources (Nov 16, 2026): Federal Register and federal permitting reviews (BLM, Forest Service, DOE, WAPA, BPA, USACE), RUS co-op reviews, power marketing administrations and state transmission authorities, DOE grants and loans, FERC filings, generator and large-load interconnection studies, utility investor reports, merchant developers, data-center announcements, county permits and public notices (U.S. only)",
- "checked": "2026-11-16",
+ "checked": "2026-12-08",
  "swept": [
   "AEP 2026 EEI factbook/handout: https://docs.aep.com/docs/investors/eventspresentationsandwebcasts/2026_EEI_Factbook_Final.pdf",
   "AEP 2026 Impact Report: https://docs.aep.com/docs/sustainability/2026-AEP-Impact-Report.pdf",
@@ -1182,8 +1182,11 @@
     {
      "name": "Existing Lamar DC tie / line toward Finney (SPS)",
      "state": "CO",
-     "county": "",
-     "new": false
+     "county": "Prowers",
+     "new": false,
+     "lat": 38.2067,
+     "lon": -102.52882,
+     "location_basis": "HIFLD Electric_Substations layer (local copy hifld-XX-substations.json): LAMAR HVDC TIE, CO, Prowers, 230/138 kV (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)"
     }
    ],
    "miles_new": 12,
@@ -6059,7 +6062,7 @@
      "new": true,
      "lat": 35.7539,
      "lon": -119.7446,
-     "location_basis": "PG&E coordinates 35°45'14.14\"N 119°44'40.67\"W given in CAISO notice"
+     "location_basis": "PG&E coordinates 35\u00b045'14.14\"N 119\u00b044'40.67\"W given in CAISO notice"
     }
    ],
    "miles_new": 0,
@@ -8029,7 +8032,7 @@
    "miles_upgraded": 0,
    "in_service": "",
    "stage": "proposed",
-   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AH1-503; 150 MW Storage) with POI 'KINGS FORK – CHUCKATUCK 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
+   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AH1-503; 150 MW Storage) with POI 'KINGS FORK \u2013 CHUCKATUCK 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
    "docket": "",
    "caiso_id": "",
    "sources": [
@@ -8146,7 +8149,7 @@
    "miles_upgraded": 0,
    "in_service": "",
    "stage": "proposed",
-   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AH1-266; 100 MW Solar) with POI 'CLUBHOUSE – LAKEVIEW 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
+   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AH1-266; 100 MW Solar) with POI 'CLUBHOUSE \u2013 LAKEVIEW 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
    "docket": "",
    "caiso_id": "",
    "sources": [
@@ -8814,7 +8817,7 @@
    "miles_upgraded": 0,
    "in_service": "",
    "stage": "proposed",
-   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 3 request(s) (AG2-361, AG2-362, AG2-461; 288 MW Solar/Storage) with POI 'LANEXA - DUNNSVILLE 230 kV; LANEXA – DUNNSVILLE 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
+   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 3 request(s) (AG2-361, AG2-362, AG2-461; 288 MW Solar/Storage) with POI 'LANEXA - DUNNSVILLE 230 kV; LANEXA \u2013 DUNNSVILLE 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
    "docket": "",
    "caiso_id": "",
    "sources": [
@@ -9403,7 +9406,7 @@
    "miles_upgraded": 0,
    "in_service": "",
    "stage": "proposed",
-   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AH1-267; 120 MW Solar) with POI 'PAPERMILL IND – HARMONY VILLAGE 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
+   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AH1-267; 120 MW Solar) with POI 'PAPERMILL IND \u2013 HARMONY VILLAGE 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
    "docket": "",
    "caiso_id": "",
    "sources": [
@@ -9676,7 +9679,7 @@
    "miles_upgraded": 0,
    "in_service": "",
    "stage": "planned",
-   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 8 request(s) (AD1-025, AD1-151, AG1-172, AG1-173, AG1-171, AG2-661, AH1-090, AH1-324; 670 MW Solar/Solar; Storage/Storage) with POI 'HOPEWELL - SURRY 230 kV; HOPEWELL – SURRY 230 kV; HOPEWELL-SURRY 230 kV', i.e. a tap of the existing line; status Active, Engineering and Procurement, Suspended; requested in-service date already passed or not given. No matching station in Line Watch.",
+   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 8 request(s) (AD1-025, AD1-151, AG1-172, AG1-173, AG1-171, AG2-661, AH1-090, AH1-324; 670 MW Solar/Solar; Storage/Storage) with POI 'HOPEWELL - SURRY 230 kV; HOPEWELL \u2013 SURRY 230 kV; HOPEWELL-SURRY 230 kV', i.e. a tap of the existing line; status Active, Engineering and Procurement, Suspended; requested in-service date already passed or not given. No matching station in Line Watch.",
    "docket": "",
    "caiso_id": "",
    "sources": [
@@ -9717,7 +9720,7 @@
    "miles_upgraded": 0,
    "in_service": "2028-05",
    "stage": "proposed",
-   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AH1-579; 150 MW Storage) with POI 'MARYSVILLE – HYATT 345 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service 2028-05. No matching station in Line Watch.",
+   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AH1-579; 150 MW Storage) with POI 'MARYSVILLE \u2013 HYATT 345 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service 2028-05. No matching station in Line Watch.",
    "docket": "",
    "caiso_id": "",
    "sources": [
@@ -10904,7 +10907,7 @@
    "miles_upgraded": 0,
    "in_service": "",
    "stage": "proposed",
-   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AG2-526; 100 MW Solar) with POI 'OAK GROVE – SAUNDERS DP 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
+   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 1 request(s) (AG2-526; 100 MW Solar) with POI 'OAK GROVE \u2013 SAUNDERS DP 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
    "docket": "",
    "caiso_id": "",
    "sources": [
@@ -10943,7 +10946,7 @@
    "miles_upgraded": 0,
    "in_service": "",
    "stage": "proposed",
-   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 2 request(s) (AG2-469, AI2-175; 160 MW Solar) with POI 'WESTMORELAND – OAK GROVE 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
+   "stage_basis": "PJM New Services Queue (PlanningQueues.xml, Nov 2026) lists 2 request(s) (AG2-469, AI2-175; 160 MW Solar) with POI 'WESTMORELAND \u2013 OAK GROVE 230 kV', i.e. a tap of the existing line; status Active; still in PJM's transition-cycle study, no interconnection agreement; requested in-service date already passed or not given. No matching station in Line Watch.",
    "docket": "",
    "caiso_id": "",
    "sources": [
@@ -12335,8 +12338,11 @@
     {
      "name": "Adelaide 345 kV ring bus",
      "state": "ID",
-     "county": "",
-     "new": true
+     "county": "Minidoka",
+     "new": true,
+     "lat": 42.70554,
+     "lon": -113.66871,
+     "location_basis": "HIFLD Electric_Substations layer (local copy hifld-XX-substations.json): ADELAIDE, ID, Minidoka, 345/138 kV, in service (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)"
     }
    ],
    "miles_new": 0,

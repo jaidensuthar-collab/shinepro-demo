@@ -17,13 +17,37 @@
   "SD PUC EL24-011 and NorthWestern 10-year plans: https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf",
   "East River member news: https://centralec.coop/east-river-upgrading-grid-members",
   "Prairie Land 2024 projects recap: https://www.prairielandelectric.com/2024-projects-recap-excerpt-2024-annual-report",
-  "Midwest Energy Feb 2026 newsletter: https://www.mwenergy.com/assets/documents/February_2026.pdf"
+  "Midwest Energy Feb 2026 newsletter: https://www.mwenergy.com/assets/documents/February_2026.pdf",
+  "SPP Q4 2026 QPT Appendix 1 (bus names and descriptions for unplaced 69 kV rows): https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx",
+  "SPP NTC 220963 EKC (Altamont Tap - Katy 69 kV): https://spp.org/documents/75646/ntc%20220963%20ekc.pdf",
+  "KCC Evergy TDC public workshop (24-EKCE-254-CPL / 24-EKME-253-CPL), project types only, no line names: https://estar.kcc.ks.gov/estar/ViewFile.aspx/S202401101603458807.pdf?Id=245cbf36-df60-4485-a763-6b43acbdf9cc",
+  "MO PSC EFIS EC-2024-0015 Evergy Missouri West Fayetteville 69 kV (Hwy 13) staff report and orders: https://efis.psc.mo.gov/Document/Display/761391 ; https://efis.psc.mo.gov/Document/Display/820742",
+  "AEP Transmission Blanchard - North Market and West Texarkana pages: https://aeptransmission.com/louisiana/Blanchard-NorthMarket/ ; https://aeptransmission.com/Texas/WestTexarkana/",
+  "PUCT MCPR page (reports moved to Compliance Reporting Portal after Jul 2025; CY2026 project 59164 closed): https://www.puc.texas.gov/industry/electric/reports/cpr",
+  "North Dakota Transmission Authority annual report Jul 2025-Jun 2026 (Central Power, MDU, Basin sections): https://www.ndic.nd.gov/sites/default/files/documents/Transmission-Authority/Publications/Annual-Reports/TA-Annual-Report-July-1-2025-to-June-30-2026.pdf",
+  "ND PSC PU-26-241 MDU rate case testimony (Lignite - Kincaid, Merricourt): https://www.psc.nd.gov/webdocs/case/26-0241/001-020.pdf",
+  "ND PSC PU-26-207 Central Power 2026 ten-year plan (lines over 115 kV only; none): https://www.psc.nd.gov/webdocs/case/26-0207/001-010.pdf",
+  "NDTA grant application, MDU Merricourt area sub-transmission upgrades: https://www.ndic.nd.gov/sites/www/files/documents/Transmission-Authority/Grant-Rounds--Final-Reports/Proposals/Grant%20Rounds%201-9/T-3-E-Merricourt-Area-Sub-Transmission-Upgrades.pdf",
+  "Nebraska Power Review Board meeting minutes Feb-Oct 2026: https://powerreview.nebraska.gov/minutes-may-15-2026-meeting",
+  "Southern PPD board minutes 2024-2026 (Apr/Jun/Jul/Dec 2024, Feb/Sep 2025, Mar/Apr 2026) and News magazine Nov/Dec 2024, Jul/Aug 2025: https://southernpd.com/wp-content/uploads/Dec24Minutes.pdf",
+  "SPP NTCs 220950 (AEP), 220955 (GRDA), 220974/221011 (ETEC), 220977 (WFEC), 220904 and 210661 (EREC) for end descriptions: https://spp.org/documents/75634/ntc%20220950%20aep.pdf",
+  "East River / Central Electric Aug 2025 article on Mitchell-Hanson County-Miner County work: https://centralec.coop/east-river-upgrading-grid-members",
+  "Prairie Land Electric 2024 annual report and project recap: https://prairielandelectric.com/sites/default/files/2025-04/Annual%20Report_PLE.pdf",
+  "AEP project pages for Blanchard - North Market and West Texarkana (no post-2024 status; stages left as they were): https://aeptransmission.com/Louisiana/Blanchard-NorthMarket/",
+  "WFEC 2025 annual report (line miles only): https://www.wfec.com/s/2026-Ann-Report_2026-04-20.pdf",
+  "OCC High Voltage Electric Transmission Facility Act case list (only NEOTEP 345 kV cases; no 10-114 kV): https://oklahoma.gov/occ/divisions/public-utility/energy/high-voltage-electric-transmission-facility-act.html",
+  "Dawson PPD Jun 2025 board news (34.5-to-69 kV conversion south of North Platte from Oct 2025; ends not named, not added): https://dawsonpower.com/2025/06/dawson-public-power-district-board-reviews-financial-audit-approves-key-infrastructure-upgrades",
+  "Lincoln Electric System CIP FY2024/25-2029/30 (115/345 kV only; 35 kV feeders are distribution): https://www.lincoln.ne.gov/files/sharedassets/public/v/1/planning/long-range-planning/cip/2024-30/lincoln-electric-system-2024-cip-final-version.pdf"
  ],
  "blocked": [
   "https://evergy.com/: captcha (skipped per instructions)",
   "https://govdocs.nebraska.gov/ (23rd PRB biennial report): connection reset",
   "https://interchange.puc.texas.gov/ project 57477: no SWEPCO/SPS 25.83 reports filed there after Jul/Aug 2025 (not a block; later reports not found)",
-  "https://aeptransmission.com/oklahoma/CaddoGrady/ and louisiana/KingstonGravelPoint/: 404"
+  "https://aeptransmission.com/oklahoma/CaddoGrady/ and louisiana/KingstonGravelPoint/: 404",
+  "https://estar.kcc.ks.gov/: curl TLS handshake failure (rc 35) and tunnel closed; read via Parallel web_fetch instead",
+  "https://reports.puc.texas.gov/ (PUCT MCPR public search, Mendix JavaScript app): not readable by curl; 2026 SWEPCO/SPS monthly construction reports not reached",
+  "https://evergy.com/: captcha, not touched (per instructions)",
+  "https://govdocs.nebraska.gov/: retried once (Dec 8 2026), TLS handshake failure again (curl rc 35)"
  ],
  "left_out": {
   "kv10-spp-central-city-prb4050": "City of Central City 2.2 mi 34.5-to-69 kV rebuild (PRB-4050, approved Apr 2025): approved but no in-service date stated",
@@ -201,7 +225,7 @@
     {
      "name": "South Dekalb Switch Station",
      "state": "TX",
-     "county": "",
+     "county": "Bowie",
      "new": true,
      "location_basis": "QPT: new 69 kV substation"
     },
@@ -283,7 +307,7 @@
     {
      "name": "Cleo West",
      "state": "OK",
-     "county": "",
+     "county": "Major",
      "new": false,
      "location_basis": "named in source"
     }
@@ -1013,11 +1037,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 6,
-   "in_service": "2024-12",
+   "in_service": "2025-01",
    "stage": "built",
-   "stage_basis": "Southern PPD 2024 annual report lists this segment (6 mi) in its 2024 system overview while \"nearing completion of a system-wide project converting 34.5KV sub-transmission system to 69KV\"; year only; voltage per that program.",
+   "stage_basis": "Southern PPD minutes: construction started Jul 2024 (6 mi of new sub-T with distribution underbuild, Jul 10 2024 minutes); Dec 11 2024 minutes: crew 'continues to work on the Tyler Sub to N Hampton Tap with a mid-January completion date' - so Jan 2025 is the scheduled, not confirmed, finish. Mar 18 2026 minutes: 'the Tyler sub will be converted to 69kV', so this segment may still run at 34.5 kV. Facts from search excerpts of the minutes.",
    "docket": "",
    "sources": [
+    "https://southernpd.com/wp-content/uploads/Dec24Minutes.pdf",
+    "https://southernpd.com/wp-content/uploads/July24Minutes.pdf",
+    "https://southernpd.com/wp-content/uploads/March26Minutes.pdf",
     "http://southernpd.com/wp-content/uploads/2024AnnualReport.pdf"
    ]
   },
@@ -1081,11 +1108,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 5,
-   "in_service": "2024-12",
+   "in_service": "2024-10",
    "stage": "built",
-   "stage_basis": "Southern PPD 2024 annual report lists this segment (5 mi) in its 2024 system overview while \"nearing completion of a system-wide project converting 34.5KV sub-transmission system to 69KV\"; year only; voltage per that program.",
+   "stage_basis": "NPPD energized the new 69 kV transformer at Grand Island 115 kV sub by Jun 2024 (Jun 12 2024 minutes). SPPD News Nov/Dec 2024 (issue dated 2024-10-28): new Chapman substation 2 mi west of Chapman, built over the past year, 'helps us upgrade from a 34,500-volt line to a 69,000-volt line'; Grand Island office took over Chapman service Oct 1 2024; old Platte River line to be retired summer 2025. In service by Oct 2024 is inferred, not stated. Facts from search excerpts.",
    "docket": "",
    "sources": [
+    "https://southernpd.com/wp-content/uploads/NovDec24.pdf",
+    "https://southernpd.com/wp-content/uploads/June24Minutes.pdf",
     "http://southernpd.com/wp-content/uploads/2024AnnualReport.pdf"
    ]
   },
@@ -1115,11 +1144,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 5,
-   "in_service": "2025-12",
+   "in_service": "2025-06",
    "stage": "built",
-   "stage_basis": "Southern PPD 2025 annual report lists this segment (5 mi) in its 2025 system overview while \"nearing completion of a system-wide project converting 34.5KV sub-transmission system to 69KV\"; year only; voltage per that program.",
+   "stage_basis": "Southern PPD News magazine Jul/Aug 2025 (issue dated 2025-06-24): Construction Crew 'recently completed the 5-mile conversion project to our North Hampton Substation' (line rebuild 34.5 to 69 kV); month = completed by June 2025. Dec 2024 minutes show the N Hampton - N Aurora Tap 69 kV sub-T project still in engineering; 2025 annual report lists the 5-mile segment. Mar 18 2026 minutes say the North Hampton sub 'recently got converted' to 69 kV, so 69 kV operation began about early 2026. Facts partly from search excerpts.",
    "docket": "",
    "sources": [
+    "https://southernpd.com/wp-content/uploads/JulyAug25.pdf",
+    "https://southernpd.com/wp-content/uploads/Dec24Minutes.pdf",
+    "https://southernpd.com/wp-content/uploads/March26Minutes.pdf",
     "http://southernpd.com/wp-content/uploads/2025AnnualReport.pdf"
    ]
   },
@@ -1142,7 +1174,7 @@
     {
      "name": "ONEOK liquid natural gas pump station",
      "state": "KS",
-     "county": "",
+     "county": "Cheyenne",
      "new": true,
      "location_basis": "source: new pump station"
     }
@@ -1190,6 +1222,296 @@
    "sources": [
     "https://puc.sd.gov/commission/dockets/electric/2024/el24-011/AmendApplicationRedline.pdf"
    ]
+  },
+  {
+   "key": "kv10-spp-g-cpec-kensal-glenfield",
+   "name": "Kensal - Glenfield 43.8 kV New Line",
+   "kv": 43.8,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Central Power Electric Cooperative",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Kensal",
+     "state": "ND",
+     "county": "Stutsman",
+     "new": true,
+     "location_basis": "no coordinates; county from the town of Kensal (new Kensal substation built ~2 mi NE of the old one)"
+    },
+    {
+     "name": "Glenfield",
+     "state": "ND",
+     "county": "Foster",
+     "new": false,
+     "location_basis": "no coordinates; county from the town of Glenfield"
+    }
+   ],
+   "miles_new": 16,
+   "miles_upgraded": 0,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "ND Transmission Authority 2026 annual report lists the new 16-mile Kensal - Glenfield 43.8 kV line under Central Power's long-term investments completed in 2025; the new Kensal substation was loaded in late December 2025 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.ndic.nd.gov/sites/default/files/documents/Transmission-Authority/Publications/Annual-Reports/TA-Annual-Report-July-1-2025-to-June-30-2026.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-g-cpec-kensal-tap-kensal",
+   "name": "Kensal Tap - Kensal 43.8 kV New Line",
+   "kv": 43.8,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Central Power Electric Cooperative",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Kensal Tap",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Kensal",
+     "state": "ND",
+     "county": "Stutsman",
+     "new": true,
+     "location_basis": "no coordinates; county from the town of Kensal"
+    }
+   ],
+   "miles_new": 13.5,
+   "miles_upgraded": 0,
+   "in_service": "2026-03",
+   "stage": "in construction",
+   "stage_basis": "ND Transmission Authority 2026 annual report (May 2026): the new 13.5-mile line was nearly complete with one 3,000-ft crossing of Arrowwood NWR left, planned for early 2026 (month approximate).",
+   "docket": "",
+   "sources": [
+    "https://www.ndic.nd.gov/sites/default/files/documents/Transmission-Authority/Publications/Annual-Reports/TA-Annual-Report-July-1-2025-to-June-30-2026.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-g-cpec-crooked-lake-lincoln-valley",
+   "name": "Crooked Lake - Lincoln Valley 43.8 kV New Line",
+   "kv": 43.8,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Central Power Electric Cooperative",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Crooked Lake",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Lincoln Valley",
+     "state": "ND",
+     "county": "Sheridan",
+     "new": false,
+     "location_basis": "no coordinates; county from the Lincoln Valley place name"
+    }
+   ],
+   "miles_new": 22,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "ND Transmission Authority 2026 annual report lists the new 22-mile Crooked Lake - Lincoln Valley 43.8 kV line among Central Power's projects for 2026 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.ndic.nd.gov/sites/default/files/documents/Transmission-Authority/Publications/Annual-Reports/TA-Annual-Report-July-1-2025-to-June-30-2026.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-g-cpec-rolla-rock-lake",
+   "name": "Rolla - Rock Lake 43.8 kV Line Rebuild (with Rock Lake Tap tie)",
+   "kv": 43.8,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "Central Power Electric Cooperative",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Rolla 115 kV Substation",
+     "state": "ND",
+     "county": "Rolette",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Rolla"
+    },
+    {
+     "name": "Rock Lake",
+     "state": "ND",
+     "county": "Towner",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Rock Lake"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 18.2,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "ND Transmission Authority 2026 annual report lists rebuilding the 16.2-mile Rolla - Rock Lake 43.8 kV line and the 2-mile Rock Lake Tap tie to Otter Tail's Rock Lake line (built 1967) among Central Power's projects for 2026 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.ndic.nd.gov/sites/default/files/documents/Transmission-Authority/Publications/Annual-Reports/TA-Annual-Report-July-1-2025-to-June-30-2026.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-g-cpec-woodworth-robinson-tuttle",
+   "name": "Woodworth - Robinson - Tuttle 43.8 kV Line Rebuild",
+   "kv": 43.8,
+   "project_type": "upgrade",
+   "state": "ND",
+   "utility": "Central Power Electric Cooperative",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Woodworth",
+     "state": "ND",
+     "county": "Stutsman",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Woodworth"
+    },
+    {
+     "name": "Robinson",
+     "state": "ND",
+     "county": "Kidder",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Robinson"
+    },
+    {
+     "name": "Tuttle",
+     "state": "ND",
+     "county": "Kidder",
+     "new": false,
+     "location_basis": "no coordinates; county from the city of Tuttle"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 32,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "ND Transmission Authority 2026 annual report lists rebuilding the 20-mile Woodworth - Robinson (1972) and 12-mile Robinson - Tuttle (1978) 43.8 kV lines among Central Power's projects for 2026 (year only).",
+   "docket": "",
+   "sources": [
+    "https://www.ndic.nd.gov/sites/default/files/documents/Transmission-Authority/Publications/Annual-Reports/TA-Annual-Report-July-1-2025-to-June-30-2026.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-g-mdu-merricourt-fredonia",
+   "name": "Merricourt - Fredonia 41.6 kV New Line",
+   "kv": 41.6,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Montana-Dakota Utilities",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Merricourt Transmission Substation",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Wishek - Ellendale 41.6 kV line near Fredonia (Hwy 13)",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "approved",
+   "stage_basis": "MDU grant application to the ND Transmission Authority (Jun 2025) plans a new Merricourt - Fredonia 46 kV-class line north to Hwy 13 with in-service Dec 2027; MDU's PU-26-241 testimony (Jun 2026) says the Merricourt project began construction in 2025 for end-2027 completion; the NDTA 2026 report says 2028. Stage approved (grant-funded project under way; line construction scheduled Dec 2026 - Sep 2027).",
+   "docket": "",
+   "sources": [
+    "https://www.ndic.nd.gov/sites/www/files/documents/Transmission-Authority/Grant-Rounds--Final-Reports/Proposals/Grant%20Rounds%201-9/T-3-E-Merricourt-Area-Sub-Transmission-Upgrades.pdf",
+    "https://www.ndic.nd.gov/sites/default/files/documents/Transmission-Authority/Publications/Annual-Reports/TA-Annual-Report-July-1-2025-to-June-30-2026.pdf",
+    "https://www.psc.nd.gov/webdocs/case/26-0241/001-020.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-g-mdu-merricourt-ashley",
+   "name": "Merricourt - Ashley 41.6 kV New Line",
+   "kv": 41.6,
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Montana-Dakota Utilities",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Merricourt Transmission Substation",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    },
+    {
+     "name": "Wishek - Ellendale 41.6 kV line near Ashley (Hwy 11)",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not stated in source"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "ND Transmission Authority 2026 report: the Merricourt project includes two new 42 kV lines from Merricourt to the Fredonia and Ashley areas, scheduled in service 2028 (year only); MDU's grant application describes the Merricourt - Ashley line south to Hwy 11.",
+   "docket": "",
+   "sources": [
+    "https://www.ndic.nd.gov/sites/default/files/documents/Transmission-Authority/Publications/Annual-Reports/TA-Annual-Report-July-1-2025-to-June-30-2026.pdf",
+    "https://www.ndic.nd.gov/sites/www/files/documents/Transmission-Authority/Grant-Rounds--Final-Reports/Proposals/Grant%20Rounds%201-9/T-3-E-Merricourt-Area-Sub-Transmission-Upgrades.pdf"
+   ]
+  },
+  {
+   "key": "kv10-spp-g-sppd-central-city-115-central-city",
+   "name": "Central City 115 - Central City 69 kV Line (34.5 kV rebuild to 69 kV)",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Southern Public Power District",
+   "market": "SPP",
+   "ends": [
+    {
+     "name": "Central City 115 kV Substation (NPPD)",
+     "state": "NE",
+     "county": "Merrick",
+     "new": false,
+     "location_basis": "no coordinates; PRB-4068 map shows the existing NPPD substation south of Central City, Merrick County"
+    },
+    {
+     "name": "Central City",
+     "state": "NE",
+     "county": "Merrick",
+     "new": false,
+     "location_basis": "no coordinates; PRB-4068 application is for Merrick County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.35,
+   "in_service": "2027-01",
+   "stage": "approved",
+   "stage_basis": "Southern PPD Sep 11 2025 minutes: bids for the 'Central City 115kV to Central City 69kV Transmission Line Project 302', a 4.35-mile line, awarded to Front Range Powerline. Jul 10 2024 minutes: the 69 kV conversion in the Central City area with NPPD 'should be completed in January of 2027' (planned date). PRB-4068 (filed Oct 7 2025, approved per PRB biennial report) covers 1.2 mi of this 69 kV rebuild of the existing 34.5 kV line inside Central City's service area; the City's PRB-4050 (2.2 mi, same corridor) may overlap. Minutes facts from search excerpts.",
+   "docket": "PRB-4068",
+   "sources": [
+    "https://southernpd.com/wp-content/uploads/Sept2025Minutes.pdf",
+    "https://southernpd.com/wp-content/uploads/July24Minutes.pdf",
+    "https://powerreview.nebraska.gov/sites/default/files/doc/PRB-4068%20-%20Southern%20PPD%20%281.2%20mile%2069%20kV%20in%20Merrick%20Co%29%20Application.pdf",
+    "https://nebraskalegislature.gov/FloorDocs/109/PDF/Agencies/Power_Review_Board/347_20261014-102136.pdf"
+   ]
   }
+ ],
+ "workarounds": [
+  "evergy.com (captcha) -> SPP NTC letters (EKC 220963), KCC TDC workshop filing, MO PSC EFIS EC-2024-0015; no new named Evergy 69 kV lines beyond SPP-listed rows",
+  "estar.kcc.ks.gov (TLS failure with curl) -> Parallel web_fetch read the filing",
+  "govdocs.nebraska.gov -> Nebraska Power Review Board's own pages (powerreview.nebraska.gov minutes Feb-Oct 2026, orders page): read; only 12.47 kV distribution (PRB-4074/4075) and generation (PRB-4078-G/4082-G) items, no new 34.5-69 kV lines"
  ]
 }

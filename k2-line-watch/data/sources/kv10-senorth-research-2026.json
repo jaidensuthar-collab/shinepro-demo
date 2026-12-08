@@ -20,11 +20,31 @@
   "Duke Energy transmission project pages via search excerpts: https://www.duke-energy.com/our-company/about-us/electric-transmission-projects",
   "RUS FONSI Central Electric Cobblestone Park II: https://www.rd.usda.gov/media/file/download/cobblestone-fonsi-signed-2-20-2025.pdf",
   "TVA current transmission system projects list: http://www.tva.gov/power/projects",
-  "EKPC 2026 PJM local plan submission (checked for overlap only): https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261006/20261006-informational-only---ekpc-local-plan-submission-of-supplemental-projects-for-2026.pdf"
+  "EKPC 2026 PJM local plan submission (checked for overlap only): https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261006/20261006-informational-only---ekpc-local-plan-submission-of-supplemental-projects-for-2026.pdf",
+  "EKPC 10-year plan: KY PSC Administrative Case 387, EKPC_Responses_-_Admin_387.pdf, filed Mar 31 2025 (psc.ky.gov)",
+  "EKPC long-term construction plan (2025-00208 DR1-5, Aug 2025): https://psc.ky.gov/pscecf/2025-00208/jacob.watson%40ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf",
+  "LG&E/KU OASIS transmission outage CSV: http://apps.lge-ku.com/oasis/TransOutageData/lgee_outages.csv",
+  "LG&E 2026 capital by project (2025-00114): https://psc.ky.gov/pscecf/2025-00114/rick.lovekamp%40lge-ku.com/07162025111819/15-2025_PSC_DR2_LGE_Attach_to_Q71_-_Capital_Expenditures_by_Project.pdf",
+  "KU 2026 capital by project: KY PSC Case 2025-00113, KU attachment to PSC DR2 Q71 (Capital Expenditures by Project), filed Jul 16 2025: https://psc.ky.gov/Case/ViewCaseFilings/2025-00113",
+  "KU construction projects Aug 2025 / Dec 2026 forecast (2025-00113): https://psc.ky.gov/pscecf/2025-00113/rick.lovekamp%40lge-ku.com/06132025102815/23-2025_PSC_DR1_KU_Attach_to_Q25_-_Constr_Proj.pdf",
+  "LG&E/KU 2024 IRP Vol. III (2023 TEP): https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp%40lge-ku.com/10182024014139/08-LGE_KU_2024_IRP_Volume_III.pdf",
+  "LG&E/KU 2026 Preliminary TEP Major BES (via Parallel web_fetch): https://www.oasis.oati.com/woa/docs/LGEE/LGEEdocs/2026_Preliminary_Transmission_Expansion_Plan_-_Major_BES_Projects.pdf",
+  "Amicalola EMC news Nov 18, 2025: http://www.amicalolaemc.com/about-us/news/attention-community-members-traveling-in-the-lucius-rd-cherry-log-st-area-along-highway-515-on-wednesday-november-19-2025",
+  "TECO Cass Street project page: https://www.tampaelectric.com/company/ourpowersystem/projects/cassstreetsubstation/",
+  "DOE copy of RUS ECGR environmental assessment: https://www.energy.gov/sites/default/files/2026-03/FINAL%20ECGRP%20Environmental%20Assessment.pdf",
+  "Duke Energy transmission project pages (10, via Parallel web_fetch): https://www.duke-energy.com/our-company/about-us/electric-transmission-projects",
+  "Lakeland 2026 TYSP FPSC data response (search excerpt): https://www.psc.state.fl.us/library/FILINGS/2026/02671-2026/02671-2026.pdf",
+  "GTC East Moultrie-Hwy 37 EA (search excerpt; rd.usda.gov not fetched): https://www.rd.usda.gov/media/file/download/usda-rd-east-moultrie-hwy37-ea-02262026.pdf",
+  "Georgia Power Lloyd Shoals relicensing documents: https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/lloyd-shoals-dam/LS-Project-Location.pdf",
+  "TECO 2024 rate case MFR Schedule F-8 (search excerpt): https://www.tampaelectric.com/495932/siteassets/files/rates/2024/03_mfrs/32_mfr-schedule-f-vol-iii-f3-through-f9.pdf"
  ],
  "blocked": [
   "https://www.oasis.oati.com/ (LG&E/KU OASIS, TEP and ITO documents): TLS verification failed with the proxy CA bundle (curl error 60); not bypassed",
-  "https://www.duke-energy.com/ project pages: scripted fetches returned 403 in earlier sweeps; only search-tool excerpts of these pages were used"
+  "https://www.duke-energy.com/ project pages: scripted fetches returned 403 in earlier sweeps; only search-tool excerpts of these pages were used",
+  "https://www.duke-energy.com/: HTTP 403 to curl (opened via Parallel web_fetch)",
+  "https://oasis.oati.com/LGEE/index.html: TLS failure to curl; Parallel web_fetch network_error on the index; 2025 TEP is on a login-only secure FTP",
+  "https://www.rd.usda.gov/: Akamai 'Access Denied' 403 to curl (not retried)",
+  "https://www.psc.state.ms.us/: not touched (WAF, per task)"
  ],
  "left_out": {
   "kv10-senorth-terrell-44kv-conversion": "Terrell 44 kV Line conversion (Lookout - Marshall), W200173: in service 2035, outside window",
@@ -1681,7 +1701,7 @@
    "miles_upgraded": 13,
    "in_service": "2026-12",
    "stage": "in construction",
-   "stage_basis": "Duke project page (search excerpt): rebuild about 13 mi to 100 kV standards; northern phase done summer 2026, southern phase Dec 2026.",
+   "stage_basis": "Duke project page, full page fetched via Parallel web_fetch on Dec 8, 2026 (duke-energy.com refuses curl with 403; cached copy, page date not shown): rebuild about 13 mi to 100 kV standards; northern phase done summer 2026, southern phase Dec 2026.",
    "docket": "",
    "sources": [
     "https://www.duke-energy.com/Our-Company/About-Us/Electric-Transmission-Projects/Lowe-Line-Rebuild"
@@ -1715,7 +1735,7 @@
    "miles_upgraded": 0,
    "in_service": "2026-12",
    "stage": "in construction",
-   "stage_basis": "Duke project page (search excerpt): new 100 kV line to new Henry Fork substation, completion 2026 (year only).",
+   "stage_basis": "Duke project page, full page fetched via Parallel web_fetch on Dec 8, 2026 (duke-energy.com refuses curl with 403; cached copy, page date not shown): new 100 kV line to new Henry Fork substation (Catawba County), completion 2026 (year only).",
    "docket": "",
    "sources": [
     "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/henry-fork"
@@ -1749,7 +1769,7 @@
    "miles_upgraded": 0,
    "in_service": "",
    "stage": "proposed",
-   "stage_basis": "Duke project page (search excerpt): new 100 kV line from an existing 100 kV line to a new substation on Old Hollow Rd; preferred route expected fall 2026; no in-service date.",
+   "stage_basis": "Duke project page, full page fetched via Parallel web_fetch on Dec 8, 2026 (duke-energy.com refuses curl with 403; cached copy, page date not shown): new 100 kV line from an existing 100 kV line to a new substation on Old Hollow Rd; preferred route expected fall 2026; no in-service date.",
    "docket": "",
    "sources": [
     "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/baux-mountain",
@@ -1783,8 +1803,8 @@
    "miles_new": 0,
    "miles_upgraded": 0,
    "in_service": "2028-12",
-   "stage": "proposed",
-   "stage_basis": "Duke project page (search excerpt): new 100 kV line from a new Mooresville substation to the existing line near Mazeppa Rd; completion 2028 (year only).",
+   "stage": "planned",
+   "stage_basis": "Duke project page, full page fetched via Parallel web_fetch on Dec 8, 2026 (duke-energy.com refuses curl with 403; cached copy, page date not shown): Route A selected; line construction 2027-2028, completion 2028 (year only). Stage planned now that the route is selected.",
    "docket": "",
    "sources": [
     "https://www.duke-energy.com/Our-Company/About-Us/Electric-Transmission-Projects/Highway-801-Project"
@@ -1818,7 +1838,7 @@
    "miles_upgraded": 0,
    "in_service": "2027-12",
    "stage": "in construction",
-   "stage_basis": "Duke project page (search excerpt): temporary 100 kV tap about 7.5 mi; construction Oct 2025-2026, completion 2027 (year only).",
+   "stage_basis": "Duke project page, full page fetched via Parallel web_fetch on Dec 8, 2026 (duke-energy.com refuses curl with 403; cached copy, page date not shown): temporary 100 kV tap about 7.5 mi; construction Oct 2025-2026, completion 2027 (year only).",
    "docket": "",
    "sources": [
     "https://www.duke-energy.com/our-company/grid-infrastructure/north-carolina/perth-road"
@@ -1851,8 +1871,8 @@
    "miles_new": 0,
    "miles_upgraded": 0,
    "in_service": "",
-   "stage": "proposed",
-   "stage_basis": "Duke project page (search excerpt): new 100 kV line and substation at Green Pond Rd/SC 417, rebuilding the de-energized Sock Hill-Switzer line; no date given.",
+   "stage": "planned",
+   "stage_basis": "Duke project page, full page fetched via Parallel web_fetch on Dec 8, 2026 (duke-energy.com refuses curl with 403; cached copy, page date not shown): route selected Jul 2024; new 100 kV line and substation at Green Pond Rd/SC 417 rebuilding the de-energized Sock Hill-Switzer line; no in-service date given.",
    "docket": "",
    "sources": [
     "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/big-ferguson"
@@ -1886,7 +1906,7 @@
    "miles_upgraded": 0,
    "in_service": "2028-12",
    "stage": "proposed",
-   "stage_basis": "Duke project page (search excerpt): new 100 kV line to a substation at Fork Shoals Rd/SC 418, 2027-2028 (year only, upper end used).",
+   "stage_basis": "Duke project page, full page fetched via Parallel web_fetch on Dec 8, 2026 (duke-energy.com refuses curl with 403; cached copy, page date not shown): new 100 kV line to a substation at Fork Shoals Rd/SC 418, 2027-2028 (year only, upper end used).",
    "docket": "",
    "sources": [
     "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects/harrison-bridge"
@@ -2238,11 +2258,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 8.51,
-   "in_service": "2024-03",
+   "in_service": "2029-05",
    "stage": "planned",
-   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 612, 8.51 mi, estimated implementation 3/7/2024. Completion not confirmed in any source read.",
+   "stage_basis": "KU construction-project list (Case 2025-00113): LI-167928 TEP-MOT-Etown 4-Hodgenville 0% complete at Aug 31, 2025 and still open at 0% in the Dec 31, 2026 forecast; the 2023 TEP (2024 IRP Vol. III) gave 5/30/2029. Delayed from the 3/7/2024 date in the 2024 TEP.",
    "docket": "2024-00326",
    "sources": [
+    "https://psc.ky.gov/pscecf/2025-00113/rick.lovekamp%40lge-ku.com/06132025102815/23-2025_PSC_DR1_KU_Attach_to_Q25_-_Constr_Proj.pdf",
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp%40lge-ku.com/10182024014139/08-LGE_KU_2024_IRP_Volume_III.pdf",
     "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
    ],
    "tep_id": "612"
@@ -2343,11 +2365,12 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0.61,
-   "in_service": "2025-04",
-   "stage": "planned",
-   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 1197, 0.61 mi, estimated implementation 4/16/2025. Completion not confirmed in any source read.",
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "KU construction-project list (Case 2025-00113): LI-169839 TEP-CR-CMC Tap-Paris 38% complete at Aug 31, 2025, with no spend left in the Dec 31, 2026 forecast; in-service Dec 2026 is a forecast from that filing, not confirmed.",
    "docket": "2024-00326",
    "sources": [
+    "https://psc.ky.gov/pscecf/2025-00113/rick.lovekamp%40lge-ku.com/06132025102815/23-2025_PSC_DR1_KU_Attach_to_Q25_-_Constr_Proj.pdf",
     "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
    ],
    "tep_id": "1197"
@@ -2378,11 +2401,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 7.16,
-   "in_service": "2025-05",
-   "stage": "planned",
-   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 92, 7.16 mi, estimated implementation 5/14/2025. Completion not confirmed in any source read.",
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "KU construction-project list (Case 2025-00113): 139984 TEP-CR-Middletown-Mid Valley 2% complete at Aug 31, 2025; KU 2026 capital budget $7.37M; LG&E/KU OASIS outage list (read Dec 8, 2026): Middletown-Mid Valley Simpsonville 69 kV out 6/8/2026-12/18/2026 to 'Reconductor line'. In service taken as end of outage.",
    "docket": "2024-00326",
    "sources": [
+    "https://psc.ky.gov/pscecf/2025-00113/rick.lovekamp%40lge-ku.com/06132025102815/23-2025_PSC_DR1_KU_Attach_to_Q25_-_Constr_Proj.pdf",
+    "https://psc.ky.gov/Case/ViewCaseFilings/2025-00113",
+    "http://apps.lge-ku.com/oasis/TransOutageData/lgee_outages.csv",
     "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
    ],
    "tep_id": "92"
@@ -2413,11 +2439,12 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 4.11,
-   "in_service": "2025-05",
+   "in_service": "2026-12",
    "stage": "planned",
-   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 590, 4.11 mi, estimated implementation 5/30/2025. Completion not confirmed in any source read.",
+   "stage_basis": "LG&E 2026 capital budget by project (Case 2025-00114): LI-164755 TEP-CR-Skylight-Hrmny Landing budgeted $1.49M for 2026, so the reconductor is still to be done; in service 2026 (year only, forecast). Delayed from 5/30/2025.",
    "docket": "2024-00326",
    "sources": [
+    "https://psc.ky.gov/pscecf/2025-00114/rick.lovekamp%40lge-ku.com/07162025111819/15-2025_PSC_DR2_LGE_Attach_to_Q71_-_Capital_Expenditures_by_Project.pdf",
     "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
    ],
    "tep_id": "590"
@@ -2693,11 +2720,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 7.83,
-   "in_service": "2028-05",
+   "in_service": "2027-05",
    "stage": "planned",
-   "stage_basis": "LG&E/KU 2024 Transmission Expansion Plan (KY PSC 2024-00326 attachment, Dec 2024): project 253, 7.83 mi, estimated implementation 5/30/2028.",
+   "stage_basis": "LG&E/KU OASIS outage list (read Dec 8, 2026): rebuild of circuit 6687 Skylight-Penal Farm scheduled 1/4/2027-5/23/2027; LG&E 2026 capital budget $4.33M. In service taken as end of outage (earlier than the 5/30/2028 TEP date).",
    "docket": "2024-00326",
    "sources": [
+    "http://apps.lge-ku.com/oasis/TransOutageData/lgee_outages.csv",
+    "https://psc.ky.gov/pscecf/2025-00114/rick.lovekamp%40lge-ku.com/07162025111819/15-2025_PSC_DR2_LGE_Attach_to_Q71_-_Capital_Expenditures_by_Project.pdf",
     "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp@lge-ku.com/12182024011857/10-JI_DR1_LGE_KU_Attach_to_Q23(a)_-_2024_Transmission_Expansion_Plan.pdf"
    ],
    "tep_id": "253"
@@ -2981,6 +3010,389 @@
     "https://psc.ky.gov/pscecf/2025-00311/jacob.watson%40ekpc.coop/12172025040148/EKPC_Responses_to_PSC_DR1.pdf",
     "https://psc.ky.gov/pscecf/2025-00311/jacob.watson@ekpc.coop/01152026040419/PSC_DR2_Response_5_-_Cost_Justification.pdf"
    ]
+  },
+  {
+   "key": "kv10-se-g-ekpc-davis-fayette",
+   "name": "Davis - Fayette 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "East Kentucky Power Cooperative",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Davis",
+     "state": "KY",
+     "county": "",
+     "new": false,
+     "location_basis": ""
+    },
+    {
+     "name": "Fayette",
+     "state": "KY",
+     "county": "",
+     "new": false,
+     "location_basis": ""
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.15,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "EKPC long-term construction plan filed in KY PSC Case 2025-00208 (PSC DR1 Request 5, Aug 22, 2025): rebuild of the Davis-Fayette 69 kV line, 3.15 mi, planned in service 2028-12. Not in PJM's transmission-upgrade list (checked pjm-upgrades.json).",
+   "docket": "KY PSC 2025-00208",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson%40ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ekpc-north-albany-zula",
+   "name": "North Albany - Zula 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "East Kentucky Power Cooperative",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "North Albany",
+     "state": "KY",
+     "county": "",
+     "new": false,
+     "location_basis": ""
+    },
+    {
+     "name": "Zula",
+     "state": "KY",
+     "county": "",
+     "new": false,
+     "location_basis": ""
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 10.37,
+   "in_service": "2028-12",
+   "stage": "planned",
+   "stage_basis": "EKPC long-term construction plan filed in KY PSC Case 2025-00208 (PSC DR1 Request 5, Aug 22, 2025): rebuild of the North Albany-Zula 69 kV line, 10.37 mi, planned in service 2028-12. Not in PJM's transmission-upgrade list (checked pjm-upgrades.json).",
+   "docket": "KY PSC 2025-00208",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson%40ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ekpc-bekaert-budd",
+   "name": "Bekaert - Budd 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "East Kentucky Power Cooperative",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Bekaert",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "county from town name"
+    },
+    {
+     "name": "Budd",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "county from town name"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.75,
+   "in_service": "2029-05",
+   "stage": "planned",
+   "stage_basis": "EKPC long-term construction plan filed in KY PSC Case 2025-00208 (PSC DR1 Request 5, Aug 22, 2025): rebuild of the Bekaert-Budd 69 kV line, 0.75 mi, planned in service 2029-05. Not in PJM's transmission-upgrade list (checked pjm-upgrades.json).",
+   "docket": "KY PSC 2025-00208",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson%40ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ekpc-nicholasville-holloway-jct",
+   "name": "Nicholasville - Holloway Junction 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "East Kentucky Power Cooperative",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Nicholasville",
+     "state": "KY",
+     "county": "Jessamine",
+     "new": false,
+     "location_basis": "county from town name"
+    },
+    {
+     "name": "Holloway Junction",
+     "state": "KY",
+     "county": "",
+     "new": false,
+     "location_basis": ""
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 3.13,
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "EKPC long-term construction plan filed in KY PSC Case 2025-00208 (PSC DR1 Request 5, Aug 22, 2025): rebuild of the Nicholasville-Holloway Junction 69 kV line, 3.13 mi, planned in service 2029-12. Not in PJM's transmission-upgrade list (checked pjm-upgrades.json).",
+   "docket": "KY PSC 2025-00208",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson%40ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ekpc-nicholasville-davis",
+   "name": "Nicholasville - Davis 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "East Kentucky Power Cooperative",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Nicholasville",
+     "state": "KY",
+     "county": "Jessamine",
+     "new": false,
+     "location_basis": "county from town name"
+    },
+    {
+     "name": "Davis",
+     "state": "KY",
+     "county": "",
+     "new": false,
+     "location_basis": ""
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 4.0,
+   "in_service": "2030-05",
+   "stage": "planned",
+   "stage_basis": "EKPC long-term construction plan filed in KY PSC Case 2025-00208 (PSC DR1 Request 5, Aug 22, 2025): rebuild of the Nicholasville-Davis 69 kV line, 4.0 mi, planned in service 2030-05. Not in PJM's transmission-upgrade list (checked pjm-upgrades.json).",
+   "docket": "KY PSC 2025-00208",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson%40ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ekpc-budd-logan-2-tap",
+   "name": "Budd - Logan #2 Tap 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "East Kentucky Power Cooperative",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Budd",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "county from town name"
+    },
+    {
+     "name": "Logan #2 Tap",
+     "state": "KY",
+     "county": "",
+     "new": false,
+     "location_basis": ""
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.48,
+   "in_service": "2030-05",
+   "stage": "planned",
+   "stage_basis": "EKPC long-term construction plan filed in KY PSC Case 2025-00208 (PSC DR1 Request 5, Aug 22, 2025): rebuild of the Budd-Logan #2 Tap 69 kV line, 0.48 mi, planned in service 2030-05. Not in PJM's transmission-upgrade list (checked pjm-upgrades.json).",
+   "docket": "KY PSC 2025-00208",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson%40ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ekpc-hope-frenchburg",
+   "name": "Hope - Frenchburg 69 kV Line Rebuild",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "East Kentucky Power Cooperative",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Hope",
+     "state": "KY",
+     "county": "Montgomery",
+     "new": false,
+     "location_basis": "county from town name"
+    },
+    {
+     "name": "Frenchburg",
+     "state": "KY",
+     "county": "Menifee",
+     "new": false,
+     "location_basis": "county from town name"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 11.3,
+   "in_service": "2031-08",
+   "stage": "planned",
+   "stage_basis": "EKPC long-term construction plan filed in KY PSC Case 2025-00208 (PSC DR1 Request 5, Aug 22, 2025): rebuild of the Hope-Frenchburg 69 kV line, 11.3 mi, planned in service 2031-08. Not in PJM's transmission-upgrade list (checked pjm-upgrades.json).",
+   "docket": "KY PSC 2025-00208",
+   "sources": [
+    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson%40ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ekpc-joyes-station-road-loop",
+   "name": "Joyes Station Road 69 kV Switching Station Loop-in (Bekaert - Budd)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "KY",
+   "utility": "East Kentucky Power Cooperative",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Joyes Station Road",
+     "state": "KY",
+     "county": "Shelby",
+     "new": true,
+     "location_basis": "new switching station near Budd (Shelby County) per EKPC plan"
+    },
+    {
+     "name": "Bekaert - Budd 69 kV line tap",
+     "state": "KY",
+     "county": "Shelby",
+     "new": false,
+     "location_basis": "county from town name"
+    }
+   ],
+   "miles_new": 1.1,
+   "miles_upgraded": 0,
+   "in_service": "2026-12",
+   "stage": "planned",
+   "stage_basis": "EKPC 10-year plan (KY PSC Admin Case 387 response, Mar 31, 2025): new Joyes Station Road 69 kV switching station looped into the Bekaert-Budd 69 kV line, about 1.1 mi of new line, planned 2026 (year only); still listed in the Aug 2025 long-term plan (Case 2025-00208). Not in PJM's upgrade list.",
+   "docket": "KY PSC 2025-00208",
+   "sources": [
+    "https://psc.ky.gov/ (KY PSC Administrative Case 387: EKPC_Responses_-_Admin_387.pdf, filed Mar 31 2025)",
+    "https://psc.ky.gov/pscecf/2025-00208/jacob.watson%40ekpc.coop/08222025054733/PSC_DR1_Request_5_-_Long-Term_Construction_Plan.pdf"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ku-ferguson-south-somerset",
+   "name": "Ferguson South Tap - Somerset EKPC 69 kV Reconductor",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Ferguson South Tap",
+     "state": "KY",
+     "county": "Pulaski",
+     "new": false,
+     "location_basis": "Ferguson and Somerset are in Pulaski County"
+    },
+    {
+     "name": "Somerset EKPC",
+     "state": "KY",
+     "county": "Pulaski",
+     "new": false,
+     "location_basis": "Somerset is in Pulaski County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.83,
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "LG&E/KU OASIS planned-outage list (read Dec 8, 2026): Ferguson South Tap to Somerset EKPC 69 kV out 10/19/2026-12/9/2026 to 'Reconductor line between Ferguson South & Somerset REA'. 2023 TEP in the 2024 IRP Vol. III lists the 0.83 mi 556 ACSR to 795 ACSR reconductor. In service assumed at end of outage (Dec 2026).",
+   "docket": "",
+   "sources": [
+    "http://apps.lge-ku.com/oasis/TransOutageData/lgee_outages.csv",
+    "https://psc.ky.gov/pscecf/2024-00326/rick.lovekamp%40lge-ku.com/10182024014139/08-LGE_KU_2024_IRP_Volume_III.pdf"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ku-fies-city-ken-america-2",
+   "name": "Fies City - Ken America #2 69 kV Reconductor and Structure Replacement",
+   "kv": 69,
+   "project_type": "upgrade",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Fies City",
+     "state": "KY",
+     "county": "",
+     "new": false,
+     "location_basis": ""
+    },
+    {
+     "name": "Ken America #2",
+     "state": "KY",
+     "county": "",
+     "new": false,
+     "location_basis": ""
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.22,
+   "in_service": "2027-01",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU OASIS planned-outage list (read Dec 8, 2026): Fies City-Ken America (2) 69 kV out 12/14/2026-1/15/2027 to replace 6 double-circuit lattice structures with steel monopoles and reconductor 5.22 mi. In service assumed at end of outage.",
+   "docket": "",
+   "sources": [
+    "http://apps.lge-ku.com/oasis/TransOutageData/lgee_outages.csv"
+   ]
+  },
+  {
+   "key": "kv10-se-g-ku-madisonville-loop-west",
+   "name": "Madisonville Loop West 69 kV Loop-in (Earlington North - Madisonville / Sentry Tap)",
+   "kv": 69,
+   "project_type": "new line",
+   "state": "KY",
+   "utility": "Kentucky Utilities (LG&E and KU)",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Madisonville Loop West",
+     "state": "KY",
+     "county": "Hopkins",
+     "new": true,
+     "location_basis": "Madisonville and Earlington are in Hopkins County"
+    },
+    {
+     "name": "Earlington North",
+     "state": "KY",
+     "county": "Hopkins",
+     "new": false,
+     "location_basis": "Earlington is in Hopkins County"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-02",
+   "stage": "planned",
+   "stage_basis": "LG&E/KU OASIS planned-outage list (read Dec 8, 2026): Madisonville Tap-Earlington North and Sentry Tap-Earlington North 69 kV out 12/28/2026-2/14/2027 to 'Tap new substation loop, 3rd party customer request. KYMEA' (new bus 2MADSNV LP W). Length not given. In service assumed at end of outage.",
+   "docket": "",
+   "sources": [
+    "http://apps.lge-ku.com/oasis/TransOutageData/lgee_outages.csv"
+   ]
   }
+ ],
+ "workarounds": [
+  "duke-energy.com (403) -> Parallel web_fetch opened all 10 project pages (cached copies)",
+  "oasis.oati.com LG&E/KU (TLS) -> Parallel web_fetch opened the 2026 Preliminary TEP PDF only; index and 2025 TEP still blocked (login FTP); project status taken instead from KY PSC rate-case attachments and the OASIS outage CSV on apps.lge-ku.com",
+  "rd.usda.gov (Akamai 403) -> DOE copy of the ECGR EA on energy.gov; GTC East Moultrie EA read from search excerpt only",
+  "MS PSC portal (WAF) -> still blocked (not touched); a search excerpt shows Cooperative Energy CPCN petition 2026-UA-51 (filed Jul 8, 2026) to rebuild 69 kV Line 4B Lake-Decatur and Line 5 Newton-Decatur (Scott/Newton Cos.), not added here: Cooperative Energy is MISO (kv10-misos), no in-service date, portal not opened; Cooperative Energy 2025 annual report gives only totals (10 mi new, 44 mi rebuilt in 2025)",
+  "TVA LPCs (EPB/NES/MLGW/KUB/MTE) -> no 69 kV line projects found in TVA project pages or MLGW 2025 annual report; Southern Co. 46/69 kV -> only the GTC Moultrie-Buddy Snipes rebuild (already in the research file) turned up"
  ]
 }

@@ -50,6 +50,1036 @@
    "lon": -77.19368155599994,
    "confidence": "approx",
    "basis": "HIFLD substation BOYKINS, Boykins, Southampton County VA, Dominion area, 230 kV max; the line runs south to Tunis in NC."
+  },
+  {
+   "name": "Belle Haven",
+   "state": "VA",
+   "county": "Accomack",
+   "lat": 37.5547,
+   "lon": -75.8238,
+   "confidence": "town",
+   "basis": "PJM b3134 (ODEC Kellam - Cheriton 69 kV, Eastern Shore) gives its location as 'Belle Haven, Bayview': these are Eastern Shore towns, not the Belle Haven substation in Fairfax County. Center of the town of Belle Haven (Census 2024 Gazetteer).",
+   "source": "https://www.pjm.com/planning/project-construction"
+  },
+  {
+   "name": "Bayview",
+   "state": "VA",
+   "county": "Northampton",
+   "lat": 37.3438,
+   "lon": -75.8767,
+   "confidence": "county",
+   "basis": "Center of Northampton County: PJM b3134 (ODEC Kellam - Cheriton 69 kV, Eastern Shore) gives its location as 'Belle Haven, Bayview'; Bayview is in Northampton County on Virginia's Eastern Shore.",
+   "source": "https://www.pjm.com/planning/project-construction"
+  },
+  {
+   "name": "Ovett GOAB",
+   "state": "MS",
+   "county": "Jones",
+   "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+   "lat": 31.6224,
+   "lon": -89.1685,
+   "confidence": "county",
+   "basis": "Center of Jones County: County of Ovett, MS, the town the substation is named after (Census Gazetteer place in Jones County); a MS PSC order excerpt (Docket 2025-UA-81, search excerpt only) also places the Ovett work in Jones County"
+  },
+  {
+   "name": "Ovett DP",
+   "state": "MS",
+   "county": "Jones",
+   "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+   "lat": 31.6224,
+   "lon": -89.1685,
+   "confidence": "county",
+   "basis": "Center of Jones County: County of Ovett, MS, the town the substation is named after (Census Gazetteer place in Jones County); a MS PSC order excerpt (Docket 2025-UA-81, search excerpt only) also places the Ovett work in Jones County"
+  },
+  {
+   "name": "Berlin",
+   "state": "IL",
+   "county": "Sangamon",
+   "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+   "lat": 39.7565,
+   "lon": -89.662,
+   "confidence": "county",
+   "basis": "Center of Sangamon County: County of Berlin, the town the substation is named after (2024 Census Gazetteer place point inside Sangamon County)"
+  },
+  {
+   "name": "Macomb Bkr",
+   "state": "IL",
+   "county": "McDonough",
+   "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+   "lat": 40.4566,
+   "lon": -90.6778,
+   "confidence": "county",
+   "basis": "Center of McDonough County: County of Macomb, the town the substation is named after (2024 Census Gazetteer place point inside McDonough County)"
+  },
+  {
+   "name": "Cisne Junction",
+   "state": "IL",
+   "county": "Wayne",
+   "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+   "lat": 38.4292,
+   "lon": -88.4257,
+   "confidence": "county",
+   "basis": "Center of Wayne County: County of Cisne, the town the substation is named after (2024 Census Gazetteer place point inside Wayne County)"
+  },
+  {
+   "name": "El Dara Jct",
+   "state": "IL",
+   "county": "Pike",
+   "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+   "lat": 39.6211,
+   "lon": -90.8886,
+   "confidence": "county",
+   "basis": "Center of Pike County: County of El Dara, the town the substation is named after (2024 Census Gazetteer place point inside Pike County)"
+  },
+  {
+   "name": "Rosston",
+   "state": "IN",
+   "county": "Boone",
+   "source": "https://en.wikipedia.org/wiki/Rosston,_Indiana",
+   "lat": 40.0522,
+   "lon": -86.4684,
+   "confidence": "county",
+   "basis": "Center of Boone County: Rosston is an unincorporated community in Boone County, Indiana (Wikipedia)"
+  },
+  {
+   "name": "Lebanon Industrial",
+   "state": "IN",
+   "county": "Boone",
+   "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_place_national.zip",
+   "lat": 40.0522,
+   "lon": -86.4684,
+   "confidence": "county",
+   "basis": "Center of Boone County: County of Lebanon, the town the substation is named after (2024 Census Gazetteer place point inside Boone County); paired with Rosston, also Boone County"
+  },
+  {
+   "name": "Guernsey",
+   "state": "OH",
+   "county": "Guernsey",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 40.0499,
+   "lon": -81.4969,
+   "confidence": "county",
+   "basis": "Center of Guernsey County: Named after Guernsey, OH (USGS GNIS populated place, only one in the state, Guernsey County), within 8.6 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Elk Run",
+   "state": "VA",
+   "county": "Fauquier",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 38.7358,
+   "lon": -77.8116,
+   "confidence": "county",
+   "basis": "Center of Fauquier County: Named after Elk Run, VA (USGS GNIS populated place, only one in the state, Fauquier County), within 6.6 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Catharpin",
+   "state": "VA",
+   "county": "Prince William",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 38.7053,
+   "lon": -77.4852,
+   "confidence": "county",
+   "basis": "Center of Prince William County: Named after Catharpin, VA (USGS GNIS populated place, only one in the state, Prince William County), within 4.5 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Myra",
+   "state": "KY",
+   "county": "Pike",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_KY_Text.zip",
+   "lat": 37.4634,
+   "lon": -82.3934,
+   "confidence": "county",
+   "basis": "Center of Pike County: Named after Myra, KY (USGS GNIS populated place, only one in the state, Pike County), within 6.2 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Argyle",
+   "state": "WV",
+   "county": "Logan",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_WV_Text.zip",
+   "lat": 37.8286,
+   "lon": -81.9338,
+   "confidence": "county",
+   "basis": "Center of Logan County: Named after Argyle, WV (USGS GNIS populated place, only one in the state, Logan County), within 7.2 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Thelma",
+   "state": "VA",
+   "county": "Louisa",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 37.9769,
+   "lon": -77.9647,
+   "confidence": "county",
+   "basis": "Center of Louisa County: Named after Thelma, VA (USGS GNIS populated place, only one in the state, Louisa County), within 9.2 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Fork Union",
+   "state": "VA",
+   "county": "Fluvanna",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 37.8413,
+   "lon": -78.2747,
+   "confidence": "county",
+   "basis": "Center of Fluvanna County: Named after Fork Union, VA (USGS GNIS populated place, only one in the state, Fluvanna County), within 7.8 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Tacony",
+   "state": "PA",
+   "county": "Philadelphia",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 40.0041,
+   "lon": -75.1389,
+   "confidence": "county",
+   "basis": "Center of Philadelphia County: Named after Tacony, PA (USGS GNIS populated place, only one in the state, Philadelphia County), within 5.9 km of other mapped PECO stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Tomhicken",
+   "state": "PA",
+   "county": "Luzerne",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 41.1771,
+   "lon": -75.9822,
+   "confidence": "county",
+   "basis": "Center of Luzerne County: Named after Tomhicken, PA (USGS GNIS populated place, only one in the state, Luzerne County), within 14.3 km of other mapped PPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Sycolin",
+   "state": "VA",
+   "county": "Loudoun",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 39.0884,
+   "lon": -77.6373,
+   "confidence": "county",
+   "basis": "Center of Loudoun County: Named after Sycolin, VA (USGS GNIS populated place, only one in the state, Loudoun County), within 2.2 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Orefield",
+   "state": "PA",
+   "county": "Lehigh",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 40.6097,
+   "lon": -75.5922,
+   "confidence": "county",
+   "basis": "Center of Lehigh County: Named after Orefield, PA (USGS GNIS populated place, only one in the state, Lehigh County), within 7.0 km of other mapped PPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Holland",
+   "state": "VA",
+   "county": "Suffolk",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 36.696,
+   "lon": -76.6392,
+   "confidence": "county",
+   "basis": "Center of Suffolk County: Named after Holland, VA (USGS GNIS populated place, only one in the state, Suffolk (city) County), within 14.9 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Wolf Creek",
+   "state": "OH",
+   "county": "Washington",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 39.4567,
+   "lon": -81.4921,
+   "confidence": "county",
+   "basis": "Center of Washington County: Named after Wolf Creek, OH (USGS GNIS populated place, only one in the state, Washington County), within 12.8 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Skippers",
+   "state": "VA",
+   "county": "Greensville",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 36.6806,
+   "lon": -77.5545,
+   "confidence": "county",
+   "basis": "Center of Greensville County: Named after Skippers, VA (USGS GNIS populated place, only one in the state, Greensville County), within 12.3 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Paupack",
+   "state": "PA",
+   "county": "Pike",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 41.3307,
+   "lon": -75.0311,
+   "confidence": "county",
+   "basis": "Center of Pike County: Named after Paupack, PA (USGS GNIS populated place, only one in the state, Pike County), within 4.4 km of other mapped PPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Ruther Glen",
+   "state": "VA",
+   "county": "Caroline",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 38.0312,
+   "lon": -77.3448,
+   "confidence": "county",
+   "basis": "Center of Caroline County: Named after Ruther Glen, VA (USGS GNIS populated place, only one in the state, Caroline County), within 11.7 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Pennsauken",
+   "state": "NJ",
+   "county": "Camden",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_NJ_Text.zip",
+   "lat": 39.802,
+   "lon": -74.9623,
+   "confidence": "county",
+   "basis": "Center of Camden County: Named after Pennsauken, NJ (USGS GNIS populated place, only one in the state, Camden County), within 1.6 km of other mapped PSEG stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Northwoods",
+   "state": "VA",
+   "county": "Henrico",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 37.5467,
+   "lon": -77.4117,
+   "confidence": "county",
+   "basis": "Center of Henrico County: Named after Northwoods, VA (USGS GNIS populated place, only one in the state, Henrico County), within 6.4 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Watertown",
+   "state": "OH",
+   "county": "Washington",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 39.4567,
+   "lon": -81.4921,
+   "confidence": "county",
+   "basis": "Center of Washington County: Named after Watertown, OH (USGS GNIS populated place, only one in the state, Washington County), within 14.3 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Fines Corner",
+   "state": "VA",
+   "county": "Stafford",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 38.4173,
+   "lon": -77.4524,
+   "confidence": "county",
+   "basis": "Center of Stafford County: Named after Fines Corner, VA (USGS GNIS populated place, only one in the state, Stafford County), within 8.4 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Garysville DP",
+   "state": "VA",
+   "county": "Prince George",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 37.1839,
+   "lon": -77.2336,
+   "confidence": "county",
+   "basis": "Center of Prince George County: Named after Garysville, VA (USGS GNIS populated place, only one in the state, Prince George County), within 11.9 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Sturges",
+   "state": "PA",
+   "county": "Lackawanna",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 41.4348,
+   "lon": -75.6081,
+   "confidence": "county",
+   "basis": "Center of Lackawanna County: Named after Sturges, PA (USGS GNIS populated place, only one in the state, Lackawanna County), within 2.0 km of other mapped PPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Solley",
+   "state": "MD",
+   "county": "Anne Arundel",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_MD_Text.zip",
+   "lat": 39.0028,
+   "lon": -76.6053,
+   "confidence": "county",
+   "basis": "Center of Anne Arundel County: Named after Solley, MD (USGS GNIS populated place, only one in the state, Anne Arundel County), within 8.3 km of other mapped BGE stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Jerome",
+   "state": "OH",
+   "county": "Union",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 40.2991,
+   "lon": -83.3711,
+   "confidence": "county",
+   "basis": "Center of Union County: Named after Jerome, OH (USGS GNIS populated place, only one in the state, Union County), within 9.1 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Pattonsville",
+   "state": "OH",
+   "county": "Jackson",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 39.0222,
+   "lon": -82.6158,
+   "confidence": "county",
+   "basis": "Center of Jackson County: Named after Pattonsville, OH (USGS GNIS populated place, only one in the state, Jackson County), within 9.7 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Kileville",
+   "state": "OH",
+   "county": "Madison",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 39.893,
+   "lon": -83.4047,
+   "confidence": "county",
+   "basis": "Center of Madison County: Named after Kileville, OH (USGS GNIS populated place, only one in the state, Madison County), within 4.9 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "New Post",
+   "state": "VA",
+   "county": "Spotsylvania",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 38.1856,
+   "lon": -77.6575,
+   "confidence": "county",
+   "basis": "Center of Spotsylvania County: Named after New Post, VA (USGS GNIS populated place, only one in the state, Spotsylvania County), within 6.4 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Rixlew",
+   "state": "VA",
+   "county": "Prince William",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 38.7053,
+   "lon": -77.4852,
+   "confidence": "county",
+   "basis": "Center of Prince William County: Named after Rixlew, VA (USGS GNIS populated place, only one in the state, Prince William County), within 1.9 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Greenland",
+   "state": "PA",
+   "county": "Lancaster",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 40.0371,
+   "lon": -76.2457,
+   "confidence": "county",
+   "basis": "Center of Lancaster County: Named after Greenland, PA (USGS GNIS populated place, only one in the state, Lancaster County), within 3.1 km of other mapped PPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Curdsville",
+   "state": "VA",
+   "county": "Buckingham",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 37.578,
+   "lon": -78.5249,
+   "confidence": "county",
+   "basis": "Center of Buckingham County: Named after Curdsville, VA (USGS GNIS populated place, only one in the state, Buckingham County), within 12.9 km of other mapped Dominion stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Pine Creek Tap",
+   "state": "WV",
+   "county": "Logan",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_WV_Text.zip",
+   "lat": 37.8286,
+   "lon": -81.9338,
+   "confidence": "county",
+   "basis": "Center of Logan County: Named after Pine Creek, WV (USGS GNIS populated place, only one in the state, Logan County), within 13.6 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Addison",
+   "state": "OH",
+   "county": "Gallia",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 38.826,
+   "lon": -82.3151,
+   "confidence": "county",
+   "basis": "Center of Gallia County: Named after Addison, OH (USGS GNIS populated place, only one in the state, Gallia County), within 6.5 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Conaway",
+   "state": "VA",
+   "county": "Buchanan",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_VA_Text.zip",
+   "lat": 37.2654,
+   "lon": -82.0413,
+   "confidence": "county",
+   "basis": "Center of Buchanan County: Named after Conaway, VA (USGS GNIS populated place, Buchanan County), 11.2 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Henry clay",
+   "state": "KY",
+   "county": "Pike",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_KY_Text.zip",
+   "lat": 37.4634,
+   "lon": -82.3934,
+   "confidence": "county",
+   "basis": "Center of Pike County: Named after Henry Clay, KY (USGS GNIS populated place, only one in the state, Pike County), within 9.4 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Roselms",
+   "state": "OH",
+   "county": "Paulding",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 41.1167,
+   "lon": -84.5803,
+   "confidence": "county",
+   "basis": "Center of Paulding County: Named after Roselms, OH (USGS GNIS populated place, only one in the state, Paulding County), within 14.6 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Vertrees",
+   "state": "KY",
+   "county": "Hardin",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_KY_Text.zip",
+   "lat": 37.6986,
+   "lon": -85.9646,
+   "confidence": "county",
+   "basis": "Center of Hardin County: Named after Vertrees, KY (USGS GNIS populated place, Hardin County), 14.3 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "North Baltimore",
+   "state": "OH",
+   "county": "Wood",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 41.3629,
+   "lon": -83.625,
+   "confidence": "county",
+   "basis": "Center of Wood County: Named after North Baltimore, OH (USGS GNIS populated place, only one in the state, Wood County), within 10.9 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Bohemia",
+   "state": "PA",
+   "county": "Pike",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 41.3307,
+   "lon": -75.0311,
+   "confidence": "county",
+   "basis": "Center of Pike County: Named after Bohemia, PA (USGS GNIS populated place, Pike County), 15.0 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Ortley Beach",
+   "state": "NJ",
+   "county": "Ocean",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_NJ_Text.zip",
+   "lat": 39.8922,
+   "lon": -74.2771,
+   "confidence": "county",
+   "basis": "Center of Ocean County: Named after Ortley Beach, NJ (USGS GNIS populated place, only one in the state, Ocean County), within 12.9 km of other mapped JCPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Bethel",
+   "state": "IN",
+   "county": "Delaware",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_IN_Text.zip",
+   "lat": 40.2279,
+   "lon": -85.3973,
+   "confidence": "county",
+   "basis": "Center of Delaware County: Named after Bethel, IN (USGS GNIS populated place, Delaware County), 10.8 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Fleming",
+   "state": "KY",
+   "county": "Letcher",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_KY_Text.zip",
+   "lat": 37.1222,
+   "lon": -82.8538,
+   "confidence": "county",
+   "basis": "Center of Letcher County: Named after Fleming, KY (USGS GNIS populated place, Letcher County), 21.6 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Hunlock",
+   "state": "PA",
+   "county": "Luzerne",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 41.1771,
+   "lon": -75.9822,
+   "confidence": "county",
+   "basis": "Center of Luzerne County: Named after Hunlock, PA (USGS GNIS populated place, only one in the state, Luzerne County), within 14.2 km of other mapped PPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Lancaster Jct",
+   "state": "OH",
+   "county": "Fairfield",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 39.7547,
+   "lon": -82.6324,
+   "confidence": "county",
+   "basis": "Center of Fairfield County: Named after Lancaster, OH (USGS GNIS populated place, only one in the state, Fairfield County), within 3.6 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Westerly",
+   "state": "WV",
+   "county": "Fayette",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_WV_Text.zip",
+   "lat": 38.0308,
+   "lon": -81.0819,
+   "confidence": "county",
+   "basis": "Center of Fayette County: Named after Westerly, WV (USGS GNIS populated place, only one in the state, Fayette County), within 14.2 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Magley",
+   "state": "IN",
+   "county": "Adams",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_IN_Text.zip",
+   "lat": 40.7458,
+   "lon": -84.9367,
+   "confidence": "county",
+   "basis": "Center of Adams County: Named after Magley, IN (USGS GNIS populated place, Adams County), 10.3 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Elberon",
+   "state": "NJ",
+   "county": "Monmouth",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_NJ_Text.zip",
+   "lat": 40.2664,
+   "lon": -74.2169,
+   "confidence": "county",
+   "basis": "Center of Monmouth County: Named after Elberon, NJ (USGS GNIS populated place, only one in the state, Monmouth County), within 7.1 km of other mapped JCPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Lancaster Junction",
+   "state": "OH",
+   "county": "Fairfield",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 39.7547,
+   "lon": -82.6324,
+   "confidence": "county",
+   "basis": "Center of Fairfield County: Named after Lancaster, OH (USGS GNIS populated place, only one in the state, Fairfield County), within 3.6 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Van Hiseville",
+   "state": "NJ",
+   "county": "Ocean",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_NJ_Text.zip",
+   "lat": 39.8922,
+   "lon": -74.2771,
+   "confidence": "county",
+   "basis": "Center of Ocean County: Named after Van Hiseville, NJ (USGS GNIS populated place, only one in the state, Ocean County), within 12.8 km of other mapped JCPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Herbertsville",
+   "state": "NJ",
+   "county": "Ocean",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_NJ_Text.zip",
+   "lat": 39.8922,
+   "lon": -74.2771,
+   "confidence": "county",
+   "basis": "Center of Ocean County: Named after Herbertsville, NJ (USGS GNIS populated place, Ocean County), 7.0 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Mowry",
+   "state": "PA",
+   "county": "Schuylkill",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 40.7059,
+   "lon": -76.212,
+   "confidence": "county",
+   "basis": "Center of Schuylkill County: Named after Mowry, PA (USGS GNIS populated place, Schuylkill County), 13.5 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Hunter",
+   "state": "PA",
+   "county": "Northumberland",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 40.8491,
+   "lon": -76.7104,
+   "confidence": "county",
+   "basis": "Center of Northumberland County: Named after Hunter, PA (USGS GNIS populated place, Northumberland County), 10.5 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Plainsboro",
+   "state": "NJ",
+   "county": "Middlesex",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_NJ_Text.zip",
+   "lat": 40.4386,
+   "lon": -74.4088,
+   "confidence": "county",
+   "basis": "Center of Middlesex County: Named after Plainsboro, NJ (USGS GNIS populated place, only one in the state, Middlesex County), within 14.3 km of other mapped PSEG stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Warrior Ridge",
+   "state": "PA",
+   "county": "Huntingdon",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 40.4216,
+   "lon": -77.9768,
+   "confidence": "county",
+   "basis": "Center of Huntingdon County: Named after Warrior Ridge, PA (USGS GNIS populated place, only one in the state, Huntingdon County), within 7.7 km of other mapped PENELEC stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Parlett",
+   "state": "OH",
+   "county": "Jefferson",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 40.3872,
+   "lon": -80.7626,
+   "confidence": "county",
+   "basis": "Center of Jefferson County: Named after Parlett, OH (USGS GNIS populated place, only one in the state, Jefferson County), within 11.1 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Firebrick",
+   "state": "OH",
+   "county": "Lawrence",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 38.5984,
+   "lon": -82.537,
+   "confidence": "county",
+   "basis": "Center of Lawrence County: Named after Firebrick, OH (USGS GNIS populated place, Lawrence County), 22.9 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Derby",
+   "state": "MI",
+   "county": "Berrien",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_MI_Text.zip",
+   "lat": 41.9546,
+   "lon": -86.4143,
+   "confidence": "county",
+   "basis": "Center of Berrien County: Named after Derby, MI (USGS GNIS populated place, only one in the state, Berrien County), within 14.8 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Henrietta",
+   "state": "OH",
+   "county": "Lorain",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 41.2965,
+   "lon": -82.1514,
+   "confidence": "county",
+   "basis": "Center of Lorain County: Named after Henrietta, OH (USGS GNIS populated place, only one in the state, Lorain County), within 10.1 km of other mapped ATSI stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "HAMMANSBURG",
+   "state": "OH",
+   "county": "Wood",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 41.3629,
+   "lon": -83.625,
+   "confidence": "county",
+   "basis": "Center of Wood County: Named after Hammansburg, OH (USGS GNIS populated place, only one in the state, Wood County), within 10.0 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "South Kossuth",
+   "state": "OH",
+   "county": "Auglaize",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 40.56,
+   "lon": -84.2243,
+   "confidence": "county",
+   "basis": "Center of Auglaize County: Directional name for a station by Kossuth, OH (USGS GNIS populated place, Auglaize County), 11.9 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Newby",
+   "state": "KY",
+   "county": "Madison",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_KY_Text.zip",
+   "lat": 37.7144,
+   "lon": -84.2713,
+   "confidence": "county",
+   "basis": "Center of Madison County: Named after Newby, KY (USGS GNIS populated place, only one in the state, Madison County), within 7.5 km of other mapped EKPC stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Bingen",
+   "state": "PA",
+   "county": "Northampton",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 40.7515,
+   "lon": -75.3071,
+   "confidence": "county",
+   "basis": "Center of Northampton County: Named after Bingen, PA (USGS GNIS populated place, only one in the state, Northampton County), within 7.3 km of other mapped PPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Lashley",
+   "state": "OH",
+   "county": "Noble",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 39.7684,
+   "lon": -81.4594,
+   "confidence": "county",
+   "basis": "Center of Noble County: Named after Lashley, OH (USGS GNIS populated place, Noble County), 13.6 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Mausdale",
+   "state": "PA",
+   "county": "Montour",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_PA_Text.zip",
+   "lat": 41.0349,
+   "lon": -76.6688,
+   "confidence": "county",
+   "basis": "Center of Montour County: Named after Mausdale, PA (USGS GNIS populated place, only one in the state, Montour County), within 9.9 km of other mapped PPL stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Rye Beach",
+   "state": "OH",
+   "county": "Erie",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 41.3697,
+   "lon": -82.6311,
+   "confidence": "county",
+   "basis": "Center of Erie County: Named after Rye beach, OH (USGS GNIS populated place, only one in the state, Erie County), within 9.2 km of other mapped ATSI stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "Gambrinus",
+   "state": "OH",
+   "county": "Stark",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 40.8102,
+   "lon": -81.3667,
+   "confidence": "county",
+   "basis": "Center of Stark County: Named after Gambrinus, OH (USGS GNIS populated place, Stark County), 2.2 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "York",
+   "state": "WV",
+   "county": "Mason",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_WV_Text.zip",
+   "lat": 38.7693,
+   "lon": -82.0281,
+   "confidence": "county",
+   "basis": "Center of Mason County: Named after York, WV (USGS GNIS populated place, Mason County), 7.7 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Fort Fizzle",
+   "state": "OH",
+   "county": "Holmes",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 40.5615,
+   "lon": -81.9276,
+   "confidence": "county",
+   "basis": "Center of Holmes County: Named after Fort Fizzle, OH (USGS GNIS populated place, Holmes County), 9.6 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Metham",
+   "state": "OH",
+   "county": "Coshocton",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 40.3022,
+   "lon": -81.9181,
+   "confidence": "county",
+   "basis": "Center of Coshocton County: Named after Metham, OH (USGS GNIS populated place, only one in the state, Coshocton County), within 12.9 km of other mapped AEP stations; county from the town, no station coordinates"
+  },
+  {
+   "name": "West Crawford",
+   "state": "OH",
+   "county": "Wyandot",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 40.8379,
+   "lon": -83.2998,
+   "confidence": "county",
+   "basis": "Center of Wyandot County: Directional name for a station by Crawford, OH (USGS GNIS populated place, Wyandot County), 11.8 km from the line's mapped other end; county from the town, no station coordinates"
+  },
+  {
+   "name": "Altantic",
+   "state": "NJ",
+   "county": "Monmouth",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 40.2542,
+   "lon": -74.1185,
+   "confidence": "approx",
+   "basis": "Misspelling of JCP&L's Atlantic substation; HIFLD substation ATLANTIC, Monmouth County NJ (230 kV station that also feeds the Red Bank 34.5 kV system)"
+  },
+  {
+   "name": "New Darffin",
+   "state": "KY",
+   "county": "Pike",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 37.4634,
+   "lon": -82.3934,
+   "confidence": "county",
+   "basis": "Center of Pike County: New Draffin substation replaces Draffin, 0.25 mi extension (PJM b3736.7 text); HIFLD DRAFFIN substation, Pike County KY, 46 kV"
+  },
+  {
+   "name": "Carlstad",
+   "state": "NJ",
+   "county": "Bergen",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 40.8197,
+   "lon": -74.0643,
+   "confidence": "approx",
+   "basis": "Misspelling of Carlstadt; HIFLD CARLSTADT substation, Bergen County NJ, 7.9 km from the line's mapped other end"
+  },
+  {
+   "name": "Ft Davis",
+   "state": "TX",
+   "county": "Jeff Davis",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 30.5852,
+   "lon": -103.8985,
+   "confidence": "approx",
+   "basis": "HIFLD FORT DAVIS substation, Jeff Davis County TX, 69 kV"
+  },
+  {
+   "name": "Ravenna No. 2",
+   "state": "OH",
+   "county": "Portage",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 41.1681,
+   "lon": -81.1974,
+   "confidence": "county",
+   "basis": "Center of Portage County: Ravenna (Ohio Edison/ATSI) station; HIFLD RAVENNA substation, Portage County, 5.1 km from the line's mapped other end"
+  },
+  {
+   "name": "Central Portsmouth",
+   "state": "OH",
+   "county": "Scioto",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 38.8012,
+   "lon": -82.994,
+   "confidence": "county",
+   "basis": "Center of Scioto County: AEP Central Portsmouth station in Portsmouth, Scioto County OH; HIFLD PORTSMOUTH substation 10.5 km from the line's mapped Friendship end; county only"
+  },
+  {
+   "name": "Sunbury Yard 1",
+   "state": "PA",
+   "county": "Snyder",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 40.7717,
+   "lon": -77.0695,
+   "confidence": "county",
+   "basis": "Center of Snyder County: Sunbury generating station yard at Shamokin Dam; HIFLD SUNBURY substation is in Snyder County PA"
+  },
+  {
+   "name": "Kenilworth Data Center",
+   "state": "NJ",
+   "county": "Union",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 40.6589,
+   "lon": -74.3097,
+   "confidence": "county",
+   "basis": "Center of Union County: Named for the borough of Kenilworth, Union County NJ (Census place); the line's other end, PSE&G Stanley Terrace (HIFLD), is in Union County"
+  },
+  {
+   "name": "Washington CH",
+   "state": "OH",
+   "county": "Fayette",
+   "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_OH_Text.zip",
+   "lat": 39.5601,
+   "lon": -83.456,
+   "confidence": "county",
+   "basis": "Center of Fayette County: Washington C.H. = Washington Court House, the seat of Fayette County OH"
+  },
+  {
+   "name": "Bellvue",
+   "state": "OH",
+   "county": "Huron",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 41.2833,
+   "lon": -82.834,
+   "confidence": "approx",
+   "basis": "Misspelling of Bellevue; HIFLD BELLEVUE substation, Huron County OH (only one in Ohio)"
+  },
+  {
+   "name": "Milton",
+   "state": "OH",
+   "county": "Mahoning",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 41.0128,
+   "lon": -80.778,
+   "confidence": "county",
+   "basis": "Center of Mahoning County: Ohio Edison Milton station at Lake Milton; HIFLD MILTON LAKE substation, Mahoning County, 12.9 km from the line's mapped Newton Falls end; county only"
+  },
+  {
+   "name": "KU Carrollton",
+   "state": "KY",
+   "county": "Carroll",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 38.6681,
+   "lon": -85.1729,
+   "confidence": "approx",
+   "basis": "KU Carrollton station; HIFLD CARROLLTON substation, Carroll County KY (only one in Kentucky)"
+  },
+  {
+   "name": "Whitley",
+   "state": "IN",
+   "county": "Whitley",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 41.1375,
+   "lon": -85.5097,
+   "confidence": "county",
+   "basis": "Center of Whitley County: AEP/I&M Whitley station is named for Whitley County IN; HIFLD has E. WHITLEY in Whitley County; county only"
+  },
+  {
+   "name": "E. Lancaster",
+   "state": "OH",
+   "county": "Fairfield",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 39.7547,
+   "lon": -82.6324,
+   "confidence": "county",
+   "basis": "Center of Fairfield County: AEP Ohio East/South Lancaster stations in Lancaster, Fairfield County OH (PJM text ties them to the Lancaster-Ralston 69 kV network; HIFLD WEST LANCASTER is in Fairfield County); county only"
+  },
+  {
+   "name": "S. Lancaster",
+   "state": "OH",
+   "county": "Fairfield",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 39.7547,
+   "lon": -82.6324,
+   "confidence": "county",
+   "basis": "Center of Fairfield County: AEP Ohio East/South Lancaster stations in Lancaster, Fairfield County OH (PJM text ties them to the Lancaster-Ralston 69 kV network; HIFLD WEST LANCASTER is in Fairfield County); county only"
+  },
+  {
+   "name": "ATTR 69",
+   "state": "PA",
+   "county": "Lehigh",
+   "source": "https://www.puc.pa.gov/pcdocs/1944239.pdf",
+   "lat": 40.6097,
+   "lon": -75.5922,
+   "confidence": "county",
+   "basis": "Center of Lehigh County: PA PUC order A-2026-3062204: AT&T R&D tap and new TEK Park 138/69-13 kV substation are in Upper Macungie Township, Lehigh County"
+  },
+  {
+   "name": "Tek Park 69",
+   "state": "PA",
+   "county": "Lehigh",
+   "source": "https://www.puc.pa.gov/pcdocs/1944239.pdf",
+   "lat": 40.6097,
+   "lon": -75.5922,
+   "confidence": "county",
+   "basis": "Center of Lehigh County: PA PUC order A-2026-3062204: AT&T R&D tap and new TEK Park 138/69-13 kV substation are in Upper Macungie Township, Lehigh County"
+  },
+  {
+   "name": "Katy",
+   "state": "KS",
+   "county": "Labette",
+   "source": "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx",
+   "lat": 37.1915,
+   "lon": -95.2981,
+   "confidence": "county",
+   "basis": "Center of Labette County: SPP QPT gives the to-bus as PARSONS 69 KV; SPP NTC 220963 builds the new Katy 69 kV substation for Parsons (Labette County)"
+  },
+  {
+   "name": "Hanson County",
+   "state": "SD",
+   "county": "Hanson",
+   "source": "https://centralec.coop/east-river-upgrading-grid-members",
+   "lat": 43.6747,
+   "lon": -97.7873,
+   "confidence": "county",
+   "basis": "Center of Hanson County: East River names its new county substations for their county (Kingsbury County, Miner County, Lake County subs); Central Electric/East River Aug 2025 article places the new Hanson County 115/69 kV substation east of Mitchell within its Davison-Hanson-Miner county work; SPP NTC 220904 adds the Hanson County 115 kV substation"
+  },
+  {
+   "name": "Carpenter",
+   "state": "SD",
+   "county": "Clark",
+   "source": "https://www.interconnection.fyi/project/spp-gen-2021-009",
+   "lat": 44.8583,
+   "lon": -97.7291,
+   "confidence": "county",
+   "basis": "Center of Clark County: SPP generator queue GEN-2021-009 point of interconnection text: 'Carpenter 230kV substation in Clark county, South Dakota'; Carpenter town is in Clark County, 14 mi west of Willow Lake, matching the 14-mile Carpenter - Willow Lake line (NTC 210661)"
+  },
+  {
+   "name": "Gaines County",
+   "state": "TX",
+   "county": "Gaines",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 32.7405,
+   "lon": -102.6357,
+   "confidence": "county",
+   "basis": "Center of Gaines County: HIFLD substation 'GAINES CO' (SPS area), city Seminole, county Gaines; name match on Gaines County substation (HIFLD lists 115/13.8 kV, 69 kV side not shown)"
+  },
+  {
+   "name": "Henderson REC",
+   "state": "TX",
+   "county": "Rusk",
+   "source": "https://spp.org/documents/75634/ntc%20220950%20aep.pdf",
+   "lat": 32.1032,
+   "lon": -94.7623,
+   "confidence": "county",
+   "basis": "Center of Rusk County: SPP NTC 220950: Henderson REC 69 kV substation on the Beckville - Bearcat Tap - Henderson REC - Poynter rebuild; named for Henderson, the Rusk County seat (town-name basis)"
+  },
+  {
+   "name": "Turnertown",
+   "state": "TX",
+   "county": "Rusk",
+   "source": "https://spp.org/documents/75634/ntc%20220950%20aep.pdf",
+   "lat": 32.1032,
+   "lon": -94.7623,
+   "confidence": "county",
+   "basis": "Center of Rusk County: SPP NTC 220950 expands the AEP Turnertown 69 kV substation for the new Sawmill - Turnertown line; Turnertown is an unincorporated community in Rusk County (town-name basis)"
+  },
+  {
+   "name": "Argo",
+   "state": "TX",
+   "county": "Titus",
+   "source": "https://www.spp.org/documents/75650/ntc%20220974%20etec%20.pdf",
+   "lat": 33.2098,
+   "lon": -94.969,
+   "confidence": "county",
+   "basis": "Center of Titus County: SPP NTC 220974/221011 (ETEC): Ripley - Argo 69 kV rebuild and Argo 69 kV substation expansion; Argo is an unincorporated community in Titus County (town-name basis)"
   }
  ]
 }

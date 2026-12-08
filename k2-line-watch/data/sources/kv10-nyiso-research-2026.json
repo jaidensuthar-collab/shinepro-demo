@@ -31,13 +31,45 @@
   "NYSEG Line 542/565 and Line 546 fact sheets: https://www.nyseg.com/documents/d/nyseg/phase-ii-500-series-lines-542-565-fact-sheet-pdf",
   "NYSEG Reliability Projects page (all county listings) and linked TLD 510/521/526, Van Etten 570, Circuit 590 pages: https://www.nyseg.com/ourcompany/reliableservice/reliability-projects",
   "NY DPS Active Article VII Cases table (Sept 2025): https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf",
-  "NYPA transmission plan link (returned an HTML page, not the PDF; NYPA has no sub-115 kV lines in the Gold Book): https://nypa.gov/-/media/nypa/documents/document-library/transmission/nypa-transmission-plan.pdf"
+  "NYPA transmission plan link (returned an HTML page, not the PDF; NYPA has no sub-115 kV lines in the Gold Book): https://nypa.gov/-/media/nypa/documents/document-library/transmission/nypa-transmission-plan.pdf",
+  "NYSEG/RG&E 2025 Local Transmission Plan (Dec 3, 2025), read in full via Parallel web_fetch; all firm and CLCPA projects are 115 kV+ or substation work, no 34.5/46/69 kV line projects: https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025",
+  "NYPA Transmission Plan Update, Nov 5 2026 LTP Needs (NYISO copy, read in full; only a St. Lawrence 230/115 kV autotransformer need): https://www.nyiso.com/documents/20142/59567501/06_NYPA_Transmission_Plan_Update_Needs_11_05_26.pdf/084da340-b953-86a2-22d3-7e39b9495afa",
+  "NYPA Transmission Plan Update, July 23 2025 (nypa.gov PDF text via search excerpt; all rows 115 kV+ breakers, transformers, reactors, STATCOM; no sub-115 kV lines): https://nypa.gov/-/media/nypa/documents/document-library/transmission/nypa-transmission-plan.pdf",
+  "National Grid LTP Needs, Nov 5 2026 (NYISO LTPTF; needs only, no new sub-115 kV solutions): https://www.nyiso.com/documents/20142/59567501/07_NG%20Order%201920%20Needs%20Presentation%20LTPTF.pdf/ffae737c-3025-68ff-f77c-65df0d28bf51",
+  "NYSEG/RG&E 2026 LTP Needs, Nov 5 2026 (NYISO LTPTF; needs only, solutions due Dec 14 2026): https://www.nyiso.com/documents/20142/59567501/09_2026_NYSEG_RGE_LTP_Needs.pdf/e04cd673-dcf1-6e62-484b-da0e34b18f2e",
+  "NYSEG/RG&E Capital Investment Plan Annual Variance Report 2025 (Apr 1, 2026), Appendix B item 2ax Line 880 Rebuild: https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90BF4A9D-0000-C92C-B076-BA23E922BBE9%7D",
+  "NYSEG news release on Line 880 completion (page dated Jan 30, 2025 but describes Phase II North starting July 2025): https://www.nyseg.com/w/nyseg-completes-53-million-project-updating-new-electric-lines-in-plattsburgh-area",
+  "Adirondack Park Agency permit 2020-0138R (May 21, 2025), NYSEG Line 880 rebuild, Towns of AuSable, Chesterfield, Willsboro: https://ht.apa.ny.gov/files/permits/issued/2025/05/P2020-0138R-Permit-Final.pdf",
+  "Eversource 2026 Local System Plan (TOPAC Nov 16, 2026), zip with PDF and xlsx project list, all rows read: every line project is 115 kV+ (the only sub-115 kV item, the Card-Mansfield 69 kV corridor, is converted to 115 kV); no NH 34.5 kV items: https://www.iso-ne.com/static-assets/documents/100041/a2.0_eversource_2026_lsp.zip",
+  "CTMEEC 2026 Local System Plan (TOPAC Nov 16, 2026; Groton Utilities, Norwich PU, Bozrah, Jewett City, SNEW, TTD, Mohegan), read in full: https://www.iso-ne.com/static-assets/documents/100041/a5.0_ctmeec_2026_lsp.pdf",
+  "New Hampshire Transmission 2026 LSP memo (Seabrook switchyard only, no lines): https://www.iso-ne.com/static-assets/documents/100041/a9.0_nht_2026_lsp.pdf",
+  "TOPAC Nov 16, 2026 agenda (list of 2026 LSPs): https://www.iso-ne.com/static-assets/documents/100041/a00_2026_11_16_topac_agenda.pdf",
+  "CMP CPCN petition, Greater Portland Transmission Upgrades Phase 1 (MPUC Docket 2025-00276, Sept 16, 2025, redacted copy posted by Town of Falmouth), read in full: https://www.falmouthme.org/DocumentCenter/View/2328/Attachment-to-CMP-Letter-to-Council-10302026--CMP-Petition-REDACTED-PDF",
+  "Avangrid/CMP 2026 Local System Plan (TOPAC Nov 16, 2026), Greater Portland table re-read: https://www.iso-ne.com/static-assets/documents/100041/a8.0_avangrid_2026_lsp.pdf",
+  "Town of Falmouth staff memo on the CMP Greater Portland CPCN schedule (Oct 8, 2026): https://play.champds.com/ATT/falmouthme/2026-10/58cf31ce41862a5fcfb30aa4fcaa98b15f98d000.pdf",
+  "Versant Power 2025 Chapter 330 report to the Maine PUC (Apr 1, 2025), via Parallel web_fetch: https://www.oasis.oati.com/woa/docs/MPSC/MPSCdocs/Versant_Power_2025_Chapter_330_filing.pdf",
+  "Versant Power Integrated Grid Plan (MPUC Docket 2022-00322, Jan 12, 2026), transmission solution sections: http://versantpower.com/docs/default-source/environmental/versant-power-igp-report-01122026.pdf?sfvrsn=db08dda1_1",
+  "RIE 2026 Local System Plan (TOPAC Nov 16 2026, a7.0, read in full; lines are all 115 kV, no 69 kV): https://www.iso-ne.com/static-assets/documents/100041/a7.0_rie_2026_lsp.pdf",
+  "VELCO Vermont 2026 Local System Plan (a6.0, read in full; substations only, no subtransmission line projects): https://www.iso-ne.com/static-assets/documents/100041/a6.0_velco_2026_lsp.pdf",
+  "NYSEG/RG&E 5-Year Capital Investment Plan, Apr 2026 (Line 805 project sheet, via Parallel web_fetch): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D",
+  "NYSEG Brewster division presentation to Town of Lewisboro, Nov 2023 (Line 805 Pawling - Amenia): https://www.lewisborony.gov/media/25646",
+  "Central Hudson 69 kV NED (Neversink - East Delaware) Part 102 Report, Aug 2026: https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B908D59A0-0000-C11D-9CB9-383F5333CE7F%7D",
+  "NYSEG Corning Valley Transmission Project Part 102 Report, Sep 2026 (Lines 711/712; search excerpt): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={60F6B5A0-0000-C55D-8A7E-50C02298606F}",
+  "DPS/ORES notice, Corning Regional Transmission Solution (Line 935, New Hickling), Nov 2026 (search excerpt): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B806FC7A1-0000-C22F-8F49-AD255F253FC0%7D",
+  "EIA-860 plant record for West Delaware Tunnel Plant (via gridinfo.com): https://www.gridinfo.com/plant/west-delaware-tunnel-plant/51033",
+  "GMP FY27 rate case exhibit GMP-KH-4 (TL60 46 kV refeed; no in-service date given): https://gmpsnapshot.greenmountainpower.com/wp-content/uploads/2026/01/GMP-KH-4-TD-Capital-Additions-2026%E2%80%932027.pdf",
+  "Searches (excerpts only) for Unitil NH/MA, NHEC, Eversource NH 34.5 kV, VEC, BED, WEC, VSPC GT minutes Jun 2026, NY municipals/co-ops (Jamestown BPU, Massena, Plattsburgh, Freeport), National Grid Sherman - Ashville 863: no new dated sub-115 kV line projects with named ends found"
  ],
  "blocked": [
   "https://nypa.gov/-/media/nypa/documents/document-library/transmission/nypa-transmission-plan.pdf: returned a small HTML page instead of the PDF; not read",
   "http://www.oneontasouthnyseg.com/index.htm: 301 redirect / Cloudflare page via fetch service; NYSEG Oneonta South project not read",
   "https://upstateupgrade.nationalgrid.com/: Cloudflare challenge reported by the 115 kV sweep; not retried (Mohawk Valley CGPP page seen only as a search excerpt)",
-  "https://documents.dps.ny.gov/public/MatterManagement/CaseMaster.aspx: case filing lists load by script; individual documents found by search instead"
+  "https://documents.dps.ny.gov/public/MatterManagement/CaseMaster.aspx: case filing lists load by script; individual documents found by search instead",
+  "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025: curl got HTTP/2 stream error and empty reply (HTTP/1.1); read through Parallel web_fetch instead",
+  "https://nypa.gov/-/media/nypa/documents/document-library/transmission/nypa-transmission-plan.pdf: curl now gets HTTP 404 (HTML page); text read from a search excerpt of the July 2025 version",
+  "https://www.oasis.oati.com/woa/docs/MPSC/MPSCdocs/Versant_Power_2026_Chapter_330_filing.pdf: guessed name, HTTP 404 through Parallel web_fetch; 2026 report not found",
+  "https://upstateupgrade.nationalgrid.com/: HTTP 403 with a Cloudflare 'Just a moment' challenge page; not retried or worked around",
+  "http://www.oneontasouthnyseg.com/: Cloudflare challenge in the first sweep; not touched (an indexed search excerpt of its Phase 3 fact sheet showed only 2022-2023 work, before the window)"
  ],
  "left_out": {
   "kv10-nyiso-ngrid-mortimer-golah-109": "Mortimer - Golah 109 69 kV rebuild: converted to 115 kV (Case 25-T-0235), already covered at 115 kV",
@@ -120,16 +152,18 @@
     {
      "name": "East Delaware",
      "state": "NY",
-     "county": "",
+     "county": "Sullivan",
      "new": false,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "county from gap fill: Central Hudson NED Part 102 Report (Aug 2026): the Neversink - East Delaware 69 kV line runs entirely in the Town of Neversink, Sullivan County, to the tap structure near the East Delaware Hydro Facility station on Route 55 (https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B908D59A0-0000-C11D-9CB9-383F5333CE7F%7D)"
     },
     {
      "name": "West Delaware",
      "state": "NY",
-     "county": "",
+     "county": "Sullivan",
      "new": false,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "EIA-860 record for West Delaware Tunnel Plant (Grahamsville, Sullivan County; grid voltage 69 kV; transmission owner Central Hudson); coordinates are the plant's EIA coordinates (https://www.gridinfo.com/plant/west-delaware-tunnel-plant/51033)",
+     "lat": 41.8596,
+     "lon": -74.51026
     },
     {
      "name": "Neversink",
@@ -1915,6 +1949,87 @@
    "sources": [
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D"
    ]
+  },
+  {
+   "key": "kv10-ny-g-nyseg-line-880-phase2-north",
+   "name": "Rainbow Falls - Cabot 46 kV Line 880 Rebuild, Phase II North (Rainbow Falls Substation to Structure 127)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Rainbow Falls Substation",
+     "state": "NY",
+     "county": "Clinton",
+     "new": false,
+     "location_basis": "no coordinates; APA permit places Rainbow Falls substation near AuSable Chasm, Town of AuSable, Clinton County"
+    },
+    {
+     "name": "Cabot Substation",
+     "state": "NY",
+     "county": "Essex",
+     "new": false,
+     "location_basis": "no coordinates; APA permit places the Cabot Minerals substation in the Town of Willsboro, Essex County (Phase II North itself ends at Structure 127 on the line)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 5.75,
+   "in_service": "2026-01",
+   "stage": "built",
+   "stage_basis": "NYSEG/RG&E 2025 Annual Variance Report (Apr 1, 2026): Phase II North (structure 127 to Rainbow substation, 5.7 mi, 126 new structures, 477 ACSR, OPGW) construction and commissioning completed Dec 2025, in-service date Jan 2026. This settles the conflict with the Apr 2026 five-year plan's H2 2028 date (stale text). Earlier phases (Phase 1 and Phase 2 South) were energized Aug 2023, before the window.",
+   "docket": "APA 2020-0138R",
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90BF4A9D-0000-C92C-B076-BA23E922BBE9%7D",
+    "https://www.nyseg.com/w/nyseg-completes-53-million-project-updating-new-electric-lines-in-plattsburgh-area",
+    "https://ht.apa.ny.gov/files/permits/issued/2025/05/P2020-0138R-Permit-Final.pdf"
+   ]
+  },
+  {
+   "key": "kv10-ny-g-nyseg-line-805-pawling-amenia",
+   "name": "Pawling - Amenia 46 kV Line 805 Upgrade / Full Rebuild (Brewster division)",
+   "kv": 46,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "NYSEG",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Pawling Substation",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "HIFLD substation PAWLING (Dutchess County, 41.57176, -73.59904); NYSEG calls it the Pawling 115/46 kV substation"
+    },
+    {
+     "name": "Amenia Substation",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; NYSEG Amenia substation in the Town of Amenia, Dutchess County (Brewster division)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 22,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "NYSEG/RG&E 5-Year Capital Investment Plan (Apr 1, 2026), project PRJ-003607 'NYSEG 46 kV Line 805 Upgrades - Brewster': 22-mile 46 kV line, stage Planning & Coordination, IP2 partial approval, in-service H2 2031 (given here as 2031-12); selected scope is a full rebuild on the existing centerline with 477 ACSR and OPGW ($96.1M), with $59.6M budgeted 2026-2030. Ends from NYSEG's Nov 2023 Brewster presentation ('Line 805 Pawling to Amenia Line Rebuild... 21-mile long 46kV line runs from Pawling to Amenia, with several taps and substations in between'). The first sweep left this out because the ends were not named.",
+   "docket": null,
+   "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B00B84A9D-0000-C02E-80AF-AABFC2EA588C%7D",
+    "https://www.lewisborony.gov/media/25646"
+   ]
   }
+ ],
+ "workarounds": [
+  "NYSEG/RG&E 2025 LTP (nyseg.com, refused curl) -> read in full through Parallel web_fetch; it lists only 115 kV+ lines and substation work, so no new sub-115 kV projects",
+  "NYPA transmission plan (nypa.gov returned HTML) -> NYISO LTPTF copy of the Nov 5 2026 NYPA plan update read in full, plus search-excerpt text of the July 2025 plan; neither has any line under 115 kV",
+  "ISO-NE 2026 Eversource LSP PDF (guessed URLs 404) -> found as a zip on the Nov 16, 2026 TOPAC page (a2.0_eversource_2026_lsp.zip, cited in CSC Petition 1720 interrogatory responses); read in full, no new sub-115 kV lines",
+  "oasis.oati.com Versant Chapter 330 PDFs (TLS failure via curl) -> 2025 Chapter 330 report read through Parallel web_fetch: only Line 6905 phases (already listed) and the Mullen substation / Line 4407 44-to-69 kV conversion (still no far end or date, so not added); the 2026 report was not found",
+  "Maine PUC CPCN cases -> CMP Greater Portland CPCN petition (Docket 2025-00276) read via the Town of Falmouth's posted copy; gave the ends that the first sweep lacked for 34.5 kV Sections 180, 180A, 198 and 102/104 (Section 188, Bishop St - Spring St, is 2032 in the 2026 LSP, outside the window)",
+  "upstateupgrade.nationalgrid.com (Cloudflare) -> still blocked; a search excerpt of its MVTU page shows 69/115 kV rebuilds finishing May 2034 (outside the window, already in left_out)",
+  "oneontasouthnyseg.com (Cloudflare) -> still blocked; not needed, the NYSEG capital plans on documents.dps.ny.gov cover the same projects",
+  "DPS case pages (script-loaded document lists) -> searched for the documents themselves; DPS ViewDoc PDFs opened (capital plan, Part 102 reports, variance report)"
  ]
 }
