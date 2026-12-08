@@ -19,13 +19,33 @@
   "ITC Coventry - Hager project page and Shrine project / MPSC U-22274: https://www.itc-holdings.com/projects/coventry-to-hager-120kv-rebuild/",
   "Entergy Mississippi, Louisiana and Arkansas transmission project pages and Dumas - Reed blog: https://www.entergymississippi.com/transmission",
   "LPSC filing (testimony, Mar 2026) on Entergy Louisiana rebuilds: https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=AUl4qI5mSHA%3D",
-  "Iowa Utilities Commission franchise news/search (no 115 kV new-line cases found)"
+  "Iowa Utilities Commission franchise news/search (no 115 kV new-line cases found)",
+  "MN 2025 Biennial Transmission Projects Report (MPUC E999/M-25-99, Oct 31 2025), all 115 kV project and completed tables: https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf",
+  "MISO MTEP26 ESPM ITCT proposed reliability projects, June and Sept 2026, and ESPM minutes Sept 3 2026: https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf ; https://cdn.misoenergy.org/20260602%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects%20ITCT_UPDATED760657.pdf ; https://cdn.misoenergy.org/2027%20ESPM%20Minutes%2020260903781379.pdf",
+  "MISO MTEP26 WSPM ATC/DPC/NWEC/RPU proposed projects (Sept 4 2026): https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf",
+  "MISO MTEP26 SSPM Louisiana (Sept 4 2026, updated 9/8) and Arkansas (Feb and June 2026): https://cdn.misoenergy.org/20260904%20SSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Project%20-%20LA%20UPDATED779432.pdf ; https://cdn.misoenergy.org/20260603%20SSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects%20AR761218.pdf ; https://cdn.misoenergy.org/20260211%20SSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects%20AR740736.pdf",
+  "ATC 10-Year Assessment Q2 2026 project list, 2025 Zone 1 list, Table PR-1 completed projects, NCWRP page: http://www.atc10yearplan.com/wp-content/uploads/2026/10/TYA-2026-Q2-of-2026-Updated-Project-List-10012026_INTERIM.pdf ; http://www.atc10yearplan.com/wp-content/uploads/2025/11/TYA-2025-Zone-1-Projects.pdf ; http://www.atc10yearplan.com/wp-content/uploads/2026/11/Table-PR-1-Completed-Since-Last-Report-TYA-2026.pdf ; https://www.atcllc.com/project/north-central-wisconsin-reliability",
+  "Entergy Long Term Transmission Plan status reports 2024-2026 (EAL/EML/ELL 115 kV rows, read through web-search excerpts): https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf ; https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2026_Final.pdf ; https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_January_February_March_2026_Final.pdf ; https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_October_November_December_2025_Final.pdf ; https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2025.pdf",
+  "Entergy Arkansas Frazier Pike news and Arkansas Democrat-Gazette: http://www.entergy.com/news/ribbon-cutting-celebrates-new-frazier-pike-substation ; https://www.arkansasonline.com/news/2026/sep/02/entergy-to-mark-completion-of-the-port-of-little",
+  "MS PSC Cooperative Energy CPCN filings 2023-UA-20, 2023-UA-61, 2023-UA-131 and July 2023 Commissioner newsletter (filings read through search excerpts): https://ctsportal.psc.ms.gov/portal/ViewFile?fileId=MwM42XyPNUs%3D ; https://ctsportal.psc.ms.gov/portal/ViewFile?fileId=VtRlpuV2Vys%3D ; https://ctsportal.psc.ms.gov/portal/ViewFile?fileId=uFxioQ2Liek%3D ; https://www.psc.ms.gov/sites/default/files/2023-07/FromtheDeskOfBB_CommissionOpensReviewofEntergyMSStormResponse.pdf",
+  "OTP SD PUC EL26-034 TCR petition, OTP transmission page, OTP SD/ND 2026 ten-year plans, Xcel SD 2026 ten-year plan: https://puc.sd.gov/commission/dockets/electric/2026/EL26-034/Petition.pdf ; https://www.otpco.com/about-us/transmission-and-distribution?page=0 ; https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf ; https://www.psc.nd.gov/webdocs/case/26-0256/001-010.pdf ; https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf",
+  "LPSC filings and minutes on 1803 Electric Cooperative (no 115 kV line certifications found); MISO queue J3839 (Marion SS, Union Parish): https://www.interconnection.fyi/project/miso-j3839",
+  "Arkansas PSC 26-002-U Entergy Wrightsville lines (duplicate of loaded MTEP25 50668/50669, skipped)",
+  "Iowa: IUC franchise news and ITC Midwest/MidAmerican/Alliant project pages (no new 115 kV lines in window found)",
+  "HIFLD Electric Substations layer (name/state queries for all unplaced ends): https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0"
  ],
  "blocked": [
   "www.misoenergy.org MTEP planning pages: Cloudflare 'Just a moment' challenge (HTTP 403)",
   "MISO MTEP Appendix A Status Report xlsx (cdn.misoenergy.org ...Status%20Report575959.xlsx): HTTP 403 / fetch timeout",
   "MISO MTEP26 draft Appendix A xlsx (cdn.misoenergy.org ...Draft791708.xlsx): HTTP 403 / fetch timeout",
-  "MISO MTEP26 Report draft zip (cdn.misoenergy.org ...Draft784746.zip): HTTP 403"
+  "MISO MTEP26 Report draft zip (cdn.misoenergy.org ...Draft784746.zip): HTTP 403",
+  "www.misoenergy.org planning pages: Cloudflare challenge (not bypassed)",
+  "MISO MTEP26 draft Appendix A xlsx (cdn.misoenergy.org ...Draft791708.xlsx) and MTEP26 report draft zip: HTTP 403 AccessDenied",
+  "MS PSC ctsportal.psc.ms.gov ViewFile: AWS WAF challenge (HTTP 202); filings cited only from search excerpts",
+  "oasis.oati.com Entergy status report PDFs: TLS verification failure with system and proxy CA bundles; cited only from search excerpts",
+  "Iowa Utilities Commission EFS docket search: login required",
+  "ATC TYA 2026 Q1 project list PDF: HTTP 503",
+  "OpenStreetMap Overpass (overpass-api.de reset, kumi/private.coffee DB errors, mail.ru 504); Nominatim returns no substations"
  ],
  "left_out": {
   "kv115-miso-enrico-fermi-toll-road-shoal": "MTEP18 14007 shows M4 (in service) but with ISD 2026-04-01 on the 1/15/2025 list; contradictory, no energization date.",
@@ -45,7 +65,9 @@
   "kv115-miso-cleveland-sheas-lake": "ITCM 25345 operated at 69 kV.",
   "kv115-miso-not-in-board-pdf": "ITC 25219 Sunbird - Colorado and AECC 50135 Lewisville West are in the June 2024 draft but not in the Board-approved MTEP24 list.",
   "kv115-miso-otp-nd-extenda-life": "OTP ND plan lists 115 kV Extenda-Life/rebuild candidates (Fairmount - Traverse, Harvey - Balta, Wahpeton - Fairmount) with no dates or commitment.",
-  "kv115-miso-entergy-texas": "Entergy Texas plans found were 138/230/500 kV; no 115 kV."
+  "kv115-miso-entergy-texas": "Entergy Texas plans found were 138/230/500 kV; no 115 kV.",
+  "kv115-miso-lawndale-bass-lake": "Lawndale tap - Lawndale #2 115 kV line: 2025 MN Biennial Transmission Projects Report completed-projects table lists 2021-TC-N5 Lawndale - Bass Lake 115 kV Line as CANCELED. https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf (gap fill, Dec 8 2026)",
+  "kv115-miso-toll-road-vital": "Toll Road - Vital 120 kV rebuild: MISO ESPM Sept 3, 2026 lists MTEP 50851 Rebuild Toll Road - Vital 120 kV with expected ISD 06/01/2032, after the Dec 2031 window. https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf (gap fill, Dec 8 2026)"
  },
  "projects": [
   {
@@ -813,13 +835,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 13.9,
-   "in_service": "",
+   "in_service": "2026-04",
    "stage": "built",
-   "stage_basis": "Entergy blog post dated Feb 12, 2026 says the 13.9-mile Dumas - Reed rebuild is complete; the energization date is not stated. MTEP project 19911 (MTEP23 Appendix A, ISD 2025-06-01).",
+   "stage_basis": "Entergy Long Term Transmission Plan status report (July 1, 2026): 21-EAL-001 MTEP 19911 Dumas - Reed 115 kV rebuild, In Service, actual ISD 4/10/2026 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification). Entergy blog Feb 12, 2026 called the 13.9-mile rebuild complete.",
    "docket": "",
    "sources": [
     "https://www.entergy.com/blog/dumas-to-reed-transmission-project-boosts-reliability-in-major-win-for-customers",
-    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2026_Final.pdf"
    ],
    "mtep_id": "19911"
   },
@@ -835,14 +858,14 @@
     {
      "name": "Big Stone",
      "state": "SD",
-     "county": "",
+     "county": "Grant",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
     {
      "name": "Milbank 115/12.5 kV substation",
      "state": "SD",
-     "county": "",
+     "county": "Grant",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
@@ -928,19 +951,20 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 5,
-   "in_service": "2025-12",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. MTEP22 rows: 2.5 mi Hibbing - Virginia segment rebuild and 2.5 mi Hibbing - 44 Line Tap rebuild; related MTEP20 project 15593 (25 Line upgrade, ISD 2025-12-31). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "in_service": "2029-12",
+   "stage": "planned",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): 25 Line Rebuild is MTEP 25281 (2024/B) targeting in service in 2029 (year only); not yet permitted or under construction.",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx",
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "21605"
   },
   {
    "key": "kv115-miso-mesaba-junction-babbitt",
-   "name": "Mesaba Junction - Babbitt 115 kV (137 Line extension)",
+   "name": "Babbitt 115 kV Project (re-scoped Mesaba Junction - Babbitt 115 kV)",
    "kv": 115,
    "project_type": "new line",
    "state": "MN",
@@ -964,12 +988,13 @@
    ],
    "miles_new": 8,
    "miles_upgraded": 0,
-   "in_service": "2025-03",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2025-03-31. About 8 mi new. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "in_service": "2030-12",
+   "stage": "planned",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): the earlier Mesaba Junction - Babbitt project was withdrawn and replaced by the Babbitt 115 kV Project (2025-NE-N12, MTEP 50769, 2025/B); CON/route application planned for 2026, construction from 2027, in service by end of 2030 (year only). Scope and mileage may differ from the original 8 mi.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "21686"
   },
@@ -1062,19 +1087,21 @@
     {
      "name": "Delta SES - Shelby 115 kV line",
      "state": "MS",
-     "county": "",
+     "county": "Bolivar",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2024-07",
+   "in_service": "",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2024-07-01. Mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "MS PSC (July 2023 Commissioner newsletter) approved the Cooperative Energy / Delta Electric Power Association 115 kV line and switching station in Bolivar County ($5.755M). Entergy status report (Oct 1, 2026): 22-EMI-003 MTEP 22345 East Winstonville Delivery Point (Cooperative Energy Project), 4-Detailed Engineering, \"Needing information from CE\" (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification). No current ISD; the 2024-07 MTEP date has passed.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx",
+    "https://www.psc.ms.gov/sites/default/files/2023-07/FromtheDeskOfBB_CommissionOpensReviewofEntergyMSStormResponse.pdf",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf"
    ],
    "mtep_id": "22345"
   },
@@ -1174,12 +1201,15 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 3.7,
-   "in_service": "2024-06",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "MISO ESPM June and Sept 2026 present MTEP 50892 St. Antoine - Waterman 120 kV (ISD 6/30/2031) as the alternative to the Cato/Corktown - Waterman reconductors; ESPM Sept 3, 2026 minutes say DTE expects MTEP 17999 to be redesignated Appendix B if 50892 is approved. No current ISD.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx",
+    "https://cdn.misoenergy.org/20260602%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects%20ITCT_UPDATED760657.pdf",
+    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf",
+    "https://cdn.misoenergy.org/2027%20ESPM%20Minutes%2020260903781379.pdf"
    ],
    "mtep_id": "17999"
   },
@@ -1209,12 +1239,15 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 4.43,
-   "in_service": "2026-06",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP22 Appendix A (approved by the MISO Board) with expected ISD 2026-06-01. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "MISO ESPM June and Sept 2026 present MTEP 50892 St. Antoine - Waterman 120 kV (ISD 6/30/2031) as the alternative to the Cato/Corktown - Waterman reconductors; ESPM Sept 3, 2026 minutes say DTE expects MTEP 21745 to be redesignated Appendix B if 50892 is approved. No current ISD.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval626708.xlsx",
+    "https://cdn.misoenergy.org/20260602%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects%20ITCT_UPDATED760657.pdf",
+    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf",
+    "https://cdn.misoenergy.org/2027%20ESPM%20Minutes%2020260903781379.pdf"
    ],
    "mtep_id": "21745"
   },
@@ -1244,12 +1277,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2026-06",
+   "in_service": "2029-01",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2026-06-01. Also rebuild Redwood - Ft Redwood; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "Entergy status report (Oct 1, 2026): 23-CE-004 MTEP 23786 Ft Redwood - Rawhide 115kV Line (Cooperative Energy), 2-Project Scope/Selection, ISD 1/1/2029 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification).",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf"
    ],
    "mtep_id": "23786"
   },
@@ -1272,7 +1306,7 @@
     {
      "name": "Northeast Devils Lake 115/12.5 kV substation",
      "state": "ND",
-     "county": "",
+     "county": "Ramsey",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
@@ -1308,20 +1342,22 @@
     {
      "name": "New switching station on Big Stone - Marietta 115 kV",
      "state": "SD",
-     "county": "",
+     "county": "Lac qui Parle",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
    ],
    "miles_new": 15,
    "miles_upgraded": 0,
-   "in_service": "2026-12",
-   "stage": "in construction",
-   "stage_basis": "OTP SD Ten-Year Plan 2026 says OTP is constructing phase 2 (about 15 mi) with completion expected at the end of 2026 (year only). MTEP23 project 23936 (ISD 2026-12-31).",
+   "in_service": "2026-06",
+   "stage": "built",
+   "stage_basis": "OTP SD PUC petition EL26-034 (Nov 2, 2026): \"OTP placed Phase 2 in service in June 2026\" with closeout continuing into 2027. OTP project page says the Milbank Area Reliability Project was completed Sept 9, 2026, including the line to a new breaker station in Lac qui Parle County, MN.",
    "docket": "",
    "sources": [
     "https://puc.sd.gov/commission/commissionaction/10yearplan/OTP2026.pdf",
-    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+    "https://puc.sd.gov/commission/dockets/electric/2026/EL26-034/Petition.pdf",
+    "https://www.otpco.com/about-us/transmission-and-distribution?page=0"
    ],
    "mtep_id": "23936"
   },
@@ -1351,12 +1387,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2024-06",
+   "in_service": "2027-01",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. Mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "Entergy status report (Oct 1, 2026): 23-CE-003 MTEP 23941 Silver Creek Delivery Point (Cooperative Energy), 3-Project Definition, ISD 1/1/2027 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification).",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf"
    ],
    "mtep_id": "23941"
   },
@@ -1527,11 +1564,12 @@
    "miles_new": 0,
    "miles_upgraded": 35,
    "in_service": "2024-12",
-   "stage": "in construction",
-   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-12-31. MTEP23 plan status was 'Under Construction'. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage": "built",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): completed-projects table lists 40 Line Rebuild (2023-NE-N2) as completed in 2024 (year only).",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "22909"
   },
@@ -1561,12 +1599,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 3.4,
-   "in_service": "2023-12",
+   "in_service": "2026-08",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2023-12-15. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): Line 0893 North Star Steel - Battle Creek reconductor planned in service by August 2026; no energization confirmation found.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "23458"
   },
@@ -1596,12 +1635,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 3.4,
-   "in_service": "2023-12",
+   "in_service": "2026-08",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2023-12-15. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): Line 0892 Red Rock - Battle Creek reconductor planned in service by August 2026; no energization confirmation found.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "23473"
   },
@@ -1631,12 +1671,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 7,
-   "in_service": "2024-12",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-12-31. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "in_service": "2023-12",
+   "stage": "built",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): completed-projects table lists Line 0822 (2023-TC-N30) as completed in 2023 (year only); exact month unknown, so it may fall just before the Dec 2023 window start.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "23476"
   },
@@ -1666,12 +1707,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 3,
-   "in_service": "2024-06",
+   "in_service": "",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-06-01. About 2 + 1 mi. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "Xcel Energy SD Biennial Ten-Year Plan (June 30, 2026), proposed facilities not yet in operation: \"Rebuild 2 miles 115 kV Cherry Creek - Great Plains\". Not built by mid-2026; no new date. MTEP23 Appendix A 23508 (ISD 2024-06).",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
+    "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx",
+    "https://puc.sd.gov/commission/commissionaction/10yearplan/Xcel2026.pdf"
    ],
    "mtep_id": "23508"
   },
@@ -1722,7 +1764,7 @@
     {
      "name": "Whiting Ave - Okray 115 kV line",
      "state": "WI",
-     "county": "",
+     "county": "Portage",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -1737,11 +1779,13 @@
    "miles_new": 0.3,
    "miles_upgraded": 0,
    "in_service": "2025-12",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2025-12-31. About 0.3 mi. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage": "built",
+   "stage_basis": "ATC 10-Year Assessment 2026 Table PR-1 (projects completed since last report, as of Oct 15, 2026) lists Tommy's Turnpike new substation (B-106 extension); the 2025 Zone 1 list gave ISD Dec-25, so 2025-12 is the planned month, not a confirmed energization date.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/20231207%20Board%20of%20Directors%20Item%2009a%20MTEP23%20Executive%20Summary%20Appendix%20A%20Appendix%20F631059.pdf"
+    "https://cdn.misoenergy.org/20231207%20Board%20of%20Directors%20Item%2009a%20MTEP23%20Executive%20Summary%20Appendix%20A%20Appendix%20F631059.pdf",
+    "http://www.atc10yearplan.com/wp-content/uploads/2026/11/Table-PR-1-Completed-Since-Last-Report-TYA-2026.pdf",
+    "http://www.atc10yearplan.com/wp-content/uploads/2025/11/TYA-2025-Zone-1-Projects.pdf"
    ],
    "mtep_id": "24475"
   },
@@ -1771,12 +1815,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2024-05",
+   "in_service": "2028-05",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP23 Appendix A (approved by the MISO Board) with expected ISD 2024-05-01. Generator-interconnection cut-in; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "Entergy status report (Oct 1, 2026): 22-EML-007 MTEP 23518 Dundee 115 kV SS cut-in on Tunica - Lula 115 kV (J1440), 4-Detailed Engineering, projected ISD 5/1/2028 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification).",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/20231207%20Board%20of%20Directors%20Item%2009a%20MTEP23%20Executive%20Summary%20Appendix%20A%20Appendix%20F631059.pdf"
+    "https://cdn.misoenergy.org/20231207%20Board%20of%20Directors%20Item%2009a%20MTEP23%20Executive%20Summary%20Appendix%20A%20Appendix%20F631059.pdf",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf"
    ],
    "mtep_id": "23518"
   },
@@ -1982,12 +2027,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2023-12",
+   "in_service": "2029-02",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2023-12-31. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "MISO ESPM (Sept 3, 2026) ITCT BRP summary: MTEP 18201 Upgrade Hunters Creek - Stratford 120 kV Line, expected ISD 02/01/2029, $2.5M, recommendation Appendix A. Originally MTEP20 Appendix A with ISD 2023-12.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf"
    ],
    "mtep_id": "18201"
   },
@@ -2577,12 +2623,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2023-11",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2023-11-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). New line from Rankin substation to East Brandon delivery point; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "Entergy status report (July 1, 2026): 19-EMI-017 MTEP 15625 East Brandon 115 kV Substation (Cooperative Energy project), 5-Construction, ISD 12/1/2026 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification).",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2026_Final.pdf"
    ],
    "mtep_id": "15625"
   },
@@ -2612,12 +2659,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2024-02",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP20 Appendix A (approved by the MISO Board) with expected ISD 2024-02-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "in_service": "",
+   "stage": "in construction",
+   "stage_basis": "Entergy status report (July 1, 2026): 20-EML-017 MTEP 17086 Brandon Area Loop Project (Cooperative Energy Project), 5-Construction, comment \"Entergy portion of project completed December 2023\" (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification). Current ISD not shown in the excerpt.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2026_Final.pdf"
    ],
    "mtep_id": "17086"
   },
@@ -2647,12 +2695,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2025-03",
+   "in_service": "2027-03",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2025-03-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "Entergy status report (July 1, 2026): 19-EMI-018 MTEP 15845 Woodville Loop Project (Cooperative Energy project), 2-Project Scope/Selection, ISD 3/1/2027 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification).",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2026_Final.pdf"
    ],
    "mtep_id": "15845"
   },
@@ -2668,7 +2717,7 @@
     {
      "name": "L516 tap (Utica - Utica JC)",
      "state": "MS",
-     "county": "",
+     "county": "Copiah",
      "new": false,
      "location_basis": "no coordinates; county only"
     },
@@ -2680,14 +2729,16 @@
      "location_basis": "no coordinates; county only"
     }
    ],
-   "miles_new": 0,
+   "miles_new": 26.2,
    "miles_upgraded": 0,
-   "in_service": "2025-07",
+   "in_service": "2028-06",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2025-07-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
-   "docket": "",
+   "stage_basis": "MS PSC 2023-UA-61 (Cooperative Energy; hearing Aug 29, 2023, recommended order Aug 2023): new L624 Utica JC GOAB - Highway 547 switching station 26.2 mi and rebuild of L516 Utica - Utica JC (MS PSC ctsportal behind an AWS WAF challenge; text read from web-search excerpts). Entergy status report (July 1, 2026): 19-EMI-019 MTEP 15847 Highway 547 115 kV Sw Sta (Cooperative Energy project), 2-Project Scope/Selection, ISD 6/1/2028 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification).",
+   "docket": "MS PSC 2023-UA-61",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://ctsportal.psc.ms.gov/portal/ViewFile?fileId=VtRlpuV2Vys%3D",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2026_Final.pdf"
    ],
    "mtep_id": "15847"
   },
@@ -2703,26 +2754,31 @@
     {
      "name": "Jayess GOAB",
      "state": "MS",
-     "county": "",
+     "county": "Walthall",
      "new": false,
-     "location_basis": "no coordinates; county only"
+     "location_basis": "MS PSC 2023-UA-20 petition places Jayess GOAB in Sec 6 T4N R10E, Walthall County (search excerpt); HIFLD JAYESS 115 kV substation, Walthall County, matches name/voltage. (https://ctsportal.psc.ms.gov/portal/ViewFile?fileId=dCgsg6a%2BDLA%3D ; https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)",
+     "lat": 31.34968,
+     "lon": -90.2435
     },
     {
      "name": "Little Creek GOAB",
      "state": "MS",
-     "county": "",
+     "county": "Pike",
      "new": false,
      "location_basis": "no coordinates; county only"
     }
    ],
-   "miles_new": 0,
-   "miles_upgraded": 0,
-   "in_service": "2026-06",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP21 Appendix A (approved by the MISO Board) with expected ISD 2026-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Includes rebuild of L523 (Norfield SS - Little Creek); mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
-   "docket": "",
+   "miles_new": 7.8,
+   "miles_upgraded": 8.1,
+   "in_service": "2027-04",
+   "stage": "in construction",
+   "stage_basis": "MS PSC 2023-UA-20 granted Cooperative Energy a CPCN on July 11, 2023 for the Jayess Area Reliability Improvement Project: new L626 Little Creek GOAB - Jayess GOAB 7.8 mi, rebuild of L523 Norfield SS - Little Creek and L549 8.1 mi, Norfield and Topisaw switching stations (MS PSC ctsportal behind an AWS WAF challenge; text read from web-search excerpts). Entergy status report (July 1, 2026): 21-EML-011 MTEP 15848 Jayess 115 kV SS and Norfield 115 kV SS in 5-Construction, ISD 3/1/2027 and 4/1/2027 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification).",
+   "docket": "MS PSC 2023-UA-20",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://ctsportal.psc.ms.gov/portal/ViewFile?fileId=MwM42XyPNUs%3D",
+    "https://ctsportal.psc.ms.gov/portal/ViewFile?fileId=dCgsg6a%2BDLA%3D",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2026_Final.pdf"
    ],
    "mtep_id": "15848"
   },
@@ -2755,9 +2811,10 @@
    "in_service": "2027-03",
    "stage": "approved",
    "stage_basis": "In MISO MTEP21 Appendix A (approved by the MISO Board) with expected ISD 2027-03-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Rebuild L546 and L547 and build a new 115 kV line between the two taps; mileage not stated. Not on MISO's MTEP In Service Project List of 1/15/2025.",
-   "docket": "",
+   "docket": "MS PSC 2023-UA-131",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://ctsportal.psc.ms.gov/portal/ViewFile?fileId=uFxioQ2Liek%3D"
    ],
    "mtep_id": "15850"
   },
@@ -2822,12 +2879,13 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 3.8,
-   "in_service": "2025-06",
+   "in_service": "2030-06",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP19 Appendix A (approved by the MISO Board) with expected ISD 2025-06-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "stage_basis": "Entergy Long Term Transmission Plan status report (Oct 1, 2026): 18-EAI-034-2 MTEP 13612 Little Rock Area Enhanced Reliability Phase 2 (8th & Woodrow - LR Palm Street - LR West 115 kV rebuild), 2-Project Scope/Selection, projected ISD 6/1/2030 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification). MTEP19 Appendix A.",
    "docket": "",
    "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf"
    ],
    "mtep_id": "13612"
   },
@@ -2865,41 +2923,6 @@
     "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
    ],
    "mtep_id": "8402"
-  },
-  {
-   "key": "kv115-miso-lawndale-bass-lake",
-   "name": "Lawndale tap - Lawndale #2 115 kV line",
-   "kv": 115,
-   "project_type": "new line",
-   "state": "MN",
-   "utility": "Great River Energy",
-   "market": "MISO",
-   "ends": [
-    {
-     "name": "Lawndale Tap (Bass Lake - Cedar Island)",
-     "state": "MN",
-     "county": "",
-     "new": false,
-     "location_basis": "no coordinates; county only"
-    },
-    {
-     "name": "Lawndale #2",
-     "state": "MN",
-     "county": "",
-     "new": false,
-     "location_basis": "no coordinates; county only"
-    }
-   ],
-   "miles_new": 2,
-   "miles_upgraded": 0,
-   "in_service": "2024-11",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP15 Appendix A (approved by the MISO Board) with expected ISD 2024-11-01. Listed on MISO MTEP22 Appendix A-3 (approved, not yet in service as of 9/15/2022). Not on MISO's MTEP In Service Project List of 1/15/2025.",
-   "docket": "",
-   "sources": [
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
-   ],
-   "mtep_id": "7912"
   },
   {
    "key": "kv115-miso-marion-old-settlers-2",
@@ -3033,13 +3056,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 3.2,
-   "in_service": "2025-02",
-   "stage": "approved",
-   "stage_basis": "MN PUC docket 22-235 route permit issued Oct 23, 2023 (about 3.2 mi rebuilt to 115 kV, Stearns County). MTEP20 project 17971 ISD 2025-02-28 (A-3 list). Not on MISO's MTEP In Service Project List of 1/15/2025.",
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): completed-projects table lists Westwood I 115 kV Conversion (2019-WC-N4) as completed in 2025 (year only).",
    "docket": "MN PUC 22-235",
    "sources": [
     "http://puc.eip.mn.gov/sites/default/files/2024-05/final_route_permit.pdf",
-    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx"
+    "https://cdn.misoenergy.org/MTEP22%20Appendix%20A-3%20Previously%20approved%20projects%20not%20yet%20in%20service626711.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "17971"
   },
@@ -3105,13 +3129,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2026-06",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2026-06-01. Mileage not stated.",
+   "in_service": "2026-04",
+   "stage": "built",
+   "stage_basis": "ATC 10-Year Assessment Q2 2026 updated project list (Oct 1, 2026): MTEP 25160 Weston - Morrison Ave 115 kV (Z-52) reconductor, ISD Apr-26, comment \"Project In Service. Updated cost and ISD\".",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
-    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "http://www.atc10yearplan.com/wp-content/uploads/2026/10/TYA-2026-Q2-of-2026-Updated-Project-List-10012026_INTERIM.pdf"
    ],
    "mtep_id": "25160"
   },
@@ -3141,13 +3166,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2025-04",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-04-01. New substation cut into the existing line; mileage not stated.",
+   "in_service": "2025-05",
+   "stage": "built",
+   "stage_basis": "Entergy Long Term Transmission Plan status report (July 8, 2025): 24-EAL-007 MTEP 50013 Grand Prairie Pump, 6/7-Operate/Close Out, In Service, actual ISD 5/30/2025 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification).",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
-    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_April_May_June_2025.pdf"
    ],
    "mtep_id": "50013"
   },
@@ -3177,13 +3203,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2025-05",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-05-01. Generator-interconnection (J1577/J1607) ring-bus cut-in; mileage not stated.",
+   "in_service": "2026-03",
+   "stage": "built",
+   "stage_basis": "Entergy Long Term Transmission Plan status report (Apr 1, 2026): 25-EAL-001 MTEP 50035 Doylestown POI (J1577, J1607), In Service, actual ISD 3/11/2026 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification).",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
-    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_January_February_March_2026_Final.pdf"
    ],
    "mtep_id": "50035"
   },
@@ -3206,20 +3233,23 @@
     {
      "name": "Frazier Pike",
      "state": "AR",
-     "county": "",
+     "county": "Pulaski",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
    ],
    "miles_new": 0.5,
    "miles_upgraded": 0,
-   "in_service": "2025-12",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-12-01. About 0.5 mi in-and-out line in Little Rock.",
+   "in_service": "2025-11",
+   "stage": "built",
+   "stage_basis": "Entergy Long Term Transmission Plan status report (Jan 1, 2026): 24-EAL-006 MTEP 25487 Frazier Pike 115 kV New Sub, In Service, actual ISD 11/14/2025 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification). Entergy news (Sept 3, 2026): first transformer completed December 2025.",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
-    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_October_November_December_2025_Final.pdf",
+    "http://www.entergy.com/news/ribbon-cutting-celebrates-new-frazier-pike-substation",
+    "https://www.arkansasonline.com/news/2026/sep/02/entergy-to-mark-completion-of-the-port-of-little"
    ],
    "mtep_id": "25487"
   },
@@ -3249,13 +3279,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2025-09",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-09-30. Mileage not stated.",
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): completed-projects table lists Lakeville Area Projects (2023-TC-N41, MTEP 25405) as completed in 2025 (year only).",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
-    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "25405"
   },
@@ -3321,13 +3352,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2027-03",
+   "in_service": "",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2027-03-31. Mileage not stated.",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): 158 Line Rebuild (MTEP 2024/A); CON/route application expected 2026, construction earliest 2028 over 1-2 years; no in-service date given.",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
-    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "23706"
   },
@@ -3357,13 +3389,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "2027-03",
-   "stage": "approved",
-   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2027-03-31. Mileage not stated.",
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): 13 Line Rebuild (MTEP 2022/B); CON/route application expected 2026, construction earliest 2029; no in-service date.",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
-    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "21767"
   },
@@ -3437,13 +3470,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 4.1,
-   "in_service": "2025-12",
+   "in_service": "2026-11",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-12-15.",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): Line 0891 West St. Cloud - Crossroads rebuild planned in service November 2026.",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
-    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "25285"
   },
@@ -3473,13 +3507,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 3.7,
-   "in_service": "2025-12",
+   "in_service": "2028-05",
    "stage": "approved",
-   "stage_basis": "In MISO MTEP24 Appendix A, approved by the MISO Board Dec 12, 2024, with expected ISD 2025-12-15.",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): Line 0890 Granite City - Crossroads rebuild planned in service May 2028.",
    "docket": "",
    "sources": [
     "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
-    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx"
+    "https://cdn.misoenergy.org/20240607%20SSPM%20Item%20XX%20Data%20Pull633088.xlsx",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "25322"
   },
@@ -3531,7 +3566,7 @@
     {
      "name": "Umore Park",
      "state": "MN",
-     "county": "",
+     "county": "Dakota",
      "new": true,
      "location_basis": "no coordinates; county only"
     },
@@ -3581,13 +3616,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 2.2,
-   "in_service": "2025-12",
+   "in_service": "2027-11",
    "stage": "proposed",
-   "stage_basis": "MTEP24 Appendix A project 25506 (ISD 2025-12-31; approved by MISO). MN PUC docket 26-337: route permit application filed for about 2 mi of Line 5507 in Dakota County, not yet decided.",
+   "stage_basis": "2025 MN Biennial Transmission Projects Report (Oct 31, 2025): Inver Grove - Inver Hills 115 kV rebuild to double circuit (2025-TC-N6; MTEP24/A 25506) planned in service November 2027. MN PUC 26-337 route permit application not yet decided, so still proposed at state level.",
    "docket": "MN PUC 26-337",
    "sources": [
     "https://puc.eip.mn.gov/web/project/26337",
-    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf"
+    "https://cdn.misoenergy.org/20241212%20Board%20of%20Directors%20Item%2009a%20MTEP%20Executive%20Summary%20Appdendix%20A%20Appendix%20F665158.pdf",
+    "https://www.lrl.mn.gov/docs/2025/mandated/251697.pdf"
    ],
    "mtep_id": "25506"
   },
@@ -3610,7 +3646,7 @@
     {
      "name": "County Line delivery point",
      "state": "MS",
-     "county": "",
+     "county": "Lincoln",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
@@ -3790,14 +3826,15 @@
      "location_basis": "no coordinates; county only"
     }
    ],
-   "miles_new": 17.7,
+   "miles_new": 16.7,
    "miles_upgraded": 0,
-   "in_service": "2028-12",
+   "in_service": "2029-03",
    "stage": "approved",
-   "stage_basis": "PSCW docket 137-CE-216 final decision Aug 10, 2026; about 17.7 mi new 115 kV in Lincoln and Marathon counties; construction from April 2027, completion December 2028.",
+   "stage_basis": "PSCW 137-CE-216 final decision Aug 10, 2026. ATC North Central Wisconsin Reliability Project page: construction expected to start Q2 2028 with in service Q1 2029 (quarter only, so 2029-03); approved route about 16.7 mi in Lincoln and Marathon counties.",
    "docket": "PSCW 137-CE-216",
    "sources": [
-    "https://psc.wi.gov/Pages/CommissionActions/CasePages/NorthCentral.aspx"
+    "https://psc.wi.gov/Pages/CommissionActions/CasePages/NorthCentral.aspx",
+    "https://www.atcllc.com/project/north-central-wisconsin-reliability"
    ]
   },
   {
@@ -3939,41 +3976,6 @@
    ]
   },
   {
-   "key": "kv115-miso-toll-road-vital",
-   "name": "Toll Road - Vital 120 kV rebuild",
-   "kv": 120,
-   "project_type": "upgrade",
-   "state": "MI",
-   "utility": "ITC Transmission",
-   "market": "MISO",
-   "ends": [
-    {
-     "name": "Toll Road",
-     "state": "MI",
-     "county": "",
-     "new": false,
-     "location_basis": "no coordinates; county only"
-    },
-    {
-     "name": "Vital",
-     "state": "MI",
-     "county": "",
-     "new": false,
-     "location_basis": "no coordinates; county only"
-    }
-   ],
-   "miles_new": 0,
-   "miles_upgraded": 0,
-   "in_service": "",
-   "stage": "planned",
-   "stage_basis": "Presented at MISO MTEP26 East subregional planning meeting (Sept 3, 2026) as a proposed MTEP26 reliability project (50851); not yet board approved; date and mileage not captured.",
-   "docket": "",
-   "sources": [
-    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf"
-   ],
-   "mtep_id": "50851"
-  },
-  {
    "key": "kv115-miso-delhi-tallulah",
    "name": "Delhi - Tallulah 115 kV rebuild",
    "kv": 115,
@@ -4080,6 +4082,291 @@
     "https://cdn.misoenergy.org/MTEP23%20Appendix%20A%20-%20New%20Projects%20recommended%20for%20approval629964.xlsx"
    ],
    "mtep_id": "18247"
+  },
+  {
+   "key": "kv115-miso-airport-wdhvn-tap-sag",
+   "name": "Airport - WDHVN Tap 120 kV sag remediation",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Airport",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "WDHVN Tap",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "MISO ESPM (Sept 3, 2026) ITCT BRP summary: MTEP 18208 Airport - WDHVN Tap 120 kV Sag Remediation, expected ISD 12/01/2027, $0.7M, recommendation Appendix A. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; MISO Board vote (Dec 2026) not confirmed, so treated as planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf"
+   ],
+   "mtep_id": "18208"
+  },
+  {
+   "key": "kv115-miso-bloomfield-sunbird-rebuild",
+   "name": "Bloomfield - Sunbird 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Bloomfield",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Sunbird",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-06",
+   "stage": "planned",
+   "stage_basis": "MISO ESPM (Sept 3, 2026) ITCT other-projects summary: MTEP 50869 Rebuild Bloomfield - Sunbird 120 kV, age and condition, expected ISD 06/01/2031, $22.1M; mileage not stated. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; MISO Board vote (Dec 2026) not confirmed, so treated as planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf"
+   ],
+   "mtep_id": "50869"
+  },
+  {
+   "key": "kv115-miso-swan-creek-toll-road-rebuild",
+   "name": "Swan Creek - Toll Road 120 kV rebuild",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Swan Creek",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Toll Road",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.63,
+   "in_service": "2031-06",
+   "stage": "proposed",
+   "stage_basis": "MISO ESPM (Sept 3, 2026): MTEP 50852 rebuild ~2.63 mi of Swan Creek - Toll Road 120 kV with 954 ACSR on double-circuit structures, expected ISD 06/01/2031, $6.1M; MISO recommendation is Appendix B (need not yet confirmed), so proposed.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf"
+   ],
+   "mtep_id": "50852"
+  },
+  {
+   "key": "kv115-miso-yost-polaris-diesel-upgrade",
+   "name": "Yost - Polaris - Diesel 120 kV sag elimination and reconductor",
+   "kv": 120,
+   "project_type": "upgrade",
+   "state": "MI",
+   "utility": "ITC Transmission",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Yost",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Polaris",
+     "state": "MI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-12",
+   "stage": "proposed",
+   "stage_basis": "MISO ESPM (Sept 3, 2026): MTEP 50867 upgrade 954 ACSR sections to 1431 ACSR toward Polaris and Yost and remove the Yost - Polaris sag limit, expected ISD 12/31/2030, $1.6M; MISO recommendation is Appendix B, so proposed. Mileage not stated.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20260903%20ESPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ITCT779169.pdf"
+   ],
+   "mtep_id": "50867"
+  },
+  {
+   "key": "kv115-miso-pine-skanawan-eastom-i9",
+   "name": "Pine - Skanawan Tap - Eastom 115 kV (I-9) OPGW addition and partial rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "WI",
+   "utility": "American Transmission Co.",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Pine",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Eastom",
+     "state": "WI",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2031-05",
+   "stage": "planned",
+   "stage_basis": "ATC 10-Year Assessment Q2 2026 project list (Oct 1, 2026): MTEP 23841, ISD May-31, $55.0M, moved to Appendix A in MTEP26; MISO WSPM (Sept 4, 2026) lists it with ISD 05/31/2031. Partial rebuild mileage not stated. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; MISO Board vote (Dec 2026) not confirmed, so treated as planned.",
+   "docket": "",
+   "sources": [
+    "http://www.atc10yearplan.com/wp-content/uploads/2026/10/TYA-2026-Q2-of-2026-Updated-Project-List-10012026_INTERIM.pdf",
+    "https://cdn.misoenergy.org/20260904%20WSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects_ATC_DPC_NWEC_RPU779336.pdf"
+   ],
+   "mtep_id": "23841"
+  },
+  {
+   "key": "kv115-miso-rocky-branch-marion-loop",
+   "name": "Rocky Branch - Marion 115 kV loop",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "LA",
+   "utility": "1803 Electric Cooperative",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Rocky Branch",
+     "state": "LA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Marion",
+     "state": "LA",
+     "county": "Union",
+     "new": false,
+     "location_basis": "county only; MISO queue J3839 places Marion SS (LAGEN) 115 kV in Union Parish"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2030-06",
+   "stage": "planned",
+   "stage_basis": "MISO SSPM (Sept 4, 2026, updated 9/8/2026) Louisiana: 1803 Electric Cooperative MTEP 51071 Rocky Branch to Marion 115 kV Loop, local reliability, expected ISD 06/01/2030, $51.6M; mileage not stated. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; MISO Board vote (Dec 2026) not confirmed, so treated as planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20260904%20SSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Project%20-%20LA%20UPDATED779432.pdf",
+    "https://www.interconnection.fyi/project/miso-j3839"
+   ],
+   "mtep_id": "51071"
+  },
+  {
+   "key": "kv115-miso-lr-south-frazier-pike",
+   "name": "Pratt (LR South - Wrightsville) - Frazier Pike 115 kV new line",
+   "kv": 115,
+   "project_type": "new line",
+   "state": "AR",
+   "utility": "Entergy Arkansas",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Pratt switching station (new, on LR South - Wrightsville 115 kV)",
+     "state": "AR",
+     "county": "",
+     "new": true,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Frazier Pike",
+     "state": "AR",
+     "county": "Pulaski",
+     "new": false,
+     "location_basis": "county only; Entergy/Arkansas Democrat-Gazette place the substation at 7100 Thibault Road, Port of Little Rock"
+    }
+   ],
+   "miles_new": 7,
+   "miles_upgraded": 0,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "MISO SSPM (June 3, 2026) Arkansas: MTEP 51097 new ~7 mi Pratt - Frazier Pike 115 kV line (renamed Little Rock South - Frazier Pike), new Pratt switching station on LR South - Wrightsville 115 kV, ISD 06/30/2029, $40M, target Appendix A. Entergy status report Oct 1, 2026 lists it in 3-Project Definition, ISD 6/30/2029 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification). Entergy news Sept 3, 2026 says the new 115 kV line is scheduled for 2029. Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; MISO Board vote (Dec 2026) not confirmed, so treated as planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20260603%20SSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects%20AR761218.pdf",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf",
+    "http://www.entergy.com/news/ribbon-cutting-celebrates-new-frazier-pike-substation"
+   ],
+   "mtep_id": "51097"
+  },
+  {
+   "key": "kv115-miso-couch-lewisville-uprate",
+   "name": "Couch - Lewisville 115 kV uprate",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "AR",
+   "utility": "Entergy Arkansas",
+   "market": "MISO",
+   "ends": [
+    {
+     "name": "Couch",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    },
+    {
+     "name": "Lewisville",
+     "state": "AR",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county only"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "MISO SSPM (June 3, 2026) Arkansas: BRP MTEP 50893 replace 13 structures on Couch - Lewisville 115 kV to clear violations for a 100 C rating, ISD 06/01/2027, $3.8M, target Appendix A. Entergy status report Oct 1, 2026: 2-Project Scope/Selection, ISD 6/1/2027 (read via web-search excerpt; direct fetch of oasis.oati.com failed TLS verification). Recommended for MTEP26 Appendix A at the Sept 2026 subregional planning meeting; MISO Board vote (Dec 2026) not confirmed, so treated as planned.",
+   "docket": "",
+   "sources": [
+    "https://cdn.misoenergy.org/20260603%20SSPM%20Item%2004b%20Review%20of%20Proposed%20Reliability%20Projects%20AR761218.pdf",
+    "https://www.oasis.oati.com/ees/eesdocs/Entergy_Long_Term_Transmission_Plan_Status_Report_July_August_September_2026_Final.pdf"
+   ],
+   "mtep_id": "50893"
   }
  ]
 }

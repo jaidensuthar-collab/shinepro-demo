@@ -1,0 +1,55 @@
+{
+ "about": "Hand-researched locations (Dec 2026 115 kV gap fill) for line ends from official lists (PJM, SPP, MISO) that the HIFLD and OpenStreetMap layers don't place by name. Keyed by name and state; county-only finds sit at the county's center.",
+ "stations": [
+  {
+   "name": "Taylor S.W. Station",
+   "state": "NM",
+   "county": "Lea",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 32.73320176000004,
+   "lon": -103.09408530199994,
+   "confidence": "approx",
+   "basis": "HIFLD substation TAYLOR SWITCHING, Hobbs, Lea County NM, 115 kV."
+  },
+  {
+   "name": "Hobbs N.E.",
+   "state": "NM",
+   "county": "Lea",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 32.754920224000045,
+   "lon": -103.12708465299994,
+   "confidence": "approx",
+   "basis": "HIFLD substation NE-HOBBS, Hobbs, Lea County NM, 115/69 kV."
+  },
+  {
+   "name": "Greene St",
+   "state": "MD",
+   "county": "",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 39.285477515000025,
+   "lon": -76.62410349199996,
+   "confidence": "approx",
+   "basis": "HIFLD substation GREENE STREET STATION, Baltimore, 115 kV; coordinates are in Baltimore City."
+  },
+  {
+   "name": "Craigesville",
+   "state": "VA",
+   "county": "Augusta",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 38.082851763000065,
+   "lon": -79.38484133499998,
+   "confidence": "approx",
+   "basis": "HIFLD substation CRAIGSVILLE, Craigsville, Augusta County VA (spelling variant; voltage not given in HIFLD); line runs to Staunton in the same area."
+  },
+  {
+   "name": "Boykins",
+   "state": "VA",
+   "county": "Southampton",
+   "source": "https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query",
+   "lat": 36.60044680300007,
+   "lon": -77.19368155599994,
+   "confidence": "approx",
+   "basis": "HIFLD substation BOYKINS, Boykins, Southampton County VA, Dominion area, 230 kV max; the line runs south to Tunis in NC."
+  }
+ ]
+}

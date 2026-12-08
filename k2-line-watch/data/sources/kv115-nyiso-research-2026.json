@@ -17,13 +17,38 @@
   "National Grid North Watertown-Indian River project page and Jan 2026 newsletter: https://www.nationalgridus.com/media/construction-projects/pdfs/ny/indian-river-lyme/nationalgrid_uu_newsletter_nwir_january_2026.pdf",
   "Avangrid (NYSEG/RG&E) 2025 Local Transmission Plan (read via search-engine excerpts only; direct fetch failed): https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025",
   "Malone Transmission Rebuild project site: https://www.malonetransmissionrebuild.com/",
-  "Canisteo Wind 115 kV transmission facility EM&CP (Case 19-T-0041): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B804510A0-0000-CA19-B6E9-4C77BF0CA5FC%7D&DocTitle=01_CWE_EMCP%20Phase%201%20SCE_Narrative"
+  "Canisteo Wind 115 kV transmission facility EM&CP (Case 19-T-0041): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B804510A0-0000-CA19-B6E9-4C77BF0CA5FC%7D&DocTitle=01_CWE_EMCP%20Phase%201%20SCE_Narrative",
+  "NYSEG/RG&E 2025 Local Transmission Plan (Dec 3, 2025; read in full via fetch service, no new 115 kV lines): https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025",
+  "NYSEG/RG&E 2023 LTP (NYISO copy): https://www.nyiso.com/documents/20142/40899576/02c-2023-NYSEG-RGE-LTP.pdf/e842bd4a-922e-7431-e662-fca2647f3d82",
+  "NYSEG/RG&E 2026 LTP Needs (Nov 5, 2026; needs only, no projects): https://www.nyiso.com/documents/20142/59567501/09_2026_NYSEG_RGE_LTP_Needs.pdf/e04cd673-dcf1-6e62-484b-da0e34b18f2e",
+  "NMPC Semi-Annual CLCPA Phase 1 & 2 report (Dec 2025): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B900D6C9B-0000-C120-8BE1-83CE2388DD4D%7D&DocTitle=NMPC%20Semi-Annual%20CLCPA%20Ph%201%20and%202%20Update",
+  "National Grid 2026 Outreach & Education Plan (Case 17-M-0475): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B7070499D-0000-CB59-922F-2261655DF14A%7D&DocTitle=Case%2017-M-0475%20National%20Grid%202026%20O%26E%20Report%20Section%201-Section%205",
+  "PSC press release May 2026 (SE Batavia-Golah, Inghams-Rotterdam certificates): https://dps.ny.gov/news/commission-oks-rebuilding-two-upstate-transmission-lines-help-speed-flow-renewable-energy",
+  "Inghams-Rotterdam order adopting joint proposal (25-T-0262): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF0232C9E-0000-C330-B180-3C35A7C376A7%7D&DocTitle=Order%20Adopting%20the%20Terms%20of%20a%20Joint%20Proposal",
+  "SE Batavia-Golah EM&CP narrative and WQC notice (25-T-0152): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BA0653EA0-0000-C928-AF82-8D3F184E40AA%7D&DocTitle=Southeast%20Batavia%20-%20Golah%20119%20EM%26CP%20Narrative",
+  "Beaver River-Porter EM&CP order (25-T-0178): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={6054FAA1-0000-C515-B46C-038E57CBFCFC}&DocTitle=Order%20Approving%20Environmental%20Management%20and%20Construction%20Plan%20Subject%20to%20Conditions",
+  "Coffeen-North Watertown #7 Part 102 report (25-T-0549): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BA0EEF098-0000-C11B-8A7E-B10991B7D47A%7D",
+  "Coffeen-Black River #3 Part 102 report and Secretary letter (26-T-0430): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B2033CC9E-0000-C046-8701-3FB1377785ED%7D&DocTitle=Part%20102%20Narrative",
+  "Inghams-St. Johnsville Part 102 report: https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B40A3479B-0000-C448-88E3-8777AD25E223%7D&DocTitle=Part%20102%20Report%20Inghams%20to%20St%20Johnsville",
+  "St. Johnsville-Marshville Part 102 report (26-T-0272): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30E49C9D-0000-CB3B-B51B-690E7B8CED53%7D&DocTitle=Part%20102%20Report%20-%20St%20Johnsville%20to%20Marshville%20Final",
+  "DEC ENB notices (Inghams-St. Johnsville, St. Johnsville-Marshville, Dunkirk-Laona): https://dec.ny.gov/news/environmental-notice-bulletin/2026-05-20/seqr/town-of-manheim-town-of-oppenheim-and-town-and-village-of-st-johnsville-inghams-st-johnsville-rebuild-project",
+  "Central Hudson LTP Apr 2026 (re-read for lines rebuilt to 115 kV and run at 69 kV): https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+  "NYISO 2026 Gold Book Table VII (re-read, operating vs design voltage): https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+  "National Grid 2025 LTP (re-read): https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+  "NYSEG Clarks Corners certificate amendment petition (06-T-1298): https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30AA3996-0000-C515-8486-E46D6C689AD4%7D",
+  "HIFLD Electric Substations layer, NY (name query; most NY records unnamed, no clear matches used): https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0"
  ],
  "blocked": [
   "https://upstateupgrade.nationalgrid.com/: HTTP 403 Cloudflare 'Just a moment' challenge to curl; not bypassed (page content seen only as search-engine excerpts)",
   "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025: connection reset / empty reply to curl (HTTP/2 and HTTP/1.1); not bypassed (content seen only as search-engine excerpts)",
   "https://www.cenhud.com/globalassets/pdf/my-energy/ferc-open-access-documents/local-transmission-plan-2025-april-update.pdf: HTTP 404 to curl (used NYISO copy and the April 2026 LTP instead)",
-  "https://documents.dps.ny.gov/public/MatterManagement/CaseMaster.aspx: case filing lists load by script, not readable with curl; individual case documents were found by search instead"
+  "https://documents.dps.ny.gov/public/MatterManagement/CaseMaster.aspx: case filing lists load by script, not readable with curl; individual case documents were found by search instead",
+  "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025: curl again got an empty reply / HTTP/2 INTERNAL_ERROR; not bypassed (document read through the search provider's fetch service instead)",
+  "https://www.rge.com/w/transmission-information: same connection failure to curl; not read",
+  "https://upstateupgrade.nationalgrid.com/: not used (Cloudflare challenge, per brief); every claim that rested on it was re-sourced or dropped",
+  "https://overpass-api.de/api/interpreter: connection reset through the proxy; OpenStreetMap substation names not checked",
+  "https://www.nyseg.com/w/nyseg-completes-substation-replacement-project-in-willet: HTTP/2 INTERNAL_ERROR to curl; Willet not placed",
+  "https://documents.dps.ny.gov/public/MatterManagement/CaseMaster.aspx: case filing lists load by script; documents found by search instead"
  ],
  "left_out": {
   "kv115-ny-chge-saugerties-north-catskill": "Saugerties - North Catskill rebuild (12.5 mi, Case 17-T-0816): built to 115 kV design but operated at 69 kV (Central Hudson LTP Apr 2026, completed Mar 2026; Gold Book shows 69 kV operating)",
@@ -262,12 +287,13 @@
    "miles_upgraded": 27,
    "in_service": "2028-12",
    "stage": "approved",
-   "stage_basis": "Gold Book Table VII: rebuild 27 mi of bussed single circuit as two single circuits, W 2028 (S = June, W = December, the month convention used for Gold Book seasons); part of the Black River-Clay Article VII case (60.9 mi), certificate July 17, 2026, line EM&CP approved Nov 20, 2026 (construction start Spring 2027 per Upstate Upgrade page). LTP 2025: 08/2028.",
+   "stage_basis": "Gold Book Table VII: rebuild 27 mi of bussed single circuit as two single circuits, W 2028 (S = June, W = December, the month convention used for Gold Book seasons); part of the Black River-Clay Article VII case (60.9 mi), certificate July 17, 2026, line EM&CP approved Nov 20, 2026; National Grid 2026 Outreach & Education Plan (Mar 2026): Black River-Clay construction start 2026-09-01, completion 2029-12-31. LTP 2025: 08/2028.",
    "docket": "25-T-0184",
    "sources": [
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB05FFAA1-0000-C610-B2D9-363EBA60E22C%7D&DocTitle=Order%20Approving%20the%20Environmental%20Management%20and%20Construction%20Plan%20for%20the%20Black%20River-Clay%20115kV%20Transmission%20Rebuild%20Subject%20to%20Conditions",
     "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B7070499D-0000-CB59-922F-2261655DF14A%7D&DocTitle=Case%2017-M-0475%20National%20Grid%202026%20O%26E%20Report%20Section%201-Section%205",
     "https://upstateupgrade.nationalgrid.com/project-hub/black-river-clay"
    ],
    "caiso_id": "GB26-p155"
@@ -307,12 +333,13 @@
    "miles_upgraded": 35.6,
    "in_service": "2029-12",
    "stage": "approved",
-   "stage_basis": "Gold Book Table VII rows Black River-Lighthouse Hill (45.15 mi), Middle Road-Lighthouse Hill (30.66 mi) and Black River-Middle Road (4.89 mi), rebuild as single circuit, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: rebuild the 35.6-mi double-circuit corridor as two single-circuit lines, 12/2029. Part of Black River-Clay Article VII case: certificate July 17, 2026, line EM&CP approved Nov 20, 2026.",
+   "stage_basis": "Gold Book Table VII rows Black River-Lighthouse Hill (45.15 mi), Middle Road-Lighthouse Hill (30.66 mi) and Black River-Middle Road (4.89 mi), rebuild as single circuit, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: rebuild the 35.6-mi double-circuit corridor as two single-circuit lines, 12/2029. Part of Black River-Clay Article VII case: certificate July 17, 2026, line EM&CP approved Nov 20, 2026; National Grid 2026 O&E Plan: Black River-Clay construction 2026-09-01 to 2029-12-31.",
    "docket": "25-T-0184",
    "sources": [
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
     "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB05FFAA1-0000-C610-B2D9-363EBA60E22C%7D&DocTitle=Order%20Approving%20the%20Environmental%20Management%20and%20Construction%20Plan%20for%20the%20Black%20River-Clay%20115kV%20Transmission%20Rebuild%20Subject%20to%20Conditions",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B7070499D-0000-CB59-922F-2261655DF14A%7D&DocTitle=Case%2017-M-0475%20National%20Grid%202026%20O%26E%20Report%20Section%201-Section%205",
     "https://upstateupgrade.nationalgrid.com/project-hub/black-river-clay"
    ],
    "caiso_id": "GB26-p155"
@@ -345,13 +372,14 @@
    "miles_upgraded": 27.44,
    "in_service": "2029-12",
    "stage": "approved",
-   "stage_basis": "Gold Book Table VII: Black River-Taylorville 26.1 mi double circuit rebuilt as 2 single circuits, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); Article VII certificate July 17, 2026 (27.44 mi) and Part 1 EM&CP approved Oct 19, 2026; Upstate Upgrade page: construction start Fall 2026, end Winter 2030.",
+   "stage_basis": "Gold Book Table VII: Black River-Taylorville 26.1 mi double circuit rebuilt as 2 single circuits, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); Article VII certificate July 17, 2026 (27.44 mi) and Part 1 EM&CP approved Oct 19, 2026; National Grid 2026 O&E Plan (Mar 2026): Black River-Beaver River construction start 2028-04-14, completion 2029-10-03.",
    "docket": "25-T-0195",
    "sources": [
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B704055A1-0000-CD14-8A9B-5D4CA93679D0%7D&DocTitle=Order%20Approving%20Environmental%20Management%20and%20Construction%20Plan%20Subject%20to%20Conditions",
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90C825A0-0000-C33D-B80F-092ECABABD1A%7D&DocTitle=NMPC%20Reply%20Comments%20re%20CLCPA%20Phase%202%20CWIP%20Petition",
     "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B7070499D-0000-CB59-922F-2261655DF14A%7D&DocTitle=Case%2017-M-0475%20National%20Grid%202026%20O%26E%20Report%20Section%201-Section%205",
     "https://upstateupgrade.nationalgrid.com/project-hub/black-river-beaver-river"
    ],
    "caiso_id": "GB26-p155"
@@ -384,15 +412,17 @@
    "miles_upgraded": 33.9,
    "in_service": "2029-12",
    "stage": "approved",
-   "stage_basis": "Gold Book Table VII: Taylorville-Boonville #5/#6 double circuit rebuilt as two single circuits (33.9 mi), W 2029 (S = June, W = December, the month convention used for Gold Book seasons); part of Beaver River-Porter Article VII case (60.32 mi), certificate adopted July 2026, line EM&CP approved Nov 19, 2026 session (Upstate Upgrade: construction end Winter 2030).",
+   "stage_basis": "Gold Book Table VII: Taylorville-Boonville #5/#6 double circuit rebuilt as two single circuits (33.9 mi), W 2029 (S = June, W = December, the month convention used for Gold Book seasons); part of Beaver River-Porter Article VII case (60.32 mi), certificate July 2026, line EM&CP approved by order of Nov 20, 2026; National Grid 2026 O&E Plan (Mar 2026): Beaver River-Porter construction 2027-02-05 to 2028-04-13 (planned).",
    "docket": "25-T-0178",
    "sources": [
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90C825A0-0000-C33D-B80F-092ECABABD1A%7D&DocTitle=NMPC%20Reply%20Comments%20re%20CLCPA%20Phase%202%20CWIP%20Petition",
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={906B38A2-0000-C42B-8629-4C84DA1798C6}&DocTitle=Beaver%20River%20-%20Porter%20401%20WQC",
     "https://dps.ny.gov/news/psc-advances-multiple-transmission-projects-support-grid-reliability-and-climate-goals",
-    "https://upstateupgrade.nationalgrid.com/project-hub/beaver-river-porter",
-    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={6054FAA1-0000-C515-B46C-038E57CBFCFC}&DocTitle=Order%20Approving%20Environmental%20Management%20and%20Construction%20Plan%20Subject%20to%20Conditions",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B7070499D-0000-CB59-922F-2261655DF14A%7D&DocTitle=Case%2017-M-0475%20National%20Grid%202026%20O%26E%20Report%20Section%201-Section%205",
+    "https://upstateupgrade.nationalgrid.com/project-hub/beaver-river-porter"
    ],
    "caiso_id": "GB26-p155"
   },
@@ -424,13 +454,14 @@
    "miles_upgraded": 27,
    "in_service": "2029-06",
    "stage": "approved",
-   "stage_basis": "Gold Book Table VII: Boonville-Porter #1/#2 double circuit rebuilt as two single circuits, 27 mi, S 2028; National Grid incremental LTP (Aug 2026) moves ISD to 06/2029. Part of Beaver River-Porter Article VII case 25-T-0178 (certificate July 2026; line EM&CP approved Nov 2026).",
+   "stage_basis": "Gold Book Table VII: Boonville-Porter #1/#2 double circuit rebuilt as two single circuits, 27 mi, S 2028; National Grid incremental LTP (Aug 2026) moves ISD to 06/2029. Part of Beaver River-Porter Article VII case 25-T-0178 (certificate July 2026; line EM&CP approved by order of Nov 20, 2026).",
    "docket": "25-T-0178",
    "sources": [
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
     "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B90C825A0-0000-C33D-B80F-092ECABABD1A%7D&DocTitle=NMPC%20Reply%20Comments%20re%20CLCPA%20Phase%202%20CWIP%20Petition",
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={906B38A2-0000-C42B-8629-4C84DA1798C6}&DocTitle=Beaver%20River%20-%20Porter%20401%20WQC",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId={6054FAA1-0000-C515-B46C-038E57CBFCFC}&DocTitle=Order%20Approving%20Environmental%20Management%20and%20Construction%20Plan%20Subject%20to%20Conditions",
     "https://upstateupgrade.nationalgrid.com/project-hub/beaver-river-porter"
    ],
    "caiso_id": "GB26-p154"
@@ -500,13 +531,15 @@
    "miles_new": 0,
    "miles_upgraded": 7.4,
    "in_service": "2027-06",
-   "stage": "in construction",
-   "stage_basis": "Gold Book Table VII: rebuild the 7.4-mi single-circuit section of Thousand Islands-Coffeen #4 from Coffeen to Lyme junction, S 2027 (S = June, W = December, the month convention used for Gold Book seasons); Upstate Upgrade Coffeen page: Coffeen-North Watertown segment Part 102 permit approved Mar 27, 2026 and construction started Spring 2026. LTP 2025: 02/2027.",
-   "docket": "",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII: rebuild the 7.4-mi single-circuit section of Thousand Islands-Coffeen #4 from Coffeen to Lyme junction, S 2027 (S = June, W = December, the month convention used for Gold Book seasons); Part 102 report (Aug 2025, North Watertown-Coffeen #7 rebuild, 5.9 mi needing Part 102 review); NMPC CLCPA report (Dec 2025): Part 102 approved and received Oct 27, 2025, construction targeted March 2026, ISD 2027. Start of construction not confirmed by a source other than the Upstate Upgrade hub, so stage set to approved.",
+   "docket": "25-T-0549",
    "sources": [
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
-    "https://upstateupgrade.nationalgrid.com/project-hub/coffeen-projects",
-    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BA0EEF098-0000-C11B-8A7E-B10991B7D47A%7D",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B900D6C9B-0000-C120-8BE1-83CE2388DD4D%7D&DocTitle=NMPC%20Semi-Annual%20CLCPA%20Ph%201%20and%202%20Update",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://upstateupgrade.nationalgrid.com/project-hub/coffeen-projects"
    ],
    "caiso_id": "GB26-p155"
   },
@@ -536,12 +569,15 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 7.5,
-   "in_service": "2028-06",
-   "stage": "planned",
-   "stage_basis": "Gold Book Table VII: rebuild the 7.5-mi single circuit Coffeen-Black River LN3, S 2028 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: Article VII not required, Planned 04/2028; Upstate Upgrade page: Part 102 permit for this segment still to be filed.",
-   "docket": "",
+   "in_service": "2028-02",
+   "stage": "approved",
+   "stage_basis": "Part 102 report filed June 2026 (construction Feb 2027 - Feb 2028); DPS Secretary letter Aug 14, 2026: the Part 102 filing will not require an investigation (project may proceed); Gold Book Table VII: rebuild the 7.5-mi Coffeen-Black River LN3, S 2028 (S = June, W = December, the month convention used for Gold Book seasons); NMPC CLCPA report (Dec 2025): construction scheduled February 2027, ISD 2028.",
+   "docket": "26-T-0430",
    "sources": [
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B2033CC9E-0000-C046-8701-3FB1377785ED%7D&DocTitle=Part%20102%20Narrative",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BB0A901A0-0000-CE2F-BCFE-EB0E981B09A8%7D&DocTitle=Letter%20from%20Secretary%20Phillips%20to%20Karla%20M.%20Corpus%2C%20Levin%20M.%20Bernsten%2C%20Esq.%2C%20Meredithe%20Mathias%20and%20Haylie%20Hardy%20Regarding%20Part%20102",
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B900D6C9B-0000-C120-8BE1-83CE2388DD4D%7D&DocTitle=NMPC%20Semi-Annual%20CLCPA%20Ph%201%20and%202%20Update",
     "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
     "https://upstateupgrade.nationalgrid.com/project-hub/coffeen-projects"
    ],
@@ -575,11 +611,12 @@
    "miles_upgraded": 9.5,
    "in_service": "2029-12",
    "stage": "planned",
-   "stage_basis": "Gold Book Table VII: rebuild the 7.5-mi single circuit and 2.0-mi double circuit sections of Coffeen-Lighthouse Hill-Black River #5, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: Article VII not required, Planned 09/2029; Upstate Upgrade page: Coffeen-Staplin Creek permit still to be filed.",
+   "stage_basis": "Gold Book Table VII: rebuild the 7.5-mi single circuit and 2.0-mi double circuit sections of Coffeen-Lighthouse Hill-Black River #5, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: Article VII not required, Planned 09/2029; NMPC CLCPA report (Dec 2025): Part 102 submittal in development, construction scheduled April 18, 2028, ISD 2029.",
    "docket": "",
    "sources": [
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
     "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B900D6C9B-0000-C120-8BE1-83CE2388DD4D%7D&DocTitle=NMPC%20Semi-Annual%20CLCPA%20Ph%201%20and%202%20Update",
     "https://upstateupgrade.nationalgrid.com/project-hub/coffeen-projects"
    ],
    "caiso_id": "GB26-p155"
@@ -625,15 +662,18 @@
    "miles_new": 0,
    "miles_upgraded": 50.72,
    "in_service": "2029-12",
-   "stage": "in construction",
-   "stage_basis": "Gold Book Table VII rows Meco-Maple Ave (15.71 mi), Maple Ave-Rotterdam (15.08), Inghams-Stoner (23.8), Stoner-Rotterdam (23.12), rebuild 115 kV DCT, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); Article VII certificate May 15, 2026; Upstate Upgrade page: construction of segment 6 (Inghams-St. Johnsville) began June 8, 2026, completion Winter 2029-2030; EM&CP Part 1 schedule shows in-service Dec 2029-Mar 2030.",
+   "stage": "approved",
+   "stage_basis": "Gold Book Table VII rows Meco-Maple Ave (15.71 mi), Maple Ave-Rotterdam (15.08), Inghams-Stoner (23.8), Stoner-Rotterdam (23.12), rebuild 115 kV DCT, W 2029 (S = June, W = December, the month convention used for Gold Book seasons); Article VII certificate May 15, 2026 (PSC order adopting joint proposal); EM&CP Part 1 (Inghams-Meco) filed for approval, in-service Dec 2029-Mar 2030; National Grid 2026 O&E Plan: construction start 2026-08-06 (planned), completion 2029-12-03. Start of construction not confirmed by a source other than the Upstate Upgrade hub, so stage set to approved.",
    "docket": "25-T-0262",
    "sources": [
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
-    "https://upstateupgrade.nationalgrid.com/project-hub/inghams-rotterdam",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BF0232C9E-0000-C330-B180-3C35A7C376A7%7D&DocTitle=Order%20Adopting%20the%20Terms%20of%20a%20Joint%20Proposal",
+    "https://dps.ny.gov/news/commission-oks-rebuilding-two-upstate-transmission-lines-help-speed-flow-renewable-energy",
     "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B40D788A1-0000-C337-87CC-C0ACE83345F9%7D&DocTitle=NG%20(Inghams)%20EM%26CP%20Part%201%20-%20Narrative",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B7070499D-0000-CB59-922F-2261655DF14A%7D&DocTitle=Case%2017-M-0475%20National%20Grid%202026%20O%26E%20Report%20Section%201-Section%205",
     "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
-    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf"
+    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf",
+    "https://upstateupgrade.nationalgrid.com/project-hub/inghams-rotterdam"
    ],
    "caiso_id": "GB26-p155"
   },
@@ -656,20 +696,27 @@
     {
      "name": "Marshville",
      "state": "NY",
-     "county": "",
+     "county": "Montgomery",
      "new": false,
-     "location_basis": "no coordinates; county not stated in sources read"
+     "location_basis": "Part 102 report: existing Marshville Substation along Ames Road (NY-10), Town of Canajoharie, at 42.8807023, -74.6058219 (https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30E49C9D-0000-CB3B-B51B-690E7B8CED53%7D&DocTitle=Part%20102%20Report%20-%20St%20Johnsville%20to%20Marshville%20Final)",
+     "lat": 42.8807023,
+     "lon": -74.6058219
     }
    ],
    "miles_new": 0,
-   "miles_upgraded": 17,
+   "miles_upgraded": 17.17,
    "in_service": "2027-06",
    "stage": "planned",
-   "stage_basis": "Gold Book Table VII: rebuild 115 kV, 17 mi (CLCPA), S 2027 (S = June, W = December, the month convention used for Gold Book seasons); LTP 2025: Firm, Article VII Required, Planned 05/2027.",
-   "docket": "",
+   "stage_basis": "Gold Book Table VII: rebuild 115 kV, 17 mi (CLCPA), S 2027 (S = June, W = December, the month convention used for Gold Book seasons). Built as two Part 102 projects (not Article VII as LTP 2025 said): Inghams-St. Johnsville #6, 7.3 mi (Part 102 report Dec 2025; DEC negative declaration May 2026; construction summer 2026 to spring 2027 per report) and St. Johnsville-Marshville #11, 9.87 mi (Part 102 case 26-T-0272, report Apr 2026; DEC negative declaration Aug 2026; construction fall 2026 to spring 2027 per report). No DPS acceptance letter or construction start confirmed, so stage stays planned. NMPC CLCPA report (Dec 2025) groups both lines under C088402 (ISD 2029).",
+   "docket": "26-T-0272",
    "sources": [
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
-    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B40A3479B-0000-C448-88E3-8777AD25E223%7D&DocTitle=Part%20102%20Report%20Inghams%20to%20St%20Johnsville",
+    "https://dec.ny.gov/news/environmental-notice-bulletin/2026-05-20/seqr/town-of-manheim-town-of-oppenheim-and-town-and-village-of-st-johnsville-inghams-st-johnsville-rebuild-project",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B30E49C9D-0000-CB3B-B51B-690E7B8CED53%7D&DocTitle=Part%20102%20Report%20-%20St%20Johnsville%20to%20Marshville%20Final",
+    "https://dec.ny.gov/news/environmental-notice-bulletin/2026-08-26/seqr/towns-of-canajoharie-and-minden-and-villages-of-st-johnsville-and-fort-plain-st-johnsville-to-marshville-rebuild-project",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B900D6C9B-0000-C120-8BE1-83CE2388DD4D%7D&DocTitle=NMPC%20Semi-Annual%20CLCPA%20Ph%201%20and%202%20Update"
    ],
    "caiso_id": "GB26-p155"
   },
@@ -739,13 +786,17 @@
    "miles_upgraded": 16.3,
    "in_service": "2029-12",
    "stage": "approved",
-   "stage_basis": "Article VII certificate May 2026 (Upstate Upgrade page; EM&CP filed Aug 26, 2026; construction 2027-2030); National Grid incremental LTP (Aug 2026): Planned 12/2029; Gold Book Table VII: rebuild ~16 mi, W 2029.",
+   "stage_basis": "Article VII certificate issued May 15, 2026 (PSC press release); EM&CP filed Aug 26, 2026; DEC notice requesting comments on Water Quality Certificate application Nov 25, 2026; National Grid 2026 O&E Plan: construction 2028-10-11 to 2029-06-20 (planned); National Grid incremental LTP (Aug 2026): Planned 12/2029; Gold Book Table VII: rebuild ~16 mi, W 2029.",
    "docket": "25-T-0152",
    "sources": [
-    "https://upstateupgrade.nationalgrid.com/project-hub/southeast-batavia-golah",
+    "https://dps.ny.gov/news/commission-oks-rebuilding-two-upstate-transmission-lines-help-speed-flow-renewable-energy",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7BA0653EA0-0000-C928-AF82-8D3F184E40AA%7D&DocTitle=Southeast%20Batavia%20-%20Golah%20119%20EM%26CP%20Narrative",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B008814A2-0000-C718-ADE5-76A749CB8343%7D&DocTitle=Notice%20Requesting%20Comments%20on%20Water%20Quality%20Certificate%20Application",
+    "https://documents.dps.ny.gov/public/Common/ViewDoc.aspx?DocRefId=%7B7070499D-0000-CB59-922F-2261655DF14A%7D&DocTitle=Case%2017-M-0475%20National%20Grid%202026%20O%26E%20Report%20Section%201-Section%205",
     "https://www.nyiso.com/documents/20142/58878996/02_NG%20Incremental%20LTP%202026%20-%20August%2020.pdf/29ba5c7a-3c4c-ceca-4ee1-7b72de30d746",
     "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
-    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf"
+    "https://dps.ny.gov/system/files/documents/2025/09/active-article-vii-cases.pdf",
+    "https://upstateupgrade.nationalgrid.com/project-hub/southeast-batavia-golah"
    ],
    "caiso_id": "GB26-p155"
   },
@@ -879,7 +930,7 @@
     {
      "name": "Laona",
      "state": "NY",
-     "county": "",
+     "county": "Chautauqua",
      "new": false,
      "location_basis": "no coordinates; county not stated in sources read"
     }
@@ -995,7 +1046,7 @@
     {
      "name": "Clarks Corners",
      "state": "NY",
-     "county": "",
+     "county": "Cortland",
      "new": false,
      "location_basis": "no coordinates; county not stated in sources read"
     }
@@ -1388,11 +1439,12 @@
    "miles_new": 0,
    "miles_upgraded": 3.0,
    "in_service": "2026-06",
-   "stage": "planned",
-   "stage_basis": "Gold Book Table VII (firm, Mar 2026): reconductor existing line with 795 ACSR Drake, 3.0 mi, S 2026 (S = June, W = December, the month convention used for Gold Book seasons); no later status found. East Sayre is across the line in Pennsylvania (PJM); the NY/PA split of the 3 miles is not stated.",
+   "stage": "in construction",
+   "stage_basis": "NYSEG/RG&E 2025 LTP (Dec 3, 2025, read via fetch service): Line 956 North Waverly - East Sayre reconductor, 3 mi, Under Construction, ISD 2026; Gold Book Table VII (firm, Mar 2026): reconductor with 795 ACSR Drake, 3.0 mi, S 2026 (S = June, W = December, the month convention used for Gold Book seasons). Completion not confirmed. East Sayre is across the line in Pennsylvania (PJM); the NY/PA split of the 3 miles is not stated.",
    "docket": "",
    "sources": [
-    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025"
    ],
    "caiso_id": "GB26-p156"
   },
@@ -1415,7 +1467,7 @@
     {
      "name": "Clarks Corners",
      "state": "NY",
-     "county": "",
+     "county": "Cortland",
      "new": false,
      "location_basis": "no coordinates; county not stated in sources read"
     },
@@ -2299,6 +2351,167 @@
     "https://www.nyseg.com/documents/d/nyseg/2025_nyseg_rge_ltp_2025"
    ],
    "caiso_id": "GB26-p158"
+  },
+  {
+   "key": "kv115-ny-chge-saugerties-north-catskill-rebuild-115",
+   "name": "Saugerties - North Catskill line rebuild for 115 kV (operated at 69 kV)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Saugerties",
+     "state": "NY",
+     "county": "Ulster",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "North Catskill",
+     "state": "NY",
+     "county": "Greene",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 12.5,
+   "in_service": "2026-03",
+   "stage": "built",
+   "stage_basis": "Built to 115 kV standards, operated at 69 kV until later (no conversion date given). Central Hudson LTP (Apr 2026): Rebuild 69 kV Saugerties - North Catskill for 115 kV and operate at 69 kV, Article VII approved, Completed March 2026 (rebuilt with 1-795 ACSR); Gold Book Table VII: 12.5 mi, In-Service, operating 69 kV, design 115 kV.",
+   "docket": "17-T-0816",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv115-ny-chge-north-catskill-coxsackie-rebuild-115",
+   "name": "North Catskill - Coxsackie line rebuild for 115 kV (operated at 69 kV)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "North Catskill",
+     "state": "NY",
+     "county": "Greene",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "Coxsackie",
+     "state": "NY",
+     "county": "Greene",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 8.6,
+   "in_service": "2029-06",
+   "stage": "planned",
+   "stage_basis": "Built to 115 kV standards, operated at 69 kV until later (no conversion date given). Central Hudson LTP (Apr 2026, CLCPA firm projects): Rebuild 69 kV North Catskill to Coxsackie for 115 kV and operate at 69 kV (1033 ACSS), In Design, Part 102 required, June 2029; Gold Book Table VII: 8.6 mi, S 2029, operating 69 kV, design 115 kV (S = June, W = December, the month convention used for Gold Book seasons).",
+   "docket": "",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv115-ny-chge-pleasant-valley-rhinebeck-rebuild-115",
+   "name": "Pleasant Valley - East Park - Staatsburg - Rhinebeck line rebuild for 115 kV (operated at 69 kV)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "Central Hudson Gas & Electric",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Pleasant Valley",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "East Park",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "Staatsburg",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    },
+    {
+     "name": "Rhinebeck",
+     "state": "NY",
+     "county": "Dutchess",
+     "new": false,
+     "location_basis": "no coordinates; county from Central Hudson LTP"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 20.7,
+   "in_service": "2031-12",
+   "stage": "planned",
+   "stage_basis": "Built to 115 kV standards, operated at 69 kV until later (no conversion date given). Central Hudson LTP (Apr 2026, non-firm): Rebuild 69 kV Pleasant Valley - East Park - Staatsburg - Rhinebeck for 115 kV and operate at 69 kV (795 ACSS), In Design, Article VII required, December 2031; Gold Book Table VII non-firm rows Pleasant Valley-East Park 8.4 mi, East Park-Staatsburg 4.5 mi, Staatsburg-Rhinebeck 7.8 mi, W 2031, operating 69 kV, design 115 kV (S = June, W = December, the month convention used for Gold Book seasons).",
+   "docket": "",
+   "sources": [
+    "https://www.cenhud.com/globalassets/pdf/my-energy/local-transmission-plan.pdf",
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf"
+   ]
+  },
+  {
+   "key": "kv115-ny-ngrid-rotterdam-schoharie-18-4-rebuild-115",
+   "name": "Rotterdam - Schoharie #18 / Schenectady International - Rotterdam #4 double-circuit rebuild for 115 kV (operated at 69 kV)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "NY",
+   "utility": "National Grid (Niagara Mohawk)",
+   "market": "NYISO",
+   "ends": [
+    {
+     "name": "Rotterdam",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not confirmed in sources read"
+    },
+    {
+     "name": "Schoharie",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not confirmed (only ~1 mi outside Rotterdam is rebuilt)"
+    },
+    {
+     "name": "Schenectady International",
+     "state": "NY",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not confirmed"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0.93,
+   "in_service": "2027-06",
+   "stage": "planned",
+   "stage_basis": "Built to 115 kV standards, operated at 69 kV until later (no conversion date given). Gold Book Table VII: Rotterdam-Schoharie and Schenectady International-Rotterdam, rebuild 0.93 mi double circuit, S 2027, operating 69 kV, design 115 kV (S = June, W = December, the month convention used for Gold Book seasons); National Grid LTP 2025: Schoharie-Schenectady International-Rotterdam 18/4 Rebuild (~1 mi outside Rotterdam), Firm, Planned 03/2027.",
+   "docket": "",
+   "sources": [
+    "https://www.nyiso.com/documents/20142/2226333/2026-Gold-Book-Public.pdf",
+    "https://www.nationalgridus.com/media/oasis/filings-and-studies/national-grid-local-transmission-plan-2025.pdf"
+   ]
   }
  ]
 }

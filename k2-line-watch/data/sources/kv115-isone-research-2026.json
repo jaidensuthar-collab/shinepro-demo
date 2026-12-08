@@ -25,12 +25,28 @@
   "Versant Power transmission development page: https://www.versantpower.com/transmission-development",
   "NEPOOL RC minutes 9/19/2023: https://www.iso-ne.com/static-assets/documents/100004/091923_rc_meeting_minutes.pdf",
   "ISO-NE PAC presentations and minutes for line ends (Northern NH rebuilds, D-156, E-157, W-149, I-135S/J-136S, PAC minutes 7/25/2023, 5/15/2024, 8/26/2026): https://www.iso-ne.com/committees/planning/planning-advisory",
-  "RI EFSB SB-2021-05, SB-2014-1 and L190 filings: https://ripuc.ri.gov/general-information/efsb"
+  "RI EFSB SB-2021-05, SB-2014-1 and L190 filings: https://ripuc.ri.gov/general-information/efsb",
+  "RIE Local System Plan 2026 (ISO-NE TOPAC copy, read in full): https://www.iso-ne.com/static-assets/documents/100041/a7.0_rie_2026_lsp.pdf",
+  "RIE Local System Plan 2025 (ISO-NE TOPAC copy): https://www.iso-ne.com/static-assets/documents/100028/rie_lsp_2025.pdf",
+  "RI EFSB Order 165, SB-2024-02 Tiverton Tap: https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2024-10/SB-2024-02%20Final%20Order%20165%20-%2010-7-24.pdf",
+  "RI EFSB Order 170, SB-2024-04 L14/M13 mainline: https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2025-03/SB-2024-04%20Decision%20and%20Order%20-%203-5-25.pdf",
+  "RI EFSB Order 176, SB-2025-02 Q/R lines: https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-05/SB-2025-02%20-%20QR%20Line%20Order176.pdf",
+  "ISO-NE PAC M13 & L14 115 kV rebuild presentation (Oct 2023): https://www.iso-ne.com/static-assets/documents/100004/a03_2023_10_18_pac_m13_l14_rie_presentation.pdf",
+  "Versant Power LSP 2025 (ISO-NE copy of the 404 posting; no 115 kV line work): https://www.iso-ne.com/static-assets/documents/100028/versant_power_lsp_2025.pdf",
+  "Versant Power LSP 2026 (ISO-NE copy; no 115 kV line work): https://www.iso-ne.com/static-assets/documents/100041/a4.0_versant_2026_lsp.pdf",
+  "VELCO / Vermont LSP 2026 (substation projects only): https://www.velco.com/sites/default/files/2026-11/VELCO_LSP_2026.pdf",
+  "GMP Northern and Northwest Area Reliability Plan (VSPC, June 2026): https://www.vermontspc.com/sites/default/files/2026-06/20260626GMPNorthernandNorthwestAreaReliabilityPlan.pdf",
+  "VT PUC Section 248 cases for GMP lines, 24-0636-PET (TL60) and 22-3085-PET (Line 105), both 46 kV (case pages seen as search excerpts): https://puc.vermont.gov/event/puc-case-no-24-0636-pet-scheduling-conference-petition-green-mountain-power-certificate",
+  "ISO-NE RC Oct 20, 2026 I.3.9 letter (RIE-26-T07 I-187/J-188 rebuild; seen as search excerpt): https://www.iso-ne.com/static-assets/documents/100040/2026_10_20_rc_transmission_i_3_9_letter.pdf",
+  "HIFLD Electric Substations layer, MA/RI/CT/ME/VT/NH (name queries): https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0"
  ],
  "blocked": [
   "Rhode Island Energy LSP on oasis.oati.com: TLS certificate verification failed; not read",
   "https://www.versantpower.com/docs/default-source/oasis/versant-power-lsp-2025-r0-251021.pdf: returned 404 / HTML page",
-  "https://cmeec.com/wp-content/uploads/2025/11/LSP-presentation-2025.pptx: returned 404"
+  "https://cmeec.com/wp-content/uploads/2025/11/LSP-presentation-2025.pptx: returned 404",
+  "https://oasis.oati.com/woa/docs/RIE/RIEdocs/2025_LSP.pdf: retried once with the proxy CA bundle; proxy CONNECT tunnel failed (502); not bypassed (ISO-NE copies of the 2025 and 2026 RIE LSPs used instead)",
+  "https://ripuc.ri.gov/Docket-SB-2024-02 and https://ripuc.ri.gov/Docket-SB-2024-04: docket pages return HTTP 403 to curl; order PDFs on the same site were readable and used",
+  "https://overpass-api.de/api/interpreter: connection reset through the proxy; OpenStreetMap substations not checked"
  ],
  "left_out": {
   "rsp-1892": "Versant Line 59 Epping - Columbia rebuild (built 2024-04): voltage not stated in the row or any source opened",
@@ -371,9 +387,11 @@
     {
      "name": "Mystic substation fence line",
      "state": "MA",
-     "county": "",
+     "county": "Middlesex",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "HIFLD substation MYSTIC, 345/115 kV, Middlesex County, MA; point is the substation, the tie line ends at its fence (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)",
+     "lat": 42.39249,
+     "lon": -71.06775
     }
    ],
    "miles_new": 0,
@@ -1897,9 +1915,11 @@
     {
      "name": "Shunock",
      "state": "RI",
-     "county": "",
+     "county": "New London",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "HIFLD substation SHUNOCK, 115 kV, North Stonington, New London County, CT (the 1870S line runs from Wood River, RI into Connecticut); name and voltage match (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0)",
+     "lat": 41.41275,
+     "lon": -71.84668
     }
    ],
    "miles_new": 0,
@@ -2957,13 +2977,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 0,
-   "in_service": "",
+   "in_service": "2028-12",
    "stage": "proposed",
-   "stage_basis": "RI EFSB SB-2025-01 open; advisory opinion found need not proven; final hearing July 2026; 4.7 mi total",
+   "stage_basis": "RI EFSB SB-2025-01 license application still open (advisory opinion found need not proven; final hearing July 2026), so stage stays proposed; RIE Local System Plan 2026: New 115 kV Line from Woonsocket to Nasonville + B23 Line Rebuild, Planned, ISD Dec-28 (PPA approved 04/23/24); 4.7 mi total.",
    "docket": "RI EFSB SB-2025-01",
    "sources": [
     "https://ripuc.ri.gov/Docket-SB-2025-01",
-    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2025-10/SB-2025-01%20Preliminary%20Hearing%20Order%20-%20Final%20w-%20Signatures.pdf"
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2025-10/SB-2025-01%20Preliminary%20Hearing%20Order%20-%20Final%20w-%20Signatures.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100041/a7.0_rie_2026_lsp.pdf"
    ]
   },
   {
@@ -2992,13 +3013,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 11.5,
-   "in_service": "2028-04",
+   "in_service": "2028-06",
    "stage": "proposed",
-   "stage_basis": "RI EFSB SB-2025-02: notice of intent denied (Order 176), full application required; RIE ISD April 2028",
+   "stage_basis": "RI EFSB SB-2025-02: notice of intent denied (Order 176), full license application required, so stage stays proposed; RIE Local System Plan 2026: Q-143S & R-144 115 kV Line Rebuilds, Planned, ISD Jun-28 (PPA approved 09/16/25).",
    "docket": "RI EFSB SB-2025-02",
    "sources": [
-    "https://ripuc.ri.gov/Docket-SB-2025-02",
-    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-05/SB-2025-02%20-%20QR%20Line%20Order176.pdf"
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-05/SB-2025-02%20-%20QR%20Line%20Order176.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100041/a7.0_rie_2026_lsp.pdf",
+    "https://ripuc.ri.gov/Docket-SB-2025-02"
    ]
   },
   {
@@ -3020,13 +3042,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 1.9,
-   "in_service": "2025-12",
+   "in_service": "2026-07",
    "stage": "built",
-   "stage_basis": "RI EFSB Order 172 (SB-2025-03); RIE: ready for load Dec 2025, in service by March 2026",
+   "stage_basis": "RIE Local System Plan 2026: T-172S-2 & S-171-2 Johnston Tap 115 kV Line Rebuilds moved from Planned to In Service, Jul-26; RI EFSB Order 172 (SB-2025-03).",
    "docket": "RI EFSB SB-2025-03",
    "sources": [
     "https://ripuc.ri.gov/Docket-SB-2025-03",
-    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2025-12/EFSB%20Order%20172%20-%20SB-2025-03%20Johnston%20Tap%20Line%20REV.pdf"
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2025-12/EFSB%20Order%20172%20-%20SB-2025-03%20Johnston%20Tap%20Line%20REV.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100041/a7.0_rie_2026_lsp.pdf"
    ]
   },
   {
@@ -3055,13 +3078,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 5.2,
-   "in_service": "2026-06",
-   "stage": "approved",
-   "stage_basis": "RI EFSB SB-2025-04 approved 3/26/2026; ISD Q2 2026; completion not confirmed",
+   "in_service": "2027-05",
+   "stage": "in construction",
+   "stage_basis": "RIE Local System Plan 2026: E-183-3 & F-184N-4&5 Warren & Bristol Tap Line Rebuilds moved from Planned to Under Construction, ISD May-27 (PPA approved 09/16/25); RI EFSB SB-2025-04 approved 3/26/2026.",
    "docket": "RI EFSB SB-2025-04",
    "sources": [
     "https://ripuc.ri.gov/Docket-SB-2025-04",
-    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-02/Docket%20SB-2025-04%20-%20TNEC%27s%20Response%20to%20EFSB%27s%20Record%20Request%20-%2001-30-26.pdf"
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-02/Docket%20SB-2025-04%20-%20TNEC%27s%20Response%20to%20EFSB%27s%20Record%20Request%20-%2001-30-26.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100041/a7.0_rie_2026_lsp.pdf"
    ]
   },
   {
@@ -3117,13 +3141,52 @@
     }
    ],
    "miles_new": 0,
-   "miles_upgraded": 0,
-   "in_service": "",
-   "stage": "proposed",
-   "stage_basis": "RI EFSB SB-2024-04 open; no ISD found",
+   "miles_upgraded": 7.9,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "RI EFSB Order 170 (SB-2024-04, decided Nov 21, 2024): rebuild of L14/M13 mainlines, about 7.9 mi from Canonicus St, Tiverton to Dexter Substation, Portsmouth, incl. Sakonnet River crossing, may proceed without further review; RIE Local System Plan 2026: M13 & L14 115 kV Line Rebuilds (state border to Dexter, Tiverton and EMI Tiverton) In Service, Dec-25.",
    "docket": "RI EFSB SB-2024-04",
    "sources": [
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2025-03/SB-2024-04%20Decision%20and%20Order%20-%203-5-25.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100041/a7.0_rie_2026_lsp.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100004/a03_2023_10_18_pac_m13_l14_rie_presentation.pdf",
     "https://ripuc.ri.gov/Docket-SB-2024-04"
+   ]
+  },
+  {
+   "key": "kv115-isne-rie-tiverton-tap-l14-m13-rebuild",
+   "name": "Tiverton Tap L14/M13 115 kV rebuild (MA/RI border - Tiverton Substation)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "RI",
+   "utility": "Rhode Island Energy",
+   "market": "ISO-NE",
+   "ends": [
+    {
+     "name": "MA/RI state border (Tiverton)",
+     "state": "RI",
+     "county": "Newport",
+     "new": false,
+     "location_basis": "no coordinates; EFSB order: Fall River, MA / Tiverton border"
+    },
+    {
+     "name": "Tiverton Substation",
+     "state": "RI",
+     "county": "Newport",
+     "new": false,
+     "location_basis": "no coordinates; EFSB siting report: Tiverton Substation off Fish Road, Tiverton"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 2.1,
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "RIE Local System Plan 2026 (Nov 16, 2026): M13 & L14 115 kV Line Rebuilds, state border to Dexter, Tiverton and EMI Tiverton, moved to In Service, Dec-25; RI EFSB Order 165 (SB-2024-02, effective Sept 23, 2024): rebuild of the L14/M13 Tiverton Tap, about 2.1 mi, reconductor with 1113 ACSS, may proceed without further review.",
+   "docket": "RI EFSB SB-2024-02",
+   "sources": [
+    "https://www.iso-ne.com/static-assets/documents/100041/a7.0_rie_2026_lsp.pdf",
+    "https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2024-10/SB-2024-02%20Final%20Order%20165%20-%2010-7-24.pdf",
+    "https://www.iso-ne.com/static-assets/documents/100004/a03_2023_10_18_pac_m13_l14_rie_presentation.pdf"
    ]
   }
  ]

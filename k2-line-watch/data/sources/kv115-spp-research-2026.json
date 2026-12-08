@@ -20,13 +20,41 @@
   "LES 2025 annual report: https://www.les.com/sites/default/files/Board%20Meeting%20Items/2026/7D%20-%202025%20Annual%20Report.pdf",
   "SD PUC utility 10-year plans 2026: https://puc.sd.gov/10utilityyearplan/default.aspx",
   "NPPD project pages (Aurora - Central City, Ainsworth - Bassett, Norfolk - Stanton North): https://www.nppd.com/",
-  "Atchison County Commission minutes summary, Nov 10, 2026: https://citizenportal.ai/articles/12548383/commission-discusses-evergys-13-mile-transmission-line-route-to-cyclone-substation-letters-sent-to-affected-property-owners"
+  "Atchison County Commission minutes summary, Nov 10, 2026: https://citizenportal.ai/articles/12548383/commission-discusses-evergys-13-mile-transmission-line-route-to-cyclone-substation-letters-sent-to-affected-property-owners",
+  "WFEC 2026 annual report (https://www.wfec.com/s/2026-Ann-Report_2026-04-20.pdf): WFEC line miles are 345/161/138/69 kV only, so no WFEC 115 kV lines",
+  "SPP Q4 2026 quarterly project tracking appendix 1 (WFEC rows all 138/69 kV; GSEC, NPPD, SPS rows checked) https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx",
+  "GSEC Attachment K 2022 final plan (https://gsec.coop/getmedia/3aecaf7f-da7d-41cd-b62b-0c32d2dd61d5/2022-GSEC-Attachement-K-Final-Plan.pdf): only a 69-to-115 kV service conversion, no 115 kV line",
+  "GSEC transmission page https://www.gsec.coop/Transmission",
+  "SPP Board/Members Committee minutes Nov 17, 2026 https://www.spp.org/documents/78442/2026-11-17%20board%20of%20directors%20members%20committee%20meetings%20minutes.pdf",
+  "Phantom-Battle Axe-Ponderosa-Dollarhide IEP report https://spp.org/documents/78169/phantom-battle%20axe-ponderosa-dollarhide%20iep%20recommendation%20report%20-%20public%20version.pdf",
+  "Longview Infrastructure press release https://www.prnewswire.com/news-releases/longview-infrastructure-selected-by-southwest-power-pool-to-build-new-transmission-line-serving-southeastern-new-mexico-302943348.html",
+  "SPS Cluster C STRP report https://spp.org/documents/77336/dpa-2023-april-1765%20sps%20cluster%20c%20(short-term%20reliability%20project%20report).pdf",
+  "SPS Cluster C delivery point network study https://opsportal.spp.org/documents/studies/files/2023_DPNS/DPA-2023-April-1765%20SPS%20Cluster%20C%20%28with%202025ITP%29.pdf",
+  "SPP NTC 221017 SPS https://spp.org/documents/77446/ntc%20221017%20sps.pdf",
+  "SPP NTC 221036 SPS (McAdams - Valero cut-in, 1/8 mile, left out) https://www.spp.org/documents/78360/ntc%20221036%20sps%20-%20m.pdf",
+  "STRP DPA-2025-September-2207 report (Evergy 600 MW load at Sailor 115 kV; no 115 kV line named) https://www.spp.org/documents/76219/dpa-2025-september-2207%20(short-term%20reliability%20project%20report).pdf",
+  "SPP TWG minutes Aug 25, 2026 (sponsored upgrade studies SUS 047-051) https://spp.org/documents/77660/twg%20meeting%20minutes%2008252026.pdf",
+  "NPPD/LES DISIS-2023-001 facility studies (GEN-2023-015 combined) https://opsportal.spp.org/documents/studies/files/2023_Generation_Studies/GEN-2023-015%20FS%20-%20combined.pdf",
+  "ERAS-2025-027 combined facility studies incl. Sunflower ERAS-2025-001 Walkemeyer - Harbinger https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-027%20FS%20Draft%20-%20Combined%20REV%201.pdf",
+  "SPP 2026 ITP & CPP transition assessment report (ISDs for Columbus East - David City 6/1/2030 and Grand Prairie - North O'Neill 12/1/2030 match the research file; no mileage) https://www.spp.org/documents/78379/2026%20itp%20&%20cpp%20transition%20assessment%20draft%20report%20v0.4.pdf",
+  "NPPD Aurora - Central City project page and posters (about 14 miles; already loaded as spp-170147) http://www.nppd.com/powering-nebraska/transmission-projects/aurora-central-city-transmission-project",
+  "NPPD press releases (Norfolk - Stanton North construction complete Jan 6, 2026; Ainsworth Wind - Bassett about 25 miles; both already loaded) http://nppd.com/newsroom/press-releases",
+  "Basin Electric news Dec 22, 2025 https://www.basinelectric.com/news-center/news-briefs/Basin-Electric-partners-with-Mountrail-Williams-to-reduce-transmission-costs",
+  "ND PSC case 24-0361 Basin testimony https://www.psc.nd.gov/webdocs/case/24-0361/058-010.pdf",
+  "KCC Evergy transmission workshop Jan 2024 https://estar.kcc.ks.gov/estar/ViewFile.aspx/S202401101603458807.pdf?Id=245cbf36-df60-4485-a763-6b43acbdf9cc",
+  "KCC order 27-EKCE-0154-COC (North Manhattan - Zion) https://shareus11.springcm.com/DownloadDocuments.ashx?aid=35150&oUid=30987afe-167b-49a7-9927-839754364bdb&pslUid=3d4ffa54-43d2-f111-bfe4-88e9a488e69f&pdf=True",
+  "SD PUC 10-year plans: NorthWestern 2026 https://puc.sd.gov/commission/commissionaction/10yearplan/NWE2026.pdf and Basin Electric 2024 https://puc.sd.gov/commission/commissionaction/10yearplan/BasinElectric2024.pdf",
+  "HIFLD Electric_Substations layer for SD ND NE KS NM TX OK MT PA VA MD NC NJ OH https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query"
  ],
  "blocked": [
   "https://www.evergy.com/partner-with-us/transmission-projects (direct fetch): human-verification captcha; used search-engine excerpts of Evergy pages instead",
   "https://estar.kcc.ks.gov/ (Evergy transmission delivery-change workshop PDF): connection reset twice",
   "https://www.xcelenergy.com/ transmission planning page: JavaScript-only; newer (2024-2026) SPS sub-regional planning presentations could not be retrieved",
-  "Parallel web search: free-tier rate limit reached near the end of the sweep, which cut short the large-load news check"
+  "Parallel web search: free-tier rate limit reached near the end of the sweep, which cut short the large-load news check",
+  "overpass-api.de (OpenStreetMap Overpass): proxy tunnel closed mid-exchange three times; no OSM lookups possible",
+  "evergy.com: captcha (not used, per brief)",
+  "2026 ITP NTC letters: not found posted yet, so most ITP 0-mile rows could not get lengths",
+  "Nominatim (nominatim.openstreetmap.org): reachable but returned no substation results"
  ],
  "left_out": {
   "spp-159565": "Kingsmill - Grapevine 115 kV (PUCT 59739): already loaded; newer info: settled CCN, Notice of Approval 9/16/2026, 13.6-15.8 mi in Gray County",
@@ -2396,12 +2424,13 @@
    "miles_new": 12.6,
    "miles_upgraded": 0,
    "in_service": "2027-12",
-   "stage": "approved",
-   "stage_basis": "SPP NTC 220809 (2024 ITP); Q4 2026 tracking 'On Schedule', ISD 12/31/2027; 12.6 miles.",
+   "stage": "in construction",
+   "stage_basis": "SPP NTC 220809 (2024 ITP); Q4 2026 tracking ISD 12/31/2027, 12.6 miles. Basin Electric (Dec 22, 2025): the 11.5-mile segment shared with its 345 kV East Loop line is under construction, with energization planned for late 2026. Kept the tracking ISD as the newer date.",
    "docket": "SPP NTC 220809",
    "sources": [
-    "https://www.spp.org/documents/76727/2026%20spp%20transmission%20expansion%20(step)%20plan.zip",
-    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx"
+    "https://www.spp.org/documents/78044/q4%202026%20quarterly%20project%20tracking%20report%20appendix%201.xlsx",
+    "https://www.basinelectric.com/news-center/news-briefs/Basin-Electric-partners-with-Mountrail-Williams-to-reduce-transmission-costs",
+    "https://www.spp.org/documents/76727/2026%20spp%20transmission%20expansion%20(step)%20plan.zip"
    ]
   },
   {
@@ -2996,7 +3025,7 @@
     {
      "name": "Zion",
      "state": "KS",
-     "county": "",
+     "county": "Pottawatomie",
      "new": true,
      "location_basis": "no coordinates; county only"
     }
@@ -3024,7 +3053,7 @@
     {
      "name": "Zion",
      "state": "KS",
-     "county": "",
+     "county": "Pottawatomie",
      "new": true,
      "location_basis": "no coordinates; county only"
     },
@@ -3220,6 +3249,373 @@
    "docket": "",
    "sources": [
     "https://www.lincoln.ne.gov/files/sharedassets/public/v/1/planning/long-range-planning/cip/2024-30/lincoln-electric-system-2024-cip-final-version.pdf"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "SPP RFP Phantom-Battle Axe-Ponderosa-Dollarhide 115 kV (2025 ITP competitive upgrade)",
+   "miles_new": 57.2,
+   "miles_upgraded": 0,
+   "key": "kv115-spp-phantom-battle-axe-ponderosa-dollarhide",
+   "name": "Phantom - Battle Axe - Ponderosa - Dollarhide 115 kV New Lines (competitive upgrade)",
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Longview Infrastructure (SPP designated transmission owner)",
+   "ends": [
+    {
+     "name": "Phantom",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Battle Axe",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Ponderosa",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Dollarhide",
+     "state": "NM",
+     "county": "Lea",
+     "new": false,
+     "location_basis": "HIFLD substations layer: DOLLARHIDE, Jal, Lea County NM, 115/69 kV"
+    }
+   ],
+   "in_service": "2029-06",
+   "stage": "approved",
+   "stage_basis": "SPP Board on Nov 17, 2026 accepted the IEP recommendation, designated the DTO (Longview Infrastructure) and directed SPP staff to issue an NTC; four new 115 kV lines totaling 57.2 miles (SPP minutes; Longview says about 50 miles); RFP required in-service date June 1, 2029.",
+   "sources": [
+    "https://www.spp.org/documents/78442/2026-11-17%20board%20of%20directors%20members%20committee%20meetings%20minutes.pdf",
+    "https://spp.org/documents/78169/phantom-battle%20axe-ponderosa-dollarhide%20iep%20recommendation%20report%20-%20public%20version.pdf",
+    "https://www.prnewswire.com/news-releases/longview-infrastructure-selected-by-southwest-power-pool-to-build-new-transmission-line-serving-southeastern-new-mexico-302943348.html"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "SPP DPA-2023-April-1765 (SPS Cluster C) STRP",
+   "miles_new": 14,
+   "miles_upgraded": 0,
+   "key": "kv115-spp-sage-brush-custer-mountain",
+   "name": "Sage Brush - Custer Mountain 115 kV New Line (STRP)",
+   "project_type": "new line",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "ends": [
+    {
+     "name": "Sage Brush",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Custer Mountain",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    }
+   ],
+   "in_service": "",
+   "stage": "planned",
+   "stage_basis": "SPS Cluster C delivery point study solution: new 14-mile Sage Brush - Custer Mountain 115 kV line, $15.2M, need date 4/1/2025; endorsed by the SPP Board as a Short-Term Reliability Project on Nov 17, 2026, with a note that the 2026 ITP may remove the need. No NTC or in-service date found.",
+   "sources": [
+    "https://spp.org/documents/77336/dpa-2023-april-1765%20sps%20cluster%20c%20(short-term%20reliability%20project%20report).pdf",
+    "https://opsportal.spp.org/documents/studies/files/2023_DPNS/DPA-2023-April-1765%20SPS%20Cluster%20C%20%28with%202025ITP%29.pdf",
+    "https://www.spp.org/documents/78442/2026-11-17%20board%20of%20directors%20members%20committee%20meetings%20minutes.pdf"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "SPP NTC 221017",
+   "miles_new": 0,
+   "miles_upgraded": 19.269,
+   "key": "kv115-spp-cunningham-tomahawk-quahada-rebuild",
+   "name": "Cunningham - Tomahawk - Quahada 115 kV Line Rebuild",
+   "project_type": "upgrade",
+   "state": "NM",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "ends": [
+    {
+     "name": "Cunningham",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Tomahawk",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Quahada",
+     "state": "NM",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    }
+   ],
+   "in_service": "",
+   "stage": "approved",
+   "stage_basis": "SPP NTC 221017 to SPS dated Aug 7, 2026 (UIDs 171420/171421, project 95214, about $28.2M, need date 6/1/2025); 19.269-mile rebuild per SPS Cluster C delivery point study. Separate from the Buckeye Tap - Cunningham - Quahada new line (UID 157794). No in-service date given.",
+   "sources": [
+    "https://spp.org/documents/77446/ntc%20221017%20sps.pdf",
+    "https://opsportal.spp.org/documents/studies/files/2023_DPNS/DPA-2023-April-1765%20SPS%20Cluster%20C%20%28with%202025ITP%29.pdf"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "SPP SUS-049",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "key": "kv115-spp-sps-higg-denver-city-rebuild",
+   "name": "T89 Higg - Denver City 115 kV Line Rebuild (sponsored upgrade SUS-049)",
+   "project_type": "upgrade",
+   "state": "TX",
+   "utility": "Southwestern Public Service (Xcel Energy)",
+   "ends": [
+    {
+     "name": "Higg",
+     "state": "TX",
+     "county": "Gaines",
+     "new": false,
+     "location_basis": "HIFLD substations layer: HIGG, Seminole, Gaines County TX, 115/69 kV"
+    },
+    {
+     "name": "Denver City",
+     "state": "TX",
+     "county": "Yoakum",
+     "new": false,
+     "location_basis": "HIFLD substations layer: DENVER CITY, Yoakum County TX, 115 kV"
+    }
+   ],
+   "in_service": "",
+   "stage": "approved",
+   "stage_basis": "Sponsored Upgrade Study SUS-049 endorsed by SPP TWG Aug 25, 2026 (SUS 047-051, service dates 2027-2029), then MOPC (Oct 2026) and the Board consent agenda Nov 17, 2026. No single in-service date or mileage given.",
+   "sources": [
+    "https://spp.org/documents/77660/twg%20meeting%20minutes%2008252026.pdf",
+    "https://www.spp.org/documents/78442/2026-11-17%20board%20of%20directors%20members%20committee%20meetings%20minutes.pdf"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "SPP DISIS-2023-001",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "key": "kv115-spp-nppd-princeton-road-sheldon",
+   "name": "Princeton Road - Sheldon 115 kV New Line (DISIS-2023-001 interconnection)",
+   "project_type": "new line",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "ends": [
+    {
+     "name": "Princeton Road",
+     "state": "NE",
+     "county": "",
+     "new": true,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Sheldon",
+     "state": "NE",
+     "county": "Lancaster",
+     "new": false,
+     "location_basis": "HIFLD substations layer: SHELDON, Lancaster County NE, 115 kV"
+    }
+   ],
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NPPD facility study for DISIS-2023-001 (GEN-2023-224/225 Princeton Road Station), Feb 2026: relocate Moore T1 to Princeton Road and build a new 115 kV line to Sheldon using the existing Moore T1 tie-line terminal; about 60-month lead time. No date or mileage.",
+   "sources": [
+    "https://opsportal.spp.org/documents/studies/files/2023_Generation_Studies/GEN-2023-015%20FS%20-%20combined.pdf"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "SPP DISIS-2023-001",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "key": "kv115-spp-nppd-lowell-minden-rebuild",
+   "name": "Lowell - Minden 115 kV Line Rebuild (L1089)",
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "ends": [
+    {
+     "name": "Lowell",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Minden",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    }
+   ],
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NPPD DISIS-2023-001 facility study (Feb 2026) network upgrade: L1089 Lowell - Minden 115 kV, about $1.0M, 36-month lead time. No date or mileage.",
+   "sources": [
+    "https://opsportal.spp.org/documents/studies/files/2023_Generation_Studies/GEN-2023-015%20FS%20-%20combined.pdf"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "SPP DISIS-2023-001",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "key": "kv115-spp-nppd-olive-creek-firth-uprate",
+   "name": "Olive Creek - Firth 115 kV Line Uprate (L1180B)",
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "ends": [
+    {
+     "name": "Olive Creek",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Firth",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    }
+   ],
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NPPD DISIS-2023-001 facility study (Feb 2026) network upgrade: L1180B Olive Creek - Firth 115 kV uprate, about $2.0M. No date or mileage.",
+   "sources": [
+    "https://opsportal.spp.org/documents/studies/files/2023_Generation_Studies/GEN-2023-015%20FS%20-%20combined.pdf"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "SPP DISIS-2023-001",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "key": "kv115-spp-nppd-beatrice-harbine-uprate",
+   "name": "Beatrice - Harbine 115 kV Line Uprate (L1175C)",
+   "project_type": "upgrade",
+   "state": "NE",
+   "utility": "Nebraska Public Power District (NPPD)",
+   "ends": [
+    {
+     "name": "Beatrice",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Harbine",
+     "state": "NE",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    }
+   ],
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "NPPD DISIS-2023-001 facility study (Feb 2026) network upgrade: L1175C Beatrice - Harbine 115 kV uprate, about $11.2M. No date or mileage.",
+   "sources": [
+    "https://opsportal.spp.org/documents/studies/files/2023_Generation_Studies/GEN-2023-015%20FS%20-%20combined.pdf"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "SPP ERAS-2025-001",
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "key": "kv115-spp-walkemeyer-harbinger-rebuild",
+   "name": "Walkemeyer - Harbinger 115 kV Line Rebuild (ERAS-2025-001 network upgrade)",
+   "project_type": "upgrade",
+   "state": "KS",
+   "utility": "Sunflower Electric Power Corporation",
+   "ends": [
+    {
+     "name": "Walkemeyer",
+     "state": "KS",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "Harbinger",
+     "state": "KS",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    }
+   ],
+   "in_service": "",
+   "stage": "proposed",
+   "stage_basis": "Sunflower interconnection facilities study for ERAS-2025-001, Aug 31, 2026: rebuild Walkemeyer - Harbinger 115 kV to at least 360.54 MVA, $4,553,876 (UID 172206), 36-month lead time. Confirms the research file's left-out entry kv115-spp-walkemeyer-harbinger. No date or mileage.",
+   "sources": [
+    "https://opsportal.spp.org/documents/studies/files/2025_Generation_Studies/ERAS-2025-027%20FS%20Draft%20-%20Combined%20REV%201.pdf"
+   ]
+  },
+  {
+   "kv": 115,
+   "market": "SPP",
+   "docket": "",
+   "miles_new": 6.5,
+   "miles_upgraded": 0,
+   "key": "kv115-spp-springbrook-east-fork",
+   "name": "Springbrook - East Fork 115 kV New Line",
+   "project_type": "new line",
+   "state": "ND",
+   "utility": "Mountrail-Williams Electric Cooperative (built by Basin Electric)",
+   "ends": [
+    {
+     "name": "Springbrook",
+     "state": "ND",
+     "county": "",
+     "new": true,
+     "location_basis": "no county found in sources read"
+    },
+    {
+     "name": "East Fork",
+     "state": "ND",
+     "county": "",
+     "new": false,
+     "location_basis": "no county found in sources read"
+    }
+   ],
+   "in_service": "2026-03",
+   "stage": "in construction",
+   "stage_basis": "Basin Electric (Dec 22, 2025): it finished building the 6.5-mile Springbrook - East Fork 115 kV segment in early November 2025; energization was expected in early 2026 when Springbrook substation was complete. 2026-03 approximates 'early 2026'. No energization confirmation found.",
+   "sources": [
+    "https://www.basinelectric.com/news-center/news-briefs/Basin-Electric-partners-with-Mountrail-Williams-to-reduce-transmission-costs"
    ]
   }
  ]

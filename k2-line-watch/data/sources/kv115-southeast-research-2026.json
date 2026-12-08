@@ -22,10 +22,62 @@
   "FPL 2026 TYSP: https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans//2026/Florida%20Power%20and%20Light%20Company.pdf",
   "City of Tallahassee 2026 TYSP: https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/City%20of%20Tallahassee.pdf",
   "FL PSC filing 07427-2026 (DEF Cassadaga-DeLand): https://www.floridapsc.com/pscfiles/library/filings/2026/07427-2026/07427-2026.pdf",
-  "OUC news release: https://www.ouc.com/about/news/selected-for-13-million-doe-spark-grant/"
+  "OUC news release: https://www.ouc.com/about/news/selected-for-13-million-doe-spark-grant/",
+  "HIFLD Electric Substations (GA, AL, SC, MS, NC, FL; all 14,713 records): https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0",
+  "DOE EDF categorical exclusion listing: https://www.energy.gov/nepa/categorical-exclusion-determinations-office-energy-dominance-financing",
+  "DOE CX-270850 Arkwright-South Macon: https://www.energy.gov/sites/default/files/2026-06/CX-270850.pdf",
+  "DOE CX-270780 Blankets Creek-Woodstock: https://www.energy.gov/sites/default/files/2025-10/CX-270780.pdf",
+  "DOE CX-270887 Crooked Creek-Georgia: https://www.energy.gov/sites/default/files/2026-01/CX-270887.pdf",
+  "DOE CX-270888 Thurlow Dam-Union Springs: https://www.energy.gov/sites/default/files/2026-01/CX-270888.pdf",
+  "DOE CX-270821 Jordan Dam-Martin Dam B: https://www.energy.gov/sites/default/files/2025-10/CX-270821.pdf",
+  "DOE CX-270777 Bouldin powerhouse: https://www.energy.gov/sites/default/files/2025-07/CX-270777.pdf",
+  "DOE CX-270778 Sunny South SS: https://www.energy.gov/sites/default/files/2025-07/CX-270778.pdf",
+  "Dominion Cainhoy-Hamlin page: https://www.dominionenergy.com/about/delivering-energy/electric-projects/power-line-projects/cainhoy-hamlin",
+  "Dominion Wagener Connection page: https://www.dominionenergy.com/about/delivering-energy/electric-projects/power-line-projects/wagener-connection",
+  "Dominion Millrace page: https://www.dominionenergy.com/about/delivering-energy/electric-projects/power-line-projects/millrace",
+  "SCRTP Feb 2021 presentation: https://www.scrtp.com/assets/pdfs/meeting-archives/scrtp-meeting-2021-02-11-presentation.pdf",
+  "DESC Church Creek-Charleston siting report (SC PSC): https://dms.psc.sc.gov/Attachments/Matter/bdb75d83-9d84-4b92-bb25-976f45670409",
+  "SERTP 2011 West expansion plan: https://www.southeasternrtp.com/docs/general/2011/Presentation-EP_West.pdf",
+  "SERTP 2026 preliminary expansion plan: https://www.southeasternrtp.com/docs/general/2026/2026_SERTP_Preliminary_Expansion_Plan_Report_%28Non-CEII%29.pdf",
+  "MS PSC 2025 annual report: https://psc.ms.gov/sites/default/files/Documents/MPUS-2025-Annual-Report.pdf",
+  "Albany Herald GTC floodplain notice: https://albanyherald.com/wp-content/uploads/2025/03/030825-ABH-A01-B12.pdf",
+  "I-20 JDA May 2024 packet: http://i20jda.com/uploads/7/5/0/2/75024267/jda_meeting_packet_5.28.2024.pdf",
+  "Interconnection.fyi Dyer Road POI: https://www.interconnection.fyi/project/southern-company-26-ic-1414",
+  "OpenStreetMap Nominatim search (place/plant lookups): https://nominatim.openstreetmap.org/",
+  "TECO 2026 TYSP (system is 69/138/230 kV; no 115 kV lines): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Tampa%20Electric%20Company.pdf",
+  "JEA 2026 TYSP (69/138/230/500 kV; no 115 kV): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/JEA.pdf",
+  "Seminole Electric 2026 TYSP (230/69 kV lines; no line projects listed): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Seminole%20Electric%20Cooperative.pdf",
+  "FMPA 2026 TYSP Table II-1, ARP participants incl. Kissimmee Utility Authority (69/138/230 kV only): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/FMPA%20Municipal%20Power.pdf",
+  "Gainesville Regional Utilities 2026 TYSP (138/230 kV system): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Gainesville%20Regional%20Utilities.pdf",
+  "Lakeland Electric 2026 TYSP (69/230 kV; new lines are 69 kV): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Lakeland%20Electric.pdf",
+  "OUC 2026 TYSP (no 115 kV line projects listed): https://www.floridapsc.com/pscfiles/website-files/PDF/Utilities/Electricgas/TenYearSitePlans/2026/Orlando%20Utilities%20Commission.pdf",
+  "FRCC RLRP 2024-2026 and DEF 2026 TYSP re-checked for DEF 115 kV lines (local copies from earlier sweep): https://www.floridapsc.com/pscfiles/website-files/pdf/Utilities/Electricgas/TenYearSitePlans/2026/FRCC_RLRP.pdf",
+  "Duke 2026 Carolinas Resource Plan Appendix K, Tables K-1/K-2/K-13 (all DEP/DEC 115 kV lines already in research file): https://dms.psc.sc.gov/Attachments/Matter/2040523f-3539-40d7-9119-3068eea5c923",
+  "NC G.S. 62-101 (CPCN not required below 161 kV): https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_62/GS_62-101.html",
+  "SC Code 58-33-20 (Siting Act applies at 125 kV and up): https://www.scstatehouse.gov/code/t58c033.php",
+  "Georgia Power 2025 IRP main document, Table 11.3 strategic projects (all 230/500 kV): https://www.selc.org/wp-content/uploads/2025/03/2025-IRP-Main-Document.pdf",
+  "Georgia Power transmission projects list: https://www.georgiapower.com/about/grid-reliability/grid-improvements/grid-projects/transmission-projects.html",
+  "Georgia Power Decatur-Scottdale 115 kV page: https://www.georgiapower.com/about/grid-reliability/grid-improvements/grid-projects/transmission-projects/decatur-scottdale.html",
+  "City of Riverdale O'Hara-Riverdale 115 kV notice: https://www.riverdalega.gov/m/newsflash/Home/Detail/1295",
+  "DOE EDF categorical exclusions list: https://www.energy.gov/edf/categorical-exclusions",
+  "DOE CX-270777 Hammond-Weiss Dam 115 kV Phase II: https://www.energy.gov/sites/default/files/2025-07/250721_GPC%20Hammond_Weiss_115kv_CX_final.pdf",
+  "DOE CX-270850 Arkwright-South Macon (Black) 115 kV: https://www.energy.gov/sites/default/files/2026-04/260401_GPC%20Arkwright-South%20Macon%20CX_Final.pdf",
+  "MEAG Power 2025 Annual Report: https://www.meagpower.org/wp-content/uploads/2026/06/MEAG-Power-2025-Annual-Report-Final.pdf",
+  "MEAG Power 'Aging Infrastructure' (Fall/Winter 2025): https://www.meagpower.org/aging-infrastructure",
+  "Georgia Transmission 2025 Annual Report (no project names in completed list): https://www.gatransmission.com/wp-content/uploads/2026/03/2025-Georgia-Transmission-Annual-Report.pdf",
+  "Sumter Utilities project pages: https://www.sumter-utilities.com/project/",
+  "Sumter Utilities Jesup-Offerman 115 kV project page: https://www.sumter-utilities.com/project/jesup-offerman-115kv-line",
+  "Interconnection queue record IC-1187 (Gordon Substation 115 kV Bus, Wilkinson County): https://www.interconnection.fyi/project/southern-company-ic-1187",
+  "SERTP 2026 Preliminary vs Dec 2026 final plan, re-checked for the 11 left_out projects: https://www.southeasternrtp.com/docs/general/2026/2026_SERTP_Preliminary_Expansion_Plan_Report_(Non-CEII).pdf",
+  "SERTP Dec 2026 regional plan: https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
  ],
  "blocked": [
-  "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects: HTTP 403 to scripted request (bot block); not retried"
+  "https://www.duke-energy.com/our-company/about-us/electric-transmission-projects: HTTP 403 to scripted request (bot block); not retried",
+  "https://overpass-api.de/api/interpreter: connection reset through the proxy on every try (also lz4./z.overpass-api.de and overpass.openstreetmap.ru); overpass.kumi.systems and overpass.private.coffee returned server errors (no database); maps.mail.ru returned 504. OSM was used only through Nominatim, which does not return most named power=substation features.",
+  "https://www.duke-energy.com/: not used, per instruction (refused scripted requests earlier); Fort White-Newberry and Bronson-Newberry voltages not found in any other source",
+  "https://www.georgiapower.com/content/dam/georgia-power/pdfs/company-pdfs/2025-Integrated-Resource-Plan.pdf: HTTP 404 (moved); used SELC-hosted copy of the same filing",
+  "https://downloads.regulations.gov/EPA-HQ-OW-2009-0819-13700/content.pdf: HTTP 403 to scripted request; not retried",
+  "https://www.rd.usda.gov/media/file/download/usda-rd-east-moultrie-hwy37-ea-02262026.pdf: HTTP 403 to scripted request; not retried (would have shown whether Barneyville-East Moultrie 115 kV was replaced by the East Moultrie-Hwy 37 230 kV project)"
  ],
  "left_out": {
   "kv115-se-gullatt-road": "Gullatt Road 115 kV: listed in 2025 GA ITS Ten-Year Plan / June 2026 SERTP preliminary plan but absent from the Dec 2026 SERTP final plan; may be cancelled or deferred",
@@ -101,14 +153,14 @@
     {
      "name": "Lizard Lope",
      "state": "GA",
-     "county": "",
+     "county": "Calhoun",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Gillionville",
      "state": "GA",
-     "county": "",
+     "county": "Dougherty",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -123,12 +175,13 @@
    "miles_new": 19.8,
    "miles_upgraded": 0,
    "in_service": "2026-03",
-   "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #18691: two new 115 kV stations (Lizard Lope, Westover) and a new 19.8-mile 115 kV line from Lizard Lope to Gillionville; project start 6/2021; need date 3/1/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "stage": "planned",
+   "stage_basis": "Left the Dec 2026 SERTP regional plan (2027-2036 list) without a confirmed finish; no dated source found showing it was built or under construction. 2025 GA ITS plan need date 3/1/2026 (Teams #18691, new 19.8-mi line).",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
    ]
   },
   {
@@ -143,7 +196,7 @@
     {
      "name": "Blankets Creek",
      "state": "GA",
-     "county": "",
+     "county": "Cherokee",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -158,12 +211,14 @@
    "miles_new": 0,
    "miles_upgraded": 7.1,
    "in_service": "2026-06",
-   "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #18960: rebuild 7.1 miles with 795 ACSS; start 1/2025; need date 6/1/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "stage": "planned",
+   "stage_basis": "Left the Dec 2026 SERTP regional plan (2027-2036 list) without a confirmed finish; no dated source found showing it was built or under construction. 2025 GA ITS need date 6/1/2026. DOE categorical exclusion CX-270780 (July 31, 2025) gave an anticipated rebuild schedule of Aug 2025 - June 2026 (7 mi, 65 structures), but no source confirms the work started or finished.",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.energy.gov/sites/default/files/2025-10/CX-270780.pdf"
    ]
   },
   {
@@ -200,12 +255,13 @@
    "miles_new": 0,
    "miles_upgraded": 7.4,
    "in_service": "2026-06",
-   "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #18679: rebuild 7.4 miles of double-circuit 115 kV between East Dalton and the Dalton substation frame; need date 6/1/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "stage": "planned",
+   "stage_basis": "Left the Dec 2026 SERTP regional plan (2027-2036 list) without a confirmed finish; no dated source found showing it was built or under construction. 2025 GA ITS need date 6/1/2026 (Teams #18679).",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
    ]
   },
   {
@@ -220,14 +276,14 @@
     {
      "name": "Fenwick Street",
      "state": "GA",
-     "county": "",
+     "county": "Richmond",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Sand Bar Ferry",
      "state": "GA",
-     "county": "",
+     "county": "Richmond",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -235,12 +291,13 @@
    "miles_new": 0,
    "miles_upgraded": 2.72,
    "in_service": "2026-06",
-   "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #16007: rebuild about 2.72 miles of line sections with 1351 ACSR; need date 6/1/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "stage": "planned",
+   "stage_basis": "Left the Dec 2026 SERTP regional plan (2027-2036 list) without a confirmed finish; no dated source found showing it was built or under construction. 2025 GA ITS need date 6/1/2026 (Teams #16007).",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
    ]
   },
   {
@@ -255,9 +312,9 @@
     {
      "name": "Gordon",
      "state": "GA",
-     "county": "Gordon",
+     "county": "Wilkinson",
      "new": false,
-     "location_basis": "no coordinates; county from HIFLD substation-name match"
+     "location_basis": "no coordinates; county from the Southern Company interconnection-queue record IC-1187, whose point of interconnection is 'Gordon Substation 115 kV Bus' in Wilkinson County, GA. The earlier HIFLD match was a different (TVA-sourced) Gordon substation at Calhoun, Gordon County."
     },
     {
      "name": "North Dublin",
@@ -270,12 +327,14 @@
    "miles_new": 0,
    "miles_upgraded": 6,
    "in_service": "2026-06",
-   "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #19618: rebuild about 6 miles with 795 ACSS; need date 6/1/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "stage": "planned",
+   "stage_basis": "Left the Dec 2026 SERTP regional plan (2027-2036 list) without a confirmed finish; no dated source found showing it was built or under construction. 2025 GA ITS need date 6/1/2026 (Teams #19618). Gordon end is in Wilkinson County (interconnection-queue record IC-1187), not Gordon County.",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.interconnection.fyi/project/southern-company-ic-1187"
    ]
   },
   {
@@ -297,20 +356,23 @@
     {
      "name": "Weiss Dam",
      "state": "AL",
-     "county": "",
+     "county": "Cherokee",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Direct: HIFLD substation WEISS DAM POWERHOUSE, Cherokee Co., AL, MAX_VOLT 115, 3 lines (the only HIFLD match in AL/GA). (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query?where=NAME+LIKE+%27%25WEISS+DAM%25%27+AND+STATE%3D%27AL%27&outFields=NAME%2CCOUNTY%2CSTATE%2CLATITUDE%2CLONGITUDE%2CLINES%2CMAX_VOLT&f=json)",
+     "lat": 34.13221,
+     "lon": -85.79379
     }
    ],
    "miles_new": 0,
    "miles_upgraded": 11.2,
    "in_service": "2026-06",
    "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #19636: rebuild 11.2 miles from Hammond to the Alabama Power border with 795 ACSS; need date 6/1/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "stage_basis": "DOE Loan Programs Office categorical exclusion CX-270777 (July 21, 2025): Georgia Power is rebuilding the Hammond - Weiss Dam 115 kV line in Floyd County in two phases; Phase I (4.17 mi) began construction in May 2025 and Phase II (6.9 mi) was scheduled to begin in late July 2025. 2025 GA ITS Ten-Year Plan need date 6/1/2026. No energization date found; the project is not in the Dec 2026 SERTP plan (2027+ projects only).",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.energy.gov/sites/default/files/2025-07/250721_GPC%20Hammond_Weiss_115kv_CX_final.pdf"
    ]
   },
   {
@@ -339,13 +401,15 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 1.99,
-   "in_service": "2026-06",
-   "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #13787: MEAG rebuilds 1.99 miles of the Sleepy Hollow - Peach Blossom section; delayed from 2025 to 2026; need date 6/1/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "in_service": "2025-12",
+   "stage": "built",
+   "stage_basis": "MEAG Power 2025 Annual Report (June 2026): in 2025 MEAG completed 70 projects involving 64 substations and six transmission lines, which 'included work to replace the Aultman Road-Bonaire Line, built in 1956'. Year only; no month given. Note the Fall 2025 GA ITS plan had shown this section delayed to a 6/1/2026 need date.",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.meagpower.org/wp-content/uploads/2026/06/MEAG-Power-2025-Annual-Report-Final.pdf",
+    "https://www.meagpower.org/aging-infrastructure"
    ]
   },
   {
@@ -360,9 +424,11 @@
     {
      "name": "Boulevard",
      "state": "GA",
-     "county": "",
+     "county": "Chatham",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Direct: HIFLD substation BOULEVARD (Savannah, Chatham Co.), MAX_VOLT 230, 7 lines. HIFLD has two GA 'Boulevard' stations (Atlanta/Fulton and Savannah/Chatham); the Savannah one is chosen because the line's other ends Deptford and Magnolia are HIFLD 115 kV stations in Savannah, Chatham Co. (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query?where=NAME+LIKE+%27%25BOULEVARD%25%27+AND+STATE%3D%27GA%27&outFields=NAME%2CCOUNTY%2CSTATE%2CLATITUDE%2CLONGITUDE%2CLINES%2CMAX_VOLT&f=json)",
+     "lat": 32.04135,
+     "lon": -81.14519
     },
     {
      "name": "Deptford",
@@ -375,12 +441,13 @@
    "miles_new": 0,
    "miles_upgraded": 8,
    "in_service": "2026-06",
-   "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #20066: reconductor about 8 miles with C7 ACCS (Savannah area); need date 6/1/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "stage": "planned",
+   "stage_basis": "Left the Dec 2026 SERTP regional plan (2027-2036 list) without a confirmed finish; no dated source found showing it was built or under construction. 2025 GA ITS need date 6/1/2026 (Teams #20066).",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
    ]
   },
   {
@@ -395,9 +462,9 @@
     {
      "name": "Gordon",
      "state": "GA",
-     "county": "Gordon",
+     "county": "Wilkinson",
      "new": false,
-     "location_basis": "no coordinates; county from HIFLD substation-name match"
+     "location_basis": "no coordinates; county from the Southern Company interconnection-queue record IC-1187, whose point of interconnection is 'Gordon Substation 115 kV Bus' in Wilkinson County, GA. The earlier HIFLD match was a different (TVA-sourced) Gordon substation at Calhoun, Gordon County."
     },
     {
      "name": "Sandersville #1",
@@ -410,12 +477,14 @@
    "miles_new": 0,
    "miles_upgraded": 1.87,
    "in_service": "2026-12",
-   "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #20002: rebuild about 1.87 miles with 795 ACSR; need date 12/1/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "stage": "planned",
+   "stage_basis": "Left the Dec 2026 SERTP regional plan (2027-2036 list) without a confirmed finish; no dated source found showing it was built or under construction. 2025 GA ITS need date 12/1/2026 (Teams #20002). Gordon end is in Wilkinson County (interconnection-queue record IC-1187), not Gordon County.",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.interconnection.fyi/project/southern-company-ic-1187"
    ]
   },
   {
@@ -445,12 +514,13 @@
    "miles_new": 0,
    "miles_upgraded": 1.7,
    "in_service": "2026-12",
-   "stage": "in construction",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #19363: rebuild the 1.7-mile Mountain View - Barnett Road section with 1351 ACSS; need date 12/31/2026. The Dec 2026 SERTP regional plan lists only 2027+ projects and does not list it, so it is at or near completion, but no energization date was found.",
+   "stage": "planned",
+   "stage_basis": "Left the Dec 2026 SERTP regional plan (2027-2036 list) without a confirmed finish; no dated source found showing it was built or under construction. 2025 GA ITS need date 12/31/2026 (Teams #19363).",
    "docket": "",
    "sources": [
     "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
-    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2025/2025%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
+    "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf"
    ]
   },
   {
@@ -472,9 +542,11 @@
     {
      "name": "Yates",
      "state": "GA",
-     "county": "",
+     "county": "Coweta",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Inferred: Yates (Common) is the switchyard of Georgia Power Plant Yates; coordinates are the OSM plant-site centroid, not the switchyard itself. OSM: 'Plant Yates' is in Coweta County. (https://www.openstreetmap.org/way/1024438670)",
+     "lat": 33.45777,
+     "lon": -84.89906
     }
    ],
    "miles_new": 0,
@@ -535,7 +607,7 @@
     {
      "name": "Morning Hornet",
      "state": "GA",
-     "county": "",
+     "county": "Morgan",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -585,12 +657,13 @@
    "miles_new": 0,
    "miles_upgraded": 20,
    "in_service": "2027-06",
-   "stage": "planned",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #18668: rebuild about 20 miles with 795 ACSR; need date 6/1/2027. 2026 SERTP regional plan (Dec 2026) still lists it for 2027.",
+   "stage": "in construction",
+   "stage_basis": "Sumter Utilities project page (Jesup - Offerman 115 kV line, viewed 2026): replacing structures with concrete poles and reconductoring 31 miles of 115 kV line; work started late October 2025; status 'In Progress'. in_service kept at the 2025 GA ITS need date of 6/1/2027 (Teams #18668), which the Dec 2026 SERTP plan still lists for 2027; no contractor finish date given.",
    "docket": "",
    "sources": [
     "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
-    "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure"
+    "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
+    "https://www.sumter-utilities.com/project/jesup-offerman-115kv-line"
    ]
   },
   {
@@ -619,13 +692,14 @@
    ],
    "miles_new": 0,
    "miles_upgraded": 17.4,
-   "in_service": "2027-06",
-   "stage": "planned",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #20270: rebuild about 17.4 miles with 795 ACSR; delayed from 2026; need date 6/1/2027. 2026 SERTP regional plan (Dec 2026) still lists it for 2027.",
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "MEAG Power 'Aging Infrastructure' (Fall/Winter 2025): 'Washington #3 / Ray Place Road - we're rebuilding a 115kV line, which is expected to be completed in December 2026.' The 2025 GA ITS plan and the Dec 2026 SERTP plan showed a 6/1/2027 need date; MEAG's own completion date is used here.",
    "docket": "",
    "sources": [
     "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
-    "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure"
+    "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
+    "https://www.meagpower.org/aging-infrastructure"
    ]
   },
   {
@@ -647,20 +721,21 @@
     {
      "name": "Washington 3",
      "state": "GA",
-     "county": "",
+     "county": "Wilkes",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
    ],
    "miles_new": 0,
    "miles_upgraded": 1.6,
-   "in_service": "2027-06",
-   "stage": "planned",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #20271: rebuild about 1.6 miles with 1351 ACSR; need date 6/1/2027. 2026 SERTP regional plan (Dec 2026) still lists it for 2027.",
+   "in_service": "2026-12",
+   "stage": "in construction",
+   "stage_basis": "MEAG Power 'Aging Infrastructure' (Fall/Winter 2025): 'Washington #3 / Ray Place Road - we're rebuilding a 115kV line, which is expected to be completed in December 2026.' The 2025 GA ITS plan and the Dec 2026 SERTP plan showed a 6/1/2027 need date; MEAG's own completion date is used here.",
    "docket": "",
    "sources": [
     "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
-    "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure"
+    "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
+    "https://www.meagpower.org/aging-infrastructure"
    ]
   },
   {
@@ -710,14 +785,14 @@
     {
      "name": "Sandersville #1",
      "state": "GA",
-     "county": "",
+     "county": "Washington",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Wadley Primary",
      "state": "GA",
-     "county": "",
+     "county": "Jefferson",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -780,7 +855,7 @@
     {
      "name": "Arkwright",
      "state": "GA",
-     "county": "",
+     "county": "Bibb",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -955,7 +1030,7 @@
     {
      "name": "Dyer Road",
      "state": "GA",
-     "county": "",
+     "county": "Coweta",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -1109,7 +1184,7 @@
     {
      "name": "Porterdale Primary",
      "state": "GA",
-     "county": "",
+     "county": "Newton",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -1179,9 +1254,11 @@
     {
      "name": "West Point Dam",
      "state": "GA",
-     "county": "",
+     "county": "Troup",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Inferred: West Point Dam (USA) is the USACE West Point Dam powerhouse; coordinates are the OSM dam (GA side). OSM: 'West Point Dam' is in Troup County. (https://www.openstreetmap.org/way/318181042)",
+     "lat": 32.92059,
+     "lon": -85.19052
     }
    ],
    "miles_new": 0,
@@ -1494,7 +1571,7 @@
     {
      "name": "Fort Valley #1",
      "state": "GA",
-     "county": "",
+     "county": "Peach",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -1529,9 +1606,11 @@
     {
      "name": "Yates",
      "state": "GA",
-     "county": "",
+     "county": "Coweta",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Inferred: Yates (Common) is the switchyard of Georgia Power Plant Yates; coordinates are the OSM plant-site centroid, not the switchyard itself. OSM: 'Plant Yates' is in Coweta County. (https://www.openstreetmap.org/way/1024438670)",
+     "lat": 33.45777,
+     "lon": -84.89906
     }
    ],
    "miles_new": 0,
@@ -1557,9 +1636,11 @@
     {
      "name": "Boulevard",
      "state": "GA",
-     "county": "",
+     "county": "Chatham",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Direct: HIFLD substation BOULEVARD (Savannah, Chatham Co.), MAX_VOLT 230, 7 lines. HIFLD has two GA 'Boulevard' stations (Atlanta/Fulton and Savannah/Chatham); the Savannah one is chosen because the line's other ends Deptford and Magnolia are HIFLD 115 kV stations in Savannah, Chatham Co. (https://services5.arcgis.com/HDRa0B57OVrv2E1q/ArcGIS/rest/services/Electric_Substations/FeatureServer/0/query?where=NAME+LIKE+%27%25BOULEVARD%25%27+AND+STATE%3D%27GA%27&outFields=NAME%2CCOUNTY%2CSTATE%2CLATITUDE%2CLONGITUDE%2CLINES%2CMAX_VOLT&f=json)",
+     "lat": 32.04135,
+     "lon": -81.14519
     },
     {
      "name": "Magnolia",
@@ -1571,7 +1652,7 @@
     {
      "name": "Truman Parkway",
      "state": "GA",
-     "county": "",
+     "county": "Chatham",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -1641,7 +1722,7 @@
     {
      "name": "South Macon",
      "state": "GA",
-     "county": "",
+     "county": "Bibb",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -1858,7 +1939,7 @@
     {
      "name": "Eastman Primary",
      "state": "GA",
-     "county": "",
+     "county": "Dodge",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -1886,7 +1967,7 @@
     {
      "name": "Dyer Road",
      "state": "GA",
-     "county": "",
+     "county": "Coweta",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -1921,9 +2002,9 @@
     {
      "name": "Gordon",
      "state": "GA",
-     "county": "Gordon",
+     "county": "Wilkinson",
      "new": false,
-     "location_basis": "no coordinates; county from HIFLD substation-name match"
+     "location_basis": "no coordinates; county from the Southern Company interconnection-queue record IC-1187, whose point of interconnection is 'Gordon Substation 115 kV Bus' in Wilkinson County, GA. The earlier HIFLD match was a different (TVA-sourced) Gordon substation at Calhoun, Gordon County."
     },
     {
      "name": "Sandersville #1",
@@ -1937,11 +2018,12 @@
    "miles_upgraded": 10.49,
    "in_service": "2030-06",
    "stage": "planned",
-   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #20428: rebuild 10.49 miles of the Deepstep - Robins Spring - Kaolin Jct - Sandersville #6 sections with 795 ACSR; need date 6/1/2030. 2026 SERTP regional plan (Dec 2026) still lists it for 2030.",
+   "stage_basis": "2025 GA ITS Ten-Year Plan (Fall 2025), Teams #20428: rebuild 10.49 miles of the Deepstep - Robins Spring - Kaolin Jct - Sandersville #6 sections with 795 ACSR; need date 6/1/2030. 2026 SERTP regional plan (Dec 2026) still lists it for 2030. Gordon end is in Wilkinson County (interconnection-queue record IC-1187), not Gordon County.",
    "docket": "",
    "sources": [
     "https://www.southeasternrtp.com/docs/general/2026/2026%20Regional%20Transmission%20Plan%20and%20Input%20Assumptions.pdf",
-    "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure"
+    "https://www.documentcloud.org/documents/28277118-2025-ga-its-ten-year-plan-public-disclosure",
+    "https://www.interconnection.fyi/project/southern-company-ic-1187"
    ]
   },
   {
@@ -1956,7 +2038,7 @@
     {
      "name": "Kathleen",
      "state": "GA",
-     "county": "",
+     "county": "Houston",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -1991,9 +2073,11 @@
     {
      "name": "Kia Motors",
      "state": "GA",
-     "county": "",
+     "county": "Troup",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Inferred: Kia Motors station serves the Kia Motors Manufacturing Georgia plant, West Point; coordinates are the OSM plant centroid. OSM: 'Kia Motors Manufacturing Georgia' is in Troup County. (https://www.openstreetmap.org/way/230519208)",
+     "lat": 32.91709,
+     "lon": -85.12521
     },
     {
      "name": "Pittman Road",
@@ -2409,7 +2493,7 @@
     {
      "name": "Sand Bar Ferry",
      "state": "GA",
-     "county": "",
+     "county": "Richmond",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -2485,7 +2569,7 @@
     {
      "name": "Crooked Creek",
      "state": "AL",
-     "county": "",
+     "county": "Randolph",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -2695,7 +2779,7 @@
     {
      "name": "Ludowici Primary",
      "state": "GA",
-     "county": "",
+     "county": "Long",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -2793,27 +2877,28 @@
     {
      "name": "Arkwright",
      "state": "GA",
-     "county": "",
+     "county": "Bibb",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "South Macon",
      "state": "GA",
-     "county": "",
+     "county": "Bibb",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
    ],
    "miles_new": 0,
-   "miles_upgraded": 2.38,
-   "in_service": "2024-12",
-   "stage": "built",
-   "stage_basis": "SERTP 2023 regional plan lists it for 2024 in-service (rebuild about 2.38 miles); it does not appear in the 2024 or later plans, which list only future projects, so it is treated as completed in 2024 - year only, no energization date found.",
+   "miles_upgraded": 11.8,
+   "in_service": "2028-11",
+   "stage": "planned",
+   "stage_basis": "DOE categorical exclusion CX-270850 (April 1, 2026): Georgia Power proposes to rebuild about 11.8 miles of the Arkwright - South Macon (Black) 115 kV line in Bibb and Jones counties; Phase 1 (structures 15-35) late Feb 2028 to late May 2028, Phase 2 (structures 35A-83) Sept 2028 to Nov 2028. in_service is the end of Phase 2. The earlier 'built 2024' entry rested only on the 2.38-mile rebuild leaving the SERTP list after its 2023 plan; that may have been a separate section of the line.",
    "docket": "",
    "sources": [
     "https://www.southeasternrtp.com/docs/general/2023/2023_SERTP_Regional_Transmission_Plan_and_Input_Assumptions.pdf",
-    "https://www.southeasternrtp.com/docs/general/2024/2024_Regional_Transmission_Plan_and_Input_Assumptions.pdf"
+    "https://www.southeasternrtp.com/docs/general/2024/2024_Regional_Transmission_Plan_and_Input_Assumptions.pdf",
+    "https://www.energy.gov/sites/default/files/2026-04/260401_GPC%20Arkwright-South%20Macon%20CX_Final.pdf"
    ]
   },
   {
@@ -2870,7 +2955,7 @@
     {
      "name": "Warrenton Primary",
      "state": "GA",
-     "county": "",
+     "county": "Warren",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -2898,7 +2983,7 @@
     {
      "name": "Bouldin Dam",
      "state": "AL",
-     "county": "",
+     "county": "Elmore",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -2975,7 +3060,7 @@
     {
      "name": "Carriere",
      "state": "MS",
-     "county": "",
+     "county": "Pearl River",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -3108,14 +3193,14 @@
     {
      "name": "Capitol Heights",
      "state": "AL",
-     "county": "",
+     "county": "Montgomery",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Carter Hill Road",
      "state": "AL",
-     "county": "",
+     "county": "Montgomery",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -3178,7 +3263,7 @@
     {
      "name": "Gulfport Landon",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -3213,14 +3298,14 @@
     {
      "name": "Elsanor",
      "state": "AL",
-     "county": "",
+     "county": "Baldwin",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Miflin",
      "state": "AL",
-     "county": "",
+     "county": "Baldwin",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -3454,14 +3539,14 @@
     {
      "name": "Crooked Creek",
      "state": "AL",
-     "county": "",
+     "county": "Randolph",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Indian Creek",
      "state": "AL",
-     "county": "",
+     "county": "Cleburne",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -3917,7 +4002,7 @@
     {
      "name": "Sunny South",
      "state": "AL",
-     "county": "",
+     "county": "Wilcox",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4047,7 +4132,7 @@
     {
      "name": "Pell City",
      "state": "AL",
-     "county": "",
+     "county": "St. Clair",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     },
@@ -4088,7 +4173,7 @@
     {
      "name": "Crooked Creek",
      "state": "AL",
-     "county": "",
+     "county": "Randolph",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4149,16 +4234,18 @@
     {
      "name": "Hope Hull Tap",
      "state": "AL",
-     "county": "",
+     "county": "Montgomery",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Hyundai",
      "state": "AL",
-     "county": "",
+     "county": "Montgomery",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Inferred: station serves the Hyundai Motor Manufacturing Alabama plant (Hope Hull area); coordinates are the OSM plant centroid. OSM: 'Hyundai Motor Manufacturing Alabama' is in Montgomery County. (https://www.openstreetmap.org/relation/19742646)",
+     "lat": 32.28262,
+     "lon": -86.32596
     }
    ],
    "miles_new": 0,
@@ -4191,7 +4278,7 @@
     {
      "name": "Ketona",
      "state": "AL",
-     "county": "",
+     "county": "Jefferson",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4218,14 +4305,14 @@
     {
      "name": "Eliska",
      "state": "AL",
-     "county": "",
+     "county": "Monroe",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Freemanville",
      "state": "AL",
-     "county": "",
+     "county": "Escambia",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4252,14 +4339,14 @@
     {
      "name": "Biloxi Rodenberg",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Stelly Drive",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4320,7 +4407,7 @@
     {
      "name": "Gulfport Landon",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -4362,7 +4449,7 @@
     {
      "name": "DuPont",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4396,14 +4483,14 @@
     {
      "name": "DuPont",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Kiln Crossover",
      "state": "MS",
-     "county": "",
+     "county": "Hancock",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4437,7 +4524,7 @@
     {
      "name": "Amoco Tap Switch",
      "state": "MS",
-     "county": "",
+     "county": "Jackson",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4464,14 +4551,16 @@
     {
      "name": "Watson",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Inferred: Watson = Mississippi Power Plant Jack Watson switchyard; coordinates are the OSM plant-site centroid. OSM: 'Plant Jack Watson' is in Harrison County. (https://www.openstreetmap.org/way/31573797)",
+     "lat": 30.4355,
+     "lon": -89.02233
     },
     {
      "name": "Landon",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4498,21 +4587,23 @@
     {
      "name": "Watson",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
-     "location_basis": "no coordinates; county not determined"
+     "location_basis": "Inferred: Watson = Mississippi Power Plant Jack Watson switchyard; coordinates are the OSM plant-site centroid. OSM: 'Plant Jack Watson' is in Harrison County. (https://www.openstreetmap.org/way/31573797)",
+     "lat": 30.4355,
+     "lon": -89.02233
     },
     {
      "name": "Dedeaux",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Landon",
      "state": "MS",
-     "county": "",
+     "county": "Harrison",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4676,7 +4767,7 @@
     {
      "name": "Bailey Mill",
      "state": "FL",
-     "county": "",
+     "county": "Jefferson",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     },
@@ -4718,7 +4809,7 @@
     {
      "name": "Cassadaga",
      "state": "FL",
-     "county": "",
+     "county": "Volusia",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -4752,14 +4843,14 @@
     {
      "name": "Sub 7",
      "state": "FL",
-     "county": "",
+     "county": "Leon",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Sub 16",
      "state": "FL",
-     "county": "",
+     "county": "Leon",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -4786,7 +4877,7 @@
     {
      "name": "Sub 16",
      "state": "FL",
-     "county": "",
+     "county": "Leon",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -4895,7 +4986,7 @@
     {
      "name": "Clayton Industrial",
      "state": "NC",
-     "county": "",
+     "county": "Johnston",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -5119,7 +5210,7 @@
     {
      "name": "Arden",
      "state": "NC",
-     "county": "",
+     "county": "Buncombe",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -5217,7 +5308,7 @@
     {
      "name": "Hill Crest",
      "state": "NC",
-     "county": "",
+     "county": "Moore",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     },
@@ -5370,7 +5461,7 @@
     {
      "name": "Camden DuPont",
      "state": "SC",
-     "county": "",
+     "county": "Kershaw",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -5501,7 +5592,7 @@
     {
      "name": "Columbia Canal",
      "state": "SC",
-     "county": "",
+     "county": "Richland",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -5645,7 +5736,7 @@
     {
      "name": "Hamlin",
      "state": "SC",
-     "county": "",
+     "county": "Charleston",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -5707,7 +5798,7 @@
     {
      "name": "Flat Rock",
      "state": "SC",
-     "county": "",
+     "county": "Aiken",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     },
@@ -5850,14 +5941,14 @@
     {
      "name": "Frogmore",
      "state": "SC",
-     "county": "",
+     "county": "Beaufort",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "St. Helena",
      "state": "SC",
-     "county": "",
+     "county": "Beaufort",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -5884,7 +5975,7 @@
     {
      "name": "Wagener",
      "state": "SC",
-     "county": "",
+     "county": "Aiken",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     },
@@ -5993,7 +6084,7 @@
     {
      "name": "Blue Circle Tap",
      "state": "SC",
-     "county": "",
+     "county": "Dorchester",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -6027,7 +6118,7 @@
     {
      "name": "Millrace",
      "state": "SC",
-     "county": "",
+     "county": "Lexington",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     },
@@ -6245,14 +6336,14 @@
     {
      "name": "Union Pier",
      "state": "SC",
-     "county": "",
+     "county": "Charleston",
      "new": true,
      "location_basis": "no coordinates; county not determined"
     },
     {
      "name": "Charlotte Street",
      "state": "SC",
-     "county": "",
+     "county": "Charleston",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -6279,7 +6370,7 @@
     {
      "name": "Faber Place",
      "state": "SC",
-     "county": "",
+     "county": "Charleston",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     },
@@ -6494,7 +6585,7 @@
     {
      "name": "Frogmore",
      "state": "SC",
-     "county": "",
+     "county": "Beaufort",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -6634,7 +6725,7 @@
     {
      "name": "Hilton Head",
      "state": "SC",
-     "county": "",
+     "county": "Beaufort",
      "new": false,
      "location_basis": "no coordinates; county not determined"
     }
@@ -6749,6 +6840,75 @@
    "docket": "",
    "sources": [
     "https://www.santeecooper.com/About/_pdfs/Santee-Cooper-2026-Triennial-IRP.pdf"
+   ]
+  },
+  {
+   "key": "kv115-se-decatur-scottdale",
+   "name": "Decatur - Scottdale 115 kV Line Rebuild (with 0.7-mile relocation)",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "GA",
+   "utility": "Georgia Power",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "Scottdale",
+     "state": "GA",
+     "county": "DeKalb",
+     "new": false,
+     "location_basis": "no coordinates; county from Georgia Power project page ('Scottdale Substation in DeKalb County')"
+    },
+    {
+     "name": "Decatur",
+     "state": "GA",
+     "county": "DeKalb",
+     "new": false,
+     "location_basis": "no coordinates; Georgia Power page places the Decatur Substation on East College Avenue and lists the project as DeKalb County"
+    }
+   ],
+   "miles_new": 0.7,
+   "miles_upgraded": 2.5,
+   "in_service": "2027-12",
+   "stage": "planned",
+   "stage_basis": "Georgia Power project page (viewed Dec 8, 2026): rebuild the ~2.5-mile 1965 Decatur - Scottdale 115 kV line and relocate ~0.7 mile of line; easement acquisition Q1-Q3 2026, line clearing Q4 2026, construction Q1 2027, completion Q4 2027 (quarter only; tentative). miles_new is the relocated section. Not in the 2025 GA ITS plan as a rebuild (only a jumper replacement).",
+   "docket": "",
+   "sources": [
+    "https://www.georgiapower.com/about/grid-reliability/grid-improvements/grid-projects/transmission-projects/decatur-scottdale.html",
+    "https://www.georgiapower.com/about/grid-reliability/grid-improvements/grid-projects/transmission-projects.html"
+   ]
+  },
+  {
+   "key": "kv115-se-ohara-riverdale",
+   "name": "O'Hara - Riverdale 115 kV Line Rebuild",
+   "kv": 115,
+   "project_type": "upgrade",
+   "state": "GA",
+   "utility": "Georgia Power",
+   "market": "Southeast",
+   "ends": [
+    {
+     "name": "O'Hara",
+     "state": "GA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined"
+    },
+    {
+     "name": "Riverdale",
+     "state": "GA",
+     "county": "",
+     "new": false,
+     "location_basis": "no coordinates; county not determined (work is in the City of Riverdale)"
+    }
+   ],
+   "miles_new": 0,
+   "miles_upgraded": 0,
+   "in_service": "2027-12",
+   "stage": "in construction",
+   "stage_basis": "City of Riverdale news flash (Oct 27, 2026; posted Nov 5, 2026): Georgia Power's O'Hara-Riverdale 115 kV Transmission Rebuild is under construction along West Lees Mill Rd, Church St, Lassiter St and Valley Hill Rd, with lane closures from Nov 5, 2026 expected to continue through 2027. Year only for completion; length not stated. Not found in the GA ITS or SERTP lists.",
+   "docket": "",
+   "sources": [
+    "https://www.riverdalega.gov/m/newsflash/Home/Detail/1295"
    ]
   }
  ]

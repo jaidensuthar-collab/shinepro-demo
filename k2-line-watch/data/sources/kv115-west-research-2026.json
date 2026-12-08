@@ -2464,7 +2464,7 @@
   },
   {
    "key": "kv115-west-bhce-skala-canon-city",
-   "name": "Skala - Cañon City 115 kV Line Rebuild",
+   "name": "Skala - Ca\u00f1on City 115 kV Line Rebuild",
    "kv": 115,
    "project_type": "upgrade",
    "state": "CO",
@@ -2479,7 +2479,7 @@
      "location_basis": "no coordinates; county only"
     },
     {
-     "name": "Cañon City",
+     "name": "Ca\u00f1on City",
      "state": "CO",
      "county": "",
      "new": false,
@@ -2490,7 +2490,7 @@
    "miles_upgraded": 11,
    "in_service": "2024-12",
    "stage": "built",
-   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 11 mi; part of West Station-Cañon West 115 kV rebuild. CO Rule 3627 2026 plan says these West Station-West Canon rebuilds were completed in 2025.",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 11 mi; part of West Station-Ca\u00f1on West 115 kV rebuild. CO Rule 3627 2026 plan says these West Station-West Canon rebuilds were completed in 2025.",
    "docket": "",
    "sources": [
     "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
@@ -2499,7 +2499,7 @@
   },
   {
    "key": "kv115-west-bhce-canon-city-hogback",
-   "name": "Cañon City - Hogback 115 kV Line Rebuild",
+   "name": "Ca\u00f1on City - Hogback 115 kV Line Rebuild",
    "kv": 115,
    "project_type": "upgrade",
    "state": "CO",
@@ -2507,7 +2507,7 @@
    "market": "West",
    "ends": [
     {
-     "name": "Cañon City",
+     "name": "Ca\u00f1on City",
      "state": "CO",
      "county": "",
      "new": false,
@@ -2525,7 +2525,7 @@
    "miles_upgraded": 4,
    "in_service": "2024-12",
    "stage": "built",
-   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 4 mi; part of West Station-Cañon West 115 kV rebuild. CO Rule 3627 2026 plan says these West Station-West Canon rebuilds were completed in 2025.",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 4 mi; part of West Station-Ca\u00f1on West 115 kV rebuild. CO Rule 3627 2026 plan says these West Station-West Canon rebuilds were completed in 2025.",
    "docket": "",
    "sources": [
     "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
@@ -2534,7 +2534,7 @@
   },
   {
    "key": "kv115-west-bhce-hogback-canon-west",
-   "name": "Hogback - Cañon West 115 kV Line Rebuild",
+   "name": "Hogback - Ca\u00f1on West 115 kV Line Rebuild",
    "kv": 115,
    "project_type": "upgrade",
    "state": "CO",
@@ -2549,7 +2549,7 @@
      "location_basis": "no coordinates; county only"
     },
     {
-     "name": "Cañon West",
+     "name": "Ca\u00f1on West",
      "state": "CO",
      "county": "",
      "new": false,
@@ -2560,7 +2560,7 @@
    "miles_upgraded": 4,
    "in_service": "2024-12",
    "stage": "built",
-   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 4 mi; part of West Station-Cañon West 115 kV rebuild. CO Rule 3627 2026 plan says these West Station-West Canon rebuilds were completed in 2025.",
+   "stage_basis": "WestConnect TPPL (Oct 2026): In-Service, 2024 (year only), 4 mi; part of West Station-Ca\u00f1on West 115 kV rebuild. CO Rule 3627 2026 plan says these West Station-West Canon rebuilds were completed in 2025.",
    "docket": "",
    "sources": [
     "https://doc.westconnect.com/Documents.aspx?NID=22746&dl=1",
