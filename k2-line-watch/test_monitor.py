@@ -112,3 +112,16 @@ class DbFilesTest(unittest.TestCase):
             self.assertEqual(writes[0]["collection"], "signals")
             with open(writes[0]["file_path"]) as fh:
                 self.assertEqual(json.load(fh)["id"], "puct:60319:83")
+
+
+class ClosureWordsTest(unittest.TestCase):
+    def _is_closure(self, title):
+        return bool(monitor.CLOSE_RE.search(title)) and not monitor.CLOSE_NOT.search(title)
+
+    def test_power_deal_closing_is_not_a_closure(self):
+        self.assertFalse(self._is_closure("X-Elio closes a virtual VPPA for its solar power plant in Texas"))
+        self.assertFalse(self._is_closure("Developer closes $200M loan for a data center"))
+
+    def test_real_closures_still_count(self):
+        self.assertTrue(self._is_closure("Mill closes after losing contract"))
+        self.assertTrue(self._is_closure("Refinery closing, 300 layoffs"))
