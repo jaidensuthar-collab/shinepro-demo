@@ -75,6 +75,10 @@ class K2FilterTests(unittest.TestCase):
         out = explain(sig("3+", "Open house set for 765-kV line near Victoria - Victoria Advocate"))
         self.assertEqual(out["importance"], "High")
 
+    def test_india_cea_plan_news_dropped(self):
+        # Dec 9: India's Central Electricity Authority (CEA) news is not a U.S. plan.
+        self.assertIsNone(explain(sig("2+", "CEA Raises 765 kV Switchgear Capacity Requirement - Urban Acres", kv="765")))
+
 
 if __name__ == "__main__":
     unittest.main()
