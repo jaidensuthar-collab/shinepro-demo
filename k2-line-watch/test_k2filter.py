@@ -79,6 +79,13 @@ class K2FilterTests(unittest.TestCase):
         # Dec 9: India's Central Electricity Authority (CEA) news is not a U.S. plan.
         self.assertIsNone(explain(sig("2+", "CEA Raises 765 kV Switchgear Capacity Requirement - Urban Acres", kv="765")))
 
+    def test_canada_open_house_news_dropped(self):
+        # Dec 10: Barrie-to-Sudbury is a Hydro One line in Ontario, Canada.
+        self.assertIsNone(explain(sig("3+ news (open houses, routes)",
+                                      "Open house hears concerns about Barrie-to-Sudbury transmission line - CTV News")))
+        self.assertIsNotNone(explain(sig("3+ news (open houses, routes)",
+                                         "Mount Calm residents weigh in on proposed Hill, Limestone County power line")))
+
 
 if __name__ == "__main__":
     unittest.main()
