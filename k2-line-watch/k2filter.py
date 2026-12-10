@@ -31,7 +31,9 @@ NEWS_NOISE = ("opinion", "op-ed", "editorial", "study finds", "could save", "rat
               "fatal", "killed", "dies", "died", "death", "injur", "electrocut", "election", "concede", "concession",
               "obituary", "arrest", "lawsuit settled", "wildfire",
               # paid market-research press releases name kV classes but no real project
-              "openpr", "market size", "market report", "market (20")
+              "openpr", "market size", "market report", "market (20",
+              # product and technology demos name a kV rating but no real line or site
+              "solid-state transformer")
 NEWS_SPECIFIC = ("kv", "open house", "route", "transmission line", "power line", "substation", "switching station")
 # Line Watch is U.S. only: plan news about other countries is dropped.
 FOREIGN = re.compile(r"\b(India|Indian|Peru|Chile|Brazil|Mexico|Canada|Canadian|Ontario|Quebec|Alberta|British Columbia|"

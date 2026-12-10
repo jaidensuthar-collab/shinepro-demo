@@ -86,6 +86,14 @@ class K2FilterTests(unittest.TestCase):
         self.assertIsNotNone(explain(sig("3+ news (open houses, routes)",
                                          "Mount Calm residents weigh in on proposed Hill, Limestone County power line")))
 
+    def test_product_demo_news_dropped(self):
+        # Dec 10: an Enphase product demo names 34.5 kV but no line or site.
+        self.assertIsNone(explain(sig("3+ news (open houses, routes)",
+                                      "Enphase Energy Demonstrates IQ Solid-State Transformer Technology "
+                                      "Converting 34.5 kV AC to 800 VDC for AI Data Centers - The Manila Times")))
+        self.assertIsNotNone(explain(sig("3+ news (open houses, routes)",
+                                         "Another proposed transmission line raises concerns among Mount Calm landowners")))
+
 
 if __name__ == "__main__":
     unittest.main()
