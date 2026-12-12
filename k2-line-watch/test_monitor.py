@@ -122,6 +122,11 @@ class ClosureWordsTest(unittest.TestCase):
         self.assertFalse(self._is_closure("X-Elio closes a virtual VPPA for its solar power plant in Texas"))
         self.assertFalse(self._is_closure("Developer closes $200M loan for a data center"))
 
+    def test_far_future_closures_are_skipped(self):
+        self.assertFalse(self._is_closure("Illinois Gas Plant Faces 2045 Closure + Texas' $345M Nuclear Award"))
+        self.assertFalse(self._is_closure("Utility plans to retire coal plant by 2035"))
+        self.assertTrue(self._is_closure("Coal plant to retire in 2027"))
+
     def test_closed_doors_and_home_closings_are_not_closures(self):
         self.assertFalse(self._is_closure("Austin Council Votes Behind Closed Doors to Buy $1 Billion in New Peaker Power Plants"))
         self.assertFalse(self._is_closure("A Texas Couple Learned the Day Before Closing That SpaceX Planned a Chip Plant Nearby"))

@@ -645,6 +645,8 @@ CLOSE_RE = re.compile(r"\b(closing|closes|closed|closure|shut|shuts|shutting|shu
 CLOSE_NOT = re.compile(r"close to|closing\b.{0,40}\bgap|closing in on|close the gap|closing arguments|closing date|"
                        # meetings "behind closed doors" and home-sale closings are not plants shutting
                        r"closed[- ]doors?|before closing|day of closing|at closing\b|"
+                       # a closure set for 2030 or later is too far off to act on now
+                       r"\b20[3-9]\d\s+(closure|retirement|shutdown)|\b(clos\w*|retir\w*|shut\w*)\b.{0,40}\b(by|in)\s+20[3-9]\d|"
                        r"\bclos(es|ed|ing)\b.{0,40}\b(deal|purchase|acquisition|sale|merger|financing|transaction|v?ppa|power purchase|offtake|loan|funding)|"
                        r"\b(deal|purchase|acquisition|sale|merger|financing|transaction|v?ppa|offtake|loan)s?\b.{0,40}\bclos(es|ed|ing)\b", re.I)
 FOREIGN_RE = re.compile(r"\b(german[y]?|europe(an)?|uk|britain|british|canada|canadian|mexic(o|an)|china|chinese|"
