@@ -2,9 +2,9 @@
 "state": "CT",
 "source": "Connecticut Department of Labor WARN notices (DOL public document library)",
 "page": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
-"count": 101,
+"count": 103,
 "notices": [
 {
 "site": "Monitronics International, Inc., d/b/a Brinks Home",
@@ -1214,6 +1214,30 @@
 "jobs": 69,
 "notice_date": "2026-11-23",
 "layoff_date": "2027-01-30",
+"kind": "closure",
+"industry": "",
+"url": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents"
+},
+{
+"site": "Catalight Foundation",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 1,
+"notice_date": "2026-12-05",
+"layoff_date": "2026-12-04",
+"kind": "layoff",
+"industry": "",
+"url": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents"
+},
+{
+"site": "IDEX Health and Science LLC",
+"city": "Bristol",
+"county": "",
+"address": "",
+"jobs": 7,
+"notice_date": "2026-12-08",
+"layoff_date": "2027-01-22",
 "kind": "closure",
 "industry": "",
 "url": "https://dolpublicdocumentlibrary.ct.gov/CsblrCategory?prefix=%2Frapid_response%2Fwarn_documents"

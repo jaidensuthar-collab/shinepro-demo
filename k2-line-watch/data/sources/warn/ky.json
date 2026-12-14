@@ -2,9 +2,9 @@
 "state": "KY",
 "source": "Kentucky Career Center WARN notices",
 "page": "https://kyworks.ky.gov/Services/Pages/Rapid-Response-Layoffs-and-Closures.aspx",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
-"count": 197,
+"count": 198,
 "notices": [
 {
 "site": "BRINK'S COMPANY (THE)",
@@ -2369,6 +2369,18 @@
 "kind": "",
 "industry": "NAICS 622110",
 "url": "https://kydev.my.salesforce.com/sfc/p/t00000004X3h/a/eq00000aJZdF/Gs6JgbU9NGTdwTmO1B8r2ngxb.fqA9fMdyru99WWGjo"
+},
+{
+"site": "Amentum Services, Inc.",
+"city": "",
+"county": "Christian",
+"address": "",
+"jobs": 69,
+"notice_date": "2026-12-03",
+"layoff_date": "2027-03-01",
+"kind": "layoff",
+"industry": "",
+"url": "https://kydev.my.salesforce.com/sfc/p/t00000004X3h/a/eq00000bS24p/.TWsNLHsFmXriDiD.XgxE0.mVeJw_lMUsBkxv6GhxKc"
 }
 ]
 }

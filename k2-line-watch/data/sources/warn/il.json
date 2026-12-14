@@ -2,9 +2,9 @@
 "state": "IL",
 "source": "Illinois DCEO WARN notices (Illinois workNet layoff database export)",
 "page": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
-"count": 467,
+"count": 472,
 "notices": [
 {
 "site": "Illinois Central School Bus",
@@ -5375,9 +5375,9 @@
 "city": "Danville",
 "county": "Vermilion",
 "address": "70 Eastgate Dr.",
-"jobs": 35,
+"jobs": 5,
 "notice_date": "2026-08-24",
-"layoff_date": "2026-10-25",
+"layoff_date": "2026-11-01",
 "kind": "closure",
 "industry": "424910 - Farm Supplies Merchant Wholesalers",
 "url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
@@ -5599,6 +5599,18 @@
 "url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
 },
 {
+"site": "MMIL Associates LLC",
+"city": "Chicago",
+"county": "Cook",
+"address": "198 E Delaware Pl",
+"jobs": 117,
+"notice_date": "2026-11-27",
+"layoff_date": "2027-01-29",
+"kind": "closure",
+"industry": "721110 - Hotels (except Casino Hotels) and Motels",
+"url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
+},
+{
 "site": "Arrow Shed, LLC",
 "city": "Breese",
 "county": "Clinton",
@@ -5608,6 +5620,54 @@
 "layoff_date": "2027-01-31",
 "kind": "layoff",
 "industry": "332311 - Prefabricated Metal Building and Component Manufacturing",
+"url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
+},
+{
+"site": "Ideal Energy, LLC",
+"city": "Ursa",
+"county": "Adams",
+"address": "789 Highway 61",
+"jobs": 34,
+"notice_date": "2026-12-08",
+"layoff_date": "2026-12-04",
+"kind": "layoff",
+"industry": "221114 - Solar Electric Power Generation",
+"url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
+},
+{
+"site": "Ideal Energy, LLC",
+"city": "Champaign",
+"county": "Champaign",
+"address": "698-696 County Road 2175 N",
+"jobs": 56,
+"notice_date": "2026-12-08",
+"layoff_date": "2026-11-23",
+"kind": "layoff",
+"industry": "221114 - Solar Electric Power Generation",
+"url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
+},
+{
+"site": "Ideal Energy, LLC",
+"city": "Crossville",
+"county": "White",
+"address": "1506 County Road 1900 N",
+"jobs": 32,
+"notice_date": "2026-12-08",
+"layoff_date": "2026-11-23",
+"kind": "layoff",
+"industry": "221114 - Solar Electric Power Generation",
+"url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
+},
+{
+"site": "W.E. Hoban Company",
+"city": "Aurora",
+"county": "Kane",
+"address": "138 Pierce Street",
+"jobs": 32,
+"notice_date": "2026-12-09",
+"layoff_date": "2027-02-05",
+"kind": "closure",
+"industry": "332510 - Hardware Manufacturing",
 "url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
 }
 ]

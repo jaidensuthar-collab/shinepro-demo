@@ -2,9 +2,9 @@
 "state": "MD",
 "source": "Maryland Department of Labor WARN notices",
 "page": "https://labor.maryland.gov/employment/warn.shtml",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
-"count": 425,
+"count": 426,
 "notices": [
 {
 "site": "Macy's",
@@ -5092,6 +5092,18 @@
 "layoff_date": "2026-12-20",
 "kind": "layoff",
 "industry": "NAICS 561320",
+"url": "https://labor.maryland.gov/employment/warn.shtml"
+},
+{
+"site": "The Catalight Foundation",
+"city": "",
+"county": "",
+"address": "2730 Shadelands Drive Walnut Creek, CA 94598",
+"jobs": 1,
+"notice_date": "2026-12-01",
+"layoff_date": "2026-12-04",
+"kind": "layoff",
+"industry": "NAICS 624120",
 "url": "https://labor.maryland.gov/employment/warn.shtml"
 },
 {

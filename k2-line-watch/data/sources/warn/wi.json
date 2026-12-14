@@ -2,9 +2,9 @@
 "state": "WI",
 "source": "Wisconsin Department of Workforce Development layoff (WARN) notices",
 "page": "https://dwd.wisconsin.gov/dislocatedworker/warn/",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
-"count": 329,
+"count": 332,
 "notices": [
 {
 "site": "Hubbell Gas Utility Solutions, Inc.",
@@ -3953,6 +3953,42 @@
 "kind": "closure",
 "industry": "Commercial Gravure Printing",
 "url": "https://dwd.wisconsin.gov/sites/default/files/2026-11/2026111701.pdf"
+},
+{
+"site": "The Catalight Foundation",
+"city": "Unknown",
+"county": "Unknown",
+"address": "",
+"jobs": 2,
+"notice_date": "2026-12-05",
+"layoff_date": "2026-12-04",
+"kind": "layoff",
+"industry": "Services for the Elderly and Persons with Disabilities",
+"url": "https://dwd.wisconsin.gov/sites/default/files/2026-12/2026120501.pdf"
+},
+{
+"site": "PyraMax Bank (North Shore Bank)",
+"city": "Greenfield",
+"county": "Milwaukee",
+"address": "",
+"jobs": 29,
+"notice_date": "2026-12-09",
+"layoff_date": "2026-12-12",
+"kind": "closure",
+"industry": "Savings Institutions",
+"url": "https://dwd.wisconsin.gov/sites/default/files/2026-12/2026120901.pdf"
+},
+{
+"site": "Wantable, Inc.",
+"city": "Milwaukee",
+"county": "Milwaukee",
+"address": "",
+"jobs": 196,
+"notice_date": "2026-12-09",
+"layoff_date": "2027-02-09",
+"kind": "closure",
+"industry": "Clothing and Clothing Accessories Retailers",
+"url": "https://dwd.wisconsin.gov/sites/default/files/2026-12/2026120902.pdf"
 }
 ]
 }

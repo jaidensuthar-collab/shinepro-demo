@@ -2,9 +2,9 @@
 "state": "AL",
 "source": "Alabama Department of Workforce WARN list",
 "page": "https://workforce.alabama.gov/warn-list/",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
-"count": 115,
+"count": 116,
 "notices": [
 {
 "site": "Wheel Pros",
@@ -1382,6 +1382,18 @@
 "jobs": 593,
 "notice_date": "2026-11-06",
 "layoff_date": "2027-01-05",
+"kind": "closure",
+"industry": "",
+"url": "https://workforce.alabama.gov/warn-list/"
+},
+{
+"site": "BEST Crowd Management Inc.",
+"city": "Birmingham",
+"county": "",
+"address": "",
+"jobs": 716,
+"notice_date": "2026-12-08",
+"layoff_date": "2027-01-02",
 "kind": "closure",
 "industry": "",
 "url": "https://workforce.alabama.gov/warn-list/"

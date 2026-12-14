@@ -2,7 +2,7 @@
 "state": "VA",
 "source": "Virginia Works WARN notices",
 "page": "https://www.virginiaworks.gov/warn-notices/",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
 "count": 216,
 "notices": [
@@ -2089,7 +2089,7 @@
 "address": "1526 Cane Creek Parkway, Ringgold, VA 24586",
 "jobs": 133,
 "notice_date": "2026-04-29",
-"layoff_date": "2026-12-07",
+"layoff_date": "2026-12-14",
 "kind": "closure",
 "industry": "",
 "url": "https://www.virginiaworks.gov/warn-notices/"
@@ -2533,7 +2533,7 @@
 "address": "5324 Virginia Beach Boulevard, Virginia Beach, VA 23462., Virginia Beach, VA 23462",
 "jobs": 83,
 "notice_date": "2026-10-30",
-"layoff_date": "2026-12-07",
+"layoff_date": "2026-12-14",
 "kind": "closure",
 "industry": "",
 "url": "https://www.virginiaworks.gov/warn-notices/"

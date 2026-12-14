@@ -2,9 +2,9 @@
 "state": "SC",
 "source": "South Carolina Department of Employment and Workforce WARN reports",
 "page": "https://scworks.org/employer/employer-programs/risk-closing/layoff-notification-reports",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
-"count": 180,
+"count": 181,
 "notices": [
 {
 "site": "Renfro LLC",
@@ -1696,7 +1696,7 @@
 "layoff_date": "2026-03-05",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "SMBC MANUBANK (JeniusBank)",
@@ -1708,7 +1708,7 @@
 "layoff_date": "2026-03-10",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "eREV Supply Chain, LLC",
@@ -1720,7 +1720,7 @@
 "layoff_date": "2026-02-28",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "DLH Solutions",
@@ -1732,7 +1732,7 @@
 "layoff_date": "2026-02-28",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "James Hardie Building Products Inc.",
@@ -1744,7 +1744,7 @@
 "layoff_date": "2026-03-16",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Milliken (Cedar Hill Plant)",
@@ -1756,7 +1756,7 @@
 "layoff_date": "2026-04-17",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "International Paper Company",
@@ -1768,7 +1768,7 @@
 "layoff_date": "2026-05-01",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Koppers Inc.",
@@ -1780,7 +1780,7 @@
 "layoff_date": "2026-04-21",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "First Brands Group, LLC (AVM)",
@@ -1792,7 +1792,7 @@
 "layoff_date": "2026-02-23",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Parsec, LLC",
@@ -1804,10 +1804,10 @@
 "layoff_date": "2026-05-01",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
-"site": "C2 Technologies",
+"site": "C Technologies",
 "city": "",
 "county": "Richland",
 "address": "",
@@ -1816,10 +1816,10 @@
 "layoff_date": "2026-03-06",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
-"site": "Charter Communications",
+"site": "Charter Communications 2",
 "city": "West Columbia",
 "county": "Lexington",
 "address": "3347 Platt Springs Road, West Columbia, SC 29170",
@@ -1828,7 +1828,7 @@
 "layoff_date": "2026-05-07",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "KPR US LLC",
@@ -1840,7 +1840,7 @@
 "layoff_date": "2026-05-15",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Textron Systems Corporation",
@@ -1852,7 +1852,7 @@
 "layoff_date": "2026-05-21",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "KPR US LLC",
@@ -1864,7 +1864,7 @@
 "layoff_date": "2026-05-29",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "ABM Industry Groups, LLC",
@@ -1876,7 +1876,7 @@
 "layoff_date": "2026-04-13",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Industrial Plastics Group, LLC",
@@ -1888,7 +1888,7 @@
 "layoff_date": "2026-04-10",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Univar Solutions USA LLC",
@@ -1900,7 +1900,7 @@
 "layoff_date": "2026-06-28",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Republic National Distributing Company, LLC",
@@ -1912,7 +1912,7 @@
 "layoff_date": "2026-06-07",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "thyssenkrupp Supply Chain Services, Inc.",
@@ -1924,7 +1924,7 @@
 "layoff_date": "2026-07-05",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Hengst Filtration",
@@ -1936,7 +1936,7 @@
 "layoff_date": "2026-07-06",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "ILPEA Industries, Inc.",
@@ -1948,7 +1948,7 @@
 "layoff_date": "2026-07-17",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Swiss Krono, LLC",
@@ -1960,7 +1960,7 @@
 "layoff_date": "2026-07-11",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Electrolux Consumer Products, Inc.",
@@ -1972,7 +1972,7 @@
 "layoff_date": "2026-07-18",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "KPR US LLC",
@@ -1984,7 +1984,7 @@
 "layoff_date": "2026-08-07",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Conduent Commercial Solutions, LLC",
@@ -1996,7 +1996,7 @@
 "layoff_date": "2026-08-28",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "KPR US LLC",
@@ -2008,7 +2008,7 @@
 "layoff_date": "2026-12-31",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "ILPEA Industries, Inc.",
@@ -2020,7 +2020,7 @@
 "layoff_date": "2026-08-21",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Smith Drug Company",
@@ -2032,7 +2032,7 @@
 "layoff_date": "2026-09-30",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "80 Acres Urban Agriculture, Inc. (80 Acres Farms)",
@@ -2044,7 +2044,7 @@
 "layoff_date": "2026-08-03",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Pactiv LLC",
@@ -2056,7 +2056,7 @@
 "layoff_date": "2026-10-06",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Electrolux Consumer Products, Inc.",
@@ -2068,7 +2068,7 @@
 "layoff_date": "2026-12-22",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "PepsiCo Beverages Sales LLC",
@@ -2080,7 +2080,7 @@
 "layoff_date": "2026-10-18",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Healthcare SC, LLC",
@@ -2092,7 +2092,7 @@
 "layoff_date": "2026-08-28",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "The Westin Hilton Head Island Resort & Spa",
@@ -2104,7 +2104,7 @@
 "layoff_date": "2026-11-03",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "DP World",
@@ -2116,7 +2116,7 @@
 "layoff_date": "2026-10-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Grunt Style, LLC",
@@ -2128,7 +2128,7 @@
 "layoff_date": "2026-11-30",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Hudson-BW GSP JV",
@@ -2140,7 +2140,7 @@
 "layoff_date": "2026-12-14",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Foster",
@@ -2152,7 +2152,7 @@
 "layoff_date": "2026-10-25",
 "kind": "closure",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 },
 {
 "site": "Family Endeavors, Inc.",
@@ -2164,7 +2164,19 @@
 "layoff_date": "2026-12-31",
 "kind": "layoff",
 "industry": "",
-"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2011022026.pdf"
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
+},
+{
+"site": "Dillard's",
+"city": "Charleston",
+"county": "Charleston",
+"address": "2066 Sam Rittenburg Rd., Charleston, SC 29407",
+"jobs": 49,
+"notice_date": "2026-12-09",
+"layoff_date": "2027-02-09",
+"kind": "closure",
+"industry": "",
+"url": "https://scworks.org/sites/scworks/files/2026%20South%20Carolina%20WARN_Report%2012112026_0.pdf"
 }
 ]
 }

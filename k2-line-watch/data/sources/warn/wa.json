@@ -2,9 +2,9 @@
 "state": "WA",
 "source": "Washington Employment Security Department WARN database",
 "page": "https://esd.wa.gov/employer-requirements/layoffs-and-employee-notifications/worker-adjustment-and-retraining-notification-warn-layoff-and-closure-database",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
-"count": 405,
+"count": 409,
 "notices": [
 {
 "site": "Brinker International Payroll Co LP, Maggiano's Little Italy Restaurant",
@@ -4863,6 +4863,54 @@
 "notice_date": "2026-12-02",
 "layoff_date": "2027-01-31",
 "kind": "layoff",
+"industry": "",
+"url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
+},
+{
+"site": "Catalight Foundation",
+"city": "Teleworking in State",
+"county": "",
+"address": "",
+"jobs": 3,
+"notice_date": "2026-12-06",
+"layoff_date": "2026-12-04",
+"kind": "layoff",
+"industry": "",
+"url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
+},
+{
+"site": "Blue Star Growers, Inc.",
+"city": "Cashmere",
+"county": "",
+"address": "",
+"jobs": 148,
+"notice_date": "2026-12-07",
+"layoff_date": "2027-02-02",
+"kind": "layoff",
+"industry": "",
+"url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
+},
+{
+"site": "Kontoor Brands_Helly Hansen (U.S.) Inc",
+"city": "Sumner",
+"county": "",
+"address": "",
+"jobs": 61,
+"notice_date": "2026-12-07",
+"layoff_date": "2027-03-01",
+"kind": "closure",
+"industry": "",
+"url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
+},
+{
+"site": "Silgan Unicep Packaging LLC",
+"city": "Spokane",
+"county": "",
+"address": "",
+"jobs": 90,
+"notice_date": "2026-12-08",
+"layoff_date": "2027-02-06",
+"kind": "closure",
 "industry": "",
 "url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
 }

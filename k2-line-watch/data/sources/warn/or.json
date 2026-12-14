@@ -2,9 +2,9 @@
 "state": "OR",
 "source": "Oregon HECC Rapid Response WARN listings",
 "page": "https://ccwd.hecc.oregon.gov/Layoff/WARN",
-"fetched": "2026-12-07",
+"fetched": "2026-12-14",
 "since": "2023-01-01",
-"count": 157,
+"count": 158,
 "notices": [
 {
 "site": "Specialized Bicycle Components",
@@ -1889,6 +1889,18 @@
 "kind": "layoff",
 "industry": "",
 "url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9673"
+},
+{
+"site": "Lululemon USA, Inc",
+"city": "",
+"county": "",
+"address": "",
+"jobs": 53,
+"notice_date": "2026-12-08",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://ccwd.hecc.oregon.gov/Layoff/WARN/UploadIndex/9677"
 }
 ]
 }
