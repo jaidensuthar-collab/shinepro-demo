@@ -171,7 +171,7 @@
  },
  {
   "check": "Time window (2023-12 built to 2031-12 due) and stage names",
-  "checked": 7545,
+  "checked": 7563,
   "errors": [],
   "warnings": [
    "spp-170157 Medanos - Lynch 115 kV Ckt 1 New Line: built, but its source gives no finish date, so the 2023-12 start can't be checked",
@@ -186,7 +186,7 @@
  },
  {
   "check": "Substation points are in their state and in the county the source lists",
-  "checked": 7764,
+  "checked": 7772,
   "errors": [],
   "warnings": [
    "substation Kammer: point is 5 miles outside Marshall County, the county its source lists",
@@ -270,18 +270,18 @@
    "substation Coleman: point is 6 miles outside Shasta County, the county its source lists",
    "substation Colgate: point is 5 miles outside Yuba County, the county its source lists",
    "substation Dunnigan: point is 8 miles outside Yolo County, the county its source lists",
-   "960 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, pjm-b3800.2"
+   "964 lines have no placeable substation (no county given, and not on public maps by name): tpit-102068, pjm-s3608.5, pjm-b3800.7, pjm-b3800.43, pjm-b3800.53, pjm-b4089.1, spp-170051, pjm-b3800.2"
   ]
  },
  {
   "check": "Substation status agrees between lines and substations",
-  "checked": 9841,
+  "checked": 9857,
   "errors": [],
   "warnings": []
  },
  {
   "check": "Downloads match the page (CSV, GeoJSON, KML, new-only layers)",
-  "checked": 31735,
+  "checked": 31791,
   "errors": [],
   "warnings": []
  },
@@ -706,7 +706,7 @@
  },
  {
   "check": "PJM lines match PJM's project data (voltage, in-service date, stage)",
-  "checked": 2122,
+  "checked": 2142,
   "errors": [],
   "warnings": [
    "pjm-b3683: 138 kV / 2028-06 / planned but PJM gives 138 kV / 2028-06 / approved (changed on purpose: Line Watch research: Messick Road-Ridgeley 138 kV rebuild: WV PSC staff found no WV certificate needed, but the Maryland CPCN (PSC Case 9818, filed Oct 3, 2025))",
@@ -834,7 +834,7 @@
    "pjm-s3964.1 Traynor 230 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-09 has passed and PJM has not marked it in service)",
    "pjm-s3978.1 Shelocta 230 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-05 has passed and PJM has not marked it in service)",
    "pjm-s3990.1 Matta 230 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-11 has passed and PJM has not marked it in service)",
-   "pjm-s4000.2 Clubhouse - Brodnax 115 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-10 has passed and PJM has not marked it in service)",
+   "pjm-s4000.2 Brodnax - Clubhouse 115 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-10 has passed and PJM has not marked it in service)",
    "pjm-s4021.2 Hannibal - Bitdeer 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-09 has passed and PJM has not marked it in service)",
    "pjm-s4031.1: 230 kV / 2029 / planned but PJM gives 230 kV / 2030-12 / planned (changed on purpose: Line Watch research: Dominion's BECO-to-Firehouse page says the new lines are expected in service by early 2029 (application PUR-2026-00062 filed May 8, 2026).)",
    "pjm-s4058.1 Hannibal - Bitdeer 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-06 has passed and PJM has not marked it in service)",
@@ -842,7 +842,7 @@
    "pjm-s4060.1 Anguin - NBY 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2025-08 has passed and PJM has not marked it in service)",
    "pjm-s4063.1 Jug Street 345 kV substation upgrade: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-07 has passed and PJM has not marked it in service)",
    "pjm-s4064.2 Badger - Fiesta 138 kV: stage 'in construction' is estimated (estimated: PJM's in-service date 2026-07 has passed and PJM has not marked it in service)",
-   "483 PJM lines have no end substation on public maps yet (they are in the tables, not on the map)"
+   "487 PJM lines have no end substation on public maps yet (they are in the tables, not on the map)"
   ]
  },
  {
@@ -925,7 +925,7 @@
  },
  {
   "check": "U.S. only (every line and substation is in a U.S. state)",
-  "checked": 17386,
+  "checked": 17420,
   "errors": [],
   "warnings": [
    "pjms-pjm-east-marl-500-pa-portion MidAtlantic Resiliency Link 500 kV - Pennsylvania portions (502 Junction - WV border, Greene/Fayette): ends at the national border; only the U.S. part is listed",
