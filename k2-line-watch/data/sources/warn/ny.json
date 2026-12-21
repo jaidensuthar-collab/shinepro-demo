@@ -2,7 +2,7 @@
 "state": "NY",
 "source": "New York State Department of Labor WARN dashboard and WARN notice archive",
 "page": "https://dol.ny.gov/warn-dashboard",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
 "count": 1528,
 "notices": [
@@ -15229,7 +15229,7 @@
 "address": "1840-10 Jamaica Ave, Hollis, NY, 11423",
 "jobs": 29,
 "notice_date": "2025-12-02",
-"layoff_date": "2026-03-13",
+"layoff_date": "2026-02-28",
 "kind": "closure",
 "industry": "Retail Trade",
 "url": "https://dol.ny.gov/warn-dashboard"
@@ -15289,7 +15289,7 @@
 "address": "512 7th Avenue 25th Floor New York, NY, 10018",
 "jobs": 1,
 "notice_date": "2025-12-12",
-"layoff_date": "2026-03-13",
+"layoff_date": "2026-02-28",
 "kind": "closure",
 "industry": "Retail Trade",
 "url": "https://dol.ny.gov/warn-dashboard"
@@ -17971,18 +17971,6 @@
 "url": "https://dol.ny.gov/warn-dashboard"
 },
 {
-"site": "Mezz57th, LLC",
-"city": "",
-"county": "New York",
-"address": "36 East 57th Street Floor 1 M New York, NY, 10022",
-"jobs": 71,
-"notice_date": "2026-09-08",
-"layoff_date": "2026-12-23",
-"kind": "closure",
-"industry": "Other Services (except Public Administration)",
-"url": "https://dol.ny.gov/warn-dashboard"
-},
-{
 "site": "Restaurant Associates, LLC",
 "city": "New York",
 "county": "New York",
@@ -18340,6 +18328,18 @@
 "layoff_date": "2027-02-04",
 "kind": "closure",
 "industry": "Professional, Scientific, and Technical Services",
+"url": "https://dol.ny.gov/warn-dashboard"
+},
+{
+"site": "San Vincente de Paul Skilled Nursing and Rehabilitation Center",
+"city": "Bronx",
+"county": "Bronx",
+"address": "900 Intervale Avenue, Bronx, NY, 10459",
+"jobs": 64,
+"notice_date": "2026-11-30",
+"layoff_date": "2027-03-05",
+"kind": "closure",
+"industry": "Health Care and Social Assistance",
 "url": "https://dol.ny.gov/warn-dashboard"
 }
 ]

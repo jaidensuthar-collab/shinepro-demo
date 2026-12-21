@@ -2,9 +2,9 @@
 "state": "FL",
 "source": "FloridaCommerce WARN notices (Reemployment and Emergency Assistance Coordination Team)",
 "page": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 988,
+"count": 989,
 "notices": [
 {
 "site": "Brinks Home",
@@ -9712,7 +9712,7 @@
 "layoff_date": "2026-02-06",
 "kind": "",
 "industry": "Information",
-"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=2"
+"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=3"
 },
 {
 "site": "HGS USA",
@@ -10648,7 +10648,7 @@
 "layoff_date": "2026-06-09",
 "kind": "",
 "industry": "Health Care and Social Assistance",
-"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=1"
+"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=2"
 },
 {
 "site": "Sanitas Medical Centers",
@@ -11858,6 +11858,18 @@
 "jobs": 75,
 "notice_date": "2026-12-04",
 "layoff_date": "2026-12-03",
+"kind": "",
+"industry": "Manufacturing",
+"url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=1"
+},
+{
+"site": "Stryker Employment Company, LLC",
+"city": "Lakeland",
+"county": "",
+"address": "5307 Great Oak Drive",
+"jobs": 8,
+"notice_date": "2026-12-16",
+"layoff_date": "2027-02-19",
 "kind": "",
 "industry": "Manufacturing",
 "url": "https://reactwarn.floridajobs.org/WarnList/Records?year=2026&page=1"

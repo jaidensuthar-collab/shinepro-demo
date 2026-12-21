@@ -2,9 +2,9 @@
 "state": "HI",
 "source": "Hawaii Department of Labor and Industrial Relations WARN notices",
 "page": "https://labor.hawaii.gov/wdd/warn-notices/",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 120,
+"count": 121,
 "notices": [
 {
 "site": "Far East Hoken Group Inc.",
@@ -1445,6 +1445,18 @@
 "kind": "closure",
 "industry": "",
 "url": "https://labor.hawaii.gov/wdd/warn-notices/warn-notice-standard-sheetmetal-mechanical-inc-business-closure/"
+},
+{
+"site": "Catalight Foundation Reduction in Operations",
+"city": "",
+"county": "",
+"address": "",
+"jobs": null,
+"notice_date": "2026-12-08",
+"layoff_date": "",
+"kind": "layoff",
+"industry": "",
+"url": "https://labor.hawaii.gov/wdd/warn-notices/warn-notice-catalight-foundation-reduction-in-operations/"
 }
 ]
 }

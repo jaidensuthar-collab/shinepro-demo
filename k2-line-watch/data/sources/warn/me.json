@@ -2,9 +2,9 @@
 "state": "ME",
 "source": "Maine Department of Labor WARN notices (Maine JobLink)",
 "page": "https://joblink.maine.gov/search/warn_lookups/new",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 32,
+"count": 31,
 "notices": [
 {
 "site": "Aerotek (Abbott)",
@@ -377,18 +377,6 @@
 "kind": "",
 "industry": "",
 "url": "https://joblink.maine.gov/search/warn_lookups/719"
-},
-{
-"site": "Applegreen",
-"city": "Cumberland Center",
-"county": "",
-"address": "56 southbound, Cumberland Center, Maine 04021",
-"jobs": 23,
-"notice_date": "2026-10-12",
-"layoff_date": "",
-"kind": "",
-"industry": "",
-"url": "https://joblink.maine.gov/search/warn_lookups/729"
 }
 ]
 }

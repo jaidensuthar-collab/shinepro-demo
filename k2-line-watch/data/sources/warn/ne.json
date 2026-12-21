@@ -2,9 +2,9 @@
 "state": "NE",
 "source": "Nebraska Department of Labor WARN notices",
 "page": "https://dol.nebraska.gov/ReemploymentServices/LayoffServices/LayoffsAndDownsizingWARN",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 49,
+"count": 50,
 "notices": [
 {
 "site": "Nebraska Book Company",
@@ -593,6 +593,18 @@
 "kind": "",
 "industry": "",
 "url": "https://dol.nebraska.gov/webdocs/getfile/c1c266f5-0275-4477-94e1-8ae001fb4b57"
+},
+{
+"site": "Eurofins",
+"city": "Lincoln",
+"county": "",
+"address": "",
+"jobs": 6,
+"notice_date": "2026-12-04",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://dol.nebraska.gov/webdocs/getfile/335abc6b-fd3a-4a68-aba3-3056acefb02a"
 }
 ]
 }

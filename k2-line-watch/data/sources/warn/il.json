@@ -2,9 +2,9 @@
 "state": "IL",
 "source": "Illinois DCEO WARN notices (Illinois workNet layoff database export)",
 "page": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 472,
+"count": 474,
 "notices": [
 {
 "site": "Illinois Central School Bus",
@@ -4559,7 +4559,7 @@
 "city": "Schaumburg",
 "county": "Cook",
 "address": "50 Commerce Dr., Suite 130",
-"jobs": 342,
+"jobs": 358,
 "notice_date": "2026-01-30",
 "layoff_date": "2026-04-02",
 "kind": "layoff",
@@ -5387,7 +5387,7 @@
 "city": "Romeoville",
 "county": "Will",
 "address": "821 W Bluff Rd",
-"jobs": 97,
+"jobs": 44,
 "notice_date": "2026-08-25",
 "layoff_date": "2026-10-31",
 "kind": "closure",
@@ -5668,6 +5668,30 @@
 "layoff_date": "2027-02-05",
 "kind": "closure",
 "industry": "332510 - Hardware Manufacturing",
+"url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
+},
+{
+"site": "SCIS Air Security Corp. (at O'Hare Airport)",
+"city": "Schiller Park",
+"county": "Cook",
+"address": "4347 United Pkwy",
+"jobs": 49,
+"notice_date": "2026-12-15",
+"layoff_date": "2027-02-16",
+"kind": "layoff",
+"industry": "488190 - Other Support Activities for Air Transportation",
+"url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
+},
+{
+"site": "Vonachen Group, Inc. (at Continental Tire the Americas, LLC)",
+"city": "Mount Vernon",
+"county": "Jefferson",
+"address": "11509 State Route 142",
+"jobs": 215,
+"notice_date": "2026-12-16",
+"layoff_date": "2027-02-15",
+"kind": "layoff",
+"industry": "561720 - Janitorial Services",
 "url": "https://www.illinoisworknet.com/LayoffRecovery/Pages/IllinoisWARNData.aspx"
 }
 ]

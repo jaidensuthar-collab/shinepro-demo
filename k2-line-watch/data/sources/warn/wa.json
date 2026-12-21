@@ -2,9 +2,9 @@
 "state": "WA",
 "source": "Washington Employment Security Department WARN database",
 "page": "https://esd.wa.gov/employer-requirements/layoffs-and-employee-notifications/worker-adjustment-and-retraining-notification-warn-layoff-and-closure-database",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 409,
+"count": 411,
 "notices": [
 {
 "site": "Brinker International Payroll Co LP, Maggiano's Little Italy Restaurant",
@@ -4910,6 +4910,30 @@
 "jobs": 90,
 "notice_date": "2026-12-08",
 "layoff_date": "2027-02-06",
+"kind": "closure",
+"industry": "",
+"url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
+},
+{
+"site": "Boeing",
+"city": "Puget Sound",
+"county": "",
+"address": "",
+"jobs": 835,
+"notice_date": "2026-12-10",
+"layoff_date": "2027-01-22",
+"kind": "layoff",
+"industry": "",
+"url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"
+},
+{
+"site": "James King Roofing LLC",
+"city": "Fife",
+"county": "",
+"address": "",
+"jobs": 108,
+"notice_date": "2026-12-18",
+"layoff_date": "2026-12-18",
 "kind": "closure",
 "industry": "",
 "url": "https://fortress.wa.gov/esd/file/WARN/Public/SearchWARN.aspx"

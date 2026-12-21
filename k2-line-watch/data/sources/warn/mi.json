@@ -2,9 +2,9 @@
 "state": "MI",
 "source": "Michigan LEO Workforce Development WARN notices",
 "page": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 171,
+"count": 172,
 "notices": [
 {
 "site": "Pontiac General Hospital",
@@ -824,6 +824,18 @@
 },
 {
 "site": "Freudenberg Battery Power Systems, LLC",
+"city": "Midland",
+"county": "Midland",
+"address": "2700 South Saginaw Road",
+"jobs": 107,
+"notice_date": "2025-11-14",
+"layoff_date": "2025-12-29",
+"kind": "closure",
+"industry": "",
+"url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices"
+},
+{
+"site": "Freudenberg Battery Power Systems, LLC",
 "city": "Auburn Hills",
 "county": "Oakland",
 "address": "",
@@ -835,11 +847,11 @@
 "url": "https://www.michigan.gov/leo/-/media/Project/Websites/leo/Documents/WD-DATA_PUBLIC_WARN_NOTICES4/2025/2025-10-29_WARN-Notice_Freudenberg-Battery-Power-Systems-AH.pdf?rev=803a5fac9b4a48a5bdd9849c02b712a1"
 },
 {
-"site": "Freudenberg Battery Power Systems, LLC",
+"site": "XALT Energy MI, LLC",
 "city": "Midland",
 "county": "Midland",
 "address": "2700 South Saginaw Road",
-"jobs": 107,
+"jobs": 123,
 "notice_date": "2025-11-14",
 "layoff_date": "2025-12-29",
 "kind": "closure",
@@ -857,18 +869,6 @@
 "kind": "closure",
 "industry": "",
 "url": "https://www.michigan.gov/leo/-/media/Project/Websites/leo/Documents/WD-DATA_PUBLIC_WARN_NOTICES4/2025/2025-10-29_WARN-Notice_XALT-Energy-MI-AH.pdf?rev=89531bfd0c6149369291a5ae6c740eaa"
-},
-{
-"site": "XALT Energy MI, LLC",
-"city": "Midland",
-"county": "Midland",
-"address": "2700 South Saginaw Road",
-"jobs": 123,
-"notice_date": "2025-11-14",
-"layoff_date": "2025-12-29",
-"kind": "closure",
-"industry": "",
-"url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices"
 },
 {
 "site": "Avancez",
@@ -1807,7 +1807,7 @@
 "url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices"
 },
 {
-"site": "HealthEdge, d/b/a as UST HealthProof",
+"site": "HealthEdge, d/b/a UST HealthProof",
 "city": "Detroit",
 "county": "Wayne",
 "address": "160 West Fort St., 5th Floor",
@@ -2054,6 +2054,18 @@
 "jobs": 1,
 "notice_date": "2026-12-11",
 "layoff_date": "2026-12-04",
+"kind": "layoff",
+"industry": "",
+"url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices"
+},
+{
+"site": "HealthEdge, d/b/a UST HealthProof",
+"city": "Detroit",
+"county": "Wayne",
+"address": "160 West Fort St., 5th Floor",
+"jobs": 11,
+"notice_date": "2026-12-16",
+"layoff_date": "2027-01-04",
 "kind": "layoff",
 "industry": "",
 "url": "https://www.michigan.gov/leo/bureaus-agencies/wd/data-public-notices/warn-notices"

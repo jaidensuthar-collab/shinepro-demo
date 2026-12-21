@@ -2,9 +2,9 @@
 "state": "NJ",
 "source": "New Jersey Department of Labor WARN notices",
 "page": "https://www.nj.gov/labor/employer-services/warn/",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 131,
+"count": 132,
 "notices": [
 {
 "site": "Amazon",
@@ -1548,6 +1548,18 @@
 "county": "",
 "address": "",
 "jobs": 207,
+"notice_date": "2026-12-01",
+"layoff_date": "2027-03-19",
+"kind": "",
+"industry": "",
+"url": "https://www.nj.gov/labor/assets/PDFs/WARN/WARN_Notice_Archive.xlsx"
+},
+{
+"site": "High Grade Beverage",
+"city": "Monmouth Junction",
+"county": "",
+"address": "",
+"jobs": 303,
 "notice_date": "2026-12-01",
 "layoff_date": "2027-03-19",
 "kind": "",

@@ -2,9 +2,9 @@
 "state": "AZ",
 "source": "Arizona Department of Economic Security / ARIZONA@WORK WARN notices",
 "page": "https://www.azjobconnection.gov/search/warn_lookups/new",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 225,
+"count": 226,
 "notices": [
 {
 "site": "Monitronics International, Inc., d/b/a Brinks Home",
@@ -1412,6 +1412,18 @@
 },
 {
 "site": "Nikola Corporation",
+"city": "Coolidge",
+"county": "Pinal",
+"address": "680 E Houser Road Coolidge, Arizona 85128",
+"jobs": 315,
+"notice_date": "2025-02-19",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://www.azjobconnection.gov/search/warn_lookups/849"
+},
+{
+"site": "Nikola Corporation",
 "city": "Phoenix",
 "county": "Maricopa",
 "address": "4141 East Broadway Phoenix, Arizona 85040",
@@ -1423,16 +1435,16 @@
 "url": "https://www.azjobconnection.gov/search/warn_lookups/848"
 },
 {
-"site": "Nikola Corporation",
-"city": "Coolidge",
-"county": "Pinal",
-"address": "680 E Houser Road Coolidge, Arizona 85128",
-"jobs": 315,
-"notice_date": "2025-02-19",
+"site": "LUKE Holding Inc.",
+"city": "Nogales",
+"county": "Santa Cruz",
+"address": "1500 W La Quinta Road Nogales, Arizona 85621",
+"jobs": 19,
+"notice_date": "2025-02-28",
 "layoff_date": "",
 "kind": "",
 "industry": "",
-"url": "https://www.azjobconnection.gov/search/warn_lookups/849"
+"url": "https://www.azjobconnection.gov/search/warn_lookups/855"
 },
 {
 "site": "LUKE Holding Inc.",
@@ -1457,18 +1469,6 @@
 "kind": "",
 "industry": "",
 "url": "https://www.azjobconnection.gov/search/warn_lookups/853"
-},
-{
-"site": "LUKE Holding Inc.",
-"city": "Nogales",
-"county": "Santa Cruz",
-"address": "1500 W La Quinta Road Nogales, Arizona 85621",
-"jobs": 19,
-"notice_date": "2025-02-28",
-"layoff_date": "",
-"kind": "",
-"industry": "",
-"url": "https://www.azjobconnection.gov/search/warn_lookups/855"
 },
 {
 "site": "Veyer, LLC",
@@ -2705,6 +2705,18 @@
 "kind": "",
 "industry": "",
 "url": "https://www.azjobconnection.gov/search/warn_lookups/1018"
+},
+{
+"site": "ASARCO L.L.C",
+"city": "Hayden",
+"county": "Pinal",
+"address": "6094 N. Asarco Road Hayden, Arizona 85135",
+"jobs": 106,
+"notice_date": "2026-12-18",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://www.azjobconnection.gov/search/warn_lookups/1019"
 }
 ]
 }

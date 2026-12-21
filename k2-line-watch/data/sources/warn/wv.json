@@ -2,9 +2,9 @@
 "state": "WV",
 "source": "WorkForce West Virginia WARN listing",
 "page": "https://workforcewv.org/job-seeker/layoffs-downsizing/warn-listing/",
-"fetched": "2026-12-14",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 52,
+"count": 53,
 "notices": [
 {
 "site": "HealthHelp Nurse Triage 24",
@@ -629,6 +629,18 @@
 "kind": "",
 "industry": "",
 "url": "https://workforcewv.org/wp-content/uploads/2026/12/Marfork-Coal-Company-WARN-12-1-26.pdf"
+},
+{
+"site": "here",
+"city": "",
+"county": "",
+"address": "",
+"jobs": null,
+"notice_date": "2026-12-16",
+"layoff_date": "",
+"kind": "",
+"industry": "",
+"url": "https://workforcewv.org/wp-content/uploads/2026/12/November-2026-State-Labor-Force-Data-Release.pdf"
 }
 ]
 }

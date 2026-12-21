@@ -2,9 +2,9 @@
 "state": "TN",
 "source": "Tennessee Department of Labor and Workforce Development WARN notices",
 "page": "https://www.tn.gov/workforce/general-resources/major-publications0/major-publications-redirect/reports.html",
-"fetched": "2026-12-07",
+"fetched": "2026-12-21",
 "since": "2023-01-01",
-"count": 209,
+"count": 214,
 "notices": [
 {
 "site": "ThyssenKrupp",
@@ -2503,7 +2503,7 @@
 "url": "https://www.tn.gov/content/dam/tn/workforce/documents/warn/Tsubaki-Nakashima-2.pdf"
 },
 {
-"site": "Genera Energy INC",
+"site": "Genera Energy Inc.",
 "city": "",
 "county": "Monroe",
 "address": "",
@@ -2513,6 +2513,66 @@
 "kind": "",
 "industry": "",
 "url": "https://www.tn.gov/content/dam/tn/workforce/documents/warn/Genera-Energy.pdf"
+},
+{
+"site": "Franke Foodservice System, Inc.",
+"city": "",
+"county": "Lincoln",
+"address": "",
+"jobs": 92,
+"notice_date": "2026-12-07",
+"layoff_date": "2027-02-03",
+"kind": "",
+"industry": "",
+"url": "https://www.tn.gov/content/dam/tn/workforce/documents/warn/Franke-Foodservice-System.pdf"
+},
+{
+"site": "Genera Energy Inc. and Vonore Fiber Products LLC",
+"city": "",
+"county": "Monroe",
+"address": "",
+"jobs": 177,
+"notice_date": "2026-12-08",
+"layoff_date": "2026-12-08",
+"kind": "",
+"industry": "",
+"url": "https://www.tn.gov/content/dam/tn/workforce/documents/warn/Genera-Energy-Vonore-Fiber-Products.pdf"
+},
+{
+"site": "AerCap Materials Inc.",
+"city": "",
+"county": "Shelby",
+"address": "",
+"jobs": 69,
+"notice_date": "2026-12-10",
+"layoff_date": "2027-02-07",
+"kind": "",
+"industry": "",
+"url": "https://www.tn.gov/content/dam/tn/workforce/documents/warn/AerCap-Materials.pdf"
+},
+{
+"site": "Heibar",
+"city": "",
+"county": "Sumner",
+"address": "",
+"jobs": 71,
+"notice_date": "2026-12-18",
+"layoff_date": "2027-02-16",
+"kind": "",
+"industry": "",
+"url": "https://www.tn.gov/content/dam/tn/workforce/documents/warn/Heibar.pdf"
+},
+{
+"site": "Jamrose Logistics",
+"city": "",
+"county": "Davidson",
+"address": "",
+"jobs": 75,
+"notice_date": "2026-12-18",
+"layoff_date": "2026-12-31",
+"kind": "",
+"industry": "",
+"url": "https://www.tn.gov/content/dam/tn/workforce/documents/warn/Jamrose-Logistics.pdf"
 }
 ]
 }
