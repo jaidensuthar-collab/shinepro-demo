@@ -119,6 +119,9 @@ def short(what):
     for pre in ("Plan news: ", "News: ", "Closure news: ", "WARN notice: "):
         if what.startswith(pre):
             what = what[len(pre):]
+            break
+    else:
+        return what   # PUC, utility and permit titles have no "- Source" part ("Liggett Switch - Skyview Switch")
     head, sep, src = what.rpartition(" - ")
     return "%s (%s)" % (head, src) if sep and len(src) < 40 else what
 

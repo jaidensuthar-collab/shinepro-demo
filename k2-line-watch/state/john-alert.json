@@ -29,6 +29,7 @@
   "news:2d6b59ceb3",
   "news:2de6fcf47f",
   "news:2e4821af41",
+  "news:365f3663b3",
   "news:375b9347ef",
   "news:39ea391992",
   "news:3d9d355a2f",
@@ -69,6 +70,7 @@
   "news:b4c0eab7e8",
   "news:bf36280069",
   "news:bf4db7aeff",
+  "news:bf5b1b4416",
   "news:c28ac1dc47",
   "news:c31188b2ce",
   "news:c3618a1d0b",
@@ -81,6 +83,7 @@
   "news:cf8abbf7ec",
   "news:cfb5429e96",
   "news:d191eb2b89",
+  "news:d49aebbae2",
   "news:d4a8d7935d",
   "news:d6b70e18c7",
   "news:dbf1bd17ca",
@@ -114,8 +117,10 @@
   "puct:60561:7",
   "puct:60571",
   "puct:60571:2",
+  "puct:60639",
   "spp:78630",
   "usace:MVK-2026-00554-LCM",
+  "usace:MVP-2026-01409-ALH",
   "usace:NAE-2026-00686",
   "usace:NAO-2024-03018-RDR",
   "usace:NAO-2026-02161-RRS",
@@ -125,5 +130,5 @@
   "util:bef6a6ceaa",
   "warn:3388d8aa1b"
  ],
- "last_sent": "2026-12-22"
+ "last_sent": "2026-12-23"
 }
