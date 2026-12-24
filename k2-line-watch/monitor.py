@@ -588,6 +588,8 @@ def plan_news_signals(days, today):
             low = title.lower()
             if not any(word in low for word in PLAN_KEEP):
                 continue
+            if NON_US_RE.search(title.rpartition(" - ")[0] or title):   # headline only, not the paper's name
+                continue
             signals.append(Signal(
                 id=short_id("news", re.sub(r"\s+-\s+[^-]+$", "", low)),   # same id as the local news feed: one alert per story
                 step="2+ regional plan news",
@@ -612,6 +614,8 @@ def news_signals(days, today):
             title = item["title"]
             low = title.lower()
             if not any(word in low for word in NEWS_KEEP):
+                continue
+            if NON_US_RE.search(title.rpartition(" - ")[0] or title):
                 continue
             signals.append(Signal(
                 id=short_id("news", re.sub(r"\s+-\s+[^-]+$", "", low)),
@@ -651,6 +655,13 @@ CLOSE_NOT = re.compile(r"close to|closing\b.{0,40}\bgap|closing in on|close the 
                        r"\b(deal|purchase|acquisition|sale|merger|financing|transaction|v?ppa|offtake|loan)s?\b.{0,40}\bclos(es|ed|ing)\b", re.I)
 FOREIGN_RE = re.compile(r"\b(german[y]?|europe(an)?|uk|britain|british|canada|canadian|mexic(o|an)|china|chinese|"
                         r"japan(ese)?|india|australia(n)?)\b", re.I)
+# Plan and route news is searched nationwide, so stories from other countries get in ("Waaree arm wins 400 kV and
+# 765 kV transmission line contracts", Dec 24, 2026). Line Watch is U.S. only: 400 kV is not a U.S. voltage, and
+# these are Indian grid firms and money words.
+NON_US_RE = re.compile(FOREIGN_RE.pattern + r"|\b400[- ]?kv\b|\b(waaree|vikran|adani|power ?grid corp\w*|pgcil|"
+                       r"sterlite|kec international|kalpataru|tata power|ntpc|crore|lakh)\b", re.I)
+
+
 SITE_WORDS = ("plant", "refinery", "mill", "smelter", "factory", "facility", "data center", "power station", "coal",
               "steel", "chemical", "manufactur", "generat", "site")
 TX_WORDS = ("texas", "ercot", "houston", "dallas", "fort worth", "san antonio", "austin", "el paso", "corpus christi",
