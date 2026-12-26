@@ -3,9 +3,11 @@
  "note": "Morning Line Watch alert to John (Nov 30, 2026 call). approved=true since Dec 3, 2026: Jaiden said to auto-send, so the 7am run sends it to John directly when there is something new.",
  "sent_ids": [
   "news:01096a0106",
+  "news:0249f890ce",
   "news:02e9bc902b",
   "news:091f2184f5",
   "news:099315a1e3",
+  "news:0bd3ed07ac",
   "news:0d0be4a0a2",
   "news:1172e8fb10",
   "news:11a69324d4",
@@ -24,6 +26,7 @@
   "news:2283e24e20",
   "news:22a65ba69c",
   "news:250f04636e",
+  "news:293c3e1960",
   "news:2c13ee4fad",
   "news:2c512f270f",
   "news:2ca4b358a4",
@@ -38,6 +41,7 @@
   "news:3ec035e067",
   "news:424588e6e0",
   "news:43a520fdc2",
+  "news:43aef02ff8",
   "news:44d23fb6e1",
   "news:44ffdcc02f",
   "news:53c0fbd19d",
@@ -59,6 +63,7 @@
   "news:80cf3f8799",
   "news:80d2ddb18d",
   "news:8199729eeb",
+  "news:829ccd9956",
   "news:85623a1222",
   "news:8634f3056f",
   "news:86a0584414",
@@ -104,6 +109,7 @@
   "news:f71cd3a353",
   "news:f8a59fe25a",
   "news:fc2e316ca3",
+  "news:fc7b316f91",
   "news:fcaded782d",
   "news:ff90ec3e7b",
   "puct:59475:6692",
@@ -137,5 +143,5 @@
   "util:bef6a6ceaa",
   "warn:3388d8aa1b"
  ],
- "last_sent": "2026-12-24"
+ "last_sent": "2026-12-26"
 }
